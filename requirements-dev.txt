@@ -1,0 +1,3 @@
+# Optional local preview renderer (not required for structural checks)
+Pillow>=10
+CairoSVG>=2.7

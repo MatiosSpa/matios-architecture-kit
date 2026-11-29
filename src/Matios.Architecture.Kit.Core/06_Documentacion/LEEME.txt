@@ -1,0 +1,40 @@
+MATIOS Architecture Kit v1.0 — Compact EN / ES / PT
+
+Current installation / Instalación actual / Instalação atual: see root README.md. Use the root JSON for the two-panel layout; XML imports are optional alternatives. Instructions below for XML are manual alternative installation only.
+
+MATIOS ARCHITECTURE KIT / v1.0
+================================
+
+84 componentes gráficos nativos editables, 10 contenedores y 9 conectores = 103 entradas.
+7 plantillas de arquitectura. Estilo vectorial duotono premium con capas, sombras simuladas y paleta por familia. No son renders 3D fotorrealistas.
+
+INSTALACIÓN EN DIAGRAMS.NET / DRAW.IO
+1. Descomprime el ZIP.
+2. Abre https://app.diagrams.net/ o Draw.io Desktop.
+3. Archivo > Abrir biblioteca desde > Dispositivo (File > Open Library from > Device).
+4. Selecciona 01_Bibliotecas/MATIOS_Architecture_Kit.xml.
+5. Arrastra los elementos del panel lateral al lienzo. Las bibliotecas por familia son opcionales.
+6. Para abrir el catálogo o las plantillas, usa Archivo > Abrir desde > Dispositivo (son .drawio, no bibliotecas).
+
+EDICIÓN
+- Selecciona un icono para moverlo o redimensionar su grupo. El gráfico se compone de figuras nativas (rectángulos, elipses y segmentos rotados), sin imágenes incrustadas.
+- Para cambiar el texto, selecciona la etiqueta dentro del grupo (Ctrl+clic o doble clic según versión) y edítala. También puedes desagrupar (Organizar > Desagrupar), editar cualquier figura y reagrupar.
+- Para cambiar color de una pieza, selecciona esa pieza y usa el panel Formato. No existe un único selector de color para todas las piezas del grupo; cambia las necesarias.
+- Los contenedores son swimlanes nativos: arrastra un nodo dentro de ellos.
+- Las flechas son edges nativos; arrastra sus extremos a un nodo para conectarlas. Doble clic en el conector para cambiar su etiqueta.
+- SVG y PNG son alternativas para otros documentos. SVG escala sin pérdida, PNG 512x512 tiene fondo transparente. Las imágenes importadas como imagen no permiten editar las partes internas desde Draw.io.
+- La biblioteca local puede tener que abrirse nuevamente en otra sesión; la persistencia depende de la configuración del editor.
+
+CONTENIDO
+01_Bibliotecas: XML completo y diez bibliotecas por familia.
+02_Catalogo: catálogo visual PNG, HTML local con buscador y .drawio editable multipágina.
+03_Plantillas: archivo multipágina y siete plantillas independientes. Son ejemplos conceptuales, no topologías de producción verificadas.
+04_SVG / 05_PNG: iconos sin texto en formatos independientes.
+06_Documentacion: esta guía y manifiesto.
+
+VERIFICACIÓN
+XML, compresión de las bibliotecas, geometrías y referencias de los nodos/conectores comprobados por programa. Los PNG se renderizaron desde SVG. No se ejecutó la aplicación Draw.io en este entorno: la importación, apariencia exacta y operaciones interactivas deben confirmarse en tu instalación.
+
+REFERENCIAS OFICIALES
+https://www.drawio.com/docs/reference/format-custom-shape-library/
+https://www.drawio.com/docs/manual/advanced/custom-shape-libraries/

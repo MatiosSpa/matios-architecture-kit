@@ -1,0 +1,159 @@
+<p align="center"><img src="./assets/icon.svg" alt="Matios.Architecture.Kit" width="150"/></p>
+<h1 align="center">Matios.Architecture.Kit</h1>
+<p align="center">A professional, editable architecture design kit for diagrams.net.<br>Native vector components · C4 Model · Smart connectors · Multilingual</p>
+<p align="center">
+<img src="https://img.shields.io/badge/version-1.0.0-blue" alt="1.0.0"/>
+<img src="https://img.shields.io/badge/components-185-7951C6" alt="185 components"/>
+<img src="https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT-008C77" alt="EN ES PT"/>
+<img src="https://img.shields.io/badge/diagrams.net-native-F08705" alt="Native Draw.io"/><br>
+<a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a>
+</p>
+
+---
+
+## Why Matios Architecture Kit
+
+One visual language for software architecture. Use native shapes and connectors instead of static icons when you need to edit, connect and document a system.
+
+## Features
+
+| Feature | Description |
+|---|---|
+| Native editing | Groups, shapes and connectors; editable labels and geometry |
+| Portable | Offline XML libraries and self-contained JSON configuration |
+| Independent | Vendor-neutral shapes, Core and C4 palettes |
+| Multilingual | English, Spanish and Portuguese labels |
+| Reusable | Editable samples and standalone SVG/PNG assets |
+
+## Collections
+
+| Module | # | |
+|---|---:|---|
+| [MATIOS Core](MATIOS_Core.xml) | 111 | Infrastructure, services, users, data, security, flow control, boundaries and connectors. |
+| [MATIOS C4](MATIOS_C4.xml) | 74 | C1–C4 views, landscape, dynamic and deployment diagrams, boundaries, relationships and legends. |
+| Total | 185 | |
+
+---
+
+## Quick Start
+
+1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
+2. Back up your existing Draw.io configuration and close earlier MATIOS palettes.
+3. Open the root `MATIOS_DrawIO_Configuration.json` in a text editor and copy its contents.
+4. In Draw.io choose **Extras → Configuration → JSON**. Merge unrelated settings if required, apply and restart.
+5. Enable MATIOS Core and MATIOS C4 in **More Shapes → MATIOS KIT** if needed. Do not also import the XML files unless you want duplicate palettes.
+
+For portable manual installation, use File → Open Library from → Device with `MATIOS_Core.xml` and `MATIOS_C4.xml`. `MATIOS_Complete.xml` is one flat palette. No ZIP import is required.
+
+[JSON](MATIOS_DrawIO_Configuration.json) · [XML Complete](MATIOS_Complete.xml) · [ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip)
+
+## Visual gallery
+
+The previews below are generated from the included editable MATIOS diagrams by a local renderer, not external imagery. Draw.io is the authoritative renderer. Each sample has its own PNG, SVG, native `.drawio` and equivalent `.xml`.
+
+### 01 · Multitier web architecture
+
+![01 · Multitier web architecture](samples/en/multitier-web/architecture.png)
+
+[Draw.io](samples/en/multitier-web/architecture.drawio) · [XML](samples/en/multitier-web/architecture.xml) · [SVG](samples/en/multitier-web/architecture.svg)
+### 02 · Microservices and events
+
+![02 · Microservices and events](samples/en/microservices-events/architecture.png)
+
+[Draw.io](samples/en/microservices-events/architecture.drawio) · [XML](samples/en/microservices-events/architecture.xml) · [SVG](samples/en/microservices-events/architecture.svg)
+### C2 Container · Light
+
+![C2 Container · Light](samples/en/c2-container/architecture.png)
+
+[Draw.io](samples/en/c2-container/architecture.drawio) · [XML](samples/en/c2-container/architecture.xml) · [SVG](samples/en/c2-container/architecture.svg)
+### Deployment Diagram · Dark
+
+![Deployment Diagram · Dark](samples/en/deployment-diagram-dark/architecture.png)
+
+[Draw.io](samples/en/deployment-diagram-dark/architecture.drawio) · [XML](samples/en/deployment-diagram-dark/architecture.xml) · [SVG](samples/en/deployment-diagram-dark/architecture.svg)
+### Bendable connectors
+
+![Bendable connectors](samples/en/bendable-connectors/architecture.png)
+
+[Draw.io](samples/en/bendable-connectors/architecture.drawio) · [XML](samples/en/bendable-connectors/architecture.xml) · [SVG](samples/en/bendable-connectors/architecture.svg)
+
+**[Browse all 22 examples](samples/en/README.md)**
+
+---
+
+## Smart connectors
+
+Eight additional native connectors: L, Z, U, bidirectional, asynchronous, error, rounded and curved. Drag a segment or use Add Waypoint; attach the ends to native shapes. C4 relationships should describe their purpose and, when relevant, protocol.
+
+## Internationalization
+
+English is the base and fallback. Supported diagram labels have native `label_en`, `label_es`, `label_pt` and `label_pt-br` metadata; choose Extras → Diagram Language (`en`, `es`, `pt`, `pt-br`) in a compatible editor. The UI language is not forced. Palette titles are fixed trilingual search strings; editing custom translated labels may require editing shape data. Static images and legacy catalogs do not switch languages. The Portuguese translation is Brazilian-oriented.
+
+## Repository structure
+
+```text
+matios-architecture-kit/
+├── .github/workflows/
+├── assets/
+├── src/Matios.Architecture.Kit.Core/
+├── src/Matios.Architecture.Kit.C4/
+├── catalogs/
+├── samples/en/ | es/ | pt/
+├── locales/
+├── docs/
+├── scripts/
+├── tests/
+├── dist/
+├── MATIOS_DrawIO_Configuration.json
+├── MATIOS_Core.xml
+├── MATIOS_C4.xml
+├── MATIOS_Complete.xml
+└── README.md | README.es.md | README.pt.md
+```
+
+## Status and compatibility
+
+Initial release candidate 1.0.0. Structural validation is automated; live import, label switching, editing and exact rendering in Draw.io Desktop and diagrams.net still require a manual smoke test. C4 views are manual diagrams, not a synchronized semantic model. No runtime dependencies beyond Draw.io; development preview tools are optional.
+
+## Roadmap
+
+Planned modules (not shipped): UML, BPMN, Security, Cloud, AI, Data, DevOps, Integration and Observability. See [ROADMAP.md](ROADMAP.md).
+
+## Documentation
+
+- [Design standard](docs/design.md) · [Installation](docs/installation.md)
+- [Internationalization](docs/internationalization.md) · [Release checklist](RELEASING.md)
+- [Architecture decisions](docs/adr/0001-native-modular-libraries.md) · [Validation](docs/validation.md)
+- [Core / C4](docs/modules/collections.md) · [Changelog](CHANGELOG.md)
+
+## Contributing
+
+Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [design standard](docs/design.md).
+
+## License
+
+[License: MIT](LICENSE). Proposed MIT license — © Matios SpA. Maintainer to confirm rights and license before publication.
+
+## Support
+
+If this project saves you time, you can support ongoing development using the same Matios SpA channels as Forge.
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/matiosspa)
+
+<details>
+<summary><strong>🪙 Donate with crypto</strong></summary>
+
+<br>
+
+| Network | Address |
+|---|---|
+| **Ethereum / EVM** (ETH, USDC, …) | `0x5ea6F302Fb8a9865540FfCC42F7264c996532dC3` |
+| **Bitcoin** (native SegWit) | `bc1qv43are3facy6lyuzp5qpdqpt8x7tcz2cx3aspe` |
+| **Solana** (SOL, SPL) | `BYtfMGEoxBLf5DMPoLyebUJpEh1hW9jGEvjiaEiuRmjw` |
+| **TRON** (USDT-TRC20) | `TFHuJKpPNZcdEPsfCknDpvY6CzQbpWYGUv` |
+
+</details>
+
+---
+
+<p align="center"><strong>Matios.Architecture.Kit</strong><br>One visual language. Endless architectures.</p>

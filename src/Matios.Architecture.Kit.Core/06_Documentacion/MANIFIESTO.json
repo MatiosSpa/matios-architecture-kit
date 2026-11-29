@@ -1,0 +1,625 @@
+{
+  "version": "1.0",
+  "components": [
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Usuario",
+      "k": "user",
+      "slug": "01_usuario"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Grupo de usuarios",
+      "k": "users",
+      "slug": "01_grupo_de_usuarios"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Frontend web",
+      "k": "browser",
+      "slug": "01_frontend_web"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Aplicación móvil",
+      "k": "mobile",
+      "slug": "01_aplicacion_movil"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Navegador",
+      "k": "globe",
+      "slug": "01_navegador"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Cliente desktop",
+      "k": "desktop",
+      "slug": "01_cliente_desktop"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Cliente CLI",
+      "k": "terminal",
+      "slug": "01_cliente_cli"
+    },
+    {
+      "cat": "01",
+      "category": "Usuarios y canales",
+      "label": "Agente IA",
+      "k": "bot",
+      "slug": "01_agente_ia"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Balanceador",
+      "k": "balance",
+      "slug": "02_balanceador"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "API Gateway",
+      "k": "gateway",
+      "slug": "02_api_gateway"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "API REST",
+      "k": "api",
+      "slug": "02_api_rest"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Mediador (servicio/API)",
+      "k": "mediator",
+      "slug": "02_mediador_servicio_api"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Service Worker (web)",
+      "k": "sw",
+      "slug": "02_service_worker_web"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Worker Service (backend)",
+      "k": "worker",
+      "slug": "02_worker_service_backend"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Microservicio",
+      "k": "micro",
+      "slug": "02_microservicio"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Scheduler / CRON",
+      "k": "clock",
+      "slug": "02_scheduler_cron"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Batch",
+      "k": "batch",
+      "slug": "02_batch"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Webhook",
+      "k": "webhook",
+      "slug": "02_webhook"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Servidor de aplicaciones",
+      "k": "server",
+      "slug": "02_servidor_de_aplicaciones"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Orquestador",
+      "k": "orchestrator",
+      "slug": "02_orquestador"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Servicio externo",
+      "k": "external",
+      "slug": "02_servicio_externo"
+    },
+    {
+      "cat": "02",
+      "category": "Aplicaciones y servicios",
+      "label": "Función serverless",
+      "k": "function",
+      "slug": "02_funcion_serverless"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Base de datos",
+      "k": "db",
+      "slug": "03_base_de_datos"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Réplica de base de datos",
+      "k": "replica",
+      "slug": "03_replica_de_base_de_datos"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Caché",
+      "k": "cache",
+      "slug": "03_cache"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Cola de mensajes",
+      "k": "queue",
+      "slug": "03_cola_de_mensajes"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Event Bus",
+      "k": "bus",
+      "slug": "03_event_bus"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Carpeta compartida",
+      "k": "folder",
+      "slug": "03_carpeta_compartida"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "File Storage",
+      "k": "storage",
+      "slug": "03_file_storage"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Archivo / documento",
+      "k": "file",
+      "slug": "03_archivo_documento"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Backup",
+      "k": "backup",
+      "slug": "03_backup"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Object Storage",
+      "k": "bucket",
+      "slug": "03_object_storage"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Data Warehouse",
+      "k": "warehouse",
+      "slug": "03_data_warehouse"
+    },
+    {
+      "cat": "03",
+      "category": "Datos y mensajería",
+      "label": "Stream de eventos",
+      "k": "stream",
+      "slug": "03_stream_de_eventos"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Contenedor Docker / OCI",
+      "k": "container",
+      "slug": "04_contenedor_docker_oci"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Clúster Kubernetes",
+      "k": "cluster",
+      "slug": "04_cluster_kubernetes"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Pod",
+      "k": "pod",
+      "slug": "04_pod"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Cloud",
+      "k": "cloud",
+      "slug": "04_cloud"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Máquina virtual",
+      "k": "vm",
+      "slug": "04_maquina_virtual"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Servidor físico",
+      "k": "rack",
+      "slug": "04_servidor_fisico"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Red privada",
+      "k": "network",
+      "slug": "04_red_privada"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Internet",
+      "k": "internet",
+      "slug": "04_internet"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "DNS",
+      "k": "dns",
+      "slug": "04_dns"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Pipeline CI/CD",
+      "k": "pipeline",
+      "slug": "04_pipeline_ci_cd"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Repositorio Git",
+      "k": "git",
+      "slug": "04_repositorio_git"
+    },
+    {
+      "cat": "04",
+      "category": "Infraestructura",
+      "label": "Container Registry",
+      "k": "registry",
+      "slug": "04_container_registry"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Firewall",
+      "k": "firewall",
+      "slug": "05_firewall"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "WAF",
+      "k": "waf",
+      "slug": "05_waf"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Autenticación",
+      "k": "auth",
+      "slug": "05_autenticacion"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Autorización",
+      "k": "authorize",
+      "slug": "05_autorizacion"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "API Key",
+      "k": "key",
+      "slug": "05_api_key"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Cifrado / TLS",
+      "k": "lock",
+      "slug": "05_cifrado_tls"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Secret Vault",
+      "k": "vault",
+      "slug": "05_secret_vault"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "VPN",
+      "k": "vpn",
+      "slug": "05_vpn"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Proveedor de identidad",
+      "k": "idp",
+      "slug": "05_proveedor_de_identidad"
+    },
+    {
+      "cat": "05",
+      "category": "Seguridad",
+      "label": "Certificado digital",
+      "k": "cert",
+      "slug": "05_certificado_digital"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Monitorización",
+      "k": "monitor",
+      "slug": "06_monitorizacion"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Logging",
+      "k": "logs",
+      "slug": "06_logging"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Métricas",
+      "k": "metrics",
+      "slug": "06_metricas"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Alertas",
+      "k": "bell",
+      "slug": "06_alertas"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Health Check",
+      "k": "health",
+      "slug": "06_health_check"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Reintentos",
+      "k": "retry",
+      "slug": "06_reintentos"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Error / excepción",
+      "k": "error",
+      "slug": "06_error_excepcion"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Éxito",
+      "k": "success",
+      "slug": "06_exito"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Trazabilidad distribuida",
+      "k": "trace",
+      "slug": "06_trazabilidad_distribuida"
+    },
+    {
+      "cat": "06",
+      "category": "Observabilidad y continuidad",
+      "label": "Disaster Recovery",
+      "k": "recovery",
+      "slug": "06_disaster_recovery"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Facade",
+      "k": "facade",
+      "slug": "07_facade"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Adapter",
+      "k": "adapter",
+      "slug": "07_adapter"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Proxy",
+      "k": "proxy",
+      "slug": "07_proxy"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Circuit Breaker",
+      "k": "breaker",
+      "slug": "07_circuit_breaker"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Repository",
+      "k": "repository",
+      "slug": "07_repository"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "CQRS",
+      "k": "cqrs",
+      "slug": "07_cqrs"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Saga",
+      "k": "saga",
+      "slug": "07_saga"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Pub / Sub",
+      "k": "pubsub",
+      "slug": "07_pub_sub"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Outbox",
+      "k": "outbox",
+      "slug": "07_outbox"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Dead Letter Queue",
+      "k": "dlq",
+      "slug": "07_dead_letter_queue"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Rate Limiter",
+      "k": "rate",
+      "slug": "07_rate_limiter"
+    },
+    {
+      "cat": "07",
+      "category": "Patrones de arquitectura",
+      "label": "Anti-Corruption Layer",
+      "k": "acl",
+      "slug": "07_anti_corruption_layer"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Inicio",
+      "k": "start",
+      "slug": "08_inicio"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Fin",
+      "k": "end",
+      "slug": "08_fin"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Proceso",
+      "k": "process",
+      "slug": "08_proceso"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Decisión",
+      "k": "decision",
+      "slug": "08_decision"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Entrada / salida",
+      "k": "io",
+      "slug": "08_entrada_salida"
+    },
+    {
+      "cat": "08",
+      "category": "Control de flujo",
+      "label": "Espera",
+      "k": "wait",
+      "slug": "08_espera"
+    }
+  ],
+  "zones": [
+    "Capa Frontend",
+    "Capa Backend",
+    "Capa de datos",
+    "Red privada / VPC",
+    "DMZ / límite de confianza",
+    "Clúster / Namespace",
+    "Ambiente DEV",
+    "Ambiente QA",
+    "Ambiente PROD",
+    "Sistema externo"
+  ],
+  "connectors": [
+    "Petición síncrona",
+    "Respuesta",
+    "Bidireccional",
+    "Evento asíncrono",
+    "Transferencia de archivos",
+    "Dependencia",
+    "Error / excepción",
+    "Retry / reprocesamiento",
+    "Comunicación segura"
+  ],
+  "templates": [
+    "01 · Arquitectura web multicapa",
+    "02 · Microservicios y eventos",
+    "03 · Procesamiento batch e integración",
+    "04 · Alta disponibilidad",
+    "05 · Arquitectura hexagonal",
+    "06 · Clean Architecture",
+    "07 · Seguridad perimetral"
+  ]
+}
