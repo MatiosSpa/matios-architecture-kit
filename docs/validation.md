@@ -70,3 +70,22 @@ The full unittest discovery also runs the optional module checks. See
 [Data evidence](modules/data-validation.md) for their inventories, deterministic
 generation, official export review, package checks and separate manual acceptance
 matrices. The base validator above continues to check the preserved Core/C4 kit.
+
+## Fixed sample theme regression
+
+The catalog-wide theme tests cover all 642 DRAWIO files and identical XML
+counterparts, including the expected light/dark backgrounds. Export preparation
+must preserve the page color policy in every group and both themes. Existing
+generator and layout repeatability tests prevent regeneration from losing it.
+
+The correction changes only `adaptiveColors` on native diagram pages; shape
+styles, labels, geometry and connections stay identical. SVG/PNG previews and
+palette libraries remain unchanged. All six optional archives are rebuilt from
+the corrected native sources.
+
+Local verification on 2026-11-30: 69 tests passed. The reported Data ELT example
+was reproduced in Draw.io Desktop with automatic dark appearance, then checked
+with the correction in both light and dark editor appearances. Its dark and
+light pages kept their respective palettes. A C4 dark example also retained its
+colors in both editor appearances. This focused regression check does not close
+the separate, full Desktop/web acceptance matrices.

@@ -487,6 +487,8 @@ def sample(slug, lang, theme):
     graph.root.find(f"mxCell[@id='{canvas}']/mxGeometry").set("height", str(bottom+30))
     file = ET.Element("mxfile", host="app.diagrams.net", version="28.0.4", type="device")
     page = ET.SubElement(file, "diagram", id=f"uml2-{slug}-{lang}-{theme}", name=TITLES[slug][lang])
+    # Keep the authored palette independent of the editor appearance.
+    graph.model.set("adaptiveColors", "none")
     page.append(graph.model)
     return ET.tostring(file, encoding="utf-8", xml_declaration=True)
 

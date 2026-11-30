@@ -42,6 +42,8 @@ def sample(slug,lang,theme):
     g.get("signature-canvas").find("mxGeometry").set("height",str(bottom+30))
     file=ET.Element("mxfile",host="app.diagrams.net",version="28.0.4",type="device")
     page=ET.SubElement(file,"diagram",id=f"cloud-{slug}-{lang}-{theme}",name=TITLES[slug][lang])
+    # Keep the authored palette independent of the editor appearance.
+    g.model.set("adaptiveColors", "none")
     page.append(g.model)
     return ET.tostring(file,encoding="utf-8",xml_declaration=True)
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## Fixed sample themes — local correction
+
+- Preserve the authored light/dark palette when Draw.io changes its editor
+  appearance. All 642 examples now disable automatic page color adaptation.
+- Apply the setting in the base layout tool and every optional sample generator;
+  synchronize native XML copies and all six optional preview archives.
+- Preserve shape colors, text, geometry, editable connections, SVG/PNG previews,
+  palette libraries and the original Core/C4 installer.
+- Add catalog-wide theme regression checks. Existing copies must be reopened
+  from the updated files; see [theme behavior](docs/installation.md#sample-themes).
+
 ## Data Signature preview — local delivery
 
 - Add 63 native shape kinds and 14 connector kinds in both themes (154 entries).

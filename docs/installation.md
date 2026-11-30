@@ -17,3 +17,22 @@ and root two-palette configuration do not install these modules automatically.
 BPMN uses native editable geometry; its XML examples are Draw.io documents, not
 workflow-engine definitions. Each module includes an offline gallery and its own
 installation, editing and acceptance guide.
+
+## Sample themes
+
+The `light` and `dark` folders define the diagram palette independently of the
+editor's own appearance. Every sample page saves `adaptiveColors="none"`, so
+Draw.io does not invert an already-dark MATIOS palette a second time. This
+applies to Core/C4/connectors, UML2, BPMN, Security, Cloud, AI and Data.
+
+Close an older open copy and reopen the updated DRAWIO or XML. For a personal
+diagram created from an older copy, select **Adaptive Colors → None** in the
+page settings (the location varies by editor version). Repeat for each page.
+You can keep the editor interface in either Light or Dark mode.
+
+Importing a palette into an existing document does not change that document's
+page settings. Select None there if you want to preserve the library's authored
+colors. This correction does not overwrite global editor preferences.
+
+See the official [adaptive colors documentation](https://www.drawio.com/docs/manual/editor/appearance/adaptive-colours/)
+for the automatic, simple and none behaviors.

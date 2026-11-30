@@ -118,6 +118,8 @@ def number(value):
 def layout(path):
     tree = ET.parse(path)
     model = tree.find("./diagram/mxGraphModel")
+    # Dark examples already contain their final colors; do not invert them again.
+    model.set("adaptiveColors", "none")
     cells = {}
     for node in model.find("root"):
         cell = node if node.tag == "mxCell" else node.find("mxCell")
