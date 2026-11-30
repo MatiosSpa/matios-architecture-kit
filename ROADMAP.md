@@ -8,7 +8,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | Module | Scope | Estado / Status |
 |---|---|---|
 | UML2 | All 14 diagram families; 16 scenarios including composite states and interaction fragments | Local coverage complete; editor acceptance pending |
-| BPMN | Events, activities, gateways, pools and lanes | Planned |
+| BPMN | Four views; events, tasks, gateways, transactions, compensation, choreography and conversation | Local coverage complete; editor acceptance pending |
 | Security | Threat modeling, Zero Trust, IAM, SOC and security controls | Planned |
 | Cloud | Cloud, hybrid, on-premises and serverless infrastructure | Planned |
 | AI | LLM, agents, RAG, MCP, embeddings and vector stores | Planned |
@@ -22,6 +22,7 @@ No committed release dates. Extensions are opt-in, vendor-neutral and follow the
 ## Delivery plan
 
 The [UML2 preview](src/Matios.Architecture.Kit.UML2/README.md) is the first implementation.
+The [BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md) completes the next local delivery.
 The remaining modules are planned work, not shipped features. The sequence below
 defines deliverables and dependencies without committing release dates.
 
@@ -32,6 +33,8 @@ defines deliverables and dependencies without committing release dates.
 | UML2 | Native library, 14 diagram families, EN/ES/PT and both themes | Deterministic generation, semantic marker checks, official exports, visual review and documentation |
 | UML2-ACCEPTANCE | Interactive acceptance | Import the optional palette, edit and reconnect native shapes, switch library languages, save/reopen on Desktop and web |
 | UML2-EXPAND | Delivered locally: 136 entries and 96 examples | Objects, composite structure, communication, timing, interaction overview, profiles, composite states and interaction fragments; see coverage guide |
+| BPMN | Delivered locally: 222 palette entries, 96 examples, four views and 16 scenarios | SPEC, BUILD and EXAMPLES complete; native scope checks, official exports, visual review and reproducible packaging |
+| BPMN-ACCEPTANCE | Interactive acceptance | Import palette, move nested/boundary shapes, bend/reconnect edges, switch language, save/reopen on Desktop and web |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
@@ -39,7 +42,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 
 | Task prefix | SPEC: scope and semantics | BUILD: components | EXAMPLES: fictional scenarios |
 |---|---|---|---|
-| BPMN | Events, tasks, gateways, pools/lanes; distinguish sequence from message flow | Start/intermediate/end events, task variants, gateways and collaborations | Order fulfillment, approval and timeout/error handling |
+| BPMN (delivered locally) | [Coverage guide](docs/modules/bpmn-coverage.md): four views and context-specific notation | 103 shape kinds, eight connector kinds, two themes | 16 scenarios, three languages; [validation and pending editor acceptance](docs/modules/bpmn-validation.md) |
 | SECURITY | Threat modeling, trust boundaries, IAM and security controls | Assets, identities, boundaries, controls and threat relationships | Identity flow, service trust boundaries and incident response |
 | CLOUD | Provider-neutral regions, zones, networking and execution | Compute, data, network and hybrid boundaries | Multi-zone web service, hybrid connectivity and serverless flow |
 | AI | LLM, agents, RAG, MCP, evaluation and trust | Models, stores, tools, agents, evaluation and guardrails | RAG retrieval, tool invocation and evaluation pipeline |

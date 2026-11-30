@@ -1,0 +1,796 @@
+{
+  "module": "Matios.Architecture.Kit.BPMN",
+  "status": "preview",
+  "notation": "BPMN 2.0.2 drawing notation",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 222,
+  "shapeKinds": 103,
+  "eventKinds": 62,
+  "relationshipKinds": 8,
+  "views": [
+    "choreography",
+    "collaboration",
+    "conversation",
+    "process"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/order-process-light/architecture.drawio",
+      "title": "Order process"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/approval-lanes-light/architecture.drawio",
+      "title": "Approval responsibilities"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/collaboration-light/architecture.drawio",
+      "title": "Participant collaboration"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/parallel-fulfillment-light/architecture.drawio",
+      "title": "Parallel fulfillment"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/inclusive-routing-light/architecture.drawio",
+      "title": "Inclusive routing"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/event-race-light/architecture.drawio",
+      "title": "Waiting for an event"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/boundary-timeout-light/architecture.drawio",
+      "title": "Deadlines and reminders"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/error-recovery-light/architecture.drawio",
+      "title": "Error recovery"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/event-subprocess-light/architecture.drawio",
+      "title": "Event subprocess"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/transaction-cancel-light/architecture.drawio",
+      "title": "Transaction cancellation"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/compensation-light/architecture.drawio",
+      "title": "Compensation"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/data-artifacts-light/architecture.drawio",
+      "title": "Data and artifacts"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/loop-multi-instance-light/architecture.drawio",
+      "title": "Loops and multiple instances"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/subprocesses-light/architecture.drawio",
+      "title": "Subprocess composition"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/choreography-light/architecture.drawio",
+      "title": "Order choreography"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/conversation-light/architecture.drawio",
+      "title": "Business conversations"
+    },
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/order-process-dark/architecture.drawio",
+      "title": "Order process"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/approval-lanes-dark/architecture.drawio",
+      "title": "Approval responsibilities"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/collaboration-dark/architecture.drawio",
+      "title": "Participant collaboration"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/parallel-fulfillment-dark/architecture.drawio",
+      "title": "Parallel fulfillment"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/inclusive-routing-dark/architecture.drawio",
+      "title": "Inclusive routing"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/event-race-dark/architecture.drawio",
+      "title": "Waiting for an event"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/boundary-timeout-dark/architecture.drawio",
+      "title": "Deadlines and reminders"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/error-recovery-dark/architecture.drawio",
+      "title": "Error recovery"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/event-subprocess-dark/architecture.drawio",
+      "title": "Event subprocess"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/transaction-cancel-dark/architecture.drawio",
+      "title": "Transaction cancellation"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/compensation-dark/architecture.drawio",
+      "title": "Compensation"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/data-artifacts-dark/architecture.drawio",
+      "title": "Data and artifacts"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/loop-multi-instance-dark/architecture.drawio",
+      "title": "Loops and multiple instances"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/subprocesses-dark/architecture.drawio",
+      "title": "Subprocess composition"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/choreography-dark/architecture.drawio",
+      "title": "Order choreography"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/conversation-dark/architecture.drawio",
+      "title": "Business conversations"
+    },
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/order-process-light/architecture.drawio",
+      "title": "Proceso de pedidos"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/approval-lanes-light/architecture.drawio",
+      "title": "Responsables de aprobación"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/collaboration-light/architecture.drawio",
+      "title": "Colaboración entre participantes"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/parallel-fulfillment-light/architecture.drawio",
+      "title": "Preparación en paralelo"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/inclusive-routing-light/architecture.drawio",
+      "title": "Rutas inclusivas"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/event-race-light/architecture.drawio",
+      "title": "Espera de eventos"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/boundary-timeout-light/architecture.drawio",
+      "title": "Plazos y recordatorios"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/error-recovery-light/architecture.drawio",
+      "title": "Recuperación de errores"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/event-subprocess-light/architecture.drawio",
+      "title": "Subproceso de evento"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/transaction-cancel-light/architecture.drawio",
+      "title": "Cancelación de transacción"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/compensation-light/architecture.drawio",
+      "title": "Compensación"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/data-artifacts-light/architecture.drawio",
+      "title": "Datos y artefactos"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/loop-multi-instance-light/architecture.drawio",
+      "title": "Bucles e instancias múltiples"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/subprocesses-light/architecture.drawio",
+      "title": "Composición de subprocesos"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/choreography-light/architecture.drawio",
+      "title": "Coreografía de pedidos"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/conversation-light/architecture.drawio",
+      "title": "Conversaciones de negocio"
+    },
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/order-process-dark/architecture.drawio",
+      "title": "Proceso de pedidos"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/approval-lanes-dark/architecture.drawio",
+      "title": "Responsables de aprobación"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/collaboration-dark/architecture.drawio",
+      "title": "Colaboración entre participantes"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/parallel-fulfillment-dark/architecture.drawio",
+      "title": "Preparación en paralelo"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/inclusive-routing-dark/architecture.drawio",
+      "title": "Rutas inclusivas"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/event-race-dark/architecture.drawio",
+      "title": "Espera de eventos"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/boundary-timeout-dark/architecture.drawio",
+      "title": "Plazos y recordatorios"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/error-recovery-dark/architecture.drawio",
+      "title": "Recuperación de errores"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/event-subprocess-dark/architecture.drawio",
+      "title": "Subproceso de evento"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/transaction-cancel-dark/architecture.drawio",
+      "title": "Cancelación de transacción"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/compensation-dark/architecture.drawio",
+      "title": "Compensación"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/data-artifacts-dark/architecture.drawio",
+      "title": "Datos y artefactos"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/loop-multi-instance-dark/architecture.drawio",
+      "title": "Bucles e instancias múltiples"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/subprocesses-dark/architecture.drawio",
+      "title": "Composición de subprocesos"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/choreography-dark/architecture.drawio",
+      "title": "Coreografía de pedidos"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/conversation-dark/architecture.drawio",
+      "title": "Conversaciones de negocio"
+    },
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/order-process-light/architecture.drawio",
+      "title": "Processo de pedidos"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/approval-lanes-light/architecture.drawio",
+      "title": "Responsáveis pela aprovação"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/collaboration-light/architecture.drawio",
+      "title": "Colaboração entre participantes"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/parallel-fulfillment-light/architecture.drawio",
+      "title": "Preparação em paralelo"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/inclusive-routing-light/architecture.drawio",
+      "title": "Rotas inclusivas"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/event-race-light/architecture.drawio",
+      "title": "Espera por eventos"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/boundary-timeout-light/architecture.drawio",
+      "title": "Prazos e lembretes"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/error-recovery-light/architecture.drawio",
+      "title": "Recuperação de erros"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/event-subprocess-light/architecture.drawio",
+      "title": "Subprocesso de evento"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/transaction-cancel-light/architecture.drawio",
+      "title": "Cancelamento de transação"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/compensation-light/architecture.drawio",
+      "title": "Compensação"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/data-artifacts-light/architecture.drawio",
+      "title": "Dados e artefatos"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/loop-multi-instance-light/architecture.drawio",
+      "title": "Ciclos e múltiplas instâncias"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/subprocesses-light/architecture.drawio",
+      "title": "Composição de subprocessos"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/choreography-light/architecture.drawio",
+      "title": "Coreografia de pedidos"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/conversation-light/architecture.drawio",
+      "title": "Conversações de negócio"
+    },
+    {
+      "type": "order-process",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/order-process-dark/architecture.drawio",
+      "title": "Processo de pedidos"
+    },
+    {
+      "type": "approval-lanes",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/approval-lanes-dark/architecture.drawio",
+      "title": "Responsáveis pela aprovação"
+    },
+    {
+      "type": "collaboration",
+      "view": "collaboration",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/collaboration-dark/architecture.drawio",
+      "title": "Colaboração entre participantes"
+    },
+    {
+      "type": "parallel-fulfillment",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/parallel-fulfillment-dark/architecture.drawio",
+      "title": "Preparação em paralelo"
+    },
+    {
+      "type": "inclusive-routing",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/inclusive-routing-dark/architecture.drawio",
+      "title": "Rotas inclusivas"
+    },
+    {
+      "type": "event-race",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/event-race-dark/architecture.drawio",
+      "title": "Espera por eventos"
+    },
+    {
+      "type": "boundary-timeout",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/boundary-timeout-dark/architecture.drawio",
+      "title": "Prazos e lembretes"
+    },
+    {
+      "type": "error-recovery",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/error-recovery-dark/architecture.drawio",
+      "title": "Recuperação de erros"
+    },
+    {
+      "type": "event-subprocess",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/event-subprocess-dark/architecture.drawio",
+      "title": "Subprocesso de evento"
+    },
+    {
+      "type": "transaction-cancel",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/transaction-cancel-dark/architecture.drawio",
+      "title": "Cancelamento de transação"
+    },
+    {
+      "type": "compensation",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/compensation-dark/architecture.drawio",
+      "title": "Compensação"
+    },
+    {
+      "type": "data-artifacts",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/data-artifacts-dark/architecture.drawio",
+      "title": "Dados e artefatos"
+    },
+    {
+      "type": "loop-multi-instance",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/loop-multi-instance-dark/architecture.drawio",
+      "title": "Ciclos e múltiplas instâncias"
+    },
+    {
+      "type": "subprocesses",
+      "view": "process",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/subprocesses-dark/architecture.drawio",
+      "title": "Composição de subprocessos"
+    },
+    {
+      "type": "choreography",
+      "view": "choreography",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/choreography-dark/architecture.drawio",
+      "title": "Coreografia de pedidos"
+    },
+    {
+      "type": "conversation",
+      "view": "conversation",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/conversation-dark/architecture.drawio",
+      "title": "Conversações de negócio"
+    }
+  ]
+}

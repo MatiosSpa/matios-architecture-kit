@@ -55,3 +55,11 @@ Browser review used local gallery pages. Live GitHub rendering was not verified
 because the page returned an error during review. Interactive Desktop/web
 library import, editing, language switching and offline acceptance remain
 separate pending release checks in [RELEASING.md](../RELEASING.md).
+
+## Optional notation modules
+
+The full unittest discovery also runs the optional module checks. See
+[UML2 evidence](modules/uml2-validation.md) and
+[BPMN evidence](modules/bpmn-validation.md) for their inventories, deterministic
+generation, official export review, package checks and separate manual acceptance
+matrices. The base validator above continues to check the preserved Core/C4 kit.

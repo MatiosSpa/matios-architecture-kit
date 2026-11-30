@@ -1,3 +1,8 @@
 # Keep generated UML2 text deterministic across Windows and Unix checkouts.
 src/Matios.Architecture.Kit.UML2/** text=auto eol=lf
 docs/modules/uml2-validation.md text eol=lf
+
+# Keep BPMN generated text and packaged evidence deterministic.
+src/Matios.Architecture.Kit.BPMN/** text=auto eol=lf
+docs/modules/bpmn-coverage.md text eol=lf
+docs/modules/bpmn-validation.md text eol=lf

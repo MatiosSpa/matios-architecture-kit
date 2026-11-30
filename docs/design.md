@@ -30,3 +30,18 @@ Responsibility accents follow the table above. Light and dark surfaces have
 separate contrast tokens; accents used for dark-theme text are brighter than
 their borders. Decorative cells cannot become connection endpoints. Relationships
 attach to the native semantic parent, and their arrows/dashes retain their meaning.
+
+## BPMN Signature treatment
+
+BPMN extends the same task badges, responsibility accents and depth while keeping
+standard event rings, gateway outlines and activity borders recognizable. Catch
+markers are unfilled; throw/end markers are filled. Dashed event boundaries mean
+non-interruption, the double activity border means a transaction and the thick
+activity border means a call. No decorative badge replaces a technical marker.
+
+Sequence, message and data flows retain distinct arrowheads/dashes. Conversation
+links use native open-ended double lines. Choreography participant bands identify
+initiators and responders. Pools, lanes and expanded subprocesses retain native
+containment; boundary events move with their activity. Labels use at least 18
+canvas units; vector previews and 3× PNGs preserve readable detail. See the
+[BPMN coverage guide](modules/bpmn-coverage.md) for modeling rules.

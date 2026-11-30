@@ -99,6 +99,8 @@ matios-architecture-kit/
 ├── assets/
 ├── src/Matios.Architecture.Kit.Core/
 ├── src/Matios.Architecture.Kit.C4/
+├── src/Matios.Architecture.Kit.UML2/
+├── src/Matios.Architecture.Kit.BPMN/
 ├── catalogs/
 ├── samples/en/ | es/ | pt/
 ├── locales/
@@ -125,7 +127,18 @@ three languages and two themes. **[Browse UML2 examples](src/Matios.Architecture
 or open the **[offline gallery](src/Matios.Architecture.Kit.UML2/gallery.html)** locally.
 It is separate from the original 1.0.0 installer and still requires editor acceptance.
 
-Planned modules (not shipped): BPMN, Security, Cloud, AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+The optional **[BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md)** adds
+**222 native palette entries** and **96 editable examples** in the same
+**MATIOS Signature** style: process, collaboration, choreography and conversation,
+with events, typed tasks, gateways, lanes, transactions and compensation.
+**[Browse BPMN examples](src/Matios.Architecture.Kit.BPMN/samples/en/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.BPMN/gallery.html)**.
+Each example includes DRAWIO/XML, vector SVG and high-resolution PNG.
+The palette is optional; interactive editor acceptance remains pending.
+
+[![MATIOS Signature BPMN](src/Matios.Architecture.Kit.BPMN/samples/en/collaboration-dark/architecture.svg)](src/Matios.Architecture.Kit.BPMN/samples/en/collaboration-dark/architecture.svg)
+
+Planned modules (not shipped): Security, Cloud, AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentation
 

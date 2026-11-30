@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Add the optional MATIOS Signature BPMN preview: 222 native light/dark palette entries, 62 event variants and 96 editable EN/ES/PT examples across process, collaboration, choreography and conversation views.
+- Include transaction/cancellation, compensation, event subprocesses, message races, data artifacts and editable double-line conversation links, with vector SVG and 3× PNG previews.
+- Add BPMN installation/modeling guides, an offline filtered gallery, semantic scope checks, deterministic generation/packaging and a separate Desktop/web acceptance checklist.
 - Complete UML diagram-family coverage: 136 palette entries and 96 editable examples across 14 families, including composite states and nested interaction fragments. Add the coverage guide and expanded notation checks.
 - Apply the MATIOS Signature visual treatment throughout UML2: native layered badges, responsibility colors, subtle depth, clearer class compartments and refreshed examples/gallery.
 - Add an optional UML2 preview with 80 native light/dark palette entries and 48 editable examples covering eight diagram families in EN/ES/PT.
