@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Add an optional UML2 preview with 80 native light/dark palette entries and 48 editable examples covering eight diagram families in EN/ES/PT.
+- Add deterministic UML2 generation, semantic marker tests, an offline gallery, standalone packaging and an explicit editor acceptance checklist.
+- Expand the extension roadmap into specification, implementation and example/acceptance tasks for every planned module.
 - Reflow all 66 localized samples for readable README previews with larger native components and labels.
 - Export vector-only SVG and 3× PNG images with Draw.io Desktop, preserving light/dark backgrounds and improving dark-label contrast.
 - Validate sample text preservation, preview dimensions, vector content, repeatable layouts and safe export failure handling.

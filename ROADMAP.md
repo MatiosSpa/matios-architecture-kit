@@ -7,7 +7,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 
 | Module | Scope | Estado / Status |
 |---|---|---|
-| UML | Classes, sequence, use cases, activities and states | Planned |
+| UML2 | Classes, sequence, use cases, activities, states, components, packages and deployment | Optional local preview; editor acceptance pending |
 | BPMN | Events, activities, gateways, pools and lanes | Planned |
 | Security | Threat modeling, Zero Trust, IAM, SOC and security controls | Planned |
 | Cloud | Cloud, hybrid, on-premises and serverless infrastructure | Planned |
@@ -17,4 +17,47 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | Integration | ESB, adapters, brokers and integration patterns | Planned |
 | Observability | Metrics, logs, tracing, alerts and continuity | Planned |
 
-No committed release dates. Extensions are opt-in, vendor-neutral and follow the MATIOS visual standard. Preserve old diagrams and stable identifiers; document compatibility changes. Each extension needs translated labels, native geometry, sample diagrams and structural checks. These modules are not included in 1.0.0.
+No committed release dates. Extensions are opt-in, vendor-neutral and follow the MATIOS visual standard. Preserve old diagrams and stable identifiers; document compatibility changes. Each extension needs translated labels, native geometry, sample diagrams and structural checks. These modules are not included in the original 1.0.0 installer.
+
+## Delivery plan
+
+The [UML2 preview](src/Matios.Architecture.Kit.UML2/README.md) is the first implementation.
+The remaining modules are planned work, not shipped features. The sequence below
+defines deliverables and dependencies without committing release dates.
+
+| Task | Deliverable | Acceptance gate |
+|---|---|---|
+| BASE-ACCEPTANCE | Core/C4 editor matrix | Desktop/web import, two panels, eight connectors, language switching, save/reopen and offline checks |
+| BASE-RELEASE | Distribution and rights review | Root/installer consistency, reproducible packaging, licensing review and explicit release approval |
+| UML2 | Native library, eight example families, EN/ES/PT and both themes | Deterministic generation, semantic marker checks, official exports, visual review and documentation |
+| UML2-ACCEPTANCE | Interactive acceptance | Import the optional palette, edit and reconnect native shapes, switch library languages, save/reopen on Desktop and web |
+| UML2-EXPAND | Additional UML notation | Prioritize objects, composite structure, communication, timing, interaction overview, profiles and advanced behavior |
+
+Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
+SPEC inventories notation and reuse; BUILD produces an independent native library;
+EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
+
+| Task prefix | SPEC: scope and semantics | BUILD: components | EXAMPLES: fictional scenarios |
+|---|---|---|---|
+| BPMN | Events, tasks, gateways, pools/lanes; distinguish sequence from message flow | Start/intermediate/end events, task variants, gateways and collaborations | Order fulfillment, approval and timeout/error handling |
+| SECURITY | Threat modeling, trust boundaries, IAM and security controls | Assets, identities, boundaries, controls and threat relationships | Identity flow, service trust boundaries and incident response |
+| CLOUD | Provider-neutral regions, zones, networking and execution | Compute, data, network and hybrid boundaries | Multi-zone web service, hybrid connectivity and serverless flow |
+| AI | LLM, agents, RAG, MCP, evaluation and trust | Models, stores, tools, agents, evaluation and guardrails | RAG retrieval, tool invocation and evaluation pipeline |
+| DATA | Data models, movement, processing and governance | Sources, transformations, streams, stores and quality controls | Batch ingestion, streaming and governed warehouse |
+| DEVOPS | Build, artifact and deployment lifecycle | Repositories, jobs, approvals, registries and deployment targets | CI/CD, GitOps reconciliation and progressive rollout |
+| INTEGRATION | Messaging, routing, retries and consistency | Adapters, brokers, queues, routing, DLQ and saga steps | Event delivery, retry/DLQ and orchestrated saga |
+| OBSERVABILITY | Signals, collection, service objectives and response | Logs, metrics, traces, collectors, dashboards and alerts | Telemetry pipeline, SLO alert and incident response |
+
+For each prefix:
+
+1. `SPEC`: cite primary sources, map reusable Core/C4/UML2 concepts, define stable
+   IDs and exclusions, and review a small light/dark prototype.
+2. `BUILD`: implement a deterministic canonical source, native XML and optional
+   JSON configuration; translate labels to EN/ES/PT and preserve existing files.
+3. `EXAMPLES`: create editable diagrams for the specified scenarios, export
+   vector SVG and high-density PNG through Draw.io, review all languages/themes,
+   document installation and limitations, build a reproducible standalone ZIP,
+   and record Desktop/web acceptance results.
+
+No module is release-ready solely because its structural tests pass. Publishing
+and integration into a future full-kit installer require a separate release gate.

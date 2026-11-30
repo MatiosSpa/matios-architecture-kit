@@ -1,0 +1,355 @@
+{
+  "module": "Matios.Architecture.Kit.UML2",
+  "status": "preview",
+  "notation": "UML 2.5.1 subset",
+  "libraryEntries": 80,
+  "shapeKinds": 25,
+  "relationshipKinds": 15,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "class",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/class-light/architecture.drawio",
+      "title": "Class diagram"
+    },
+    {
+      "type": "sequence",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/sequence-light/architecture.drawio",
+      "title": "Sequence diagram"
+    },
+    {
+      "type": "use-case",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/use-case-light/architecture.drawio",
+      "title": "Use case diagram"
+    },
+    {
+      "type": "state",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/state-light/architecture.drawio",
+      "title": "State machine"
+    },
+    {
+      "type": "activity",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/activity-light/architecture.drawio",
+      "title": "Activity diagram"
+    },
+    {
+      "type": "component",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/component-light/architecture.drawio",
+      "title": "Component diagram"
+    },
+    {
+      "type": "package",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/package-light/architecture.drawio",
+      "title": "Package diagram"
+    },
+    {
+      "type": "deployment",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/deployment-light/architecture.drawio",
+      "title": "Deployment diagram"
+    },
+    {
+      "type": "class",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/class-dark/architecture.drawio",
+      "title": "Class diagram"
+    },
+    {
+      "type": "sequence",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/sequence-dark/architecture.drawio",
+      "title": "Sequence diagram"
+    },
+    {
+      "type": "use-case",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/use-case-dark/architecture.drawio",
+      "title": "Use case diagram"
+    },
+    {
+      "type": "state",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/state-dark/architecture.drawio",
+      "title": "State machine"
+    },
+    {
+      "type": "activity",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/activity-dark/architecture.drawio",
+      "title": "Activity diagram"
+    },
+    {
+      "type": "component",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/component-dark/architecture.drawio",
+      "title": "Component diagram"
+    },
+    {
+      "type": "package",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/package-dark/architecture.drawio",
+      "title": "Package diagram"
+    },
+    {
+      "type": "deployment",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/deployment-dark/architecture.drawio",
+      "title": "Deployment diagram"
+    },
+    {
+      "type": "class",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/class-light/architecture.drawio",
+      "title": "Diagrama de clases"
+    },
+    {
+      "type": "sequence",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/sequence-light/architecture.drawio",
+      "title": "Diagrama de secuencia"
+    },
+    {
+      "type": "use-case",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/use-case-light/architecture.drawio",
+      "title": "Casos de uso"
+    },
+    {
+      "type": "state",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/state-light/architecture.drawio",
+      "title": "Máquina de estados"
+    },
+    {
+      "type": "activity",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/activity-light/architecture.drawio",
+      "title": "Diagrama de actividades"
+    },
+    {
+      "type": "component",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/component-light/architecture.drawio",
+      "title": "Diagrama de componentes"
+    },
+    {
+      "type": "package",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/package-light/architecture.drawio",
+      "title": "Diagrama de paquetes"
+    },
+    {
+      "type": "deployment",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/deployment-light/architecture.drawio",
+      "title": "Diagrama de despliegue"
+    },
+    {
+      "type": "class",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/class-dark/architecture.drawio",
+      "title": "Diagrama de clases"
+    },
+    {
+      "type": "sequence",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/sequence-dark/architecture.drawio",
+      "title": "Diagrama de secuencia"
+    },
+    {
+      "type": "use-case",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/use-case-dark/architecture.drawio",
+      "title": "Casos de uso"
+    },
+    {
+      "type": "state",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/state-dark/architecture.drawio",
+      "title": "Máquina de estados"
+    },
+    {
+      "type": "activity",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/activity-dark/architecture.drawio",
+      "title": "Diagrama de actividades"
+    },
+    {
+      "type": "component",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/component-dark/architecture.drawio",
+      "title": "Diagrama de componentes"
+    },
+    {
+      "type": "package",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/package-dark/architecture.drawio",
+      "title": "Diagrama de paquetes"
+    },
+    {
+      "type": "deployment",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/deployment-dark/architecture.drawio",
+      "title": "Diagrama de despliegue"
+    },
+    {
+      "type": "class",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/class-light/architecture.drawio",
+      "title": "Diagrama de classes"
+    },
+    {
+      "type": "sequence",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/sequence-light/architecture.drawio",
+      "title": "Diagrama de sequência"
+    },
+    {
+      "type": "use-case",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/use-case-light/architecture.drawio",
+      "title": "Casos de uso"
+    },
+    {
+      "type": "state",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/state-light/architecture.drawio",
+      "title": "Máquina de estados"
+    },
+    {
+      "type": "activity",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/activity-light/architecture.drawio",
+      "title": "Diagrama de atividades"
+    },
+    {
+      "type": "component",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/component-light/architecture.drawio",
+      "title": "Diagrama de componentes"
+    },
+    {
+      "type": "package",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/package-light/architecture.drawio",
+      "title": "Diagrama de pacotes"
+    },
+    {
+      "type": "deployment",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/deployment-light/architecture.drawio",
+      "title": "Diagrama de implantação"
+    },
+    {
+      "type": "class",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/class-dark/architecture.drawio",
+      "title": "Diagrama de classes"
+    },
+    {
+      "type": "sequence",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/sequence-dark/architecture.drawio",
+      "title": "Diagrama de sequência"
+    },
+    {
+      "type": "use-case",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/use-case-dark/architecture.drawio",
+      "title": "Casos de uso"
+    },
+    {
+      "type": "state",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/state-dark/architecture.drawio",
+      "title": "Máquina de estados"
+    },
+    {
+      "type": "activity",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/activity-dark/architecture.drawio",
+      "title": "Diagrama de atividades"
+    },
+    {
+      "type": "component",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/component-dark/architecture.drawio",
+      "title": "Diagrama de componentes"
+    },
+    {
+      "type": "package",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/package-dark/architecture.drawio",
+      "title": "Diagrama de pacotes"
+    },
+    {
+      "type": "deployment",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/deployment-dark/architecture.drawio",
+      "title": "Diagrama de implantação"
+    }
+  ]
+}

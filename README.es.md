@@ -119,7 +119,14 @@ Candidato a primera versión 1.0.0. La validación estructural es automática; l
 
 ## Hoja de ruta
 
-Módulos planificados (no incluidos): UML, BPMN, Security, Cloud, AI, Data, DevOps, Integration y Observability. Consulta [ROADMAP.md](ROADMAP.md).
+Optional **[UML2 preview](src/Matios.Architecture.Kit.UML2/README.md)**:
+80 native palette entries and 48 editable examples; separate from the original
+installer, with editor acceptance pending.
+**[Spanish examples](src/Matios.Architecture.Kit.UML2/samples/es/README.md)** ·
+[Offline gallery](src/Matios.Architecture.Kit.UML2/gallery.html).
+
+Planned modules: BPMN, Security, Cloud, AI, Data, DevOps, Integration and Observability.
+See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentación
 
