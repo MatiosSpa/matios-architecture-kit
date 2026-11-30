@@ -6,5 +6,3 @@ Thumbs.db
 .vscode/
 .env
 *.tmp
-node_modules/
-mermaid/.render-staging/

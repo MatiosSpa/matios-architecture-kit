@@ -1,54 +1,49 @@
-# Mermaid source generation and preview packaging use canonical LF text.
-mermaid/** text=auto eol=lf
-mermaid/**/*.png -text
-mermaid/dist/*.zip -text
-
 # Keep generated UML2 text deterministic across Windows and Unix checkouts.
-drawio/src/Matios.Architecture.Kit.UML2/** text=auto eol=lf
-drawio/docs/modules/uml2-validation.md text eol=lf
+src/Matios.Architecture.Kit.UML2/** text=auto eol=lf
+docs/modules/uml2-validation.md text eol=lf
 
 # Keep BPMN generated text and packaged evidence deterministic.
-drawio/src/Matios.Architecture.Kit.BPMN/** text=auto eol=lf
-drawio/docs/modules/bpmn-coverage.md text eol=lf
-drawio/docs/modules/bpmn-validation.md text eol=lf
+src/Matios.Architecture.Kit.BPMN/** text=auto eol=lf
+docs/modules/bpmn-coverage.md text eol=lf
+docs/modules/bpmn-validation.md text eol=lf
 
 # Keep Security generated text and packaged evidence deterministic.
-drawio/src/Matios.Architecture.Kit.Security/** text=auto eol=lf
-drawio/docs/modules/security-coverage.md text eol=lf
-drawio/docs/modules/security-validation.md text eol=lf
+src/Matios.Architecture.Kit.Security/** text=auto eol=lf
+docs/modules/security-coverage.md text eol=lf
+docs/modules/security-validation.md text eol=lf
 
 # Cloud generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.Cloud/** text=auto eol=lf
-drawio/samples/*/cloud/** text=auto eol=lf
-drawio/docs/modules/cloud-coverage.md text eol=lf
-drawio/docs/modules/cloud-validation.md text eol=lf
+src/Matios.Architecture.Kit.Cloud/** text=auto eol=lf
+samples/*/cloud/** text=auto eol=lf
+docs/modules/cloud-coverage.md text eol=lf
+docs/modules/cloud-validation.md text eol=lf
 
 # AI generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.AI/** text=auto eol=lf
-drawio/samples/*/ai/** text=auto eol=lf
-drawio/docs/modules/ai-coverage.md text eol=lf
-drawio/docs/modules/ai-validation.md text eol=lf
+src/Matios.Architecture.Kit.AI/** text=auto eol=lf
+samples/*/ai/** text=auto eol=lf
+docs/modules/ai-coverage.md text eol=lf
+docs/modules/ai-validation.md text eol=lf
 
 # Data generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.Data/** text=auto eol=lf
-drawio/samples/*/data/** text=auto eol=lf
-drawio/docs/modules/data-coverage.md text eol=lf
-drawio/docs/modules/data-validation.md text eol=lf
+src/Matios.Architecture.Kit.Data/** text=auto eol=lf
+samples/*/data/** text=auto eol=lf
+docs/modules/data-coverage.md text eol=lf
+docs/modules/data-validation.md text eol=lf
 
 # DevOps generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.DevOps/** text=auto eol=lf
-drawio/samples/*/devops/** text=auto eol=lf
-drawio/docs/modules/devops-coverage.md text eol=lf
-drawio/docs/modules/devops-validation.md text eol=lf
+src/Matios.Architecture.Kit.DevOps/** text=auto eol=lf
+samples/*/devops/** text=auto eol=lf
+docs/modules/devops-coverage.md text eol=lf
+docs/modules/devops-validation.md text eol=lf
 
 # Integration generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.Integration/** text=auto eol=lf
-drawio/samples/*/integration/** text=auto eol=lf
-drawio/docs/modules/integration-coverage.md text eol=lf
-drawio/docs/modules/integration-validation.md text eol=lf
+src/Matios.Architecture.Kit.Integration/** text=auto eol=lf
+samples/*/integration/** text=auto eol=lf
+docs/modules/integration-coverage.md text eol=lf
+docs/modules/integration-validation.md text eol=lf
 
 # Observability generated sources, previews and packaged evidence.
-drawio/src/Matios.Architecture.Kit.Observability/** text=auto eol=lf
-drawio/samples/*/observability/** text=auto eol=lf
-drawio/docs/modules/observability-coverage.md text eol=lf
-drawio/docs/modules/observability-validation.md text eol=lf
+src/Matios.Architecture.Kit.Observability/** text=auto eol=lf
+samples/*/observability/** text=auto eol=lf
+docs/modules/observability-coverage.md text eol=lf
+docs/modules/observability-validation.md text eol=lf
