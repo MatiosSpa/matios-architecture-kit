@@ -1,0 +1,952 @@
+{
+  "translateDiagrams": true,
+  "defaultLibraries": "general;matios-security",
+  "libraries": [
+    {
+      "title": {
+        "main": "MATIOS Extensions",
+        "en": "MATIOS Extensions",
+        "es": "MATIOS Extensions",
+        "pt": "MATIOS Extensions",
+        "pt-br": "MATIOS Extensions"
+      },
+      "entries": [
+        {
+          "id": "matios-security",
+          "title": {
+            "main": "MATIOS Security",
+            "en": "MATIOS Security",
+            "es": "MATIOS Security",
+            "pt": "MATIOS Security",
+            "pt-br": "MATIOS Security"
+          },
+          "libs": [
+            {
+              "title": {
+                "main": "MATIOS Security",
+                "en": "MATIOS Security",
+                "es": "MATIOS Security",
+                "pt": "MATIOS Security",
+                "pt-br": "MATIOS Security"
+              },
+              "data": [
+                {
+                  "id": "security-person-light",
+                  "title": "Person / Persona / Pessoa [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfd6I6EMA/jefc+9Bz+C8+VsRWra6rXbV9uSdAhNRAMMQifvobMLSidqs9u+vZ3fqUzCRDZuaXcaCmWuH6hoI46BMP4poiOcBd+JSsIq+mtmqKUlPUdvErxlIMfLhVSFuBT5FYKb8KxmgjVslimUuiCLqsshJQStKkIgoBCyrmkwB4JN0RqXZNtSghbDsK1xbE+bnLU4h9NaX9xgK5dITCiJ24J4HuiiKWXcWQJiQ6tCCMJizDwvGAhZiPpJraTAPE4DgGbq5KebC5bE4i1gYhwhmXXVMEsBCK0CmSmFsEE1qYVGVTudaUXI4w3pGL/KjNhFGygDsaRTdUu/mimSKvCG9uI+HnQZHPZyafFQmHubcynwHqimOY37XKk8oAiiAV+1yCMYgT5BRByD3YhuUZUgbX1UiJiPZQCdpuaJ8BXsGSP6VMyg0kIWQ04wvWlcRllVkqvOQzVROyACI/KHNlCiEQ7PkvdisU8IEA4SQorihA+JCMo+j8tpzsWdzbV2oiEsEtHvmdB684VDE7Aw4PuoQCht4A5KW+iGdVisX74MjKATn6EW5046dw4wDPh1cejPmzP/E5HZ/XKlV4QfInsdxPVb8sXHKjSlfjkK4jZUmXfh5dfxlXtmm3260fxNWpp7pwRZONKnT6JaHzcRb/VcVMoHUib7ypjfNxwmDkIvwPfuwObNJJW53JUNrIjId7sHpSlwNrMabj1rLl17/J3VHmk6d4NR7eaeGdvsjQF+ZOk4ktt+4e+ll7ao+MBz20l8BYjQM66nsZwauptnTlKbsPnofGpjvD07o72/gpss1s9ahRl2e6vb6OH4xFvHwcR6G8MT0s9fHXe2w5DXNi8TQ3Y+R1MMhpUJqLYKZqN13WQ3rfeA4t0nOmiTpfuF9n69t148vgXo/mrZFz7Qyjye2Dlk56DWlxR5ePa+NpMFj5lpFyS6um6s/Sm97Guu13gKN37rWNSexbU0tHPvzm94PnWX+izZuNbuiPeuakhXjMW/+embELXkhFq1xIRT3SnR5eyFJ23oUkzlP+cvX2hWRZLP4EMHAg3i4a7tzCQvwfjN7UJLsasKuKWalKErKnuXLovrJaQf7c8sCJY2dUiZ2Dyvl2gJGfZwPDOavYPuLFy5kKIyJgZ/4fbbn4COim9F67o2hHSNeUj5DOpwL208CPQPgJ/u8Cfh6k98H/5YDvvS3WjcNKLh3rrX4E4O+2WvP8U9jna+P32q1LNgH1vba8ftgGlIWw0gZ8EJ3XD6OFbufLrmr/Dw=="
+                },
+                {
+                  "id": "security-administrator-light",
+                  "title": "Administrator / Administrador [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhLc9owEIB/DTPtITN+Y45gTAIEmkIKJJeObAtbQbaMLGPMr68MIsFAC2Tapo9wklar9Wr327VMRbXC5TUFcdAjHsQVRXKAO/MpSSOvojYrilJR1Nb6tx5LMfDhZkHaCHyKhKb8IhiildCShZpLogi6rKQJKCVZUhKFgAUl80kAPJLtiFS7olqUELYZhUsL4sLvrRdiX0VpfUdB3h6EwoiduSeBbkoRy6+AF6IIJYwCRuihIWE7YTkW5w9YiPlIqqiNLEAMDmPgFksZjzmXTUnEWiBEOOeyOkUAC6GIoCKJuUUwf2BhUpVNpa4phRxhvCMXaVIb3D0ygzsrim6oduN5ZYy8dZQLGwn3B0U+n5l8ts47LA4t8xmgrnDD/KFVnlsGUASp2OcSjEGcIGcdhOIEm7AsIGVwWY6UCGwXbXk7EuEFwCnc0qhsU3QNSQgZzbnCspTGvDTLxGH5TNWELIDID7YpM4UQCBL9Z7slJvhAYHEJIlcUIHzIyY94+mvh2bO4t2+7EpEIbpgp+gF4YaTM3gXEeNAlPH6IREdxee494lmlRnIaI1k54Eg/QpFu/EqKHOD58MqDMXfhHaaLYXppZOtTkOJJrDinqr8tanKtzFrtkLUjLUuXfjlr/ydltmm3Ws2fRNm5Xr1xt5ONMoL6H4Cgj/P4f2x0ArQz6eNX47gYJwxGLsIf8GOnb5N21myP7qSVzHjw++mTOu9bsyEdNudNv/pF7gxynzzF6fDuVgtv9VmOPjF3nIxsuXn70MtbY3tgPOihPQdGOgzooOflBKdjbe7KY3YfLO6MVWeCx1V3svIzZJt5+qhRl+e9tazHD8Ysnj8Oo1BemR6WevjzPbacmjmyeNIbMfLaGBRsKI1ZMFG16w7rIr1nLEKLdJ1xok5n7ufJ8mZZ+9S/16Npc+DUnbtodPOgZaNuTZrd0vnj0njq91PfMjJuKW2o/iS77q6sm14bOHr7XluZxL4xtWzgwy9+L1hMeiNt2qh1Qn/QNUdNxGPe/Hhhxt6wPBWtVJ6KeuRWe1ieW9ll5Umcp+IT7WR5sjwWLwgMHIg3uvXDmlyvfoXRKYVkX8ErK8TspMKVQ7+jU248/3w74YSyC7rKjqNysR1g5Bf5wnDKSraPnOLZp7UREbAL32YbgF5TGKZ06uqkaEcqQ1NeUxl8KorjokKJQPheKP9coRSxOl0ov70g9r5bq8bhm0I6dpP7GQVx7sVuWvxv9/4Be8bl7i2vHNW9T4Lq4aVj20ZLl45XgvTyZ+56beffaNX+Bg=="
+                },
+                {
+                  "id": "security-group-light",
+                  "title": "Group / Grupo [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhZc+I4EIB/DVW7D6nCkrkeARuHayGQ4XrZkm1hBLLlyOLKrx/ZiICBTCA1s+zuhBekbqmt7v7Ukp2BVX9jcRTO2szFNAOyNnIWHmfLwM1AIwNABsBa8kva2RB5eKfI7gQeJ2qkdhD0yasapalhDgsC7IjUSMQ5W0cpkY/ELGU+miGXrY9E0MzAKmdM7Fr+poppvO79KtS8DKi9M0DbO8JxIK6cE2FnyYnYPsSRCc8NKJuR2FLl90z4VLayGVhZz4jA/RA5sWotYy1lUxaIGvIJ3UpZmRNElVBFDmRVv8oo44lJqBVBWQexnFB6JFfpgZVIcLbARxqQy0Oz8qYZEjeJbmwjkushgSd7RdlL8o1jZzXZQ9xRyyj+0KrMqUAkwFzNcxilKIyInQQh9mAXlhXmAm/SkVIBbZI9Z0eRXSG6xHv6wD4lFmY+FnwrB2xSadumemvlpOxBXclmmHizfaqKSogUed6b3RQDsqEwuAaJB44IPefiEjf/WUhOLJ7M22sCFuAdG/F+RwcW0ozdQIaLHcaRICy4iMdbbVHPShWKj7HRwBk3uQvU5PK/ghobuR5+cHEoH/0Fz9XwHApU4gWLnyRiP2HuvmhppTRbpXO2LpSkXPaXsfV7UWUWzVrN+ElUXbuqO1czLZ9GLndH5Dy6DX+nQqbAupI2eZUN43YkcOAQ+gcfPLdMVl8b3S2CPpjrAj5OtX70bTFC5d5zCWvdvjkOkTvt9Rf+0C509Ha7MRv5dr9JBo/GuG2ZVl2maL02xq2hRifURaY9HdTsJ7LMi7ozaLahwFNepx3KhWYPjeaYg0EeNEb+oFOuPba+EdcSzZxrgYJeqjTcrP40XC1r8C/3pQV7lWFLsO0oV3ySTzEHtRcTdv1+uGo4oMgnq021MdfppjRFYbFE1+bw2ZDZr/B6L/7bZOd0o7mWg8GyPy6LdvAyX21bnXKrOem1GX56Rd3Im5ShXTGmzbJV94t9QuTE6Wu+3Qy7lZyLYu+6OmsYrmyUg5WzgJ6HZ6tBx5GC6tMkHm+NSMUomVYlV05eFKDx540ZvuP2BXpq+wJ44RZ7vn33stu2L7Pn8SvYu9tXbEN1YFBkY7obYx32bCL9GwfvKaK9YhmyY0Uo3lU82PxEly40/9syIkkTN1STo4Vq8XREiRfngeKpSNm+4MXbmhIjKmA3nlo7ID4DeDH70ZUI6BcI18FnCJddBflVwAfI/wL+Xw98HKOPgf/HwT55jyzkzyt39tLN62eA/dFFbBp/H/t6ofzBZeyeR37h5MpeOD/09+Uvdeh/EpzDx9JEd/S1F5rfAQ=="
+                },
+                {
+                  "id": "security-workload-light",
+                  "title": "Workload identity / Identidad de carga / Identidade de carga [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjtc7I4EP9rnLn70BkIqPgRKLZ6tS9q8fp8uQmQQjQQLsQi/vUXML5Qbaud5znnru102uxms2w2v99moaHZ8eKKwTQa0ACRBlA86M9CRudJ0NAuGwA0gNatfqqxksIQrSaUlSJkWFqqW8UIL6WVKs18miTI5zVLyBjNs5oqhjyquc8iGNB8R6U5Dc1mlPLVKF7YiJRxr6OQ6xqg+4aBut4IQwk/ck2G/DnDvLjIKZsRCoN9H9Jtxgsitx7xmIiR0tCsPMIcjVLol1O5SLfQPdOEd2GMSSF0JsOQSKVMHlCkbFNCWeVSUw1g6qDUY0J29PKENCvjjM7QzgxotjTH2sxMcFAluPSRiXhwEgrJEFJ15KjcryokyHwZhnHIa7vTVO2WmBHHyiFOEJPrfEoITDPsVUkod7BKywtiHC3qmZI5/QOvoVZP7gskc7TGIFgfzBWiMeKsEAaL2uEVNSmX+xSSpktdhHAYrU/LkEoo8Rdu/NaQIAYSDEcC44JBTPbR8QaA/rNoeeVxg4e6x4QmaAWSkvtwC4o62E6ASIB8yiDHNDkIkk2dkc+qFY2PwaOCPfQ0D2Cn2fpF2PFgEKKLAKXi6d8QOgVC23pV7YKWT+LlPrXmeQGmduoI6+wj7EB5aiq/EmFfDluO4xhd8ydh6+3LsB7VmSub2qoDr3le4IWkSL9YUZPwOhJzotFNy3HGUeJj8ht3h0OH9kLnUrkV6c6j2+7SblvFLJ74ZpgGIk3WcBRdZovk2ngIwLUuFJoHHFPxRml8B3u65Q3Noj+LwJXJe+lYjTGalFYund91owVn7kD1HoOp2W3f4CHB2mh66yiL+5tW+3YY5DPv4Y5Rxe39uOamWCaiaD5ZfX3gG5NHIV+1OrZBs5HDxJTVmhHreXYziB+83tQbKHqT4rn5ImK3uJuQnrscPUbKTZY8xZNO9GfCx4YbtSdiGjF17C65GM1xrLGcPraKqZDoTPwZIHfJ/oaZ7TzZWMnDyf0PEYdrjHvin+cpKh0Hfac/z3THurtP7L44rm53MgVmeSTi9/cTKAvOS1mg1ygLtAO97D5l17rTKEu9afk69h5leZHKq4JAD5GV2WTDU7FS0Li8Zbc2f6HkODMZa6+aCyq7AJUZgyyEu5Ypf2WJ3jG98NiH1vWC9X+uRQLA/ISStBOoWi6HBIflaRL0zGu+D+xiw6fKiUzYiRfgCmSf4Y2hfNRjAf0AcXTwGeIIUXLnWB4lMP7m0ZfkUZmmj3n0r/Pl1Vtvu7V/zyiHesOfwZcjWsXn8uPe9+vv++3iOduU9qtXi/Z+o7KurbVG5ZPw2X7sreZ2vlZrzj8="
+                },
+                {
+                  "id": "security-device-light",
+                  "title": "Device / Dispositivo [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfk6I4EMA/jVV3D1MFQVAf/QOuc+7M1Khz6stWgBhyBsKEKDKf/gJGR0Zm1ands/Z2fEq6k6bT+XXbUDO64abPYRx8ZT6iNaC50FtizlaRXzN6NQBqwHCKXzHWYojRVqFtBZgTtVJ/FYzIi1qlq2UeiyLkidJKyDlLk5IohCIomU8C6LP0QGTYNaPLGRPbUbjpIpr7vfNC7asB550F+u4gHEXizD0J8laciOzGR2vioWMLymgiMqoOHoiQypFWMzppQAQaxdDLVakMtpQtWCQcGBKaSVmbE0iVUIUOaGreZZTxwqShN0G7DnI5ofRAru7H6CSCsyU60ADTMuzOXvM38Yvw5jYS6Q+JsJw15ay4cJSfVpczyD3lRrPKqqY1nLYpNfJSBSQR4mqfxyiFcULcIgj5CbZhWSMu0KYcKRXRv8gOtMPQriFdoR1/YHcpfcRCJHgmF2xKF5eVZqk6pZwZdSULEMHB7q6aSggVe3hvt0SBHCgQzoLihkNCj8moROeX5eSNxT0JZYsRi9AWjzzn4SsOZcwugsNjHArCokpA9vVFPatULE6Do4MjcswKbkzrp3DjQh8jOYnlsz/xOR+f1ypVnILlTxL5OQ3zunDprTJdrWO6KsqSqf08un4zrmzgAKfxg7h6/++v7NWVK5pulaEzrwkdpln8WxUzhdaZvMmmNs7HiUCRR+gf8dPQddgA2w8pNMIo9iImI9NJW6PxcGhjcwxambZCKCLWfINmfW82D/3H2+eBRc0nknaS0McbnE2dTmjLfQHvrp7u7weZAZ8n1l08n1hBP84azJ8v+XN+5Y4ztsfaxA43fh/C+nKq9eMHtw+Tbph92bzA2XzY7kFxt3i4F6Nolq6WaAXGwTgx6qNbftvLLB3NW5OvHbd5n/pf8pAPJsZy2jYdgICwbh8D/EIXj2PpzX1M3JCzJOiO78Jha7B4xkECmn22CjTUDLDdSmbjZIHXzac2W0+H9fpEOjjFZIHbMkZ/XpCC4LopCOqlFARGRT96nII72WUpyNx/8tep91NQZLFKMApdRLeLegd5V4i/oehdjfKnR5KYJUSQNTtUx+KE+sbllSvKFeT/Wx4kf+KCKnHgqJ5vh5Tg/G4oWoiS7YpT7NOhMKICduH/0ZaSj2Df1E61O6BewX0dfIR7OVXon5cGEQw/0+DXTIM8SKfT4D/H/c27Y8M6rvJaVaf1I3A/2Xgt8g9jny+R32u+rtkgNN406Y3jFmFXFkstwgfRef1MWugOvvMa9r8="
+                },
+                {
+                  "id": "security-identity-provider-light",
+                  "title": "Identity provider / Proveedor de identidad / Provedor de identidade [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhdc7I6EP41zpxz0RkI+HUpiFRbtVar1ZszASJggWCIH/Dr3wSjlWqn2nnP23Om5SrZbJbN7vMsG0qKHm5NAmOvix0UlIBkQfvFJXgVOSWlWQKgBJRW/uRjKYYu2i1IO4FLfKEpvwqGfia0ZKFm4yhCNi1oQkLwJimIQki9gvnEgw7eHIkUo6ToBGO6G4VbHQXc770XYl8JtN5RkPcHISiiF+5JkL0iPk1vfIdt4oOY4DWbkFNjwn5C00DEwKNhwEZSSdE2nk/RMIY2X9qwuDPZHEe0BUM/SJmsQXwYCKGIIpDEXMcBJrlJRa6Bhgq43A+CI7lIlaIllOAXdLQCyhXF0A4rE9/JI81tJMwfP3LZrMZmee4RP7jMZpDYwo3aOavVelnWK2yF5ZdCP0JE7LNxEMA48a08CPwEu7CsEaFoW4yUCO6dv8fcO1Few2CF9qgE+1SZCIeIkpQpbAvpTAuzjTgwmymqkHnId7192mpCCAUi3YPdAjbYQMDjWqjcEOgHp3j5CFv/WyC9sXiAStFihCO0ww+vD/AVL0UcXoEeB9mYQOrj6CxsDrVIvKtQWD6GkwxO8FQ+g6Zy5d9GkwUdF904KGZu/IDqU6B6LW75KTB/E+XnVMpfCzm5XsRc/RRzZ0pYWfojmPu+aDMMo9Zq/Ca0vf8tLXr1xdVPrhShWP6PQNEN0vi7Fj4BuAtRyFromI8TiiLbD/4KZg/3Jm67Rnsy9wjQZ1DpKbj79JKNtgOJVktA20BvbJC75uj+Nsq62bOmd8I4mzRNcz1gy8NGt6HWTL3ZLactCmMoTRKqZnKb9irSk4aoCrwlGmfhaN0asxwPp9u2c9fp2DPLHyeGnjTjZe+xPzSfJ+04mw3SiX/rzIiyiTvPVb2jag7ZmENtwbZujJA2Zp3FlE5H46ewZ63uVvVlS1kNZGtUl4b3FXWRNTqzdRM1UXe2aDp9E8+zPtEtusT9yHp8kKPFWo6HdWdSbj/hpTkaTKaLBvKqtTZ7gQcGcq0fs1MtHXl8O16wWqthft1ppe6ss546mvTCJr1Hrt0Y8LQpzb+vIDD4WgIDtUBgoJzph08JvJddR2BsLfgl7yIC0zQWn5IAWijY6beFGmd1gbe5zj8oukxNOP3A1hByWH6A5KDcLb7Pgc6xdkyPtM8po6L2jUUu2VCsaN+iRjFw0ytK1ZGjMt8OA9/lCQ7QnBZsnznFgWu5ERGwKz+VO9x9hlM16aP+DKhnSKWCz5CKTQWvruZYBMMfjv1wTDgKLuHYH+fSm/t1tXL6fZLOdZi/g0vXNJxz/s/x56J9YdP5lQ1P9c2VpXra8uwrcaHl+SSgXn9G52tHf9MV4xc="
+                },
+                {
+                  "id": "security-authenticator-light",
+                  "title": "Authenticator / Autenticador [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtd6o4EP41nrP7oedAAJWPvgDVvtheq1a/7AkQIW0gGGIRf/0GjVYqd60992537y2fkpnJMJk8zzChpnWilcNgEt5QH5EaUFzoPQeMLmO/pnVrANSAZm+ezVhJYIC2CmUrCBiWluqrYIjX0kqVZh6NY+TxkiVkjGZpSRRBHpbcpyH0aXYg0qya1mGU8u0oWnUQKeLeRSHX1YD9HQN1txGGYv7ONSnylgzz/AIueSiWYQ9yyo4dSd8pz4ncf8gjIkZKTWtnIeZomECvUGUi50I2pzG3YYRJLmQthiGRQplBoMh5hxLxwsKlpjZBSweFHBNyIJfHpLVTzugzOtAAo65Z7b1mgv1NlgsfqYgHx4GYNcVsc+6o2LQqZpB5MoxmldeGaaidutCIs+UQx4jJdR4lBCYpdjdJKHawTcsLYhytypmSib3CO7xVZPgFkiXaoRHsjshBNEKc5cJgVTrGvDTL5GbFTNOlLEQ4CHdH1pRCKJEY7P2WMCEGEhbnQOSCQUyOcfJPePrfgueNxz08yh5jGqMtZop6AF8xUsbeGYjxkUcZ5JjGlXDZ1x75rlIhOQ0jFRzhyKhAkVH/mShyoR+gCx8lIoQvMJ0NptdCttkFLd7Ei31qxudCTTXLWDOPsVZRsgzlp2Pt90SZZVlNu/WDUPb972U5qk+udmq9DEHjPwDBgOTJ71joJNDeiT7RGifFOOUo9jD5g8yuXYv2AqsH52Gc2kpjAVBgDh9ur6zRiDdqoL2aPnbBvaFkIH8xi1MCbbQKethYelBxqLqyQb9/71yG2b0RNXpODoY2G9+YuG8vJ4SNp+EgWWhkNptcT5gbXa/TbzYx9RFZMRMGQQuuBwsHLmwy9fXF6NbvXrujYbbuz2BuPXnkyuw466w9KyKZTL0WGA4eTUxxTtx0rd+NejfBDPmXeNBwnsx8/DRwnldkkI7vlVt9MBV3CdNWH52x/eJomog+mfPLh/XCni0tZf7YT5aKbncVgF2TrF7mxiDSH4QVUgdqQ7tTrQyMkaGxsXdHmuNhN9QBjG83Vwut++cZhAWfS1iglwgLtIo+95iwO9l5hKXuU3FpO0lYnifyk0Ggi8jWtnXM0o32LxSfMkj3Blu9X9Yn/JT+wmXVJuU69MtXFwFPfkaROQhULZZDgoPisAia85Lvil3s2bJxIhN25sdti56PsKKpnOqkgF5BCx18hBZiKplxFktiGH2x5NdiSZGr0yz519nw5g7bqB9/I5Sqru5HsOG9Td68+If3dZl9R6P3mc1G4831oHHcbuxqaKnd+CCQXn/sbnQHf6Y1628="
+                },
+                {
+                  "id": "security-mfa-light",
+                  "title": "Multiple factors / Múltiples factores / Múltiplos fatores [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbd7o4EMA/DefsPvQcIILy6L3eXa328rInYLj8CYSGKOCn36DRSrWr9nTXs9v6lEwmQ2bym2FQAvUgbVMYuQOyQFhSZRNavkPJMlxIoCGpqqSC1ua3GcsRdNB2Qd4KHOoJTeVNMPXWQksRahYJQ2SxgiaklCRxQRRA5hbMxy5ckORABJoSqFNC2HYUpHWE83PvTiH2SWrrAwVl5whFIbtwT4ysJfVYdhfY8Hi7sBizDAuvXRZgPpIlUEtcj6FpBK18KeGR5jKbhKwFAw9nXFalHsRCKOKmymJeJ5jQjUmgVNRqSc3lHsYHcnE5oBYzSnx0sKJqOmjW9iuP3mIT29xGzM/jhQ6fVfhsc9sod1XhM0gtcYzKKatlQ1PqOl/hN8qgFyIq9lkEYxjFnrkJQu7BNiwrRBlKi5ES4ex5O8r2cV1BvEQ78tTddbQRCRCjGVdIC1eWFWaJcJHPQEnIXOQ57u6iKkIIBXXO3m7h/vlAIHAehzsKPXzMxDEx/1k83lncA1C0GJIQbanI8xy+UVCk6womFsgiFDKPhCfR2NcU8axCgTiPjKIeMaOdIEbTv54YEy4cdLdAEX/wDzgXgvNWljZekPxJLPcTaLfFSjGKXBnHXJ0oRZr8D3H1nYhqNpuVVvWLiPr4TVc81Y2rmKIXcdNuhpuDs+j7FDAB1YWk8bY1yscxQ6Hl4d/C+djEpJM0xhlc+eNexe7HemjIg9nrPHpQW4bdB5EzbWWD6MWehsOXBu1GrYdoPpeffyWv09jo2nWv1oe9duL32tEYPQ+f16ycTEFjMRlbTcvgPc+k8pjOns3aaI1egayzlZ8CJVmls0Wn5w/JOn6Km2MT1d1GaE+ypD1DNZmZJev+xaM8tlqHs1WbNNOhpjvLvu67j07Pd+K1FmWGFf2xHI2SdnU9SIP7ldqxZsglDpBnpsWxMZ0HI5hP+f7+aKSPZYzWeBhyRIZ+wIURVzHun+h6krpDTetWORetp0bbqYwy1i8hNerqZPA0fBn3xnzFdlGn25prbIC682VYBoG/tge003FsopTtajW/SND4/Yq0VW+btmqpkLYqONGxHqftTnZd2hLzV/6p9UHasiwSLwkMTYS3GoMlZl7EXVFlG1qM0PhA5U8UXqQlDjmQ6kCqVbeq8V4XFZQjdqxMtsondO9Mel69WLL+pyWJk8uuqEwHB1Xy7RB7Tn6ZGNmsYPuEF/tE2hgRAbvy7bdF7DMJU5HPtVVq6UTGlNTPZAyfiqS5IIFCGPwk0DdMoDxC5xPoX0+Ud9+1Zf34zSKf6gi/IlH+vkG083/pfj5wP2wSb9mOlN99RpSPG5JdKS00JJ+E5u0P283awT/OoPkX"
+                },
+                {
+                  "id": "security-session-light",
+                  "title": "Session / Sesión / Sessão [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdd6I6EMD/Gs6596HnCIjCox/gbf1ot6569WVPgAipkdAQBfzrb8D4kWq3tWd3PXu3PiUzyTCZ/GYcUPTWMutQEId94kOsaBUXeIuAklXkK3pb0TRF053yV44rMQjgVlHZCgKKxEr1IBiijVilimUeiSLoMWkloJSkiSRaAhZK5pMQ+CQ9Eum2orcoIWw7WmYtiAu/d16IfYrmvLJA3R2Ewoi9c08CvRVFLL9JYJIgEp2aEFYTlmNx8pAtMR9VFL2ZhojBYQy8QpXyaHPZnETMAUuEcy5rUASwEIrYaRUxbxFMaGlSV02tUdUKOcL4SC4uSG8mjJIFPNJoRk23m3vNBPllfAsbCfcHRQGfmXxW3jgsjqvyGaCecMM8Z7VuGWqrxjX8VhlAEaRin0cwBnGC3DIIxQm2YVlDymAmR0qEtIuifZCPYrsGeAV3BGq7a+lAsoSM5nxBJl1dLs1ScUw+06tCFkIUhLvLMoUQCPqCvV2JAz4QKLwPixsKED5l4zw9vy0qLyzuYZAtRiSCW0KKvAcHImTSLuDDhx6hgL2GyL7GiGdJBeNtdFTthB3jDDlG7eeQ4wI/gDc+jPnDPwG6AKBDqSpPQYonseKcunFdvFRL5ss65etMaTIqP5GvP40s27ZNp/GDyHr9X1D26spVTa3J2BlXxS7AefxnFTQB1zuJ4+1tXIwTBiMP4b/8Wc+1yW1g34J5GCX/RF2w2vi1tm/rw6Dh9HgKO8kk/XIPBnXuorMxPTjq3+YTvT8IW1NrOvZbYEaDgHbv71wPoMSo40cUWD2XPXWeA0cb/QtbDu137zZxnka93npDosXUms2qjfGDv3aSuGHavvWVDHzaXZB6vT/v2WM7NrrDh68dd/rIIWiG6tS71SaT1MyAswrpI+O+mM32Jm37w+oETztP+uDu3l/MybNK6gs3s0dra4zHZIRHxjrnF94cDaqLxbxyB2YPney5HQNmZVmYPKQG4MZCi2PT/MKj2/77guTTrpt8WlVKPk0/04+eJt9OdlnyEfepeKH6TvKxPBYlHwMX4u2q4XHGlfJvMHpdlexVSGnpSlOX1DE77CzUDZ3I6huXnl0hl4//cWngDLILKsSRo2qxHWAUFLeD4ZxJts+cYp8SpRERsAv/jbagfAR9s/JWu6NVz7Bf1T7CPp8K/N+ZChFYfqbCb5sKRZTeToVfjvyLN8h67bTaV871Wj8C+bdbr3nxjezzVfK77dc1W4X6i0a9ftos7Iqj1Cx8EJ7DJ9NSd/TNV7f/Aw=="
+                },
+                {
+                  "id": "security-token-light",
+                  "title": "Token [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6I4FIB/jVW7D10FQRAfkQanW20dxx7Ul60AaYwGwkC84K+fgPFCq9vaNbPuzDRPORdOkpMvJ4GKYoarZgLjSYf6iFSA5EJvFiR0HvkV5b4CQAUodvEUbSmGAdoYpI0iSLDwlPeKL3gtvGTh5tEoQh4recIkocu0pAohm5TCpxPo0+WBSrEqiplQyjatcGUiko97OwrxXgXYZxzk7UQSFLEL30mRN08wy+4YnaHoOICImbKMiHlPWEh4S6oojeUEM/Qlhl5uWvJcc90LjZgNQ0wyrjMSDIlQiswBScgmJTQpQiqyDowqyPWYkAO9WB6lkbKED+/AAlRNsRo7i4P9Irt5jJSPB0cBl3QuFeuN8snKXIKJJ4ahn4paq6uyqXELX1MGcYQS8Z5HCYFxit0iCfkMNmlZoIShVTlTIqEtvOXsILMLSOZoSx/YLkkT0RCxJOMOq9KyZSVpKSbJJaUqdBOEg8l2qXShhIK8YBe3xABvCAwuQeIugZgcc3GKm18WklcRdxiUI0Y0Qhs28v0O9yyUGbuCDB95NIEM09N47GqL6KtUKN7GRgZH3KgnqFG1n0GNC/0A3fko5l1/wHMxPPsCVcyC5j2xfJ6Kelu05HqZrfoxWydKkir9NLb+LKosy9Jt4wdRdf7cK4/qxtVM1srIqTdELiBZ/CcVMgHWhbTxq2yct1OGIg+Tv8jXnmvTh8DqLaES99i4Ww95wqWm9ugMTet5UauAxsptOOooGiqNqNkcOcM+sR4nHdj0uefzvaF1dO4EmjZtj23j27QDZ56vjp5iWgVfOVlOZy7pUTwe29NWNlfNtWloGPVBy3em1Hia+cNB6oyHFPRhz4V4sBxptbCnBu1grrfI7LO8VuHMRS9mvzvBbjsZqDPnKSVO3r0juZq9AqnxabHKrDYfh3YfdutDbDY9bHS53GcSp8X2ycO8NeXyotvNmmwkGSlTBp8eiWetPneGy8en5Xrqeqv1N09ZyNMF7a+no8EzrAY1xe89mK21as2yhTS22nrj7yu2Jrjt1gTV0tYEyokb6vHW3Oqu25rUneafV2e3JsticRgQ6CKy8Rns92Oh/YdLZwzpGUPMzhru3OSVrVxEftsSwUljV1SKg4HK+euQ4CBfB4JeWCn2iVnswC+CiIRdeSJtgHgP4Lr01nUHVE8QXgXvIZyLAvKLgI9g+AH8/x74PEdvA/+fg/3qG7GmHVdu6dSt6keA/dYl6yX/9/XxsfgvF61bHvm1V9fx2vGhvy1/pUP/neDsf4QWtoM/uYr1HQ=="
+                },
+                {
+                  "id": "security-role-light",
+                  "title": "Role / Rol / Papel [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk+ooEIB/jVW7D1NlIN4e1UTH23qb4+3lFEkwoiRkCN7m1y+JeIk6Ozp1znF3z/giNNDQ3R8NJAXL3qbKUTBrMQfTFEhbyF64nC19JwWNFAApACvxLy6nA+TiXUN6J3A5UT21o6BP3lQvTXWzme9jWyR6Is7ZOkyIPCRmCfXhDDlsfSKCZgqWOWNiV/I2ZUyjde9XocalQOWdDtreEI59ceOYENtLTsT2iTOKL8crlaHYUmX2THhUltIpWFrPiMD9ANlR01q6WsqmzBcV5BG6lbIiJ4gqoXIcSKt6mVHGY5VQy4OiDiI5ofRErqIDS6HgbIFPWkAmC83SoWVInNi5kY5Qrof4rqzlZS0ON45s1WQNcVstI/+PWmVIBSI+5mqczShFQUis2AmRBTu3rDAXeJP0lPJng+wxOzp2hegS79kD+4BUMfOw4FvZYZMI2jZRWysbZQ3qSjbDxJ3tI5VXQqS4cw96EwTIgoLgBiCeOCL0koor0PxnCTnTeDZu3+IzH+/AiPY6OoKQBOwOLBxsM44EYf5VOA55Rc2VSBIfQ6OBC2oyV5jJZH8CMxZyXPzk4EDO/IXOregcc1NsBYtmEpGdMPNYsLRCkqzCJVlX0lEm/bPI+q2YMvNmpWL8IKZuXdWDM5mWTQKXeRxwLt0Gv1ESU1jdyJq8wAZRORTYtwn9gw9emiarrY3OFkEPzHUBn6daP/y2GKFi76WAtU7fHAfImfb6C29o5dp6q1WfjTyr3yCDZ2PcqprVmgzQem2Mm0ONTqiDTGs6qFhdssyKmj1otKDAU16jbcqFZg2NxpiDQRbUR96gXaw8N78RpyoaGacKcnqhVHfSene4WlbgX85rE/ZKw6Zg21Em35WzmIPKqwk7Xj9Y1W2Q55PVplyf63RTmKIgX6Brc/hiyOCXeK0X/W3Sc7rRnKqNwbI/LoqW/zpfbZvtYrMx6bUY7r6hTuhOitAqGdNGsVrz8n1C5MDpW7bVCDqljIMi6zo6qxuOLBT9lb2Arotnq0HbloJydxL1r45IySiY1VKmGD8PoPHnnRF+4OYFemLzAnjl9nq5efey+zYvs+bRw+u9zSu2gdqcFFmY7rr0Djs2Fn7H/jvy8CA/FQdqwR2J/lnDk8XP2pIZ5v+aQCRj4o48crJQLRqOKHGjGFA8FQndV6w4rClWohx252m1Y+EzaOfTH12EgH6FbR18hm1ZVXjfgrqPvC/U/82oRy76GPVfjvTZqzGXvczW6Wt3rR+B9AdXr2n0Iezr+fj+9euRh3zu7Iqeuzzm92kvccx/EpvjR9G47eSrLjT/Bg=="
+                },
+                {
+                  "id": "security-permission-light",
+                  "title": "Permission / Permiso / Permissão [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhLc+I4EIB/DVW7h1TZks3jCAbzzDIZEiC5bAlb2Aqy5ZEFxvvrVzaCYB4TSM0stTPhJHW32lLr63abErSCdZujyL9nLqYloM2Qs/A4W4ZuCTZLAJQAtPNfPtYi5OGNQtsIPE6Upf4mGJF/lJWuzBwWhtgRBUvEOUvigihAwi+4j33ksmRPBFslaHHGxGYUrC1Ms31vd6HWlYB9xkDfHoTjUFy4JsbOkhOR3kWYBySOCQuPvSjHsUipOrwvAipHWgk2Ep8IPIqQk6kSGXApm7NQ2CggNJWyOieIKqEKH9DU3GKU8dwl1KugboBMTijdk6s7go1YcLbAexpglmGrsdNMiJuHOPMRy/2Q0JOzqpzll46zE+tyhrijtlE95VXTqlalIjXyYgUiIeZqncMoRVFMZnkQshNswrLCXOB1MVIqqn2yhe0wvCtEl3jLIdheThuzAAueSoN14QLTwixRJ5UzaCiZj4nnb++rqoRIMejt/BZokAMFxMVw3HFE6DEhZzH63zJz4HFHRdFjyEK8QSWrAegNjSJyV4DiYodxJM6Bsqs36lmF4vE+QDo4Isg8wY9Z/mn8zJDr4TsXR/L5nxhdh9Fb5cpPwbInieyc0LwtZHqtSFntmLITZcrUfi5lvyFfLd2GreYP4uv8q7G4qxtXOL1chM+8NXweTaPfrrgpxC7kTja/UTaOBQ4dQv+Yv/Rcm3W9Vnc8TSpLy6x49RiCh+eo2+70LQ0+Ot3+5FX3wuGqI+9kGBJ7FEQG88MW6IaNZvvrw3MnbZbHuvU6mQxr+ryNhDDg2AnqjzMAvSUmL6ZAtd7jE9Gfn0CiTwe+UR8shjyGT+Y3W6ztNQi8Raq5tWA6Ien9tGIhs96umQO70Z0n9dm3uJFm3DTuX0d/TdcswwQbvmH0JixuRKNef2WmzclLmPaA3Zk0l0NvGert8ZfWqm8M14Pa2naj8NGk6Yv5sJxX7Kd+IqbjuP08qOlJZyDdpaPF3LuXkfnzigQEt01AYBQSEMATXepxAm5l1yUgm71mH1vfT0CRRqr4UzTDdGP45SDrctXfOPyuNt7Xsn1VJAoLSxYs1eGBxd2MnzMqVpNfu0xIIsUV1WJvo3q2HFHiZbdE8VwUfJ84xS5BcicqYFe+nzbMfCQRqtp7bRAwTmSCAT6SCXKqkuHyxAhR8JkYv0JiZIF6PzH+8wQ4+NqslI/fBNqpXuxHJMBFrdk8+3vt87Pzvfbsls1E5aCdrxy3E9uCWWgnPojQ2x+uuW7vH2PY+hc="
+                },
+                {
+                  "id": "security-policy-engine-light",
+                  "title": "Policy engine · PE / Motor de políticas · PE [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtd6o4EP41nLP7wXMg+PpREO2b1ur1pf1yT4AI0UC4IQr46zdgbKXabe3t3e7urZ+SycwwM3meYVDRzSDtMRj5feoiogDVhs7KY3QduoreUQBQgN4tfsVajaCHdgfqTuAxLDW1J8EYb6WWJtUcGobI4SVNyBhN4pIogNwvuY996NLkQKRbim4ySvluFaQmInnc+yiknQK6Lyho+0QYCvkbbWLkrBnmWSWiBDtZBYUeDtGxI+k75hmR+fs8IGKlKrqR+JijcQSd/CgRNReyBQ15FwaYZELWZhgSKZQVBKrcm5RQVrjUtSZoV0Eux4QcyOU16UbMGV2hgxNQq+uW8Xgyw25R5dxHLOLBoSd2TbEr7h3lSWtiB5kjw2ie8tpo1TSzLk7E3XIo6sGknUMJgVGM7aIIeQa7smwQ4ygtV0oW9hrv8XaiwhtI1miPRrC/oh6iAeIsEwpp6Rqz0i6RyYqdXpUyH2HP319ZUwqhRKL36LeECbGQsDgHIhUGMTnGyd/h6T8LnmceH+FR9hhSkWiBmbwfwCeMlLF3BmJc5FAGOabhSbg89h75rFIjeR1GGjjCUe0Eimr1X4kiG7oeqrgoEiF8gelsMD01siILmj+J53nqtc+FmtYqY611jLUTLaum/nKs/Z4osyyr2W1/EMpefl+Wo/rkbqfVyxCs/Qsg6JEs+h0bnQTaG9EnRuMoX8cchQ4mf/CHkW3Ry6RjTeeq3qLWCLbXl83r0Ti67E06hv4Qj8mVk2mD3mJF0ttVK05IJ7+jcej55s0EJhtoTWJkGu7VKthc/7B6vcEMp7YFu44Gp8LT7XK9dklI/bG2odxMltvlNu1/q8/qNdY2xr52t5xOIsTmNymYt7OpeXsfbebpahtUf6SrDmF6/Vo8UQC+277so7veeL5sYUOQyL0YjQZb0O2S1XD9jQcNS089OFu3ncwxZ1v7ajnaTgHZXNxVt9P7IG33u8lik1gz8LB0B9UH+8JGxgKQ+xq/FTA0GrOb+Ya1eq3+ZLCxjKE+vLqquYOIJVtLGA9FBKM756bhe5Phn2fQFXwuXUG1RFegn5hyj+m6l51HV2ov80+2V+nKs0iykEAbkZ3usFARsj1LVcUEitEQi6F1oP0dhecayCT6lIu7Aqqb64qIFFNX2h2OHZHli8YR/ynjis3eYV9ufv/7liZYwc/obAeBark5JNjLMUHQgpd8n8jikaSFE1mwM9+oO9C+h4xN9bXxDVRPsLEK3sNGsZWEPIucIQy+yPlFzg8gZ16r18n5j5Pw2fd6o378RlRPTbAfQcK3DrSL/P/Krw/3Nwy1nzlaNZ59CjWOh6t96y4NV+8E0tOf2MXZwb/wuvUX"
+                },
+                {
+                  "id": "security-policy-admin-light",
+                  "title": "Policy admin · PA / Admin. de políticas · PA [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbd6o4FMc/DWvNPHSWBK+PgGhrq7V6vLQvZwWIEA2EEyIXP/0Eja1UO609PdM1c+pTsrOzyU5+/01Q0cwg6zIY+X3qIqKAig2dlcfoOnQVra0AoACts/1t25UIemg3UNkZPIalp/pkGOON9FKlm0PDEDm85AkZo2lcMgWQ+6XwsQ9dmh6YNEvRTEYp37WCzESkWPd+FXKeAjovOKj7RBgK+RvnxMhZM8zzi4gS7OQX0A1weBxHho55TmT6Pg+IaFUUzUh9zNE4gk4xlIotF7YFDXkHBpjkwqYzDIk0yg0EFdk3KaFsG1JTm0CvgsKOCTmwy1PSjJgzukIHI6BW1yzjcWSG3e0mFzFisR4ceqLXFL3tsaMiZ1X0IHPkMpqnojZaNdWsixFxtBziEDE5z6GEwCjG9nYTigx225IgxlFW3im5r9d4j9vxBieQrNGeRbA/oC6iAeIsFw5Z6RDzUi+VuYqeVpU2H2HP359YUxqh5NB7jFsiQjQkFGcAcsEgJseU/ANM/1lynkV8ZKMcMaQh2gFT1AL4BEgZvDNwcZFDGeSYnoblse7IZ5WKyOsQqeCIotoJhmr1X8iQDV0PXbgoEiv4QulclJ5q2DYLWjyJF3lqtc8FTW2VSWsdk3aiXNUqv5q035Ixy7KaHf2DGHv5RVle1SdXOrVeBrD2+QB6JI9+wyInMXsje+JCHBXtmKPQweQP/jCyLXqVtq3pvKK1qDWC+vqqeT0aR1fdSdvQHuIx6Tm5OuguViS7XbXilLSLExqHnm/eTGCaQGsSI9Nwe6sguf5hdbuDGc5sC3YcFU5FpNvleu2SkPpjNaHcTJeb5Sbrf6vP6jWmG2NfvVtOJxFi85sMzPV8at7eR8k8W22C6o9s1SZMq1+LJwrcO/pVH911x/NlCxtCQu7laDTYgE6HrIbrbzxoWFrmwdlad3LHnG3s3nK0mQKSXN5VN9P7INP7nXSRpNYMPCzdQfXBvrSRsQDkvsZvBYRGY3YzT1ir2+pPBollDLVhr1dzBxFLN5aYPBQrGN05Nw3fmwz/PEOs4HPFCqolsQLtxO32WKx723lipfay+FB7Taw8j+TLgkAbkZ3rcOtRPHKn0YpiAsVoiMZQP3D+jsIz/WUGeuH2lzC7qCgSlCimpuhtjh2R44uzI/5zsy9s9p4A5dL3f69oQhT8jMJ2sFC1mA4J9gooCFrwUuwTWTxqdBtEbtiZr9MdtO/RYrPy2s0NVE+IsQreI0bRlXo8R5shDL60+aXND9BmsVWva/Nf1+Cz7/RG/fh9WDl1e/0IDb7xMrso/qL8+mB//UL7mdeqxrOPoMbxxWpft0sXq3di9PS39Xbs4H93zfob"
+                },
+                {
+                  "id": "security-policy-enforcement-light",
+                  "title": "Enforcement · PEP / Aplicación · PEP / Aplicação · PEP [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtc6o6EP41zJzzwRlIfP0oiFZbtVar1S93AkTABoIhvuCvP0GjlWpPtXPu6b3T+sFJNrtLdvM8ywYFGsG6wVDktamDiQJUC9nPLqOL0FFgTQFAAbC+/W3HaoRcvFtQdwKX+VJTexH0/Y3U0qSaTcMQ2zyjiRijqzgjChD3Mu5jDzl0dSSCpgINRinfjYK1gUm67/0upJ0C6m8oaPtAGA75hTYxthfM50kuosS3kxwOp5TZOEg9nHiTD4h5QmQSPB4QMVIVqK88n+N+hOx0aSUSL2RTGvI6CnySCFmV+YhIoUwjUOXcoISyrUuolUE1D1K5T8iRXJ4V1GPO6DM+WgGFIjT1w8rId7apTn3EYj9+6IpZWcy2h4/TyDUxQ8yW2yif86qqZaNUEivigDnyQ8yknU0JQVHsW9skpBHs0rLEjON1NlMyu7f+HnRvpXmJyALvcQn2h9XANMCcJUJhnTnQJDNbyYjFDOalzMO+6+3PrSyFSGLSPfjNoEMMJECuBkuOIZ+cIuZdeP1vsfTK4wEtWY8hDfEOQmmNQC+QyULxCgA52KYMcZ+GZ4FzqEfyWZni8j6gNHCCqMIZPBWK/zqeLOS4OOfgSOzjG1Yfg9VLhdtGQdMn8TROWPhc0GmVLOoqp6g7U8YK6t9B3RfGm6nVoVn7Q3h7+5Wa3dUnV0CtmAVj4b8CRpck0ZctfhJyF+JQNNNROo45Dm2f/CCT+7sGbbpmczT1GDAmCHYgbT8+bwbrnspLCtBXyBua7LY2uLsJN+3Nk260gmgzqjUay55Y7lfb1Xy5YdTahaTOUYTUUczzG63JO0X1Ucc8D7w5Hm6CwbI+FKfcH6+bzm2rZU8sfxibRlyL5p2Hbr/xNGpGm0kvGfk3zoTBVdR6KhmtvO6wVaOvz4Tpygx4ddKajfl4MHwMOtbidlGZ1+Gip1mDitq/K+Znm2prsqzhGm5PZjWn26DTTZcZFp/Tbmg93GvhbKlF/YozKjQf6bwx6I3Gsyr2SuWmeIAHelq5G4mo5o42vBnORL3VaXrxqSfupLUcO7r6LCadh1S72kuPDdZ+XkFh8LkUBvkMhQE80xefUngvu47C1Jql173LKMyTSL5OCLIw2RmYx4RVFQMougCkem/eH6n+g8OrtGUM1UjsQXBKMaCiw/A3FhE/tkj1q6XtP6S/tcpZ7BrDbNn7GnVMEIBfUc6ONqql5oj4bnr4BE95xveZKA583DqRCbvyhbqD5kd4V1bf6+NA/gzx8uAjxBNTyb3reRii4JuH3zy8mIdpwt7n4V/n26vbeql4+p5Tz/Wqf4JvV7Wu0/Qz5ve1/dL29TNbp9Kr60/ptHna1+tM8/RBSL184N6uHX2hh+Yv"
+                },
+                {
+                  "id": "security-policy-input-light",
+                  "title": "Policy input / Señal de política / Sinal de política [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcuI4EP0aV+0+UGVLYOARm+uEEAhJYPKyJYywBcLy2ALb+fqVjLg4MAukZpbaTXhBarXa6u5zWm1r0F4mrRAF3j2bYqoBfYKchRuylT/VYF0DQAOwmf2ysR4gF28W9I3ADYnSNPaCIXlTWoZSc5jvY4fnNFEYsjjKiZaIeznzkYemLD4QwYYG7ZAxvhktExtTee7tKdQ+DTR/omBsHQmxzy/cE2FnFRKeFgJGiZMWiB+s+LEdZTriKVXue3xJxUjXoBV7hONhgBy5FIuQC9mM+byJloSmQlYLCaJKqAIIdDW3GWVhZhIaFVArAiknlB7IVZagFfGQLfDBCiiZsGHtVkZkmgVZ2ojEeYjvillFzLK0Y+mzIWYodNQxKqes2kbZMuSKSC1HxMeh2ucwSlEQkUkWBOnBJixrHHKc5COl4npHtnA7DvAa0RXeYhFsE9TCbIl5mAqFJJfENDeLla9iBotK5mHietuMVZQQKRy6O7s5RIiBAsUVACmEiNBjlPwDmP6zyHlncYeNvEWf+XgDGFkL0B4geeBdAZcpdliIOGH+SbDs6o56Vq6InAeRAY5QVDqBoZL5GzE0QVMXF6Y4ECf4gtK1UNrXsMwLJp/EpZ+wdFugGdU80qrHSDtRrkr670bap8SYMAfr1V+EsZ9flPlT3bjSGWYegKXbA9ClafAJi5yC2YXYEw1xIMcRx75D6B/zl+6kwTpusx8j6I0icwqjvu4mw8F9q4vh+iH28HwBxk3wNH59xW810AxGsDG3O4YZM7Ohk6FtjexmZ6QBq5fW13067gw8NJu8rQJU7XaZS80fQzp/XU0qUSeNq5WySLc1ahtjp2ZHT0GR88eR1Z61kbU0U9BszO6TahRY38bdx5e4CJxnaxbB706x99wqV++sXq+jwzARmbYqpO1bDbM5qD/zQe/xwXmbxc9jsQDnrT7t39eeGlYyiONhxfLC1RI+mMu2GTmtHy3HRt/Ml0XvKeiVeNK1Xp118ftiVUpw566V2NJG2atJkFiOTdviz+i2I+vPKwgKbktQUMwRFMATHe0xQbey6wjKJnP5cnaOoDwN1AVB0QTTjWo/05B797zMlv/C/lkNdcoh1myoWQaSRWKKZQFgVIpqdU4cdLglUI4OiX+RdmESXrIhX6f+7+VHoJlfUYUODprxBFHiytxSPOM52ye82JErM6ICduXdt0HbR0hU0c+1WaB4gkVF8BEWiaki0jWk8tHyi1Sfm1QyVOdJ9a+T593bcNk8voH0Uz3iryDPhS3jTH4I/HotPt823rKRKb971SgftzLbgptrZT4Io/3H4Wzt4Os2bPwN"
+                },
+                {
+                  "id": "security-application-light",
+                  "title": "Application / Aplicación / Aplicação [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhLc+I4EP41rto9pMqWAMMRiM0QJ4TXhmQvW7ItbC3CcmQBdn79yEYkGEiA1MxSOxMOlNTdavfj63bLGmzP0w5HcXjHfEw1oLvImwWcLSJfg9caABqAdvEr1nqMArxm6GtCwImSNN4II/KipAwl5rEowp4oSSLO2SopkeZIhCX1SYh8ttoiQUuDbc6YWK/maRvT3O6NFeqcBux3BIyNIxxH4sQzCfYWnIjsCsUxJR4ShEX7apTmRGRUeR+KOZUrXYOtVUgEHsXIy1krGXFJm7JI2GhOaCZpTU4QVUQVP6CrfZtRxguV0KiDZgXkdELpFl0lCbYSwdkMb3FAtQat1itnQvwixrmORNpDokDu6nJXZB3nLhtyh7inzKh/qFVmViASYa7OeYxSFCfELYKQe7AOyxJzgdNypFRYHbJB2158l4gu8AaJYJOeDmZzLHgmBdJSCrPSbqVclTtYUbQQkyDcJKyuiEihMHjVW8KDXChInA6PK44I3cfI+0j638JmR+POuQ0nYhFeoyXvA+gNHWXUnYEVH3uMvw+V156jnlVqIMchZIA9DFUPIKha+3kIcpEf4Csfx9KALyCdCaS39lV4wfInidxPWL0szIxGGWeNfZwdaFVV/Sfj7HdEmFW3bPv6ByHsVKsu3OWMWhl+1YvDL6BZ/Ps1OAWyE5Enx+A4XycCRx6hf0QPfddm3cDqrxBklvGsgZa3kOHX7c5oOE2Z89iYPi25g6LZg0xLa3W3yl6SNKWJE2YPE5k9rxdkaHh3365062n7+VkM/x77L/fiW3zr23+ZuDHqAR81YDiq+s8uiM0WSXqEmbchbNDboOUOkWUuXsZLPwkrHpjfD+ObWtSryIfd3tj9OBg/2Z6AEwKX1d7cmY0cV7Lus3g1HS2diW21o57eHQ+WwBy0nHqOnebjTRqH2c3YGUvRDk9M+JyMKu0+GUyJ46e9odvvi0Y0b04WdRBYXdQn/fSu+42HjuXJI4NwwXQe1BqD6WrSeVo+XqeDWNJnjcAfeDJ+f56ZvwsWKqiUChXAAzPtfqFuaOcVKnP/zS9nRwpVZLF6TVDkYrqWbO5WZ8H7B0cfs5MNO+d6RGtDrQVLIrHYFskFmmbxD1lZ7MrlH0qWW9Ev3mIkTsUZnWbLUCM/jigJ8sxRPBUl3Qe8eLWpUKICdubbbQ2kz5RHXT82RoHKgfqogM/Uh9yqEjmjXCI0/yqXX7Zc8kgdL5f/vCx2brFmbf+toR+a735EWZw27k3zb3df19mjI98lRw9z55Jg7g8fm0ZaGj4+CaK3z7kFb+t7NLS+Aw=="
+                },
+                {
+                  "id": "security-service-light",
+                  "title": "Service / Servicio / Serviço [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfc6I6FMA/jTP3PnQGAio+AsVWb+0ftXi7L3cCpBANhBtiFT/9BowWKt3Wzu46u1vH0eSc5JCc/M7hQEuz4/UFg2k0ogEiLaB40F+EjC6ToKWdtwBoAa1ffsq2ksIQbRXKVhAyLEeqz4IJ3shRqhzm0yRBPq+NhIzRVVYTxZBHNfNZBAO6qog0p6XZjFK+bcVrG5Fi3btVyHkt0H9lgLrbCEMJf+ecDPlLhnl+liH2hH10aEJazXhO5M4jHhPRUlqatYowR5MU+oVqJbwtZI804X0YY5ILmckwJFIofQcU2bcpoaw0qakGMHVQyDEhFbk8IM3KOKMLVNGAdkdzrL1mhoPSv4WNTKwHJ6HoGaJXnjgqtquKHmS+XIbRZLXba6t2R2jEqXKIE8TkPJ8SAtMMe6UTih1s3fKEGEfruqekS//Byd7JFd8+QbJEOwLB7lguEI0RZ7kYsK4dXV7rreQ2RU/TpSxCOIx2h2VIIZT0hXu7NQ5EQ6LwPizOGMTkkI1men5ZVF5Y3MNQt5jQBG0JKeIePhNRJ+0IPgLkUwY5pkkjIvscI69VSxhvo6OCA3baDeS0Oz+GHA8GIToLUCou/gnQEQA9p6pyF7S4Ei/2qbVPi5faq/PVO+SrITW1lR/I159GluM4Rt/8TmS9fhesr+rEWU3t1LFrnxS7kOTpn5XQJFzvJE6Ut2nRzjhKfEz+4u547NBB6Jwr18LZq+i6v7G7Vr6IZ74ZpoFwkzWeROfZOrk07gJwqQuB5gHHVLxJGt/AgW55YzMfLiJwYfJBOlVjjGbFKJcub/rRmjN3pHr3wdzsd6/wmGBtMr92lPXtVad7PQ5WC+/uhlHFHXy55KaYJlbRfrCG+sg3Zveif9Hp2QbNJg4TKquzINbj4moU33mDuTdS9DbFS/NJrN3ibkIG7mZyHylXWfIQz3rRvwmfGm7UnQk1YurU3XDRWuJYYyt638nnokcX4meE3A37H2a282BjZRXObr+IdbjGdCD+PE9R6TQYOsNlpjvWzW1iD8Vx9fuzOTCLIxHfv48IWHDagAV6LWCB1lDDHgbsTnZcwFJvXjyEfSNgeZ7KaCTQQ2Q7alKN0lL+H0peV2VVFaZVXcorupattczuC/2Zx5qH1DPOb5xNBIL8iKRSWahaTIcEh8XhEPTIa7YbdrGPiNKIdNiRN7AtJx8h31DeqpCA3oC+Dj6CvuhK+t8ZCQmMPyPhV42EwktvR8JPJ/7FM2e3c5jrlabq7HsQ/3ax9li8Vft8+PxmwXbKQqH7orTvHpYKu9xYKxU+CM/zS9ZSV3lLrDlfAQ=="
+                },
+                {
+                  "id": "security-api-gateway-light",
+                  "title": "API gateway / Puerta de enlace API / Gateway de API [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhrc7I4FMc/jTO7L5yBIF5eegFLrdVqtbVvdgJESA0EQ7zQT78B44Vq19p5nnV2W18lJyfH5OT3PwQKWjNYtxmM/C51ESkAxYbOzGN0EboFrVUAoAA0M/tlbSWCHtoMKBuDx7D0VPeGIX6TXqp0c2gYIofnPCFjdBXnTAHkfi587EOXrg5MmlHQmoxSvmkF6yYi6bq3q5DzCsD8wEHdboShkH9yToycBcM8KcIIFz3I0Qomx2Fk5JgnRO7e5wERLaWgNVY+5mgYQScdWomMC9uUhtyEASaJsNUZhkQaZf6AIvtNSijLQmpqFdRLILVjQg7s8pC0RswZnaGDEaCXNaOxG3nCbpbjNEYs1oNDT/SqopedOkq3rIoeZI5cRvVUVEWpmHVdjIiT5RCHiMl5DiUERjG2sySkO9ikZYkYR+t8pmRaO3hL21F+l5As0JZEsD2eNqIB4kz4KOvcESa53kpuVfS0krT5CHv+9sCq0gglhd4ubo4H0ZBIfB6PIoOYHDPyMUn/WWzeRdyBkY8Y0hBtaEnrANzTkafuAlZc5FAGOabhSVR2NUf+V66AnEdIBUcM6ScI0su/jyAbuh4quigSC/gB6UKQ9uUr2wVN/4mn+9T062Km1vKc1Y45O1GqdOU3c/YdCTOACczKLyLs4ydkflVXrnJqOY+ffnX8PJJE36/AScg+SZ64BkdpO+YodDD5g4373KCWZ9ysoEg67o9q9UZQUczyLQkx7TzVphP3Zj4ePD5OQQOA55cCaKx9rxuUOuOH7uOyfZ+8TQYTx1w9mGGPBj4bEuY7Nb0+0OzHJ3Lfilh/XH4ejD0X8d6LcztbmuNoYfeDcc8w+T19CNbxXehrK7U+YW2kGJFNpv2e16nNXp6TumZb/TvQqt6O1BHWa/C5u5hPjIoy88vTQRMaofWWjIZxhVg3r/6gKahs1GxNLNPszkV73Nbbd6+LSXeiz623mmWlaD0sZiV7Om8ZE0NT0aDVsoZ9fbQ2Vy6ylmM3Gb8arZKYHPW8ftJ76Px5gSzBdWUJSjlZAu3EDfZYllvbZbKk9mv6KnZGljyJ5EOBQBuRjWe9b6WveIdqzEb/QuE5B7nE/kKkVzCruCK6gkKSChYo2by9dyQ32N4G2rgfeRVt9k+O+Sr0P68uAlp+QZE5WKiaTocEe+khEjTludgndrHTUBZEJuzCB9uGqq9opaqcu0GB0gmxlMBXxCK6Ui8XaCeEwY92vod20kyd186/rpF3b7OV8vHzRDl1z/sVGvnctW+afsP7ea09e/W75qWk8u5loXJ8LdlW1dy15IsQ7T/rZmMH36U1428="
+                },
+                {
+                  "id": "security-waf-light",
+                  "title": "Web application firewall / Firewall de aplicaciones / Firewall de aplicações [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtd6o4EP41nLP7oedAIr58VCnWW1/qVav2y54AEaiB0BBE/PUbMFqp9rb2dLdn99YPnmQyM2QmzzMZUGA72HQYirw+dTBRgGohe+UymoSOAg0FAAVAs/gVYzVCLt4tqDuBy3ypqT0Lxv5WamlSzaZhiG1e0kSM0TQuiQLEvZL72EMOTY9E8FqBbUYp342CTRuTfN/7XUg7BZivKGj7QBgO+TttYmwnzOfZVYqWp+bSY8wzIqP2eEDESFVgK/V8jscRsvOlVGRayJY05CYKfJIJWZP5iEihzBtQ5bxNCWWFS6jVQbMCcrlPyJFcHg5sxZzRFT5aAXoVXrcOKzPfKXKb+4jFfvzQFbO6mBWnjfNQNTFDzJbbqJ/zqqo1s6mLFXGiHPkhZtLOpoSgKPatIgl5BLu0rDHjeFPOlEznrb9H2SGva0QSvEce2B9HB9MAc5YJhU3pyLLSLJUhihmsSJmHfdfbH1RdCpFEnXvwWzp/MZAQeBsOVwz55BQTp4j5z8LjhccDAMoeQxriHSpynqNnFJTRdQEmHGxThrhPw7PQONQU+axSgXgbMho4wYx+BjF69fMRYyHHxVcOjsSDv4HzTuA8l6UiCpo/iedxQv1rYaU1yrhqnOLqTCnS1X8IV78Toq6BCczaJyHq9ZuuvKsvrmJatQw3/cvg5pIs+n0KmATVO5Em2tYoH8cch7ZP/uD3E8ukXff6LkXQhXE9qIGb6njx0F3d9DBcz7TNIBpvGWiuE6N/l9Ruu2M9mW626dibrMIFIcbTkDWbj1080vVVt52M/NliNapa29Gt1yFGl3d6jcECmcFijhcTPdH0VStTk6efadPs8VUXTE1XsyqwguzBLaHaY2Avm6spNKd9d5YsRYZ/rMGkP2w+TDsLh8zCiXkzfbo3DHs9NlF3xoKUb1vz4WMnoyPe+BH0g0zvO+bDvH//QOL51lu3HbzWHEMdzHVtdNfI3KGTTe+sDBp2d1OJ6/ebLbrlwyTd9ATQkNNa9tzBuCEg0iLaYDDqCF6Zy6nhTSqG7hRNPzT+vICa4GupCSolagJ4pis9peZedhk1qfWYv069Qk2eRfIiIMjCZKcxw1b+mCgivi2jVpc+wyki5Ej5LxxeqC83bh7WVAcXlrmhLQyFxpF+xH+lr7Sh0qzl/y39pd2VxS4zLVex/2mVEkDnFxSro41quTkivpufOMFLXvJ9JooD7wonMmEXXog7RH6EX3X1rU4LVM4QrAI+QjAxlRx7B99CFHzz7Ztvb/Etz9DbfPvXefXizbhWPb231HM95Wfw6tct5jL/zvf9ivxqm/mVzU7txYtI7bTd2VfeUrvzQdA8f/It1o6+WcPrvwE="
+                },
+                {
+                  "id": "security-firewall-light",
+                  "title": "Network firewall / Firewall de red / Firewall de rede [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhdc6o6FIZ/jTPnXHQGgvhxqSLW7UfrUav2Zk+ACJRAaAgi/voTMFqpttXO3ts5p/UqWVkskpXnXSSWlJa/7lAYOgNiIVwCkgFNz6YkDqySopUAKAFFz395WwqhjbYD0tZgU1d4yi+GsbsRXrJwM0kQIJMVPCGlJIkKJh8ypxA+cqBFkgOT0i4pLUoI27b8dQvhbN67WYjnSkB/w0HeLYSigJ35TITMmLosvVm6FCUwG3sdQ4SNWIrF0h3mY96SSkozcVyGxiE0s6GEp5vbliRgOvRdnHJbg7oQC6NIHpBEv0UwoXlIRa6BRhlkdhfjA7vYIaUZMUo8dDAC1IrSbu5HZq6VJziLEfH5uIHNezXey7ccZeuVeQ9SU0yjdiqqJFX1hspH+LYy6AaIiudMgjEMI9fIk5CtYJuWFaIMrYuZEjntuTvUisldQRyjHYNgtzEdRHzEaMod1oXNSwu9RKyT95SysDnItZ3dbtWEEQr+7H3cAgm8IWA4E4wbCt0TdLwB0H+WllcR9zwUIwYkQFtIMu3DFyiKsF2AiIVMQiFzSXASkn2dEe8qFI2P4ZHBET3qCXbUym9ix4CWjW4sFPK3fyN0CUIv9SpfBcnexLJ1Kup1AZPrRcLqx4SdKE+q9DsJ+3JstYEO9OovYuvtj2FxVleubHKlCJ56XfBsnIZfrKgJvM5kjh90w6wdMRSYLv6LPUwMnXTt9n0CFVuJan4V3FbGi8eud9tHymomr4fheENBYxVrg/u42uuO1Xi63iRjZ+IFC4y15zvaaDx10UhVvW4rHrmzhTeqGJtRz+lgrcs6/fpwAXV/MUeLiRrLqtdMpfj5n6Sh95nXBVPdlo2yUobmsIeJ/OSby4Y3VfTpwJ7FS57hHyswGdw1HqedhYVnwUS/nT4/aJq5GuuwO6N+wjbN+d1TJyUjVv/hD/xUHVj643zw8Iij+cZZtSy0ki1NGs5VeXRfT+07K53eG6mimd11Oao9rDewx+7iZN3nyEGruezbw3GdI9LE8nA46nCF6cup5kzKmmrl1wRF+/sCkYLrihSUCyIFyonT67FId7bLREqMp+wC9p5IWRqKjwOGBsJbtyFiCaEeNxY1mrv8RMFZXmKm+n5MsvibJMqL7IFbyN50Q0W/G4O+71qsS//nksOpZRdUnoOJytnjELt2tocYLVkh9olV7EWUBxEJu/A7tyXrM2KpSR8dpUD5hFrK4DNq4V0hmHPFE0D/WzxfRzxZmj4Wzx8XyasbbbVy/EWRTp37foVIzjgGLrM/7r6vtu8fBa95IKm+ujZUj48ku4JaOJJ8Ep+XP3LzsYN/opX2vw=="
+                },
+                {
+                  "id": "security-resource-light",
+                  "title": "Protected resource / Recurso protegido [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc6o6FMc/jTPnPHQGiKA+eq93jlZ7eTkTMFw2gdAQBfz0J2C0Um2rnb23s0/rU7KyskhWfv9FsASaftKlMHRGZIlwSZEMaHo2JatgWQKtkqKUFNDJf3lbCqGNtgPS1mBTV3jKL4aZuxFesnAzSRAgkxU8IaUkjgomHzKnED5y4JLEBybQLoEmJYRtW37SRDhb924VYl5J6bzhIO82QlHAzpwTIXNFXZbeUBSRFTXRcQwRNmIpFlt3mI95SyqBRuy4DM1CaGZDMU83t1kkYB3ouzjltjp1IRZGkTxFEv0mwYTmIYFcVeplJbO7GB/YxQmBRsQo8dDBiKJqoN3Yj9y7yzzBWYyIr8cNbN6r8l5+5Cjbr8x7kJpiGdVTUSWp2qxU+Ag/VgbdAFExzyQYwzByjTwJ2Q62aVkjylBSzJTI6cDdoVZM7hriFdoxqOwOpouIjxhNuUNSOLy00IvFPnkPlIXNQa7t7E6rKoxQ8Gfv4xZI4A0Bw5lg3FDo4mM63gDoj6XlVcQ9D8WIAQnQFpJM+/AFiiJsFyCyRCahkLkkOAnJvs6IZxWKxsfwyMoRPeoJdlTtF7FjwKWNbpYo5E//RugShF7qVb4Lkj2JZfsE6nUBk2tFwmrHhJ0oT6r0Kwn7cmy15Q5ot34SW2+/DIurunJlk7UieOp1wbNxGn6xoibwOpM5ftENs3bEUGC6+K9goRuY9OKWnsK1pw+q1jDSgpo0mj8vwjulU7OGILRnnXQUPlmzYPzUov2wcxcuFtLjj/h5FtX6VtNtDOGgG3uDbqijx/HjhlXiGWgtp7rZNmv8bjSt3ifzR6Mx2aBnIGls7SVAjtfJfNkbeGOyiR6itm6gptMKrGkad+eoITGjbN4+uZTnVu1xyhrTdjJWNXs11Dzn3h54drRRw7Rmhv+sJpO4W9+MEv92rfTMOXKIDaS5YXKADPuu5i9mfP5wMtF0CaMNHgeck7Hnc2PIXWq3D3QzTZyxqvbrnIvOQ6trVycpG5aREvY1MnoYP+kDnY9YDur1OwuVjVB/sQoqwPc21oj2erZF5IpVr2cHCVp/XyBg5boCVsoFASvgxM32WMA722UCJsaP7OPsPQGzNBTixNBAeOumU8L4RF4qFamo4NzpXxSc6SdWO80eG5GsSGQzbHdJDt1CdqbbjUHf9SxWrf9zQeLcsgvq0sFC5Ww6xK6dnSFGFivEPrGLvYzyICJhF74Ft2x9Ri5V6aOLllI+oZey8hm98K6QzLnyCaD/LZ+vJJ8sTR/L57fL5NUXb0U7fqtIp+6FP0MmZ1wTreyPve9P3/evite8lFRefVZUjq8lu5JauJZ8Ep+XP3rzsYN/qkH7Pw=="
+                },
+                {
+                  "id": "security-database-light",
+                  "title": "Database / Base de datos / Banco de dados [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc9o6EMc/DTPnPGTGtjCGx9qYhBAKJ9wKLx1hy5dGlowsMO6nr2zExYEkkGnLnDY8MNJqvZZWv/9adgVY0fqWwTjoUhfhiqbMofPkM7okbgU0K5pW0UCr+BVtJYY+2gwoG4PPQump7g2D8Lv0UqWbQwlBDi95QsZompRMEeRBKXwSQJemByZgV4DFKOWbVrS2EM7nvZ2FvK6itV5wULcLYYjwM69JkLNkIc9uXMjhHCboOIYMm/AMy6UHPMKipVSAmQYhR4MYOvlQKtItbB4lvAWjEGfC9omFEEujTJ6myL5FMWVFSKDWtU9VLbeHGB/Y5Q4BM+GMPqGDEU2vAdvcjUxCt0hwHiMR8wmJL3p10Su2HOXrVUUPMkdOo34qqqLULcMQI2JbOQwJYvI6h2IM4yScF0nIV7BJywoxjtblTMmcdsItauXkriBeoi2D2nZjbhGNEGeZcFiXNi8r9VK5TtEDVWkLUOgH292qSyOU/Pm7uCUSREPCcCYYNwyG+JiOFwD639LyLOKOh3JEQgnaQJJrH+6hKMN2CSLIoQzykJKTkOzqjLxXqWi8DY+qHdGjn2BHr/0idubQ9dGNi2Jx9w+ELkFoX6+KVdD8TjxfJ9CvC5jaKBPWOCbsRHnSlV9J2F/Hlq22gN38SWy9/DAsz+rKlU2tlcHTrwuej7P4LytqEq8zmRMH3ThvJxwRJ8T/kFn/0aZt37YnItsBcUOYQY95tWbzvptN3WFHmJnRmo3bC4jSlhtWNPNuJhLY6qWWya3oaWyLzvfetNuzJ3f3TtcC1rg5m8wGarxExshHg4g56gx4k6Axz5YW/sLUGFj46baGG0Sf3HMWPKJUbRsj8HnYWQABgPlAe26zN7L7Xq826cUdMs2Wo94S3K0ecL9udifx0OnRKE74QHO8qeHjqd1/WBvZak3b5vpzHcOHYTsdd3Sl31JBd+51HnV7xUZZmtCVZQlIWv8tBkm3jvCU2H3UToeW46UOQXfptL0YfBmNF4neaKZU73rC+ZtZFf9pmyojMT3beOyKLP57gVC16wpVq5aEqoETJ9hjoW5tlwmVzr/lL2GvCZVnsRQhhnOEN27NkjqLga+IvDImZ2UWdsUt/iCnyaFTzLdOxKF7L/e5182cveZYrkB/cnERbPILaszBRNX8cohDP98zjDxein1iFTupFEFkwi58om34eY8k6spbhyatekITVe09mhBdKYtzJUJg9CGRP00ieZrelshvl8KzN1Sjdvx0UE6d436GFM441nn5h7iPV9XXj3bXPFwYz14DjOPjxbZslo4X78Rn/2G2GDv4sgzsHw=="
+                },
+                {
+                  "id": "security-secret-vault-light",
+                  "title": "Secret vault / Bóveda de secretos / Cofre de segredos [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjfd6o4EP5rPGf3oedAEMXHimhba3vbarG+7AkQIDYmNESR/vUbMP6getfac+/27LY+JTOTMTP5vsmEmmHPlj0Ok3jAAkRqQPOg/xxxNqdBzejUAKgBo1v+yrGWwAitFNpKEHGsLPWt4AG/KitdmfmMUuSLiiXknGVpRTSDIq64T2MYsGxHZDg1w+aMidVotrQRKfa93oVaVwPdnxjo60A4ouKda1LkzzkW+ZkccCTOFnBOxL4f5ToVOVHhx2JG5EirGe0sxgI9JNAvVJlMuZSFjIounGGSS9k5x5AooUog0NTcZoTx0qWhW+C8Dgo5JmRHrk7JaKeCs2e0owFmw3DaG42LgzLJhY9U7gfTSM4sOSuPHRUx63IGua+2YR3yqmmW3WxKjTxaATFFXK3zGSEwSbFXJqGIYJWWBeICLauZUnntY7rN9JsELyCZozUWwfqAeojNkOC5NFhWDjGvzDIVq5wZdSWLEY7i9YlZSggVDqON3woi5ECB4gSAnHGIyT5K/gFM/1nkvPG4wUbVI2UUrQBT1AK4BUgVeCfAJUA+41BgRg+CZVN31H9VishxEOlgD0XmAQyZjd+IIQ8GEToLUCJ38A2lU6G0rWFlFKz4J1HEaZifCzS9VUVaax9pB8qVqf1upH1JjDl613A6vwhjP78oq7v65EqnN6oAND8fgBHJky9Y5BTM3ok92RAnxTgViPqY/EEfh/cBu8w6PwBciHAUydzz1LhoaT3Hf4SjVpxJidEaRVf23WQ6Tx7uDKGROcDXo0Waa3dZL+/Ok5vzfkau0f0sheI6BrQLBtS3BnHmjkkzC5j/Yk4WOMpbL6Or0cXTEIY10J5q1pyKR83x+jejJstDno5GXmji3u2cDs8nyPSs5U3kBtxO+3Co3bxoEiPty5fxkxOPXddkA/bcCWZeZ9rIWuZLDurNnoNxNh7eo5y7A+fB70z7duCNQ3AVTDJ/0BjJEtV+bd5o+e0TvWxoj3nXaNwuLkA8ve+aLLEH4XQ6zNwe6un+7cR3g0AgPMXhiD69Wi1rdh52YzqcjQePCxvmgvLBfb/punXsup7MlHZ3N6lbwaXzwxrqt874zxMoDT6X0qBeoTQwDvTA+5Rey06jNPOmxXPuGKVFnqgrhUAPkZXpQ2lRBrxhcqn+C9GjFmqX7Zpt1NrGAgVQ6gK0SrBcxNJd80QFabOQo61hxFHw1vDM40dsq7Xs/16iJH7FCZVqZ6N6sRwSHBWnSVAoKr4PRLGhU+lEJezE+3GFr4/QxtKOtWKgfoA3dfAR3sipos4pNKJw9k2jr0ajIlXHafSv0+XNG7nZ2L9ltEOd46+gyzsbybD4PPj9WD7eTH5ms9J88wBp7rcr6xJbaVc+CKPtJ+NSt/PN23D+Bg=="
+                },
+                {
+                  "id": "security-kms-light",
+                  "title": "Key management / Gestión de claves / Gestão de chaves [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhdV7M4EP41nLN74TmQgC2XtgX8rm5t1d68J0AK0UBoSD/or99A0w9sfa0edz27ylUymQyTmecZJmiwncw9jrL4ioWYakD3UfAccTZJQw12NAA0AN3qqcZ6hiK8XNCXgogTpWlsBD2yUFqGUgtYmuJA1DQR52yW10QJEnHNfB6jkM22RNDRYJszJpajZN7GtPR75YXapwH3FQVjdRCOU3HgnhwHE05EcfSc5LvblcVcFFSdOhYJlSNdg61ZTATuZSgol2Yy0lI2YqlwUUJoIWUnnCCqhCpuQFfzNqOMVyah0QQnJijlhNItuUoObOWCs2e8tQKsY+i01iv3JKxiW9rIpT8kjeSsKWdVtnF5VEPOEA+UG819VnW92W405IrMqEAkxVztCxilKMuJXwWhPMEyLFPMBZ7XI6XCeUFWKFvHdYroBK+QB1bp8DBLsOCFVJjXUlbUZjN1RDmDppLFmETxKlFNJUQKddHabi3/cqAg8DYcjjgidBcTu4j5z8LjhcU1AOoWU5biJSpKnqMNCuroegcmQhwwjgRh6V5orGuKeletQLwNGQPsYMbagxjr+PMR46MwwkchzuSLf4BzIHA2Zak6BSvfJMpzQutrYWXYdVzZu7jaU4os/R/C1XdClGO40Ol8EqJe/9LVvfriKmYc1+FmfRncIlpk36eAKVAdiDTZtmblOBc4DQj9gw4vfYedRc4ZGsVp7uqNMcCR3bu7vnD6fdHQQGv++NABt5Y+A8XULjMCWngenRFrEiDdY8bcBefnt95pPLu1ksaZV4CeywdXNjl3J/eUDx7jbjaGdDi8v7znfnK5yP9yqW326ZzbKIpO0KI79tDYpY+hOe5fh51Lv9+bLc6HqHCeAnpht73FrDUsPbl/DE5Ar/tgE0YK6ucL86Z/dhUNcXhKug3vyS4GT13veU67+eBWvza7j7LPt13jwRu4Uw9C6X02Eqd3i7E7nDj66OE8m+im29EB8W06n46sbmLeSS1sdI0GvDGcGRhgC/JBcEObg14nNgFKr6u2H3b+fAc5wdeSE5g1cgK4py/dJedK9j5yMv+pvFC9Qk5RZOpTQJGP6VLjAhfVHSuVl7ikJOxG4RdOD9BRDno4F0RrQ60FZeD0EJeRomiK823tTGy0S+UTyNbK8a7ykc8P0K/Xpf9p3ZHAFe8oP1uOGuV2RElUZpPikajZ3nOKNY8qIypg7/zELRH2Eb409bd6J2DuIYwJPkIYOVWcOYA/KUp++PP9+FNG6G3+/Os8eXF3bRzvflf0fV3fZ/Dk903gqPwT93OJfbUR/MpmpPHiqtDYbUdWlbTWjnwQNJufstXa1l9l6PwN"
+                },
+                {
+                  "id": "security-key-light",
+                  "title": "Cryptographic key / Clave criptográfica / Chave criptográfica [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhdd7I4EP41nLN70XMggSqXfgDVftiu1bbevCdghLSRYIgi/voNGK1U+9b2dLdnt+UqmUyGmcnzDBM02JouPY6S6JKNMdWA7qPgKeRsHo812NYA0AB0y6cc6wkK8XpBXwtCTpSm8Szok5XSMpRawOIYB6KiiThnWVoRTZGIKubTCI1ZtiOCjgZbnDGxHk2XLUwLvzdeqH0acF9RMDaBcByLI/ekOJhzIvKTJ5zvb1cWU5FTFXUkplSOdA02s4gI3E9QUCxlMtNSNmGxcNGU0FzKGpwgqoQqb0BX8xajjJcmoVEHDRMUckLpjlwdDmymgrMnvLMCrFPoNLcrd2Rc5rawkUp/SBzKWV3OytPGRaiGnCEeKDfqh6zqer1Vq8kVeaICkRhztS9glKIkJX6ZhCKCdVoWmAu8rGZKpfOcbFC2zesC0TneIA9sjsPDbIoFlzr6snJkeWWWqRDlDJpKFmESRpuDqishUqgLt3Yr5y8HCgJvw+GEI0L3MbGPmP8sPF5Y3AKgajFmMV6jouA5ekZBFV3vwMQYB4wjQVh8EBrbmqLeVSkQb0PGAHuYsQ4gxjr9fMT4aBzikzFO5It/gHMkcJ7LUhkFK94kijih9bWwMuwqrux9XB0oRZb+D+HqOyHKMVzotD8JUa9/6apefXEVM06rcLO+DG4hzZPvU8AUqI5Emmxbk2KcChwHhP5BRxe+wzqh00GTKE5dvTYDOLT7t1fnzmAgahpoLh/u2+DG0jOQL+ziREATL8MOseYB0j1mLF3Q7d54Z1F2Y01rHS8HfZcPL23Sded3lA8fol4yg3Q0uru44/70YpX+5VLbHNAlt1EYNtCqN/PQzKUPY3M2uBq3L/xBP1t1Ryh3HgN6bre8VdYcFZ7cPQQN0O/d24SRnPrpyrwedC7DER6fkV7Ne7Tz4WPPe1rSXjq80a/M3oPs823XuPeG7sKDUHqfTMTZ7WrmjuaOPrnvJnPddNs6IL5Nl4uJ1Zuat1ILGz2jBq8NJwNDbEE+DK5pfdhvRyZA8VXZ9sP2n+8gJ/hacgKzQk4AD/Sl++TcyN5HTuY/FheqV8gp8kR9CijyMV1rtHieCBYW1z0SyKUtQ0udXzg+Tk252aJogYsccVKqay2oNYwJCdCudqKCbEXHaZ/4/JgN1fr0P60/EsDiHWVox1Gj2I4oCYsjpXgiKrYPRLHlU2lEJeydn7o10j7Cm7r+Vg8FzAPEMcFHiCOnijtH8ChG0x8efV8eFRl6m0f/Ol9e3GVrp/vfGf1QF/gZfPl9Uzgp/sz9XGpfbQy/sjmpvbg61Pbbk01FrbQnHwTN80/acm3nLzN0/gY="
+                },
+                {
+                  "id": "security-certificate-light",
+                  "title": "Certificate / Certificado [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdk6I4EMD/GqvuHqaKD0F9FNTxdHRVdPx4uQoQIRoIF6Kof/0GjI6oc45Tu2fd7vhEujtt0vl106GgmsHmmYLI7xAX4oIi2cBZepSsQreg1gqKUlDURvbLnqUIeHCvkPYCjyJhKb8JLLQTVrIwc0gYQoflLAGlJIlzogAwP+c+9oFLkhORWi+oJiWE7Z+CjQlxuu7DKsS8gtJ4x0A+bITCkH1wTgydFUVs++RAytAcOYDBSzfCc8y2WOzeZwHmT1JBNRIfMWhFwElVCY84l81JyBogQHjLZVWKABZCET9FEmOTYEIzl6pcVqpFJZUjjE/k4pBUI2aULOGJRtF0tW4cNWPkZjFOfcR8PSj0+KjMR9mpw3TLMh8B6ohllK95laSyWSpxDT9ZBlAIqZjnEIxBFCM7C0K6g31Y1jx0cJOPlAhrGx1ou4jvGuAVPJCoHI7nGZIAMrrlBpvcEW5zo0RslY/UopD5EHn+4cDKQggEhd7Rb44H/iCQ+DgeTxQgfMnI+yT9b7E583gEI+8xJCHc05LWAfBGR566O1hxoUMoYIiEV1E51hzxX7kCchshWblgSLtCkKb/PIJs4HrwyYURX8AXSHeC9Fa+sl2Q9J9Yuk9VeyxmciXPWeWSsyulSpN+Mme/I2F1uaHWaz+IsPffkPlVPbjKyXoeP+3h+Hl4G/1+BU5A9kHyeBscpc8xg6GD8B9sNrCduOPV6q+TRK1ULXtb7XaXzXg2BpvFuOMMSu58+trQ5Tk1Z6Fi6D2aaON+b9BOyvqr0u4O/2mtjEb75RVKo5b/ra/LroZU2lI7zf5qPHfX005F60gjG8rmSIk8eT21Kp5bGXJgDHu8wRr5tuyODXnWZZ125PZeLN8KSWkzDrhBTQbBZuFycNv6IHH55cHYBFMguda4ySFphFV9lqxK7mTZmZTiTbBryonBY2lMK/oOtGIzacYNK2JmMgHWbjZEa9qBfr+15iZ8/jppNVe4K4VS6HSjyoyLrGFjFMuMSTHWEiaplaHf+isagAXX6c5ggj34su2220mbbHceF1ZaDC/4TKO3XA5N0Gu+6NOyNJSep7o1WiCvb5eG2cVDrf15R3orj01vpZhLb0W90glfpvdBdl96E3uRXulupDfbRiJvMbAh3lua5zmd6f6G4b+r4zO1S07VEbuhfrLpVYt8sfrFixBnkt1Ri04WKqfTAUZeekoYzlnO95VdHFMkcyICduf7bw/NZ1KhLN1qtJTilVwoKp/JBT4U6XBHaoQg+EqNXyI10kjdTo3/PAXO7rQl/fJtIF3r9n5ECnys+ZunX/K+Lrc3G8BHthSlsytD6bKpOBTNXFPxSYjePu5mupOv02r9Ow=="
+                },
+                {
+                  "id": "security-certificate-authority-light",
+                  "title": "Certificate authority / Autoridad certificadora / Autoridade certificadora [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6o4EMc/jVW7D1ZxEdRHQR1XR48jOl5etgJEiAbChijqp9+A8cLoOaPWqZndmvGJdDpN0vn9m8SCagabJwoiv0tciAuKZANn6VGyCt2CWi8oSkFRm9kve5Yi4MF9h7Q3eBQJT/lksNBOeMnCzSFhCB2W8wSUkiTOmQLA/Fz42AcuSc5MaqOgmpQQtn8KNibE6bwPsxDjCkrzJw7yYSEUhuzGMTF0VhSxbdGBlKE5cgCDRbBiPkmtlwHFO2K2xSIPPgswf5IKqpH4iEErAk7alfDcc9uchKwJAoS33FajCGBhFJlUJNE2CSY0C6nKFaVWUlI7wvjMLrZLNWJGyRKe9SiarjaMY88YuVm20xgxnw8KPd6q8Fa2/zBdvMxbgDpiGpVrUSWpYpbLvIfvMQMohFSMcwjGIIqRnSUhXcE+LWueRLjJZ0okuIMO3P0i02uAV/BAp3LYsidIAsgo95E2uW3d5lqJWDRvqSVh8yHy/MPWVYQRCDK9Y9wcI/xBYPIIMkUKEL7k5hbO/rdQvYl4xCYfMSQh3LOU1gtwYifP5B0kudAhFDBEwqv4HGuTeFeu0LyPlaxccKVdoUrTP4IqG7geLLow4lP5huthuE4FL1sFSd/E0nWq2ueiJ1fz7FUv2btS0jTpw9j72tQ15KbaqP8m6n7+nc3P6pOroaznkdT+Q0h6eBt95UIowLuRRn7UjtLnmMHQQfgPNhvYTtz16o3XSaJWa5a9rfV6y1Y8G4PNYtx1BmV3Pn1t6vKcmrNQMfQ+TbTxS3/QSSr6q9LpDf9pr4xm5/kVSqO2/+NFl10NqbStdlsvq/HcXU+7Va0rjWwomyMl8uT11Kp6bnXIITLs8QZr5MeyNzbkWY91O5Hbf7Z8KyTlzTjgDnUZBJuFy2Hu6IPE5RcUYxNMgeRa4xYHpxnW9FmyKruTZXdSjjfBriUnBs+lMa3qO9COzaQVN62ImckEWLvZEK1pF/ov7TV34ePXSbu1wj0plEKnF1Vn3GQNm6NYZkyKsZYwSa0O/fZf0QAseJ/uDCbYg8/bXqeTdMh253Fjtc3wgo80+svl0AT91rM+rUhD6WmqW6MF8l7s8jC73Kj1P++QvPK5kldKOckr6pWT9aXkD7b7JE/sRXptvFnybBuJjxAGNsT7MebJNZ1AXumZ398wvN1VLKC2YrzPBW6awcMwl2f63Dlib5zhr72LNr1lQL4cfpnixllnd9S4s4nK6XCAkZfuM4Zzlot9ZRVH6WVBRMLu/NbuEXxEYhXpvYOeUrqisZLyiMZ4U8jsIcmFIPiW3LfkLiSX5ux9yX24tN7c38v65ddLunZi/R3SuvcAO0//5/y+yN9xkf/MY1H5zVWofHkwOhTo3MHoQbBOf4JnfWf/4quNfwE="
+                },
+                {
+                  "id": "security-audit-collector-light",
+                  "title": "Audit collection / Recolección de auditoría / Coleta de auditoria [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhbd6I6FP41rnXOg2tB8PoICra22lbHS/syK0CEaCBMiIL++hMwWlHnVLtmpues1qdkZ2ezL9+32VjSWkHaYTDye9RFpAQUGzoLj9Fl6Ja0dgmAEtCs/JevlQh6aHugbAUew1JTfRUM8UZqqVLNoWGIHF7QhIzRJC6IAsj9gvnYhy5NDkSaWdJajFK+XQVpC5HM750X8l4JWD9RUHeBMBTyC+/EyFkyzNdluHQxLzuUEBEMZaempPWYr4nMgM8DIlZKSTMSH3M0jKCTHSUi60I2oyG3YIDJWsh0hiGRQplDoMh9ixLxwMykpjaAXgGZHBNyIJeF0oyYM7pAByegWtNMY38ywW6e58xGLPzBoSd2DbHLK4+ysFWxg8yRbjTOWVWUuqVXxYmoLoc4REzeyxIEoxjbeRKyCLZpWSHGUVrMlEztHd4h7myOV5As0Q6RYFemDqIB4mwtFNJCKdeFXSLDFTutImU+wp6/K1pDCqFEo7e3W8CFWEhoXAeTMoOYnGLl31H1v4XQkcU9SIoWQxqiLXKyvgBfkVJE4BW4cZFDGeSYhmchs+9B8lmFhvI2lFRwgqXqGSRVa78XSTZ0PVR2USSc+ALUOwD12tLyKGj2JJ7FqVU/Fm5qs4i35inezrSuqvIH8PZZkWYCC1j1X4S0n789i159cNdTa0UYVv8TMPTIOvqcDU+C7UIEinE5ytYxR6GDyV/8ZWCb9DZpm+OpojWpOYD68rZxNxhGt51R29Be4iHpOmu135ktSPqwaMYJaWd1Goae37ofwWQFzVGMWobbXQSrux9mp9Of4NQ2oeWocCwsPcyXS5eE1B+qK8pbyXwz36S9b7VJrcp0Y+irT/PxKEJsep+Cqb4etx6eo9U0XWyCyo900SZMq92JJwrQW/ptDz11htN5ExuCSO7NYNDfAMsii8flNx7UTS314GSpO2unNdnY3flgMwZkdfNU2Yyfg1TvWclslZgT8DJ3+5UX+8ZGxgyQ5yp/EFA06pP76Yo1O83eqL8yjUftsdutuv2IJRtTXH4UHgyenPu6740e/76CsuBjKQsqBcoC7czUe0rZnew6ylJ7nn3GXUBZvo7ki4NAG5Gttp4p5RHmavsU5CrfUXiRlnR4INIojh1camklQxM6iouygLLbomJCqrfh4c1Ihi4qijg80sdHqmWbvald7GKfoDMJcPMrGtSBo2p2HRLsZTUmaMYLts9EsedabkQm7MqX4xZ57+FUQ3lrGgOVM6SqgPeQSmwlr67kWAiDL459cWzvKLiEY3+cS0df0vXa6ftJOTdT/gouXT5izrL/FL8+qS8aMz9y2KkffaDUT8edXRcujDvvBNPrX8352cF/5Zr5Dw=="
+                },
+                {
+                  "id": "security-siem-light",
+                  "title": "SIEM [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfc6o4FMA/jTO7D52BRFEfhYJ6q9bWtnr7shMxQjQQboiC/fQbNP6h4lQ79667e+uLyTnJIeecX04CJWgFaZOjyO+yCaYloI2RO/c4W4STErwtAVAC0Fn/1m0tQh7eKLSNwONEjdT3ggF5U6N0NcxlYYhdkRuJOGdJnBMFSPg587GPJiw5EEG7BC3OmNi0gtTCNFv3dhVqXgk4JwboW0c4DsWZc2LsLjgRq5uY4OB4vjIZixVVbvsioLKllaCZ+ETgQYTcTJXIUEvZlIXCQQGhKylrcIKoEqrAAU31LUYZX5uEeg00yiCTE0oP5Co70IwFZ3N8oAEVA9rmTjMkk3VwMxuxXA8JPdmryd463TjzVZc9xF21jFqRVU2rOo2K1MiUCkRCzNU8l1GKopiM10HIPNiEZYm5wGk+Uiqed2SL2T6wS0QXeMse2CakiVmABV/JAWkuaatcL1E+yh4sK5mPiedvM1VTQqS483Z2cwTIhoLgDCBuOCL0mIoCaP6zhLyzuGMgbzFkId6Ake11tAchD9gFWEywyzgShIWFcOzqinpWrkh8DI0OjqipFDBTMX4BM2M08fDNBEfyyV/onIvOvjatvWDZk0TmJ6xcFyy9nierfkxWQTmqaL+KrN+KKRs4wKn+JKZOH3j5VV25kulGHrjK9YDz6Cr6jYqYwupM1uQFNsrascChS+gfs5fO2GZtz+knCPrD2JjAuK956eCh2+xguLxPfDybg5EDnkavr/itAZxoCO2Z1daNhBm2RgaWObSc9rAEzN7qdtmno/aDj6bjt0WE6p0O86jxY0Bnr4txLW6vknqtKtNrDlv6yG1Y8VNUFuJxaLamLWQGxgo49rSb1uPI/DbqPL4kZeA+m9MYfnfLvedmtX5n9nptDfJUZtiskVZo2obzcPssHnqP9+7bNHkeSQWcNfu032082Wb6kCSDmunzRQDvjaBlxG7zR9O10DfjZd57inoVkXbMV3dZ/j5fVFLcvmumVmaj6jcySEzXoi35p3dasfnnBRsSXHdDgnJuQwJYcCM93pBb2WUbko1n2cvUqQ0pVpE6ACgaY7oZMmjb3QPhXzg8IY+L5ZE4Jb8Z87wqXzT+rzVBIiYuKA0HC9Wz6YgSL0sBxVORs13gxY74tREVsAsPoA0KnyG7pn10twHlArTL4DNoy66i+xzSQxR8kf4vJj0L0cek/+NEv3sPrBrHtVoruj39DKI/uExNs09bXy+Epy9U1zziq+8u3dXjQ35b9XKH/Cex2X/mXOsOvtNC+28="
+                },
+                {
+                  "id": "security-alert-light",
+                  "title": "Alert / Alerta [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdc6I6FMD/Gmd2HzoDAdQ+iqBtV1tbv/tyJ0DE1EAwpCL96zdg/KDqrXZ2r7N364OTnJOc5Jz8cpJQ0urBsslgNG1TD5ESUBzoznxGX0OvpFklAEpAa+S/vKxE0EcrhbIS+AzLlupW0MVvspUqm7k0DJHLCy0hYzSJC6IA8mnBfDyFHk12RJpd0uqMUr4qBcs6Itm817OQ/UqgcaSBunaEoZCf2CdG7ivDPL2CBDG+b0DajHlKpN9THhBRUkqamUwxR90IupkqEbEWsgkNeQMGmKRCVmMYEimUkQOKrNcpoSw3qalVUNNBJseE7Mjl8mhmzBmdoR0NMMqabW40Q+zl0c1sxGI+OPRFrSpq+XqjzFlV1CBz5TSqh6zWLb1u6EIj1pRDHCIm+7mUEBjF2MmDkHmwCstCxAwti5GSAf2B15ztRHYBySta0wfWS9JENECcpaLBsrBsaaGWSCdFTdOlbIqwP10vVVUKoSTP39gtMCAKEoNTkLhiEJN9Lg5x88dC8s7iBoOixZCGaMVGtt/hloUiY2eQ4SGXMsgxDQ/iscktcqxCovgYGxXscWMcoMYo/w5qHOj56MpDkRj6C56T4dkmqNwLmo3EMz8147JoqddFtq732TqQkgzlt7H1d1HVMO2abf0iqo6fe8VZXTibqeUicsYFkfNJGv1NiUyCdSJt4iobZeWYo9DF5Fv43HJseuvbt3AyDWMrKBMWi4i7/uiurYzHva7GjEZgpeRt9GhVHoTqZpG405ZlN1TFpKp5B26jXtPu6uMGf3hsJlodYTC6GT6he/b8dOc8prHeHHmPzXv+oLNuQlotkvZVZXwNWVobBGhhzOcm7ThLUBuzJkppTwzyYAzbM+jM2HDeGThWMqqYXaw/xQGfGy9BK2pXNG/U60G7hfodp7UsATNtiT/deqsZPdS6vlOAOh60WW3Ytqz+j/5ENatepfXsBPe2EnJbjIFpfT7j83bmk3MzH4ju474VPycuFaIRZy/jiYH7ndsOKQ8W38/YjuCy2xHohe0ItAO30v3tuJadtx2p85I9qY5uR55G8gAg0EFk1aa23YO59B8UHlPEOwq4q4n4cc2Vw94ri7njf5sZBGz8jASxM1E16w4J9rOlIGjCC7YPeLFhPzciA3bmQbRi4jOMV5WPbjlAPwC5Dj4DuahKzk9iPoTBF/N/AvNZjD5m/j9n+93rsFLez9/KofvUr2D7o+vVJPvq9fVM/Jcr1iUP/sq7i3hl/+hfZ8DC0f9JcLafQHPdzjdczf4J"
+                },
+                {
+                  "id": "security-soc-light",
+                  "title": "Security operations / Operaciones de seguridad / Operações de segurança [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhfc6o4FP80zOw+dAYSRXwUCuqttVrb6u3LToQIaCBciAL99BswWlHbaqe7zu6tD5qcf+Sc8zvHEyRoBFk7RpF3Sx1MJCBPkb1wY7oMHQleSwBIAFrlp1zLEXLxmiGvCW7sC0nllTDyX4SUIsRsGobYZhVJFMc0TSqkADGvYj7xkEPTHRI0JWjElLL1KsgMTIpzb04h9CRgvSGgbByJcchO1EmwvYx9ll8l1D5UFxYTlhPhtccCwleyBPXU8xkeRcguWCmPNKfNaMgsFPgk57RW7CMiiCJuQBZ7gxIalyahooFWDRR0n5AdukgO1BMW0wXe4YC6Ck19yxn7ThnbwkbCz+OHLt9pfFdmGxeuKnyHYlscQ3vXKs8oQ36IY6FnU0JQlPjTMgiFB+uwrHDMcFaNlAjnjb9B2TauK0SWeIM8sElHG9MAszjnAlklZXlllwoX+Q7WBM3DvuttEqUJIhKoc7d2K/nnCwGBj+FwFSOfHGLiEDH/WXjsWdzT23BCGuI1Koo6R68oqKLrDEw42KYxYj4Nj0Jj21PEsyoN4mPIKOAAM/UjiKmrX4+YKXJcfOXgiD/4GzgnAue1LZVe0OJJrPAT1i8LK6VZxVXzEFdHWlFd/odw9TshytRMy7r+IkSdeqoLdzFFrcKtfjG4uSSPfp8GJkB1ItL42BoV64Th0PbJH/On3tSkXdcapAh640R1YDKQ3Ww0vG33MFzdpR6eL8DEAg+T52f80gJWNIbm3OgqakpVU/ZHhj42rO5YAno/v14NyKQ79NBs+rKMULPXoy5Rf43I/Hk51ZJunja1Bk+uPu4oE7tlJA9RjbH7sd6ZdZAeqDmwzNlt1kwi/cekd/+U1oD9qM8S+NOu9R/bjeaN3u93ZRhnPMG65ndC3VSt4fUjG/bv7+yXWfo44Qw4bw/I4Lb1YOrZME1Hmu7FywDeqUFHTez2r7ZtoB/q06L/EPXrLOvpz/aq9nOxrGe4e9POjMJGw2sVINFtg3T4j9LrJPqfZ2btguUIapVyBPDIJHpYjhvaeeVIp/PiCvVGObI8Es2foCkma4mRkOBUGuG148mO1F84PFVQHPWu4NqcywlAdnAZZZfrOsjZlY/YjrxkQKnVKL71+p4eCtdMVFW+msaf0K92rf9pV+IgZ2c0p52DKoU6Ir5bJJ3gGavYPuLF9kylERGwM/8A12j8TG1p8keTFagdKa4a+Exx8a2orxNqLUTBd61919p7tVZE6ONa+9drau8W3FAP/6/kY/PjV9TU++PkrHin930dfnOkvOSQ09i7dDQOx5xN162MOZ8Ezevr3ZK3834amn8D"
+                },
+                {
+                  "id": "security-playbook-light",
+                  "title": "Response playbook / Guía de respuesta / Guia de resposta [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc6o6FMc/jTPnPHRGgnh5BERbW22r20v7ciZABDQQdohc/PQ7YLRSbaudvY9zTutTsrKySFZ+/0WwIut+2qUwdPvERrgCqia0lg4lq8CuyO0KABUgd4pf0a6G0EGbgerG4FBPeEovhpG3Fl6ScLNIECCLlTwhpSSJSiYfMrcUPnKhTZI9k2xUZJ0SwjYtP9URzte9XYWYVwGdNxyk7UYoCtiJcyJkrajHsqsQw8wkZHkYQ4SNWIbF1l3mY96qVmQtcT2GRiG08qGEp5vb5iRgHeh7OOM2lXoQC6NIHqiKvk4woUVIWWoCtQZyu4fxnl2ckKxFjJIl2hsBSl02tN3I1LOLBOcxIr4eL3B4r8l7xZGjfL8S70FqiWU0j0VttBRJr/MRfqwMegGiYp5FMIZh5JlFEvIdbNISI8pQWs6UyOmtt0WtnNwY4hXaMgi2B9NFxEeMZtwhLR1eVuolYp+8J9eEzUWe425PqymMUPDn7OKWSOANAcOJYFxR6OFDOt4A6D9Ly6uIOx7KEQMSoA0kufbhCxRl2M5AxEYWoZB5JDgKya7OiGeVisbH8EjggB7lCDtK/Q+xY0LbQVc2CvnTvxE6B6GXelXsguRPYvk+ZeWygEmtMmGtQ8KOlCel+icJ+3JsGYbR7Ki/ia23X4blVV24skn1MnjKZcFzcBZ+saIm8DqROX7RDfN2xFBgefgv9jw0DXKTtI3JrCq3iDGE6uqmeTschTfdcVuTn6MR7lmZNOjOlzi9X7aiBLfzkxkFjqvfjWESQ2McIV2ze0s/vv1pdLuDqZeaBuxYEpzwSPeL1crGAXFHUkyYnizWi3Xa/1Gf1hWqaiNXelxMxiGis7sUzNRsot8/hfEsXa792s902cZUrt/yJ3LMO+pNHz12R7NFy9O4dOzr4XCwBp0OXj6sfjC/YcipA6cr1cosfbo2e4vhegJwfP1YW0+e/FTtd5J5nBhT8LywB7Vn89pE2hzgJ4Xdc/i0xvRuFtNWt9UfD2JDe5Afej3FHoQ0WRt88gNfwfDRumu4zvjh7zNECi4rUlAriRTIR26vhyLd2s4TKTEX+QfYeyJlWSheDhiaCG/chigKSRChXLklkRY+/6DgNDex1u6qossVtQ35iJ07Uz5vhSIG971DtvX2So7kwO/KpO+7lgvU/7n2cHzZGSVob6FSPh1iz8nPEqM5K8U+soudmoogImFnvvA2iH1GNc3qR3cqUDsimxr4jGx4VyjnVBUF0P9W0RdUUZ6mj1X0r6vl1Tduo374jqkeuwn+DrWccDGc53/lfX/svn85vOQVpfHqQ6JxeEnZVtbSJeWT+Lz8tVuM7f03LRu/AA=="
+                },
+                {
+                  "id": "security-quarantine-light",
+                  "title": "Containment / Contención / Contenção [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6I6EIB/jVXnPEwVEEF9VLyMd4+OzuVlK2C4LIEwIQr46zdgvDA6Mzq1u1Nnd3ywkk6nSTpfNx1KQPeTDoWhMyRLhEuKZEDTsylZBcsSaJYUpaSAdv7L21IIbbQdkLYCm7pCUz4IZu5GaMlCzSRBgExW0ISUkjgqiHzInIL5yIFLEh+JQKsEdEoI27b8REc4W/duFWJeSWm/oiDvNkJRwC6cEyFzRV2W3jyvIIUBcwN0akUYjliKxeYd5mPekkqgETsuQ7MQmtlQzB3OZRYJWBv6Lk65rE5diIVQuE+RRF8nmNDcJJCrSr2sZHIX4yO5OCPQiBglHjoaUVQNtBr7kXt3mbs4sxHx9biBzXtV3ssPHWU7lnkPUlMso3rOqt4s62qZj/CDZZD7g4p5JsEYhpFr5E7IdrB1yxpRhpKip4RX++4OtpfuXUO8QjsOld3hdBDxEaMpV0gKB5gWerHYKe+BspA5yLWd3XlVhRAKBu293QINvCGAuBiOGwpdfErIqxj9b5l5YXFPRdFiQPhGc1SyHAAPaBSRuwKUJTIJhcwlwVlQ9vlGPKuQPN4HSFZOCFLP8KNqv4wfAy5tdLNEIX/+F0bXYXTIXPkuSPYklu0TqJ8LmVwrUlY7pexMmlKlX0vZX8hXu9Gqt5o/ia/XX43FVX1yhpO1InzqZ8Nn4zT865KbQOxC7njxG2btiKHAdPE/wWJiYNKNm5MUrr1Jv2oNIi2oScP58yK8U9o1awBCe9ZOh+GTNQtGT03aC9t34WIhPX6Pn2dRrWfpbmMA+53Y63fCCXocPW5YJZ6B5nI6MVtmjddK0+p9Mn80GuMNegaSxtZeAuR4ncyX3b43IpvoIWpNDKQ7zcCapnFnjhoSM8rm7ZNLuW/VLietMW0lI1WzVwPNc+7tvmdHGzVMa2b432o8jjv1zTDxb9dK15wjh9hAmhsmh8iw72r+YsbnD8ZjbSJhtMGjgJMy8nwuDLlK7faBbqaJM1LVXp1z0X5oduzqOGWDMlLCnkaGD6OnSX/CRywHdXvthcqGqLdYBRXgextrSLtd2yJyxarXs4MEzX+vCGLlc4NYKReCWAFnKt3TIN7JrgtiYnzPLmxvBzFLQxGeGBoIbxX17ZXAz2L6MPYNBW8PR4fhDPeSDkoNEByrhOxYJVOoV/J/QIpqNwZ9U7OYpf7s9MMpZVdkoaOFytl0iF07OziMLFawfWYX+6DJjQiHXfne23L0keCoSu+VV0r5THSUlY9EB++KALk8WALofwXLnxosmaPeD5bfHhQvbrYV7fSNIZ2r+35GUFxUBlrZp7yvK+57peBnFh2VF1eHymnZsUuihbLjgwgdPu7mY0dfp0HrBw=="
+                },
+                {
+                  "id": "security-backup-light",
+                  "title": "Backup / Respaldo [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdc9o4EMD/GmbuHjJjWxjDY21MQgiF47Pw0hG2/NHIkpEFxv3rTzaC4AAXyLRleg0PjLQrraXVb1drV4AVbe4ZjIMudRGuaMoCOs8+oyviVkCzomkVDbSKX9FWYuijrULZCnwWypHqi2AYfpejVDnMoYQgh5dGQsZompREEeRByXwSQJemByJgV4DFKOXbVrSxEM7XvVuFnFfRWmcGqLuNMET4hXMS5KxYyLO73Dur+NiCNJrwDMuNBzzCoqVUgJkGIUfDGDq5KhXOFjKPEt6CUYgzIfvEQoilULpOU2TfopiywiRQ69qnqpbLQ4wP5PJ8gJlwRp/RgUbTa8A295pp6BbuzW0kYj0h8UWvLnrFgaN8t6roQebIZdRPWVWUumUYQiMOlcOQICbnORRjGCfhonBCvoOtW9aIcbQpe0p6tBPuQDt07RriFdrxp+0O5R7RCHGWiQGb0sFlpV4qdyl6oCplAQr9YHdWdSmEkj1/b7dEgWhIEC6C4o7BEB+TcRKd35aTVxb3JJQtEkrQFo885uELDmXMroDDRQ5lkIeUnARkn1/ks0rJ4m1wVO2IHP0EN3rtp3CzgK6P7lwUi2d/4HM5Pi9ZqtgFzZ/E830C/bZwqY0yXY1juk6kJV35eXT9YVzZagvYzR/E1fnrr7yqG2c0tVaGTr8ldD7O4j8qmUm0LuRNFLVx3k44Ik6I/yLz/sCmbd+2p8LTAXFDmEGPebVm87GbzdxRR4iZ0ZpP2kuI0pYbVjTzYS7CutVLLZNb0fPEFp3vvVm3Z08fHp2uBaxJcz6dD9V4hYyxj4YRc9Q58KZBY5GtLPyFqTGw8PN9DTeIPn3kLBigVG0bY/B51FkCcfjmE+25zd7Y7nu92rQXd8gsW417K/CwfsL9utmdxiOnR6M44UPN8WaGj2d2/2ljZOsNbZubz3UMn0btdNLRlX5LBd2F1xno9pqNszSha8sSiLT+WQ6Tbh3hGbH7qJ2OLMdLHYIe0ll7OfwyniwTvdFMqd71xOBvZlX8p22qjMXybGPQFV78+4og1W4bpFq1FKQaOFGxHgfpTnZdkNLFt/yF63yQ8iyWFwOGC4S3g8yDyCzEXxE5q5HrGSARGNilh7qYn5sV87sFe60sp5X/b84QyPErUsfBQtV8OsShnx8HRh4v2T6xi30EFEakw668pLZgvIf0uvJWDaRVT6Be1d6DuuhK2i8jn8Dog/zfhvzcSW+T/8sJf/UOadSOc7lyquL6EYS/WYB5+Qeyj5fJ/yrCblkGGK+KdeO4ENhlwlIh8E50Xj6XFrqD773A/hc="
+                },
+                {
+                  "id": "security-recovery-light",
+                  "title": "Recovery / Recuperación / Recuperação [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcuI4EP0aV+0+pMqWMHYeg7lDEjbhmpctYQvbiWwZWVzM149sBEGBXEjNbGpnwgMldbdaUuucVssadKJ1g6EkuKYeJhrQp8h98hldxJ4GqxoAGoD14le09QT5eKvQtwKfhdLSeBbchxtpZUgzl8YxdrliiRijq1QRRYgHivs0QB5dHYhgTYMOo5RvW9HawSRf924VcpwG6q8YGLuNMBzzD45JsbtgIc8uGHbpErPs2Id0m/KMyK0HPCKipWuwsgpCju8T5OaqlQi3kM1ozOsoCkkmZFcsREQKZfCALvsOJZQVLqFhg6sSyOUhIQdyeUKwknJGn/CBBphlWKvsNaPQKwKc+0jFesLYFz1b9Iojx/l+DdFDzJXLsE951XXbsSyhEcfKURhjJse5lBCUpOG0CEK+g21YRMw4XquRkjHthDuoqcFdIrLAOwyC3cE0MI0wz230tXJ4mdJbyX2KHixJWYBDP9idli2FSOLP3/tVkCAaEgwfBMYFQyE5RscrAPrfouWFxz0eVI8xjfEWJDn30TMoVLCdARFPhI8hHtL4JEj2eUbOpSSN98FjgCP0mCewY5Z/EXamyPPxhYcTMfs3hM6B0HO+KnZB85l4vk9ofi3AjEsVYZfHCDuRnkz9VyLsj8NWzajDWvUnYev1y1Bd1RdnNqOsAs/8WuD5JEv+sKQm4fVBzIlCN8nbKcexG5K/2EPfq9GWX2uNZsGS+wael60qbHVuSbPZHekcXK677m3HnU+mDy17loH6+KF7RQfmE2uHE8PPBv1W8uj7jeY8YN3r4bBzx/noBiQVdyis5vVkOafWeIRoZ+xFgh83E9YYZqAyjuLbmtPvDkJvlHYMRLg47vaqEc/6SaUBN6Pm4yDy6DRGzVGPzOm9UNtO+7HdzCalWTrcoBhv0genDBwfrAcaqHQW9V7T788m2Ew7QSuz039893bZv6pN4Oq63EuD2eO1U3rwNz6/bJtV7DxZ1sro8Vm0aKOomXpVwcnuagjv7WbQg5ZJBbXq7hR0FzqxxQzUFLSp+3U7LYG7UsVohONVs3ZTPBxg9e8zaAu+lragpNAWwBP17DFtd7LzaEunj/mT7C3a8iyR1wVBU0y2ZncKVwvFvzh+Q5fudYsEM8EXzYFaBcaHRglXjXKTK6v4h1Q1vJiyd2zVrPQ7JxyBUH5G3jlYqJEPRyT085MjeMYV3yd2sSdM4UQG7MxbbouizxDD1t8rpEDpBDNK4DPMEF1Jjo8SJUbRN1F+T6LkYXqfKP85IV68Xa3y8U2hn6rwfgYhPlDwzfJPdN+P2LeLvq8sNKwXDwTruNTYJU+l1PgkfJ4/2Ra6g2/OsPYD"
+                },
+                {
+                  "id": "security-pipeline-light",
+                  "title": "Build pipeline / Canal de compilación / Pipeline de compilação [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtk6I4EP41Vt19mCoIqPgRGJzRG+dFHbzZL1sBMhANhAtxFH/9BYyOGZ1dndpd627HsjTpdDed7udpAg3DTZdXDObJgEaINIAWwHAWMzrPooZx2QCgAYxu/anHWg5jtF7Q1oKYYampvwpGeCW1dKkW0ixDIVc0IWN0USiiFPJEcV8kMKKLHZHhNQyXUcrXo3TpIlLFvYlC2jVA9x0FfbMRhjJ+pE2BwjnDvLzIcY4IztC+D+m24CWRW094SsRIaxjOIsEcjXIYVksLkW4he6YZ78IUk1LIbIYhkUKZPKDJuUsJZbVLQ7eAbYJKjgnZkcsKGU7BGZ2hnRXQbBmes12Z4KhOcOWjEPHgLBYzS8zqkqNqv7qYQRbKMKxDXtudpu62xIooK4ciH0zahZQQmBc4qJNQ7WCdlhfEOFqqmZI5/QtvoKYm9wWSOdpgEGwKc4VoijgrhcJSKV6pzBZyn2JmmFKWIBwnm2pZUggl/uKtXwUJYiDBcCQwLhjEZB8d7wDoP4uWNx63eFA9ZlRstAZJxX34CgoVbCdAJEIhZZBjmh0EybbPyGspTeP74NHBHnqaB7DTbP0k7AQwitFFhHJx9U8InQKh135V74JWV+LVPo3meQGmd1SEdfYRdqA9NbWfibDfDlue51ld+wdh6/2boRrVmTub3lKB1zwv8GJS5r9ZU5PwOhJz4qCbV+OCoyzE5A/uD4ce7cXepXYr0r1Ibrsrt+2Us3QS2nEeiTQ5w1FyWSyza+shAtemEBgB8GwtGOXpHeyZTjC0y/4sAVc27+VjPcVoUmn5dH7XTZac+QM9eIymdrd9g4cEG6Ppract729a7dthtJgFD3eMan7vyzW3hZmIovnk9M1BaE0exfyq1XEtWow8Jpac1ow4z7ObQfoQ9KbBQDObFM/tFxG7w/2M9PzV6DHRborsKZ10kr8zPrb8pD0Ry4jpY3/FxWiOU4Mt6GOrnIoZnYmfAfJX7B9YuN6Ti7VFPLn/IuLwrXFP/AWBptNx1Pf688L0nLv7zO2LcnW7kymwq5KI758nUBacl7LAVCgLjANn2X3KbmSnUZYG0+px7FuU5WUu6UhggMhaTdSIRBWJFb7WCl9RdoSOjNKFGaw6RoTqPKU5JoJHDddoOEa2a5DLbd5vnSk2lYXdrn8NqtpdBOw0U7WX/Z/blMA2P6Fb7QSqV+aQ4LiqNUHPXPF9YBdbqtVOZMJOvDeu8fcRSlna945fwDzAKRN8hFNiKml1LMUymH5S7JNibwIFx1Dsl1PpzbNyu7V/d9IOnSh/BJWOOGA+V68EPx+av33IPOfhpv3mgaS9f7zZtF3lePNB+Ly+Iq7Xdt5xG96/"
+                },
+                {
+                  "id": "security-artifact-light",
+                  "title": "Artifact / Artefacto / Artefato [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdd6I6EMD/Gs+596HnQBCxj4pgP/zYaletL/dEiBAJhIao6F9/A0Yr1bbas7ue3a0vJjNhyEx+MwyUNDNMmwzGfpu6iJSAMoFO4DE6j9yS1igBUAKanf/ysRJDD20UykbgMSxXqi+CPl7LVapc5tAoQg4vrISM0WVSEIWQ+wXziQ9dutwTaVZJMxmlfDMKUxORbN/bXcjrSsB+Y4G6dYShiJ94TYKcOcN8dQUZx1Mo/DiwIc0mfEWk6z4PiRgpJa2+9DFH/Rg6mWopwi1kUxpxG4aYrISsxjAkUiiDBxQ5NymhLDepqVVQK4NMjgnZk8sT0uoJZzRAexqgVzSrvtMMsZsHOLORiP3gyBOzqpjlR44yf1Uxg8yR26ges6oohl3ThUYcK4c4Qkxe51BCYJzgSR6EzINNWBaIcZQWIyVjeo+3qBWDu4BkjrYMgu3BNBENEWcrsSAtHN6qMFtKP8VMK0uZj7Dnb0+rKoVQ8uft7BZIEAMJw4lgXDGIySEdbwD029LyyuKOh6LFiEZoA0mW+/AFiiJsZyDiIocyyDGNjkKyqzPyXoWi8TE8KjigRz/Cjl75SexMoOuhKxfF4u5fCJ2D0Eu9yr2g2Z145qemXxYw9bpI2PUhYUfKk678TML+OrYsYAPb+EFsvf0wLO7qwpVNrRTB0y8LnkdW8V9W1CReJzInGt04GyccRQ4m/0SDbz2L3nrWtyXU/OFTGBsdEXbafgjWPZ90WiVQXwRtuv7OHm0jdYmhkWbdvKvQNPZGjYfb1t1Ns9Ou2bQx7oK+avNluRUPeb+euqHCCI2bd9VRPB4/3/fTRZm0+61eML2pDu4JM3uLWmXeeBrYIzNJFQQCs695FaPzLG7a8ftre+gE/XnXeMST9bWv19aNcc+dVqmS6GriDiytWx4NRamzRzeLGb9dsJn2xO50qzz1rdkIPUJ28zCB4o9ZYVCJdDp8TsdmjQpC6qO5Id417F4QjhpNV9FM1+lO8QCPkR225n7Yqz/M7Grje1fvBQuv/u8ZKQkum5KgXEhJoB3pVQ9Tcis7LyXpZJa9br2XknwVy0cBgRNENstqhTzMFf+h6B1dstOhTEf3lTHfV77WXU3YobpYT/7kUiH442dUjL2NqtnlkGAvOxeCprxg+4gXu3TIjciAnfl82jDyGeyrykctECgf4b4MPsN9ViI36J+aBhEMv9Lgd0yDLEwfp8Evx/3VO6VROazyyrHO60fgfkIjNs0+nX29XL7fjF2ySTBeNe7GYZuwLY2FNuGT+Lx8Ss11e9+CNet/"
+                },
+                {
+                  "id": "security-scanner-light",
+                  "title": "Security scanner / Analizador de seguridad / Analisador de segurança [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjfd6I6EP5rOOfeh54DiaI+CvXX1lpb2+r25Z4IEaKBsCEK+NdvwGilulvt2b2ee7e+mEwmQ2bm+4YJGrSDtMNR5N8yF1MN6FPkLDzOlqGrwWsNAA3AdvErxnqEPLxZ0DcCjxOlabwKRmSttAyl5rAwxI4oaSLOWRKXRAESfsl87COXJXsi2NKgzRkTm1GQ2pjm596eQu3TQPsHCsbWEY5DceKeGDtLTkR2FTtI+sEPTSirscio8twXAZUjXYNW4hOBRxFy8qVERlvKZiwUbRQQmklZkxNElVDFDuhqbjPKeGESGnXQrIBcTijdk6sEQSsWnC3w3gqomrBl7VbGxC3im9uI5XlI6MlZXc6KjOPcXUPOEHfUMerHrNpGzTLyFZlVgUgekM0+h1GKophMiyDkHmzCssJc4LQcKRXSG7JFWim2K0SXeItAsE1LB7MAC55JhbSUuqw0S5SbcgYrSuZj4vnbZNWVECn0eTu7JRzIgYLCabC44ojQQ2wcR89/FipvLO7AULYYshBvEJLzHr0iooy0M/DhYodxJAgLj0JkV2PUs0oF433oGOAAO9UjyKmavwc5U+R6+MrFkXz4J4DOANBrqSq8YPmTRO4nrF4WXkajjK/GIb6OlKaq/hvx9achS5qD141fhKwfvwXLp7pwVTPMMuyqF4WdR7PozypoClwnIk62t1E+jgUOHUL/mj/3py3W89rDBEF/HJsujIe6l47ubzt9DFd3iY/nCzBpg8fJywteN0E7GsPW3O4ZZsLMlk5GtjW2272xBqxBdr0a0knv3kez6XoZoUa/zzxqfhvR+ctyWo97WdKo12SSrXHXmDhNO36MKkI8jK3urIuswMxAuzW7TRtxZH2Z9B+ekwpwnqxZDL86lcFTp9a4sQaDng55KpNs1Uk3tFpm+/76SdwPHu6c9Sx5msgFOO8M6fC2+diy0vskGdUtny8DeGcGXTN2Ot86jo2+mM+LwWM0qIq0b704q8rXxbKa4t5NJ7VzGzW/mYPEcmzalX9Gvxtbf59BS3BZWoJKiZYAHulUD2m5lZ1HSzad51etn9BSZJF6GVA0xXSjNVJaeTz2aVmo/IPDk7TUQZshomQtr25yVXdxEWJP7nORu68eiT31+EAdhZoNtWYNlfdcTfnp28qF6n9chCSmxRm1aO+gBVtkJL08xRTPRMn2ES92FCuMqICd+d7bAO8jVKrr7zVWoHKESxXwES7JqaLTidQKUfBJrU9qbQ8KTqHWv06hN3ffmnn4NtKPdYm/gkLvN42z/Ove5yX4p43jJVuZ2psrRu2wmdkW21Iz80HwvH7sLdb2vlbD1nc="
+                },
+                {
+                  "id": "security-sbom-light",
+                  "title": "Software inventory / Inventario de software / Inventário de software [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhbk6I6EP41VJ3zMFUSvD4KoqMzOo6ul5mXUwEioIGwIXLx12/AeGF0anRq91i7Ozwlne5Op/N9TYOkaF7SoTBw+sRCWAIlA5orm5K1b0lKSwJAAko7f/JxKYA22i6UtgKbukJTPgjG7kZoyULNJL6PTFbQhJSSOCyIPMicgvvQgRaJj0SKLikaJYRtR16iIZzFvYtC2Emg/Y6CvDsIRT670CZE5pq6LL0LDeKd2guXIUuxOLbDPMxHJUlRY8dlaBxAM1uKeaq5bEF81oaei1Mua1IXYiEUiQMlMdcIJjR3qch10CyDTO5ifCQXt6OoIaNkhY5WQKWq6Op+ZeZaeXIzHyGPx/VtPqvzWX7dKDurzGeQmiKM+jmvmlxT5WyFXymDro+osDMJxjAIXSNPQnaCbVoiRBlKipkS+XxwdzA7JDaCeI122AO7C+kg4iFGU66QFC4tLcxicUY+U8pC5iDXdnY3VRdCKHBn7/0WEMAHAgQXAOKOQhefouIMaH5bhLzxuMdA0aNPfLQFRsZ1eABCEWBXwMJCJqGQucQ/C459XRF7FYrEx6CRwQlqKmcwU6n+AswY0LLRnYUCvvMXdC6FzqE25acg2U4sO6dSuS2w5EYRWY1TZJ0pR5XSr0LWX4Up7k5pNX4Spt5/4RWjunElk6tFwFVuBzgbp8FfVMQErC7EGm9gg2wcMuSbLv6HvY4MnXTjlj6dl5QG0Uewue7WH0bjoNuZtFTlNRzjnpnKg85ihZOnVSOMcSu7kbFvO9rjBMYR1Cch0lSrt/Kih+96pzOYuYmhw7Ypwyn39LRcry3sE2csR4Rp8XKz3CT9b9VZtUKb6tiRn5fTSYDo/DEB82Y61Z5egmierDZe+XuyamGqVB/4jhze7Wa3j5474/my4aqcMtb9aDTYgHYbr4brb8yr6Upiw9m6aaamNtsYveVoMwU4un8ub6YvXtLst+NFFOsz8Lq0BuVX495A6gLglwp74qBTa7PHeUQbnUZ/Moh0dagMe72KNQhovNG58ZBHMHo2H2uOPRn+ewU5wW3JCcoFcgLlTHd6Ss6d7DpyEmOZfVi9R06WBuJlgKGB8FZlTBYs5lTNrPyIM5bsdsmV/kP+hXoi0m6+CKlL+JKVqYd7y4N2wI61JU2RmvKHJncGvdiqWKz+1FrE4cyuKElHgeZEgdi1s+vFaMEKvs+cYs+u3IlI2JUvvi3sPsOieumjngqUz9CoDD5DIz4VTLqEVT70vlj1xaptoOASVv3v7HnzrVurnr6DSuc6xJ/Bng8axkX2++7ro/f9pvGWrUvtzYdF7bR52VXYQvPySdgcfuXma0f/ohX9Bw=="
+                },
+                {
+                  "id": "security-attestation-light",
+                  "title": "Attestation / Atestación / Atestação [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhRc6o4FIB/jTO7D50BUkAfBbWuVq8VrdWXnQARooGwIYr66zdgbKXa29q5d529tz44yTknh+TkO4eECrCjzR2DSdijPiIVTXGhtwwYXcV+BTQqmlbRQKv4FW0lgQHaK5S9IGBYWqovAgfvpJUqzTwax8jjJUvIGM3SkiiCPCy5T0Po0+xIBJoVYDNK+b4VbWxE8nkfZiHHVbTWGwbqYSEMxfyDY1LkrRjm2xvIOUo55JjGp26k55RviVx9yCMiWkoFWFmIOXIS6OWqTERcyOY05i0YYbIVsjrDkEihjJ+myL5NCWWFS6BWtfqtlssxIUdyuUnASjmjS3Sk0XQDNK1nzQT7RYxzH6mYD44D0auKXrHrKF+yKnqQeXIa1XNeFaVqm6bQiJ3lEMeIyXEeJQQmKXaLIOQr2IdljRhHm3KkZFi7+EDbSXzXkKzQgUTtsD13iEaIs60w2JS2cFvqZXKpogdupSxEOAgPG1aVQigpDJ79lngQDYnEx/G4YRCTU0beJul/i80rj89glD3GNEZ7WvI6AF/oKFN3ASs+8ih7G5XnmiOfVSog7yOkaicM6WcI0o2fR5AL/QDd+CgRE/gC6UKQXspXsQqaP4nn6wT6dTFTa2XOaqecnSlVuvKTOfsdCWuqLdBs/CDC3n5Dlmd15SqnGmX89KvjF5Bt8vsVOAnZB8kTx+Akb6ccxR4mf/DZ0PXSXtBoPj5loFZ33G2931+209kEbhaTnjc0/fn0sWWoc2bPYs0yBizTJw+DYTerGo9atz/6p7OyWt37R6SMO+G3B0P1dQxYB/TaD6vJ3F9PezW9p4xdpNpjLQnU9dSpBX5tJICx3MmG6PTbsj+x1Fmf97qJP7h3Qiem5mYSCYOGCqPNwhfgdo1h5ovLg7WJplDxnUlbQNKK68YsW5n+07L3ZKabaNdWM0vE0prWjB3spHbWTltOwu3sCTq72QivWQ+FD521MBHj11mnvSJ9JVZir5/UZkLkjFrjVOVcSYmecQXURmHnr2QIF0JneMMnEqD7bb/bzbp0uwuEsNbhZCFGWoPlcmTDQfvemFaVkXI3NZzxAgcPrjkqLh6g8ecF6a1dN72121J6a+DMSfg0vQ+yy9Kbuov8SvdOevNtIl8uBLqI7C3rr3O60P2N4u+r04M613q4YoOKBUomCT82yQ3qZvEPaNnsxmXftSwXsF+8MAlO+QX16Wiiaj4cEhzkO0fQnJd8n1nFc9oUTmTALnwn7kH6THpUlfcOX9rtmfy41T6TH6IrU+SCdIlh9JUuv2y65JF6P13+87R4dfc1jdO3hnLuVPgj0uJjh8R5/sXv6xL87kHxmkcP89XVwjw9fBwKaenw8UmIXj4CF7qjr9ig+S8="
+                },
+                {
+                  "id": "security-threat-actor-light",
+                  "title": "Threat actor / Actor de amenaza / Ator de ameaça [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdk6I4EMD/GqvuHqziW3xUwBl1dGfVVWdergJEyBgIxjiIf/0FjB+M7jlO7Z51N8NT0mmadOfXTUNFtaL1HQVJ2CM+xBVFcoE3DyhZxX5FtSuKUlHUVnEVYykBAdwuSFtBQJHQlA+CIdoILVmoeSSOocdKmoBSki5LogiwsGR+GQKfpEci1amoFiWEbUfR2oI43/duF+K+itL6iYK8c4TCmL3zniX0VhSxrMpCCgGrAo8RempHmF6yDAv3QxZhPpIqajMNEYPDBHj5UspDzmUzErMWiBDOuKxBEcBCKAKoSGJuEcwfmJtUZVNpaEouRxgfycUpqc0lo2QOj1YU3VCd5n5lgvwiyLmNJd8PigM+M/msOHaY+yzzGaCe2IZ5zqpla5au8RV+tAygGFJxn0cwBskSuUUQcg+2YXmFlMF1OVIirl20w+00wK8Ar+CORWV3QHeQRJDRjCusS4eYlWap8JXPVE3IQoiCcHdiphACwWGwt1sigg8EFFcAUqUA4VNK/gGm/yw5byzu2ShbjEkMt8DktQAcACmDdwUuPvQIBQyR+Cws+7ojnlUqIpchkpUTivQzDOnGb2TIBX4Aqz5M+A6+ULoWpUMNK7wg+ZNY7qeq3xY0uV4mrX5K2plypUu/m7RPyVir6TQc+xcx9vMXZXlXN650slEGUL89gAHOkk9Y5ARm72SPN8RJPl4yGHsI/4GfO32HtFO7PX6UNjLjoe+vXtRF35oP6dBe2EHth9wZZAF5SVbDxwctetDnGfrGvMly7Mj2w1Mva02cgfGkR84CGKthSAc9PyN4NdEWnjxho/D10dh0pnhS86abIEWOma2eNerxU2+tG8mTMU8Wz8M4kjemj6Ue/j7Clls3xxY/8maC/DYGORlKcx5OVe2uw7pI7xmvkUW67mSpzube9+n6fl3/1h/p8cweuA33MR7fP2npuFuX5g908bw2Xvr9VWAZKbe0aqrBNL3rbqz7Xhu4enukbUzi3JtaOgjgj6AXvk57Y23WrHeiYNA1xzbiMbf/vCI5ldsmp6KVklNRz3Szp8m5k12XnMR9yT/MLiUnyxLxcsDAhXirOio08kcecrJY/gvGFzXELhvbBcmHuVYEY7ABx3qJ8K5RVgMVS600am9Uqy69qF0uSf/3SsPhZVcUnKONyvntAKMgP0oMZ6xk+4wX+1wqjIiAXfma28L1kZwxpUsdlaKdSRpN+UjS8KnIm2tyKOYkfuXQZ8qhPFSXc+hfz5U337k14/T9Ip3r/n5FrryzGZzlv/i+PngvN4S3bFNqbz4iaqeNyq6+lhqVD2J0+O1brB39t1advwE="
+                },
+                {
+                  "id": "security-threat-light",
+                  "title": "Threat / Amenaza / Ameaça [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfc6I6FMA/DTO7D52BAGofVdC2q62t//tyJ0CE1EAwpCr99BswWqn0Vju719m79cFJzklOkpPfORxQ9Ga4bjMYB13qIaIA1YHu3Gf0OfIU3VIAUIDeyn95W42hjzYKdSPwGZYjtVdBH7/IUZoc5tIoQi4vjISM0VVSEIWQBwXzSQA9utoT6baiNxmlfNMK101Esn1vdyHnKaD1zgBtexCGIn7knAS5zwzz9IIHDEF+aEEaTXhK5MEDHhLRUhW9sQowR/0YuplqJZwtZDMa8RYMMUmFrM4wJFIoXQdU2W9SQlluUtdqoG6ATI4J2ZPL+9EbCWd0jvY0wKzodmOnGWMvd29mIxH7wZEvejXRyy8cZafVRA8yV26jVma1aRlN0xAacakc4ggxOc+lhMA4wU7uhOwEG7csEeNoXfSU9OgPvAVt37VLSJ7Rlj+wvZQ2oiHiLBUD1oWLSwu9lTyl6OmGlAUI+8H2rmpSCCV7/s5ugQLRkCAcBcUFg5gcklGKzh/LyRuLOxKKFiMaoQ0eWczDVxyKmJ0Ah4dcyiDHNCoFZJdf5FqFZPExOBo4IMcs4cas/BZuHOj56MJDsVj7C5/j8XnNUvkpaLYSz86pm+eFS7ss0nV5SFdJWjLV30fXX8ZVq2HXbesXcfX+46+4qzNnNK1ShM48J3Q+SeO/KplJtI7kTRS1cdZOOIpcTL5Fjx3Hpte+fQ1nQZRYYYWwRPjc9Sc3XXU6HfR1ZrZCKyUvk3ureidUV8uVG3Qsu6WpDao1bsB1PGjbfWPa4nf37ZXeRBhMrsYP6JY9Ptw492litCfeffuW3xmsvyKdDkmHmjq9hCytj0K0NBeLBu05a1CfsjZK6UAscmeOu3PozNl40Rs51mpSbfSx8ZCEfGE+hZ24W9W9yWAA7Q4a9pzOWgGNtCP+DOulbg5Q5/JGBdp01GX1cdeyhj+GM61R86qdRye8tdWI22INTJuLOV90szM5V4uRmD4dWsnjyqVCNOHsaToz8bB33SOV0fL7CQEJzhuQwCgEJNBLqtPDgNzKTgtI6jxlL1fvByRPY/kQINBBZDNosBeFufgfFL2rkfuphyiCL3BfFfOdCipNXalX36gvHFY6ophL/r+JQrDHT8gXexvVsumQYD+7F4JmvGC75BS7UMiNSIed+GTaEPIZ5GvqR4UPMEqYN8BnmBddif1xIRDB8CsE/rwQyJz0cQj856i/eYOsVg6zu1pWb/0K1D8sv2bZ57GvV8l/K8HOWRhU35Tq1cPSYJsSC6XBJ9F5/Via6/a+9ur2Tw=="
+                },
+                {
+                  "id": "security-vulnerability-light",
+                  "title": "Vulnerability / Vulnerabilidad / Vulnerabilidade [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhbd6I6FP41rnXOQ9eCgJc+IkLVsVoH2059mRUgQkogFCKKv/4EjFYqPdaumek5M/Up+5JtsvN9Ozs0FD1cXyUw9q+pi0gDSDZ0Ai+hy8htKL0GAA2gmOWvHEsx9NDWIG0VXoKFp/yssPBGeMnCzaFRhBxW8YRJQldpRRVC5lfCpz506epApRgNRU8oZdtRuNYRKda9W4WY1wDmKw7ybiMJitgb56TIWSaY5RfZkkQogTYmXDoOJGKnLCdi/z4LCR9JDaW78jFDVgydwrTiOee6BY2YCUNMcq7TEgyJUIoMAknIOiU0KUMqcgdoKij0mJADvTgmpZuyhAbowAKaLcXo7i332C2zXMRI+Xpw5HGpw6Xy3FGxaZlLMHHEMjp1UfWeqjdVbuFnyyDmeRHzHEoIjFNsl0kodrBNS4YShtbVTInEfsE7vNVkOINkiXZoBLsjukI0RCzhPtK6cox5RVqJzXJJUYXOR9jzd0fWEUookOjt41YwwQcCFudA5CKBmBzj5N/w9L8Fz4uIe3hUI0Y0QlvMFPUAPmOkir0zEOMihyaQYRrVwmVfe8R/VQrJaRjJ4AhHzRoUNVs/E0U2dD104aKYL+ETTGeD6bmQlbugxT+xYp9K82OhJl9WsXZ5jLWaktWUfjrW/kyUmV1DM3o/CGWv35fVVX1wtZNbVQg2/wMQ9Ege/4mFTgDtjejjrXFcjFOGIgeTv8h85Bp04BmD+4UfLU17RBW0urRm4y+adsvaDdBdz/3bp5zaUU/hUr8P5pIWjFfyXW9iBtMr6+Z6rAaO0YO+Hsg4vr+UAOWOaZoMY4by+XSSofRyI816Y14izOU3c/AYfJWfwDAHmYZbmuxcxcydXT/JEz6PDczJ/DFL88dV5pKc9/qgO9XZJNhM3WI5XSuPtTRE/Y1p2tat/Q3NxnbYl9yF8uA2kTXmPupm1n/wI+Mu7g8Wo5n/BExdf1gq1ogbw0A32NehY1ux282mkwG4CW7kXtzK5KGetXJVmybDzsiatO+C5aD79xm0BB9LS6BWaAmUmm72mJY73Xm0pPZj8TQ7SUuWx+JiINBGZOt7d8zF0vodRacc0iMHF7qHHjGr80BVlws7edWrWnV++1rCYcrOKCkHC5WL6ZBgrzg0ghasErtmF3vWlEFEws68yrYoeg87OtKpvgmoNfRQwXvowUXBkLPYEsHwky2/J1uKXJ1myy9nxYuXa7t1fGdIdb3cj2DFW1u7RfHl7vMJ+4b27iObj/aLR0H7uP3Y1dJK+/FOID1/zi1tB9+jFeMf"
+                },
+                {
+                  "id": "security-control-light",
+                  "title": "Control / Controle [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdd6I6EMD/Gs+596Hn8OXXo4JSbdW1Wq2+3BMgAjYQDPED/vobMFpT6bb27K5nd+tTMpMMmclvhsGSqgc7k4DI62EHopIiWcB+dgleh05JNUqKUlLUdv7Lx1IEXLhXSHuBS3y+Un4RjPyUr5L5MhuHIbSpsBIQgrexIAoA9QTzsQccvD0Rqa2SqhOM6X4U7HSIsnMfTsH3lZT2GwvkgyMEhvSDe2Jor4lPkxvmBiUYnZvgVmOaIO65RwPERlJJbW49n8JRBOxMtWXRZrIFs9QGgY8SJmsQHyAu5LFTJD7XMcIkN6nKNaWhKZncR+hEzi9IbcbscM/wRKOUK2qredRMfSePb2YjZufxQ5fNamyW3zjM3JXZDBCbH6NWZFWSanq1yjRZOIAfQsL32RghEMW+lQch82Aflg0kFO7ESPGQ3vkH0oTYbgBawwOByuFaTIgDSEnCFuyEq0uE2Za7yWaqxmUe9F3vcFk1LgScPvdoV+CADTgKH8PihgC/gI1ien5bVF5ZPMIgWgxxCPeEZHkPXogQSbuADwfamADq47AQkWON4c8SCsb76MjKGTvlAnLKlZ9DjgUcF944MGIP/wLoAoBeSlXuBc6eRDM/1fJ18ZLrIl/1c74KSlNZ+ol8/W1kteS22jJ+EFlvvwXFU125qskVEbvyVbFzURL9XQWNw/VB4lh7G2XjmMLQ9tE/aP7t3sQdt9WZLjyi6HOg9lXce3xOx7uhRKslpbkF3qRF7ozx/W2Y9tKnpt4NonRqmOZmyNSjRq+h1Uzd6JWTNgURkKYx1VK5Q/sV6bEJqaZ4KzhJg/GmPWH3OZrtOs5dt2vPLX8St/TYiFb9h8HIfJp2onQ+TKb+rTMn6jbqPlX1rtZ0yNYcNZds67YV0Ma8u5zR2XjyGPSt9d26vmqr66FsjevS6L6iLdNGd74xoAF786XhDEy8SAdEt+gKD0Lr4ZscLjdyNKo703LnEa/M8XA6WzagV6112AM8ZSjXBhHzauXIk9vJktXQJs4+RdqJO+9uZk5TemaT/kO2ujHMrk01/r0gWZXrJquiCcmqqAX963myHmSXJSu2ltkH2HeSlSYRf0UgYEG0X6WfZmgu/w+Gb6viN1URFVRQ1N1Y5FwtFpk/uIAw8ugFdeTkoHK2HSDfze4EwQUVbBd4cUyE3AgP2IXvrD0enwG+Jr3XFClaAfGa8hni2ZRD/8EECEHwlQC/WQJkUXo/AX456K++LquV88ouFfVhPwL099uyRfb/2ddn5ndbs2u2BdVXTXz1vDE4lEShMfgkPC9/p+a6k/+D1db/"
+                },
+                {
+                  "id": "security-risk-light",
+                  "title": "Risk / Riesgo / Risco [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjrc6o4FMD/Gmd2P3QGAvj4KKK2vdja+u6XnQARUwPBkBbpX78B4wMfU+3cu+7urR+c5JzkJOfkl5OEktYIlm0Go1mHeoiUgOJAd+4z+hZ6Jc0qAVACWiv/5WUlgj5aKZSVwGdYtlS3gh7+kK1U2cylYYhcXmgJGaNJXBAFkM8K5uMZ9GiyI9KaJa3BKOWrUrBsIJLNez0L2a8EWicaqGtHGAr5mX1i5L4xzNMbhuP5YX9pMuYpkW7PeEBESSlpZjLDHPUi6GaqRIRayKY05C0YYJIKWZ1hSKRQBg4ost6ghLLcpKZWQV0HmRwTsiOXq6OZMWd0jnY0wChrTXOjGWEvD25mIxbzwaEvalVRy5cbZb6qogaZK6dRPWa1oVZMNdOIJeUQh4jJfi4lBEYxdvIgZB6swvKOGEfLYqRkPH/gNWbbwL5D8obW7IH1grQRDRBnqWiwLCxaWqgl0kdR03QpmyHsz9YrVZVCKLnzN3YLBIiChOAMIG4YxOSQiiPQ/GcJ2bO4YaBoMaQhWoGR7XW4BaEI2AVYeMilDHJMw6NwbPKKHKuQJD6HRgUH1BhHmDHKv4AZB3o+uvFQJEb+RudcdLa5KfeCZiPxzE/NuC5Yaq1IVu2QrCPpyFB+FVm/FVPCnGbVfhJTpw+84qyunMnUchE443rA+SSNfqMkJrE6kzVxgY2ycsxR6GLyR/hiO0165zfv4HQWxlZQJiwW8Xb98X1HmUz6PY0ZrcBKycf4yao8CtXte+LObKvZUhWTquY9uIv67WZPn7T441M70RoIg/Ht6Bk9sJfne+cpjfX22HtqP/BHnfUSYtskHajKpAZZWh8G6N1YLEzadZagPmFtlNK+GOTRGHXm0Jmz0aI7dKxkXDF7WH+OA74wXgM76lQ0b9zvw6aNBl3HXpaAmdriT7c+6kYf2bV7BaiTYYfVRx3LGvwYTFWz6lXsFyd4aCohb4oxMG0s5nzRyXxybhdD0X0ysOKXxKVCNObsdTI18KB71yXl4fufF2xGcN3NCPTCZgTakdvo4WZcyy7bjNR5zR5SpzYjTyOZ/Al0EFk1ed7swFz4FwpPyOO1HMU+3dVEfNPD3VPcOGxPV0wa/9ecIDDjF6SGnYnmAEOC/WwZCJrygu0jXmyoz43IgF14AK1w+ArdVeWzuw3Qj+Ctg6/gLaqS8HNoD2HwTfu/nPYsRJ/T/o9TvfcWrJQPc7Zy7Ab1M6j+5EI1zT5vfT8KT1+qrnnUV/Yu3pXDw36d+QqH/Rex2X7qzHU732q15t8="
+                },
+                {
+                  "id": "security-residual-risk-light",
+                  "title": "Residual risk / Riesgo residual / Risco residual [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcuI4EP0aqnYfqLJlm8sjxoYkAwnhTl6mZFsYBdkysoJxvn5lIy4OZBNSM5PdmfBASa1WS906p9VySWsGmzaD0aJLPURKQHGgu/QZfQq9kmaVACgBrZX/8rYSQR9tB5StwGdYaqoHwQA/Sy1Vqrk0DJHLC5qQMZrEBVEA+aJgPl5AjyZHIs0uaU1GKd+2gk0TkWzfu13IeSXQekVB3TnCUMjfOSdG7hPDPC0zFGPvCZIyw/Hy1JC0HfOUSP8XPCCipZQ0M1lgjgYRdLOhRMRcyOY05C0YYJIKWYNhSKRQRhAost+khLLcpKbWQEMHmRwTciSXx6SZMWd0iY5GgFHRbHM/MsFeHuXMRiz2g0Nf9Gqil587ypxWRQ8yV26jds5qU62aajYizpZDHCIm57mUEBjF2MmDkHmwDcsaMY42xUjJwH7DO7ydifAakie0QyPYHVEb0QBxlgqFTeEY00Ivkc6KnqZL2QJhf7E7spoUQolEf2+3gAnRkLC4BCJlBjE5xcm/4el/C54XFvfwKFoMaYi2mMnyATxgpIi9CxDjIZcyyDENz8Jln3vkWoVE8jaMVHCCI+MMiozKz0SRAz0flT0UiS18geliMB0SWe4FzVbimZ+a8blQU+tFrNVPsXYmZRnKT8fan4kyYU6z6j8IZa/fl8VdfXK2UytFCBr/AQj6JI3+xEQngfZO9InSOMraMUehi8lf4UPHsem1b1/D+SKMraBCWCxOwPWnN11lNhsONGa0Aislz9N7q3onhq7WibvoWHZLVUyqmjfgOhq27YE+a/G7+3aiNREG06tJH92yh/6Nc5/Genvq3bdv+Z3OBgnpdEg6UpVZHbK0MQ7Q2litTNpzNqAxY22U0qFY5M6YdJfQWbLJqjd2rGRaNQdY78cBXxmPQSfqVjVvOhxCu4NGPaezKQEz7Yg/3XpuGEPUqd8oQJ2Nu6wx6VrW6Ntorpo1r9p5cIJbWwm5LdbAtLla8lU388m5Wo3F9NnIih8SlwrRlLPH2dzAo951j1TG678voCf4XHoCvUBPoJ2pak/puZNdRk/qPGZPtDfpydNIXhAEOohsdftSRUgPrMzHv6PwbRW50T5GsU8zhb3uQSniO6XYfV2n7LDX1Ypp6LdPLgKv/IIcc7TRnAmQYD87O4LmvGD7jBd7+uRGZMAuvNu2cPoITWrKW4UU0M/wRAcf4YnoSqpcRJsQBl+0+c1pk8Xqbdr8cnq8eNNWK6e3iHKuyvsR9Hhv0TfPvul9PW7fUfh9ZjlSffFcqJ4WJLukWihIPgikw4fefOzoS7Vm/wM="
+                },
+                {
+                  "id": "security-evidence-light",
+                  "title": "Evidence / Evidencia / Evidência [light]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbd6I6FMc/jWud89C1JHh9FERbW63V8dK+nBUgQjQQJkRAP/0JGC9U22rXzLhmpj6RvcMm2fn9txsKqu4lbQYDt0ttRAqgaEJr4TC69O2C2iwAUABqK/tl18UAOmjjKG4MDsNyprI3DPFazlLkNIv6PrJ4biZkjMZhzuRB7ubChy60aXxgUo2CqjNK+ebKS3RE0nVvVyHvK4DWGxOU7UYY8vmZ94TIWjLMVzcowjbyLXQcQ4YN+YrIrbvcI+KqWFC12MUcDQNopa5YpFvYZtTnLehhshK2BsOQSKNMHijKsU4JZVlIVamBRgmkdkzIgV2ekKqFnNEFOvCAckU1tJ1ngu0swWmMUKwH+44Y1cQoO3KU7lcRI8gsuYzaqai6UtWU1COOlUPsIybvsyghMAixmSUh3cEmLRFiHCX5TMmc3uMtavnkRpAs0ZZBsD2YNqIe4mwlJiS5w1vlRrHcpxipJWlzEXbc7WnVpBFK/pxd3BwJ4kLCcCYYNwxickzHGwD9trS8irjjIR/Rpz7aQJJqH+6hyMN2ASI2siiDHFP/JCS7OiOflSsaH8OjgCN6yifYKVd+EjsmtB10Y6NAPP0LoUsQ2terbBc0fRJP96mWrwuYUs8TVj8m7ER5Khd/JmF/HVsinNqs/yC23v4zzK/qypVNqeTBK18XPIesgr+sqEm8zmRONLpBeh1ykQZM/uEvA9Ogd3HTGE+Lap0aA9hY3tXuB8Pgrj1qaupLOCQda6X02rMFSR4X9TAmzfRkhr7j6g8jGEfQGIVI1+zOwovuvxvtdm+CE9OALUuBYxHpcb5c2sSn7lCJKNfj+Xq+TrrfKpNKmTW0oas8zcejALHpQwKmjdVYf3wOommyWHul78miSZhauRdPFJi3Gndd9NQeTud1rAnp2LeDQW8NWi2y6C+/ca9qqIkDJ8uGtbL0ydrszAfrMSDR7VNpPX72kka3Fc+i2JiAl7ndK72YtybSZoA8l/mjgE+rTh6mEau3691RLzK0vtrvdMp2L2Dx2hA398UKBk/WQ9V1Rv1/LxApuK5IQSknUqCe6F6PRbq1XSZSas7TF7D3RMpXgRQggSYim2lGTpmZ4z/kv+MLcz4MD50B3zsLulpoNI5n3JjsrUn5avMnFxLBIr+gnhwsNKMcEuykZ0TQjOdin9jFThpZEJmwC/+9Nrx8RgK14kcNEiid0EAJfEYDYihlcK4kfOh9SeJ3l0Sapo8l8cvRf/X2Wa0cV//iqR7tR6B/Rss2Sz+yfb2Gvt+2XbN5qL5q8avH7cO2TObah0/is//omvkOvhqrxv8="
+                },
+                {
+                  "id": "security-trust-boundary-light",
+                  "title": "Trust boundary / Límite de confianza / Limite de confiança [light]",
+                  "w": 886,
+                  "h": 546,
+                  "xml": "7Zbfb5swEMf/Gh4jgU1SXhOS9GGdNCmT9jgZuIBXYyPjNKF//WxzSaFJNzpNmiY1T77zl+N+fVACmtane82a6rMqQAQkzFj+WGp1kEVA1wEhAaFb//PnsGEl9Bdh7yg1R2X04tjxZ1RFKMuVlJCbkZJprY7tyFUzU43CtxUr1HHgopuAplop05/qUwrC5X3OAp8LyPYNQXQuRIM0E59pIT9obrqZ0YfWzDLXHqa760gYvDWdwAZUphb2FAZ0day4gV3Dcnd1tE23vr2SZstqLjrrW2rOBDqxhSREO1VCaR+SRglZxsT5uRADP86Jrlqj1SMMbsh8QTery803Xvg2uxitzYfL0lqJtfzgwVUdWYvpHNOIX71NKgm3XpSu43TuxAVrq0scZ3xhxoCW/j0knFuvXQnDuASNqlwJwZqWZ751ru6+mU+gDZzG/cV5fOLnNb01mCcmDnDeYnIe7T2oGozThKfR+LuRdcQeWStJ0FcBLyuc9DxGJ8MNLi9xR7tkD7hO3lTZD4fBb1drVgEr3Fx8NMEyEL3+q5M5TkelesF3kBM0mO5DkNJgua7tStq7AnpG95zJZzbUN1jvA78h9THuXulnmZ72yJi1IUa/5O2/hctusZnCETqHibpgTPDSDVjA3oxin6vYYWOi66ouXL4DqX7phl9vlgl4/Sm+BVTP24WoaHGNFF1cIxXHf0KUNRGq9wFmugY+6Pqgy/KSTKFrkNOcLOK75T+iaUGm0USSv0CTNV/+a3np4M8i3fwE"
+                },
+                {
+                  "id": "security-security-zone-light",
+                  "title": "Security zone / Zona de seguridad / Zona de segurança [light]",
+                  "w": 886,
+                  "h": 546,
+                  "xml": "7VZNj5swEP01HCOBIQnXJE32UFWqlEOlXqoBZsFdYyPjbML++tpmQmCz281Wlaqq5eR58xjP10ME8aY+3Wloqk+qQBGwMIP8odTqIIsg/hAwFrB45x9/DhsosXeEPVBqTszoAuz5E7EiouVKSszNhAlaq2M7gWow1SR8W0GhjiMo3gbxRitl+lN92qBweZ+zoPcCtnuFEJ0L0SjNje+0mB80N91sODwpideBKHZrOkH1V6YW9hQG8fpYcYP7BnLnOtqeW+xeSbODmovOYivNQRBIHWQh2RsllPYh4yhlq4Q5nAsxwmlM8bo1Wj3gyMPmi3i7HjxfeOG77GK0Nh8uS2ul1vJzR1d0ZC3QOaWRPLtNuupfuCgMl7vV3HoKaKshjjM+gzGopb+HhY5iN8IAl6iJlSshoGl55lvn6u6b+Yja4GnaX5rCRy6fD+gyl0cQBzzvMDsP9g5VjUZ3lnCaDL+bWEdqkbXSlLAKeVnRoOcJgUD7Ww5xJ5tkD7RM3lTZdyeCtxZrViEUbio+mIAMRU/fE8uil0K9/xvKtymU61clwYIF+laWll5AMSY25hUiyGATB6slTNmzTN/ywlRbY938TF9/rZjs1ppbdEPgOFEXDAQv3UwF3ptJ7HMVe2pMdF3VoMN3SKhfs/HHGjKBz7+8LymoF9ggoWhxraF4ca2hJPkVCVmTVPQuRZmuwf9y+jflFKW3yGmU05wtkuXqD8lnwW6TD0t/g3ysefmX8tTRz2C8/QE="
+                },
+                {
+                  "id": "security-dfd-process-light",
+                  "title": "Process / Proceso / Processo [light]",
+                  "w": 226,
+                  "h": 166,
+                  "xml": "lVPBcoIwEP2aHJ2BRK1Xpeqh05nOeOixE2CF1ECYJBbo1zfAokTrQU7Z93Z33u4+CIuKZq95lb+rFCShQcyTU6bVuUwJeyWUEsp2/de/g4pnMBDBAGRaYGZ4BQ7iF7NCTEtUWUJivUyutaqNBxXc5l57k/NU1ROIbQmLtFJ2eBVNBLLTParAOkJ3DxLCcRANpf2/RsXfndZrjYHkrIVtZ+kxnVVaJWDMUCN57NbWJ33c4V9QPqbMlFJTqrJe1Q03i/U97Y86nQ3HNbaVeJLcFp3igLBNnQsLh4onHVU7GzjsqEq744WQrcPWWnCJIB6VBhhHSqpBCgtXdD2nHS6knODoHLYxVqsTTBi6WLLt5sJ8irQ/fNfDOD2izFy0cpGbSFQGnum9oMv5y/pGddd5WMUPaAuNvx2875sYbX9zaNzvHlQBVreupPGs03pRjdO46ILlILJ8vMkSQY4myC59PR+6B950DNGZY3j9D/rUyY/Mtn8="
+                },
+                {
+                  "id": "security-dfd-entity-light",
+                  "title": "External entity / Entidad externa / Entidade externa [light]",
+                  "w": 286,
+                  "h": 136,
+                  "xml": "lVPBcoMgEP0ajplRSNJcE2ty6PSUQ48dFKI0CA6Sqv36gq6JtE2n9bT79u26PB6IJFV3MLQunzXjEuEoo/m5MPqiGCKPCGOEyX74hjiqacHHQjQChRHAjG/AUXwAKwZarpXiuQ2Y1BjdNgFUUVsG45uSMt3OIJIikhit7RhVXcKl33vaAvoQ3t8hxNNBDFf25x6dvfldbz0Nzy9G2H7BTmzh2lw4tkiaOdUGTtpZbhT1v/rGeOXqLyTQInUVRpnnjPQ5qbYBid9jLTLzGzHUZi4G6NPYXsIdlrbyZ4wQ2bWlsPxY09yXWucbh520sntaCdk7bGuEO90IggtwBHmipR6XIvEGb5fY40LKGQ5WI7vGGn3mswperUm6u1ZeBBuc4mc0bh+hCpdt/jNxhdfLh+2XXf28UYB3bizvQk3ABk9ieh2hH0DUA9cVt8ZBURcYrA+yFo7gMrwBrOSiKKeLIABS8EVxnRu41QVwkVMK/p3S22sZqLPnTtJP"
+                },
+                {
+                  "id": "security-dfd-store-light",
+                  "title": "Data store / Almacén de datos / Armazenamento [light]",
+                  "w": 286,
+                  "h": 136,
+                  "xml": "jVRNc6MwDP01PmaG2G02eyQ06aHTy/awx44CCnjrD8Y4S+ivrw2iwZ3NdHPIWE9P5j1JwEShL48O2ubZVqgYz45QvtXOnk3FxAPjnHFxGH/jOWuhximRTUDtJDHXV+BFvhNrTbTSGoOlT5jgnO27BNLgm+T6roHK9gtI7JkonLV+OulLgSrqnlVQHeOHG4T1bMSh8f+uscc/Ueu1psPy7KQfVtWpWnXeOpwqFBxD00bKA3iIer8kX9F8k6cG5EpDyQrB8p8mJCuMf+BttyS3JDh3Gt7RgA4WbEpYHd0NTtqOpX9qSecHRWNrvI6+MiZ2fSM9vrRQxlQfViVgJ2v8AbRUQ8ByJ0ERSIPnGcWFVXbSI9Zbnt/xiEulFjhtl9h13tk3XGT4/Ubsd5+Z37IalyPe0QU90tQh2saogTY+NnjyQcuvMDwwdfSyU3jyZMTJupnP/63hnm/ufuRf3EUFU8v+ovN4SbtIu/Ik51coWRqawiNajd4NoeCSLOGQRD15DhHfEtYgGYnPFAQCrVH9eW+y0eFAk59D2vE5vL5RI3XxSRD7Dw=="
+                },
+                {
+                  "id": "security-and-gate-light",
+                  "title": "AND · all / Y · todas / E · todas [light]",
+                  "w": 186,
+                  "h": 106,
+                  "xml": "lVNNc4MgEP01HDOjkK+rMSaHTnvJodNTB5UqDYKDpGp/fUHXBDv99MS+fbvuPh6IxFV31LQu71XOBMJBSrNzodVF5ojsEcYIk8PwDeegpgUbE8EIFJoDM7wBJ/4OrBBomZKSZWbGpFqrtplBFTXlrH1T0ly1HkQSRGKtlBlPVRcz4eaepoA6hA/fEMJpEc2k+bpGpa9u1ltNw7KL5qZfUJkvCmrYWCBoajUbGNHD3nWIMdpt3Grul1fKM5N/YoEWTz7HqJw2PquGoZNfWItU/0Sci+OrAQI1phdwiaWp3JoBIru25Iadapq5VGuNY7EXJc2BVlz0Fos0pwJAsAEOII6VUONQJNziaIkdzoXwcPAa2TVGqzPzMni1Jsnumnnk+WAV16Ox83BZ2GhrI12qKr00/+m9wuvlJvo0tes8SvHGtGHdXB1wxB2fHopvDRD3yFTFjO4tv5s5rZ9FLazium8BKxkvyulCAgApGKS49p3Z1h7gQqcQjDyFt2czUL13T5IP"
+                },
+                {
+                  "id": "security-or-gate-light",
+                  "title": "OR · any / O · cualquiera / OU · qualquer [light]",
+                  "w": 186,
+                  "h": 106,
+                  "xml": "lVTBTsMwDP2aHCd1CYNdt7JxQGgSCHFEaWfaQNoMN6UrX0/SuixBIKCn+PnFsp9fykRaHa9QHsobswfNeJLJ/KVA09Z7Ji4Z54yL7fAN5+QgCxgTyQgUqIg5PwF36p1Yc6Llpq4htxFTIpquiaBK2jIq35Ryb7oAEhsmUjTGjqfqmIL2fU9d0D3Gtz8Q5tMgCLX9/o7Jnn2vpzsN5C0q288MzgppYeRrmTnJBsLu1t9POVtf+MHqPmA8Qv0XEgmxCzl5K/VrqwBlSD1Q27v7kPs6cAFj5izD38ixTKEuJFVje03rLG3lJ06YWHelsnB3kLlPdc5CDnsytd3KSuneYStUUhNIhuAJxanRZmxMzJd8dcY9rrQOcHKdWDcWzQsEGb44F5v1Z+ZB7QfT+BqN60fVhYuWLsLSVFnb/Kf2gp+fXay+dO0rj1K8AVo4xuqQN67V9GQCk5C2V2AqsOgWnhwjy/VR1NEkvviSsBJUUU77SAiUZJbis27kX3egfU4hOXoKT+9noAY/ALH5AA=="
+                },
+                {
+                  "id": "security-data-flow-light",
+                  "title": "Data flow / Flujo de datos / Fluxo de dados [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb4MwDP01HCtBsm69Qld6mCZN6mFnFzyIGnBl0lL26xcgKaX70DjFz8/PnwRyXV22DMfylXLUgQj3kB0KplOdB/I5ECIQMh2+4R0eocDREY5AwcoxownYqU/Hihwto7rGzMyYwExtM4MqMOVMvikhp/YGkptArpnIjK/qskbd1+2rcHGBSH8hRL4Rxtr8M6bB7MTKdIscDCw+tK3om4jTbUynXe+lqbR9hYFM2lIZ3B0h612tnbfFNOxRv6t86Dh67GkfVJsUKqU7C8WsQDvQDTRaOXtNmnjIIqOViB/sXJLGMB3wxhOGT2m8vHp8KuFzJ9dV3wS5ZcsE8wJ3rhliU1JBNejNhCZDKPYjiqwFnPkq+wxY53G/X2vvNWWHEUqV1o4/jqvPMp+fG/WL8hd4N/Mz6BP62xR+YVukCg13lsCowajzXBbcnRVX3jX0jZTdoQgvI8NfQzeacjkXaOjEGbqYu6u5U7IL+FPKABdofpKyj5uWJmg4S29OP8FIn/5iufkC"
+                },
+                {
+                  "id": "security-request-light",
+                  "title": "Request / Solicitud / Solicitação [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNLb4MwDP41HCdBsla9FgY9TJMm9bBzCh5EDbgzoZT9+gVIeHQPjZP9+fPn+IHHo/J2IHEpXjAD5TH/JNJzTthUmcefPMY8xpPhG2z/InIYA/4I5CQtM5iBo/y0rMDSUqwqSPWKKYiwrVdQKXSxkq8LkWG7gHjs8YgQ9WiVtwhU/273CpvnseQXQuAaIaj0P3NqSBuSunsg+Gig1t8lrGqtO2U7L3SpjOV7PGwLqeF4EWkfas20DabECdSbzIZ+g21Pe8dKJ6KUqjPQnqRQFrTjDHbWj1AhDVV4sGP7RzOVsNaEZ1hE2GbL43CKuFLM1Q6nRS+S7Kp5CFkOR9sMki4wx0qoeEbDIRX6AQXGE5S6V/YVoMr2/XaNf1KYnkcokUpZ/jiuvsp6fnbQz9Ld32riV6EacHfJ3LIOgCVo6gyBQAktr2tRYW8sn3hT6itKs0Hm30aGu4RudPlmLVBjQynYnLuLuVPi/t9SWlAO+icpYyxamqHhJJ07/wAjff6DefwF"
+                },
+                {
+                  "id": "security-response-light",
+                  "title": "Response / Respuesta / Resposta [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6QwDP01HFeCpB3NdZjO9FBVqjSHPbvghaghRk7mg/31m0ACQ7ddLSf7+fk5/iCT++72zNC3r1SjzkT+DtVHw3Q2dSafMiEyIY/jN9p5Dw1OgXwCGlaRWSzASf2OrCLSKjIGK7diAjNd7QrqwLUredtCTdc7SB4yuWciN1ndbY86vDu9IuZl4vgNoUiNMBr3nzkWqzMrN/xgtD0Zi39rRFnrBh1bb12nvZVnsry2yuGphyqErn7cHtPwjvqnqseGi02g/SLjjtApPXhoxwp0BOM8i23096SJxyqy2Irdgx9LaR3TB95FxONGHso5kkqJVLucN32XFHctS6wbPMVmiF1LDRnQhwUtx1QMEyq8B1ylV4YKaOpdWG/I7tF4pAbbzuzgvIFzyD70tPGDe/DoNMJQeT3TOP0XlY5yvYYL6DOmaxVphc9IHToePIFRg1OXtSrEy2tm3pz6RsqvVeS3iZHuY5hc+bgWsHTmCmPOpzv6pCTzf0s54AbdV1LeuGtpgcZDTe7yW0z05b+Whz8="
+                },
+                {
+                  "id": "security-control-flow-light",
+                  "title": "Control plane / Plano de control / Plano de controle [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6NADP01HCPBTNO0x8AmPaxWqpRDzw64MMqAIzNpwv76NTADod2tltP4+fn5k0hn9e2F4Vz9ogJtpOIj5KeS6dIUkf4RKRUpvR++4R2focTREY9AycYzkxk4mN+elXhaTk2DuVswgZmu7QKqwVUL+baCgq53kN5FOmMiN77qW4a2rztU4eMitf8HIQmNMDbuP2NazC9sXLeSNhyTXb1bKeqLjpduXWd9+5WrrbziSKfXyjg8nCHvXVcZuWAWjmjfTDE0nTz2tHfJsIfa2E6gLRuwHvQzTZ68nZElHrLo5EltH2Q0aSvFnfDOs3leJ9nj5AmpVMidTtu+C/L71ikWJR58M8SuopIasLsZTYdQ7KeUiAWchyr7DNgU237FYh8t5SeBCmirid4br+AcciPIRib3IOg4wz71cqh+BT9NuMyvu/gAe8Fwtirs8gWpRsedEBgtOPOxVAZ/guXEm0JfychuVXwbGeFQutHU66VASxfO0cd8OqhPSjr+XsoBl+j+JiWPu5ZmaLjYYM7/x0iff3C9+wM="
+                },
+                {
+                  "id": "security-identity-flow-light",
+                  "title": "Identity flow / Flujo de identidad / Fluxo de identidade [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNc4IwEP01HDsDSbX2KFQ9dDrTGQ89R1ghY2CdJYr01zeBBERtp5w2b9++/STgSXnZkDgWH5iBCli4E+khJzxVWcDfAsYCxtfd19nhUeTQO8IeyEk6ZjQCW/ntWJGjpVhVkOoJUxBhU0+gUuhiIl8XIsPmCuKrgCeEqHurvCSgbN2+ChcXsPUvhMg3QlDpf8bUkJ5I6vZJZibIGntlqroTctq1bpXrv9ClMlYY8LgppIbtUaTW1ZiZG0yJHagvmXVdR3NL22Ol16KUqjXQkqRQDnRDjRbunaBC6rLwaMGWz2Y2ca0JD3DleXmdRcl88PhUzOeOh3VfBbmF8xiyHLauGSRdYI6VUKsRjbtQsGOKzEtQ6qu0GaDKlnbHNvoI1V0V3CD9xGyi6QjdxN+lP8QHoz8LdQJ/pszvbgNYgqbWEAiU0PI8lRbu5PKBN4R+ojSrZOGlZ/jDaPsnn00FajxRCi7m5oBulHj4t5QWlIN+JGWMq5ZGqLtQ/xz/h54+/tB89QM="
+                },
+                {
+                  "id": "security-telemetry-light",
+                  "title": "Telemetry / Telemetría / Telemetria [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6MwEP01HFcCu932Gtikh1WlSjn0PIVZsGo80TBpQn/92mCHkP1QOXnevHnzSaar/vzEcOieqUGbqfwN6veW6eiaTP/IlMqU3k3f9M4P0OLsyGegZROZxQLszWdkFZFWk3NYy4oJzHQaVlAP0q3khw4aOl1BepvpiolkfvXnCm2oO1UR4zK1+wehSI0wOvlizID1kY2M3wQt9ig8/ikSdQcZbey9k976V57p8tQZwf0B6uA6+Xl7zMIb2lfTTB0X3wPtFznZQW/s6KENG7ARjAMtHqNdkSWesujiUW3u/FzKQZje8cpTFQ/lFDF7UiqVcpeXVV8FxWXrEpsW97EZYumoJQd2u6DlFIphRIW3gOtUZciArtmE/YboAzqPNDB0F3YwXkAE2U0lqfzOo/MIQ+b1TOP4f5p0lTd7+AB7xHSvKi3xCSlyckYLYj7WshBvr73wLqEvZPxeVX6eGelCxtnU92uBgY5cY4y5uaQbJZ3/X0qAW5S/SfnHVUsLNJ1qMpcfY6Yvf7be/gY="
+                },
+                {
+                  "id": "security-threatens-light",
+                  "title": "Threatens / Amenaza a / Ameaça [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNj5tADP01HCvBTLa718Ame6gqrZRDzw64MMowjoyzCfvrO8AMhPRD5WQ/Pz+PP0h00d7eGM7Nd6rQJio9QnmqmS6uSvRrolSi9H78Rjs9Q41TIJ2Amk1gZgtwMJ+BlQVaSc5hKSsmMNO1W0EtSLOS7xqo6HoH6V2iCyaSyWpvBdrh3fEVIS9R+78QstgIo5P/zOmwvLCR/os0jCDout9Fgm4nvQ29N9Jab6WJzq+NETycoRxCVz9vj1k4ov1hqrHj7OtA+0lO9tAa23toywZsAMNAs5fgF2SJxyo6e1HbjZ9L3gnTCe8ixeumeNrMkVhKxdr5vOq7pLBsnWNV4yE0QywN1eTA7hY0H1NxGFHmPeAyvnKogK7aDvv1/tFSefJQBV0z0wfnHUSQnUee/eS0R6cZDqXXQw3z/2biWT4s4gPsBePBqrjFN6QWhXtPYLQg5mMtC+H46pk3p76T8YtV6W1ixBPpJ1c/rQU6unCJIefhlB6UdPpvKQGuUf4k5Y27lhZovNXoLn/GRF9+bb37BQ=="
+                },
+                {
+                  "id": "security-mitigates-light",
+                  "title": "Mitigates / Mitiga [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVPJboNADP0ajpVgpm1yDTTpoapUKYeeXXBh1AFHxlno13eAmRDSReXkeX5+Xol0Vp8eGXbVMxVoIxW/Qf5RMu2bItIPkVKR0pvhG+x4ByWOjngESjaemUzA1nx6VuJpOTUN5jJjAjMd2xlUg1Qz+baCgo4XkF5HOmMiGa36lKHt6w5V+LhIbX4hJKERxkb+GdNivmcj3U1txJQg2H4X8bqtdNb3XkltnRVHOj1WRnC7g7x3Hd28HWbhDe2rKYaOk/ue9k6NbKA2tnPQig1YD/qBJkv/zsgSD1l0slSrWzeXtBWmD7zwxPEyWyzOnpBKhdzpedUXQX7ZOsWixK1vhlgqKqkBu57QdAjFfkSJewHnoco+AzbFqt9vH73D5lsV2iHjxPpE8xH6aT+ZcIRXYz+A3WM4TxV29ohUo3DnCIwWxBzmsuBPrTzzzqEvZNwaVXwaGeEguvGp7+YCLe05Rx9zdThXSm4Hf0oJcInyk5QzLlqaoOEyw3P6D0b69CPr9Rc="
+                },
+                {
+                  "id": "security-depends-on-light",
+                  "title": "Depends on / Depende de [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb7MwDP41HCdBsq9rYe0O06RJPezsgV+IFnBl3LXs1y+BpJS+2zRO9uPHdvzYJLpoj48Mu+aZKrSJSt+gfK+Z9l2V6IdEqUTpzfiNdrqDGqdAOgE1m8DMZmBrPgMrC7SSug5LWTCBmQ79AmpBmkX5voGKDmeQXie6YCKZrPZYoPXvjq8IeYna/EDI4iCMnfwxp8dyz0aGqwp32FX9FXX/VwmFexlsGL6R1jorTXR+aIzgdgelDx2c4A6z8Ib21VTjyNmtp/2jTjbQGjs4aMUGbACDotl98AuyxGMXnd2r1bUTJu+F6R3PIkV2l48ZUyS2UrF3ftr1WVLYts6xqnEbhiGWhmrqwK5nNB9T0WuUOQ+4jK/0HZxOK79gn+1Ec0gFfXNie+cFRJBd6EE74bRDJwl956WmQf8nE8/ychEfYPcYL1bFNT4itSg8OAKjBTEfy7oQrq8+8U6pL2TcYlV6nBjxRobJ1TfLAj3tucSQc3FLF5V0+nspAa5RvivljLORZmg81ujOv8ZEn/9tvf4C"
+                },
+                {
+                  "id": "security-association-light",
+                  "title": "Association / Asociación / Associação [light]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVPJboMwEP0ajpXA7nYNadJDValSDj1PYQpWjScaO03o19cGG0I3lZPnzZs3K5lcd6d7hn37SDXqTOQvUL01TAdTZ/IuEyITcjt8wzvfQ4OjIx+BhlVkFjOwUx+RVURaRcZg5RZMYKajXUAduHYhb1uo6XgGyU0m10zkxld3WqMOdacqYlwmtr8QitQIo3H/jLFYHVi5/gKspUqBU2S+y0Rl63odu29dp/0rz2R5bJXD3R6q4Dr6iXtMwwvqZ1UPPRfXgfZKxm2hU7r30IoV6AjGkRa30V6TJh6yyOJWrC79ZErrmN7wzJPnN9vV1eRJqUTKXU7LPguK65Yl1g3uYjPErqWGDOjNjJZDKIYhFd4CrlKVIQOaehU27G1DJtBrsO3EDsYTOIdshpJEfunRcYQh83KmcQEPKt3lt028gz5gulmRFnmP1KHj3hMYtae/L4Uh3l8z8abQJ1J+syI/jYx0Jf1oyqulgKUDVxhjvlzTFyW/lj+lHHCD7icp/zhraYaGc03m/HOM9PnvlptP"
+                },
+                {
+                  "id": "security-person-dark",
+                  "title": "Person / Persona / Pessoa [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfd6I6EMA/jefsPvQc/ouPFbRVq+tqV21f7gkYITUQDEHET78BoxW1t9qzez17t2/JTDJMJr8ZBiqqFazuKIj8LplCXFEkB7hzj5IknFZUu6IoFUWVdbmpNIuxFAEPbhTSRuBRJFbKr4IhWotVsljmkjCELiutBJSSNC6JAsD8kvnYB1OS7onURkW1KCFsMwpWFsS531svxL4Kd/j0Anl7EApDduaeGLoJRSy7iSCNSXhsQRiNWYbFwX0WYD6SKmo99RGDwwi4uSrlweayGQlZEwQIZ1x2SxHAQihCp0hibhFMaGFSbcpNvVnL5QjjPbkiKbaWr48ZJXO4p6naltls7jRjNC3Cq+QS7g8KPT4z+ay4cJifVuYzQF3hhnnKas22tMIqv1QGUAip2OcSjEEUI6cIQu7RJixLSBlclSMlItpBW9D2Q7sEOIFb/pTtpdxBEkBGM75gVbq4rDRLxSn5TNWEzIfI87d3ZQohEOx5O7slCvhAgHAWFDcUIHxMxkl0/lhODizuSChbDEkIN3jkOQ9ecShjdgEcU+gSChh6A5BdfRHPKhWL98GRlSNy9BPc6MZv4cYBUw/eTGHEn/2Jz/n4vFap4hQkfxLLz6nq14VLrpXpqh3TdaIs6dLvo+sv40qRVE2v/iKu3n79lb26ckWTjTJ0+jWh83AW/VXFTKB1Jm+8qY3yccxg6CL8BT+3ew3SSu3WqC+tZcbD3Ute1EXPmg/p0F7YXvWH3B5kHnmJkmH/QQse9HmGvjF3HI8asv3w1M2a48bAeNKDxgIYydCng+40IzgZawtXHrNHf9k31u0JHlfdydpLUcPMkmeNuvymm6vb6MmYR4vnYRjIa3OKpS7+/ogtp2aOLH7N9QhNWxjkNCj1uT9Rtbs26yC9aywDi3SccazO5u73yep+VfvWe9TDmT1wbp1+OLp/0tJRpybNH+jieWW89HqJZxkpt5TUVW+S3nXW1n23BRy99aitTdK4N7V04MEfXtdfTrojbVavtQNv0DFHNuIxt79ekJDKdRNS0UoJqagnutPjhNzKLktI4rzkH1dvJyTLIvESwMCBeLOov5eFhfgfGL6pifc1YF8Vsa0qjsmB5sahh8pyBfn/lgdOHLugSuw5KufbAUZefhsYzljJ9olT7BKgMCICduH7aMPFR0A3pffaHUU7QbqmfIR0PhWwnwd+CIJP8P8U8PMgvQ/+fw74wddi1Tiu5NKp3upXAP5uqzXLf4V9fjb+W7t1zSagetCWV4/bgG0hLLUBH0Tn9cdoodv7s6s2fgI="
+                },
+                {
+                  "id": "security-administrator-dark",
+                  "title": "Administrator / Administrador [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfd6I4FMA/jefsPvQc/ouPFaRVq9PRjtq+7AkQITUQDEHET79Bo5XKrLVnZrs707fk5nK5ufndmwsN1YrWNxQk4YD4EDcUyQXeIqAki/2GajcUpaGosi47irMdSwkI4G5B2gkCioSm/CIYo43QkoWaR+IYeqyiCSgleVoRRYCFFfNpCHySH4nUTkO1KCFsN4rWFsSl33svxHMN7nC9grzfCIUxe+MzKfQyilhxBfwIxShlFDBCTw0J2ykrsNh/yCLMR1JDbechYnCcAK9cynnMuWxOYuaACOGCy64pAlgIRQQVScwtgvkLS5OqIzu60yrlCOMjuSIptlbqc/fIAh6tNG3LdJzDyhT52ygrpYT7g+KAz0w+2547LDct8xmgnnDDrLPasi1ta5WfLQMohlQ85xGMQZIidxuE0qNdWFaQMriuRkoEto/2vNVEeAVwBvc0KvsjuoEkgowWXGFdOcaiMsvFZvlM1YQshCgI90dmCiEQJAYHuxUm+EBgcQkiVxQgfMrJP/H0v4XnlcUDHlWLMYnhjpmyHoAXRqrsXUCMDz3C44dIXIvLofaId1UKyXmMZOWEI72GIt34mRS5wA/glQ8T7sInTBfD9FLItrsg5ZtYuU9V/1jU5FaVtdYpazUlS5d+Omu/J2WKpGp68wdR9v37surVB1c72agiqP8HEAxwkfyOhU6A9kb6eGuclOOUwdhD+A/81Bt2SDe3u5N7aSMzHvxh9qwuh9ZiTMf20g6a3+TeqAjIc5KN7++06E5fFOgL86bppCPbd4+Dwpl2RsajHnWWwMjGIR0N/ILgbKotPXnKHsLVvbHpzfC06c02QY46ZpE9adTj5+6sr5NHY5Esn8ZxJG9MH0sD/PUBW27LnFj80NsJ8rsYlGwo7UU4U7WbHusjfWCsIov03Wmqzhfe19n6dt36MnzQ47k9cq/d+3hy+6jlk35LWtzR5dPaeB4Os8Aycm4pa6vBLL/pb6zbQRe4evdB25ikc2tq+SiA34JBuJoNJtq83epFwahvTmzEY27/eUF6Kh+bnopWSU9FrelqT9NzL7ssPYn7XH6inU1PViTigsDAhXine32ak9vVv2B8TiF9reBXFRJ2VuHKpd/RqRaeX76ccELZBVXlyFG5fBxgFJTnheGcVWzX7OKQMFsjImAX3mY7gN6TGKZ0rnVStJrM0JT3ZAafiuS4KFFiEH0myi+XKGWszifKv54Qr75bm8bpTSHVdXI/IiHe2tjNy/92nx+wb2juPrLlaL76JGieNh37MlppOt4J0svP3O3a0d9otfM3"
+                },
+                {
+                  "id": "security-group-dark",
+                  "title": "Group / Grupo [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhZc+I4EIB/DVW7D6myJZvjETB2uDYEMlwvU7ItjIhsOUJc+fUrG3E4kA2kZobdnTxZ6m61pNanluQcrIZrh6N42mY+pjmguch7DjhbRH4OWjkAcgDqpm4DOy1rMQrwVqFtBQEnylI/CHrkVVnpysxjUYQ9kbFEnLPVPCMKkZhm3M+nyGerIxGs5WCVMya2pXBdxTQZ924Uql1ODvi8gb6bCMeRuLDNHHsLTsTmLolMfOpA+ZyLDVXznoqQypKWg5XVlAjci5GXqFYy1lI2YZGwUUjoRsrKnCCqhCpyQFP1KqOMpy6hrdumXUrkhNIjOdCAZST2c8HZMz7SFKxq0bb3mgHx0+iCRCLHQ6JA1oqylq43TiaryxrinhpG8ZzXklU1Uq9yTQUiEeaqnccoRfGcuGkQkhFtw7LEXOB1NlIqoE2y4+wosktEF3hHH9gtiYNZiAXfSIN1Ztk2mdpKTVLWoKFkU0yC6W6pikqIFHnB3m+GAVlQGFyCxB1HhJ5ycY6b/ywkbzzuMch6jFiEt2wk+x0dWMgydgUZPvYYR4Kw6Cwe+9yi+sokio+x0cEJN+YZasz8z6DGRX6A73wcy66/4LkYnkOCSmfBkp5EMk9o3hYtvZRlq3TK1pmUZGo/ja3fiyqgQcMs/CCq3j/3sqO6cTbT81nkzBsiF9BN/DslMgXWhbTJq2yclOcCRx6hf/D+U6vG6iurs0EwBDNDwPuJ3pt/ex6icvephPVOrzaKkT/p9p7DgVt4MNrtxnQYur0m6d9bo7ZTc+pyiVYra9Qa6HRMfVRzJ33bfSSLvKh7/WYbCjzhdfpAudDdgdUccdDPg8Yw7D+U7fvWN+I7omn6DigYpUrD14zHwXJhw7/8lxbsVgYtwTZDs/goe6n17Zca7IS9eNnwQJGPl+tqY2bQdWmC4mKJrmqDJ0uufoXXu8lnrc3oWvcdD4NFb1QW7ehltty0Hsqt5rjbZvjxFXXmwbgM3Yo1aZadeljsESIbTl7z7WbcqZg+SmbXMVjD8mWhHC29ZxgEeLrsP3hSUH0cJ/bOkFSsUs2pmOX0oQCtP6/YvuC22xcYme0L4Jlb7On23cmu277MnSVPsHe3r9jE6sCgyMV0a+Mc9mwq/Y6j9xTznWIRs2NFLN5V3Ln8jS6baP63aUSSJq7IJkcD1ZPmiJIgWQeKJyLj+8ws9uCnTlTArjy1tkB8BvCi9tGVCBhnCDfAZwiXVQX5RcBHKPwC/l8PfBKjj4H/5WC/eUcW8qeZWzt38/oRYH90EZsk/8e+HpT/cBm75ZFfeHNlL5we+rv0lzn0PwnO4Wdpqjv62wtrfwM="
+                },
+                {
+                  "id": "security-workload-dark",
+                  "title": "Workload identity / Identidad de carga / Identidade de carga [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcqM4EP0aV+0+pAoEvj3aGBJn41xsB2/mZUqAArIFYoUcjL9+JSxfiD2JnZoZ125SlXLUrVbTap3TaqgZVry4ZDCNBjRApAY0D/qzkNF5EtSMXg2AGjD0uu4ApxxrKQzRakJbKUKGlaW+VYzwUlnpysynSYJ8XrGEjNE8q6hiyKOK+yyCAc13VIZdMyxGKV+N4oWFiIx7HYVaVxMBHzbQ1xthKOFHrsmQP2eYFxc5ZTNCYbDvQ7nNeEHU1iMeEzHSakY3jzBHoxT6cioX6Ra6Z5pwB8aYFELXYRgSpVTJA5qSLUooK10aju7UnbbUY0J29EADPVPaZ5zRGdqZafasluNsZiY4KBMMpEbEg5NQSC0hlUeO5H51IUHmqzBah7xaRsdxpJ04Vg5xgpha51NCYJphr0yCjGiVlhfEOFpUM6Vy+hdeQ62a3BdI5miNQbA+mEtEY8RZIQwWlcMrKlKu9ikkw1S6COEwWp9WSymhwl+48VtBghgoMBwJjAsGMdlHxw8A9J9FyyuPGzxUPSY0QSuQSO7DLSiqYDsBIgHyKYMc0+QgSDZ1Rj2rUjTeB48O9tBTP4CdeuMXYceDQYguApSKp39B6BQIbetVuQsqn8TlPo36eQGmt6sIa+8j7EB5qmu/EmGfDlvAAm2z+ZOw9ePLsBrVmSub3qgCr35e4IWkSD9ZUVPwOhJzotFN5TjjKPEx+YO7w6FN+6Hd025FuvPo1llazW4xiyd+J0wDkabucBT1skVy1XoIwJUpFIYH7I7mjdL4DvbNrjfsFNezCFx2eD8d6zFGE2nl0vmdEy04cwe69xhMO07zBg8JNkbTW1tb3N80mrfDIJ95D3eMam7/2xXviGUiivpT99oc+K3Jo5AvG22rRbORzcRUtzEj3efZzSB+8PpTb6CZdYrnnRcRe5e7Cem7y9FjpN1kyVM8aUd/J3zccqPmREwjpo/dJRejOY4NltPHRjEVEp2JnwFyl+wfmFn2k4W1PJzcfxNxuK1xX/zzPE2n4+Davp5npt29u0+sa3FcjjOZgo48EvH35wmUBeelLDArlAXGgV52n7Jr3WmUpd5Uvo69RVlepOqqINBDZGU22fBUrBQ0lrfs1uY7So4zU7H2y7mgtAuQzBhkIdy1TPkrS/SG6YXH3rWuFqz/cy0SAOYnlKSdQHW5HBIcytMk6JlXfB/YxYZPpROVsBMvwBXIPsKblvZejwXMA8QxwUeII0TFnWN5lMD4i0efkkcyTe/z6Lfz5dVbb7Oxf89oh3rDn8GXI1rFZ/lx7+v19+128ZxtSvPVq0Vzv1FZ19ZKo/JB+Gw/9pZzO1+rDftf"
+                },
+                {
+                  "id": "security-device-dark",
+                  "title": "Device / Dispositivo [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdcto6EICfhpmei8zYsg3mkj9TcmjIBMgBbjqyLWQV2XJkgXGe/sggCA5OgUxbpm3upF1pvVp9u167YrTCdZfDOPjCfEQrQHOht8CcLSO/YrQrAFSAoVu6A5zNWIshRluFthVgTtRK/UUwJM9qla6WeSyKkCcKKyHnLE0KohCKoGA+CaDP0gOR0akYLc6Y2I7CdQvR3O+dF2pfRTpcvkDfHYSjSJy5J0HekhOR3fhoRTx0bEEZTURG1cEDEVI50ipGMw2IQMMYerkqlcGWsjmLhANDQjMpa3ACqRKq0AFNzVuMMr4xaTi6Yzn1XE4oPZADDbTNfH0iOFugA02t3bIdZ6/5j/ib8IJcIv0hEZYzW842F47y0+pyBrmn3LDLrNp6u9ZpSY28VAFJhLja5zFKYZwQdxOE3KNtWFaIC7QuRkpF9F+yA+0wtCtIl2jHH9hdShexEAmeyQXrwsVlhVmqTilnhqlkASI42N2VrYRQsYf3dgsUyIEC4Swobjgk9JiMUnR+W05eWdyTULQYsQht8chzHr7gUMTsIjg8xqEgLCoFZF9f1LMKxeI0ODo4Iscq4caq/hRuXOhjJCexfPYHPufj81KlNqdg+ZNEfk7Dui5cer1IV/2YrpKyZGk/j66/jCu9aVhm/Qdx9fbrr+jVlSuaXi1CZ10TOkyz+K8qZgqtM3mTTW2cjxOBIo/QT/Fj33VYD3fuU2iEUexFTEammdaHo36/g60RqGfaEqGIVGdrNO1601noP9w+9arUeiRpMwl9vMbZxGmGHbkv4K3l42DQywz4NK7exbNxNejGWY35swV/yq/ccUadkTbuhGu/C6G5mGjd+N7twqQVZp/Xz3A66zfaUNzN7wdiGE3T5QItwSgYJYY5vOW37ayqo1l9/KXp2oPU/5yHvDc2FpOG5QAERPX2IcDPdP4wkt4MYuKGnCVBa3QX9uu9+RMOEmB32TLQkB3gTj2ZjpI5XtmPDbaa9E1zLB2cYDLHDRmjfy5IQXDdFARmIQWBUdKPHqfgTnZZCjL3W/459XYKiixWCUahi+h2Ufsg7zbiryh6U6P8aZMkZgkRZMUO1bE4ob5xeemKYgX5c8uD5E9cUCUOHNXz7ZASnN8NRXNRsF1yin06bIyogF34PtpS8h7sbe1UuwPMEu5N8B7u5VShf14aRDD8SIPfMw3yIJ1Og1+O+6tvx1r1uMprZZ3Wj8D9ZOM1z3+MfXxEfq/5umaDUHvVpNeOW4RdWSy0CO9E5+U36UZ38J/X6PwP"
+                },
+                {
+                  "id": "security-identity-provider-dark",
+                  "title": "Identity provider / Proveedor de identidad / Provedor de identidade [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtc6o6EP41ztz7oTMQ8O2jglBt1VqtVr+cCRABCwRjfIFffxKMVipnqp1zTu+d9lt2s1k2u8+zLJQULdyZBMZeFzsoKAHJgvaLS/A6ckqKXgKgBBS5LBvAyNZSDF2035D2Cpf4wlJ+VQz9VFjJwszGUYRsmrOEhODtKqcKIfVy7lcedPD2RKW0SopGMKb7VbjTUMDjPkQhzpVYwMUG8uEiBEX0wjMrZK+JT5Mb32GH+CImeMMEcu5M+F/RJBA58GgYsJVUUppbz6doGEObb21Z3plujiNqwNAPEqZrEB8GQimyCCQhazjAJHOpGLJRNupc7wfBiR5IQFe5/YoS/IJOdqq6VjOM487Ed7JMA65h8fiRy6Qak7LaI35xmUmQ2CKMWpFXTWkYBrdj9aXQjxAR52wcBDBe+VaWBB7RPi0bRCja5TMlknvnHzD3iyxvYLBGB1SCQ6lMhENEScIMdrlyJjlpKy7MJEUVOg/5rncoW00ooUCke/SbwwZbCHhcC5UbAv3gHC/vYet/C6Q3Ho9QyXuMcIT2+OH9Ab7iJY/DK9DjIBsTSH0cFcLm2IvEs3KN5X04yeAMT+UCNJUrfxpNFnRcdOOgmIXxDaoPgeq1uWW3wPxJlN9TKX8u5OR6HnP1c8wVtLCy9Fcw93XRBjRQV6u/CW2/fpfmo/rk7idX8lAs/0eg6AZJ/FUbnwDchShkI3TM1yuKItsP/glmD/cmbrut9mTuEaDNoNJTcPfpJR3tBhKtlkBzC71xi9zpo/vbKO2mz02tE8bpRDfNzYBtDxvdhlozNb1bTgwKYyhNVlRN5TbtVaSnJqIq8JZonIajjTFmNR5Od23nrtOxZ5Y/XrW0lR4ve4/9ofk8acfpbJBM/FtnRpRt3Hmuah216ZCtOWwu2NFtK6SNWWcxpdPR+CnsWeu7dX1pKOuBbI3q0vC+oi7SRme20ZGOurOF7vRNPE/7RLPoEvcj6/FBjhYbOR7WnUm5/YSX5mgwmS4ayKvW2uwBHhjItX7MbrV05PHteMF6bROzkgAjcWedzdRpSi9M6D1y68aAl03R/72CwOBzCQzUHIGBUjAPnxP4oLuOwNha8I+8iwhMk1i8SgJooWBv3xZmnNU53mY2P1B0mZkI+oHtIeSw+gDJQVlY/JwDnVPrmJ5YFxmjvPWNRS45kO9oX6JHMXDTK1rVSaAyPw4D3+UFDtCc5nwX3OLItcyJSNiVr8o97j7CqZr03nwG1AJSqeAjpGKi4NXVHItg+M2xb46JQMElHPvrXHrzfV2tnL+fpKIJ83dw6ZqBc87/OX5/aF84dH7mwFN988lSPR95Dp04N/J8EFCvP6OzvZO/6UrrJw=="
+                },
+                {
+                  "id": "security-authenticator-dark",
+                  "title": "Authenticator / Autenticador [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjfd6o4EP5rPGf3oedAgCKPVoVqf9iuVasvewJESBsIhljAv36DRiuVe60992537+1bMjMZJpPvm0xoaO0odxhMwhvqI9IAigu954DRZew3tE4DgAbQVEO1gb0eKwkM0EahbAQBw9JSfRUM8UpaqdLMo3GMPF6xhIzRLK2IIsjDivs0hD7N9kRat6G1GaV8M4ryNiJl3Nso5LqGCLjeQN1uhKGYv3NNirwlw7w4g0seimXYg5yyQ0fSd8oLIvcf8oiIkdLQLrIQczRMoFeqMpFzIZvTmNswwqQQshbDkEihzCBQ5LxNifhg6VKzVduwrVKOCdmTAwV09NI+5Yw+oz2N2Wk3bXunmWB/nWVQSkQ8OA7ErClm63NH5aZVMYPMk2E067y2tZZtl3bibDnEMWJynUcJgUmK3XUSyog2aXlBjKO8mimZ2Cu8xVtNhl8gWaItGsH2iBxEI8RZIQzyyjEWlVkmNytmmi5lIcJBuD2yphRCicRg57eCCTGQsDgFImcMYnKIk+/h6X8Lnjced/CoeoxpjDaYKesBfMVIFXsnIMZHHmWQYxrXwmVXe+S3KoXkOIxUcIAjowZFxvnPRJEL/QCd+SgRIXyB6WQwvRay9S5o+SVe7lMzPhdqqlXFmnWItZqSZSg/HWu/J8pAG1i6+YNQ9u37shrVJ1c79bwKQeM/AMGAFMnvWOgk0N6JPtEaJ+U45Sj2MPmDzK7dLu0F3R6ch3FqK+YCoMAaPtxedUcjbjbART597IB7Q8lA8WKVpwQuUB70sLH0oOJQNbdBv3/vXIbZvRGZPacAQ5uNbyzct5cTwsbTcJAsNDKbTa4nzI2uV+lfNrH0EcmZBYOgBVeDhQMXNpn6+mJ063eu3dEwW/VnsOg+eeTKajur7GJWRjKZei0wHDxamOKCuOlKvxv1boIZ8i/xwHSerGL8NHCeczJIx/fKrT6YireEZauPzth+cTRNRJ/M+eXDamHPll1l/thPlopudxSAXYvkL3NjEOkPwgqpA9XU7tRuBsbI0NjYuyPN8bAT6gDGt+unhdb58wTCgs8lLNArhAVaTZ97SNit7DTCUvepfLQdJSwvEnllEOgisrFtHbJ0rf0bxccM0p3BRu9X9Qk/pj9zWb1JtQ798tVFwJOfUGT2AlXL5ZDgoDwsgua84rtmFzu2rJ3IhJ14uW3Q8xFWNJVjnRTQa2ihg4/QQkwlM05iSQyjL5b8Wiwpc3WcJf86G968Yc3zwztCqevqfgQb3tvkzct/eF+P2Xc0ep/ZbJhvngfmYbuxraGVduODQHr9sbvW7f2Z1rr/AA=="
+                },
+                {
+                  "id": "security-mfa-dark",
+                  "title": "Multiple factors / Múltiples factores / Múltiplos fatores [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjbc7o4FMf/GmZ2HzoDQVQevWG9u1rt5WUnYLj8CISGKOBfv0GjlWpX7XTX2W3fkpNvQnLyOYcDktoI0jaFkTsgC4QlIJvQ8h1KluFCUpsSABJQFU0xgLFpyxF00HZA3hoc6gml8maYemuhUoTMImGILFZQQkpJEhdMAWRuYfnYhQuSHJjUlqQ2KCFs2wrSBsL5vne7EPMkvuHTAmV3EIpCduGcGFlL6rHsLrDh8XSxYswyLE7tsgDzliyp9cT1GJpG0MqHEu5pbrNJyAwYeDjjthr1IBZG4Tcgi36DYEI3S6qGYmiGnts9jA/sQAbNUq6PGSU+OhipNBtVw9iPPHqLjW9BbuH78UKH96q8t7ltlB9V4T1ILbGN6qlVG2rNMHIdv1EGvRBRMc8iGMMo9syNE/Idbd2yQpShtOgp4c6et6Ns79cVxEu0Iw/srqONSIAYzbggLVxZVugl4oi8p5aEzUWe4+4uqiqMUFDn7Nct3D9vCATO43BHoYePmTgm5j+Lx7sV9wAUVwxJiLZU5HEO3ygo0nUFEwtkEQqZR8KTaOxzinhWIUGcR0YBR8xoJ4jRyl9PjAkXDrpboIg/+AecC8F5S0ubU5D8SSw/p6rdFitFL3KlH3N1IhVp8j/E1XciCjSAXqp8EVEfv+mKu7pxFlPKRdy0m+Hm4Cz6PglMQHUhabxsjfJ2zFBoefi3cD42MekkzXEGV/64V7X7cTnU5cHsdR49AEO3+2rkTI1sEL3Y03D40qTdyHiI5nP5+VfyOo31rt3w6n3Yayd+rx2N0fPwec0qyVRtLiZjq2XpvOaZVB/T2bNZH63RqyqX2cpPVSVZpbNFp+cPyTp+iltjEzXcZmhPsqQ9Q3WZmSXr/sWj3Ldah7NVn7TSoVZ2lv2y7z46Pd+J11qU6Vb0x3I0Stq19SAN7legY82QSxxVnpkWx8Z0HvRgPuXz+6NReSxjtMbDkCMy9ANujLhEv3+i60nqDjWtW+NcGE/NtlMdZaxfQiDqlsngafgy7o35iO2iTteYa2yAuvNlWFEDf20PaKfj2ESp2LVafpFq8/crwhbcNmxBqRC2QD1RsR6H7c52XdgS81f+qfVB2LIsEi8JDE2Et4rBEjMv4kcBsg0tRmh8IPkThRepxCYHUkOV6rWtNN5rUUEcsWMx2YpPaO9Mel5eTFn/05TEyWVXZKaDjSr5dIg9J79MjGxWWPvEKfaBtFlEOOzKt98Wsc8ETFU+V1aB0omIKYHPRAzviqC5IIBCGPwE0DcMoNxD5wPoXw+Ud9+1lfLxm0U+VRF+RaD8fYFo53/pfj5wPywSb1mOVN59RlSOC5JdKi0UJJ+E5u2H7Wbs4I+z2voL"
+                },
+                {
+                  "id": "security-session-dark",
+                  "title": "Session / Sesión / Sessão [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhdd6I8EIB/DefsXvQcCFLkUlHc1o9266qv3uwJECE1EhqiiL/+DRo/qHRbe3bXs7u9SyaTYTJ5ZhhQdHu+ajEYh13qI6IA1YXeLGB0EfmK3lAAUICuGZoDnM1YjWGAtgvqVhAwLDW1g6CP11JLk2oejSLk8YImZIymSUE0hzwsmE9C6NP0SKQ3Fd1mlPLtaL6yEcn93nkh9ynC4XIFbXcQhiL+xj0J8hYM8+wqQUmCaXRqQlpNeEbkyUM+J2KkKno9DTFH/Rh6+VIqoi1kUxpxB84xyYSsxjAkUihjB1Q5tymhbGNSdzTHcKxcjgk5kgMVNCq5fsIZnaGjFbNhVx1nvzLC/ia+IJcIf3AUiFlVzDY3jvLjamIGmSfdqJZZtfWa4+R64lY5xBFicp9HCYFxgt1NEHKPtmFZIsbRqhgpGdI2jvZBPortEpIF2hEIdtfSQnSOOMuEwqpwdVlhlspjiplekbIQ4SDcXVZVCqGkL9jbLXAgBhKFt2FxxSAmp2yU0/PHovLM4h6GosWIRmhLSJ738EBEkbQz+PCRRxnkLyGyrzHyWYWC8To6Gjhhxyghx7j+NeS40A/QlY9i8fAPgM4A6FCqNqeg+ZN4fk7duCxemlXkyzrlq6Q0Geov5OtfIwvYwKqYP4msl9+CRa8uXNW06yJ2xkWxC0gW/1sFTcL1RuJEexvn44SjyMPkkz/puE16EzRv4DSMki9RGy7W/nXDb+r9oOZ0RAo7ySj9egd7pnDRWVc9NOjeZCO92wvtsTUe+jacsCBg7btb14M4MUzygAOr4/LH1lPggMF/yHZYt327jrM06nSWaxrNxtZkUqkN7/2lk8S1atO3vtGez9ozaprdaac5bMZGu3//reWOHwQE9VAbezdgNEqrK+gsQvbAhS/VemOdNvx+ZUTGrUe9d3vnz6b0SaPmzF01B0trSIZ0QAbGMhMXXh/0KrPZVL2Fk/vW6qkRQ26tVmFynxpQGAstgU39q4hu4/MZyQcum3ygUkg+oJf0o6fJt5Odl3zUfcw/qH6QfDyLZckn0EVkq9U/zriN/DuKXl5K9ktYsXWlrheWY37YmS/XdFpcvnJZqUaxfPzFpUEwyM+oEEeOavl2SHCQ3w5BU16wXXKKfUpsjMiAnfk22oLyHvSr6mvtDqiUsF8B72FfTCX+b0yFCM4/UuGPTYU8Sq+nwm9H/tkXpHl9Wu3Vsl7rZyD/eus1zf+RfXxK/rD9umSrYD5r1M3TZmFXHAvNwjvhOfwy3awd/fPVm/8D"
+                },
+                {
+                  "id": "security-token-dark",
+                  "title": "Token [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbl5o6FIB/jWu1D7MWBPHyqCh2Rh2t4xT15awAGYwGQkMU8dc3aLww4hmd1R5P23nLvrDZ2fmyEyhohr9qMRhOu9RFpAAUGzpzj9FF4Ba0RgGAAtBUXTWBuRkrIfTQ1qBsFR7D0lM9KJ7wWnqp0s2hQYAcnvGEjNE4yqh8yKeZ8NEUujQ+UmnNgmYwSvl25K8MRNK8d1nI5woi4XwHdTcRhgJ+4TMRchYM8+SO0zkKTgPImBFPiJz3lPtEjJSCVo+nmKOnEDqpKRa1FroXGnAT+pgkQldjGBKplJUDipQNSijbhNRM1dTNaqrHhBzpgQIaxdQ/4kykd2QpN4yKae4tFnY31QWpRuSDA09IFSFt1hulk1WFBJkj06jkRTW0mmmmfmJNOcQBYvI5hxICwwjbmyKkGW3LskSMo1W2UrKgbbzj7KiyS0gWaEcf2C1JC1EfcZYIh1Vm2ZKMFMtJCkkrSt0UYW+6W6qKVEJJnrePm2FADCQGlyBxxyAmp1zkcfPbQvIq4h6DbMSABmjLRrrf4YGFLGNXkOEihzLIMc3HY99b5LsyjeJtbFRwwo2eQ41e+hXU2ND10J2LQvHqD3guhufQoDazoOmbeDpPTb8tWmo1y1b1lK2clqQrv4ytv4sqYIBqsfyTqDp/7mWzunE3U0tZ5PQbIueRJPybGpkE60LaxFU2TMcRR4GDySfyrW+b9N5r9mOohX0+6VV9UXClVXqwRkbzeVkugPrKrlv6OBhp9aDVGlujAWk+TLuw5QrP50at1K0IJ9AyaWdi1r7PunDuuPr4MaRF8E2QZXUXSiUIJxNz1k4WurE2aiWMBqDtWjNae5y7o2FkTUYUDGDfhngYj0tlv697HW9RaZP5V3Wtw7mNXoxBb4rtDhvqc+sxIlb6ekuxS+YKRLUvy1XS7Ig8Sg2/Vx1ho+XgWk/IA64IWkyX3C/aMyEve72kxcdKLeLa8MsDcZqrr91R/PAYr2e2s1p/d7SlOlvSwXo2Hj7DolfW3P690V7rzXmyVCbNTqX++YqtCW67NUExszWBlnNDPd2aO911W5Pas/Tz6uzW5EkoDwMCbUS2PsPDftxo/xHSGUN0xhDys4Y7m72yZZvIH9siBGn8ik5xlKiaPg4J9tJ1IOiFZ2LnzGIP/iaILNiVJ9IWiPcAXlHeuu6AYg7hRfAewoUoIb8I+AD6H8D/74FPa/Q28P852K++Ecul086t5N2qfgbYb12yXtJ/Xx8fi/9y0brlkV9+dR0vnx76u/aXOfTfCc7hR+jGdvQnV2v+AA=="
+                },
+                {
+                  "id": "security-role-dark",
+                  "title": "Role / Rol / Papel [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhZc+I4EIB/DVU7D6myJZvjEfARrgmBDJC8bMm2MEpkyxHiyq8f2QiCwalAamazu5MnS61Wu9X6uiW7BJvR2uUomfVYgGkJaB7yn0LOFnFQglYJgBKAuqk7wMnaWoJCvB3QtoKQE6WpvwqG5EVp6UrNZ3GMfZHTRJyz1TwnipCY5czPZyhgqwMRtEuwyRkT21a0bmKa+r3zQs0rSYeLFfTdQjiOxZlz5thfcCI2V5xRfDpfmZyLDVXLnomIypZWgo3VjAg8TJCfDq1kqKVsymLhoIjQjZTVOUFUCVXggKb6TUYZz0xCR3dMp5bKCaUHcqABy0j154KzJ3wwUrGaVcfZj4xJkAUXpBLpD4lD2avKXrbdOF2rLnuI+8qNapHVmtU0MqtySwUiMeZqns8oRcmceFkQUo+2YVliLvA6HykVzw7ZYfYa2CWiC7xjD+w2xMUswoJvpMI6t2mbXG+l1ih70FCyGSbhbLdTVSVEirtwbzdHgGwoCM4A4oojQk+pKIDmP0vIkcU9A3mLMYvxFow019ErCHnALsAiwD7jSBAWF8KxryvqXbki8T40Ojihxixgxiz/BmY8FIT4KsCJfPMXOuei81qbslWw9E0iXSc0PxcsvZYnq3ZKVkE5MrXfRdYfxRTQoGFWfhFTbx94ea8+uZLp5Txw5ucBF9JN8gcVMYXVmazJC2yStucCxz6hf/HRXddmrZXV3yAYgUdDwOupPpz/eJqg+uCuhvX+0L5PUDAdDJ+isVe5MXq99mwSecMOGV1b9z3Xdltyg1Yr67471ukDDZDtTUeOd0sWZdHyR50eFHjKW/SGcqF7Y6tzz8GoDNqTaHRTd667P0jgio4ZuKBi1BrtQDNux8uFA78Hz104aIy7gm0mZvVWvsUeOc827EfDZNn2QZU/LNfN9qNB17UpSqo1urLHd5bc/AZvDdLHWnukaz1wfQwWw/u66MXPj8tN96be7TwMegzfvqD+PHyoQ69hTTt1txVVh4TIidOXcq+T9BtmgNLV9Q3WtgLZqMdL/wmGIZ4tRze+FDRvH1J9d0IaVs12G2Y9+zyA1rcLkhd8bvICI5e8ABbcXk+Tdye7LHmZ95h+eL2VvGKTqOSkyMN0qzLYZ2wm/BvHb8jne/mhOFEO9yX6RwNXHj8ay1eY/2sBkYyJC+rIgaN6Oh1REqZ7QPFU5GwXrGKPfGZEBezC02rLwkfQrmrvXYSAUcC2AT7CtuwqvM9BPUbRF+r/ZtTTEL2P+j+O9NFXY6V8Wq21orvWr0D6navXNP0R9vX5+Pb16zMP+crRFb1yeszvyl7umP8gNq8/RbOxg7+60P4J"
+                },
+                {
+                  "id": "security-permission-dark",
+                  "title": "Permission / Permiso / Permissão [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfk6I4EMA/DVV3D1MFAUZ5VBT/zrmzzqgzL1cRImQMCRuiyH36CxodUWdHp3bPut15S7o7TdL5ddOgmW68anGYRHcsQEQD+hT685CzBQ00s6EBoAHTsA0PeOuxnsAQbRT6RhByrCyNV8EQ/6OsDGXmM0qRL0qWkHOWpSVRDEVUcp9GMGDZnshsaqbLGRObUbxyESn2vd2FWqfJDZ82MLYH4YiKM9ekyF9wLPKbBPEYpylm9NiLcpyKnKjDRyImcqRrZj2LsEDDBPqFKpMBl7IZo8KDMSa5lNU4hkQJVfiAruYuI4yvXZqe4dmeU8gxIXtyoIOGVdingrM52tNUGm7V83aaMQ7WIQaFRO4H01DOqnK2vnRUnNiQM8h9tY3qKa92reG4hZ28WAExRVyt8xkhMEnxdB2EYkebsCwRF2hVjpSKag9vYTsM7xKSBdpyCLaX00IsRoLn0mBVusC8NMvUSeXMtJQsQjiMtvdVVUKoGAx3fks0yIEC4mw4bjjE5JiQNzH63zJz4HFHRdkjZRRtUClqAHxFo4zcBaAEyGccirdA2dUb9axS8XgfIAMcEWSf4Me+/Wn8TGEQopsAJfL5nxhdhtFr5VqfghVPEsU5Tfu6kBlOmTLnmLITZcrWfy5lvyFfhmO6MmI/hq+3X43lXV25whm3Zfjsa8MXkjz57YqbQuxM7mTzmxTjVCDqY/LH7LkbeKwTNjujSVZZuHYlrKUmuH9KOq12z9XNB7/TG78YIR0s2/JOBhR7wzixWESboEPrjdbX+6d23rgdGe7LeDxwjFkLCmGZIz+uPUyBGS4QfrYFdLoPj9h4egSZMelHVq0/H/DUfLS/eWLlrUAcznM9cOLJGOd3k4oL7VrLsftevTPLatNvaT0vuKnfvQz/mqxYgQmyIsvqjllaT4bd3tLOG+NnmneB1x43FoNwQY3W6Etz2bMGq76z8oKEPtgkf7bvF7OK99jLxGSUtp76jpG1+9JdPpzPwjsZmT8vSEBw3QQEVikBgXmiSz1OwK3ssgRk05fiY+v7CSjyRBV/AqeIbAy/HGTdWvU3ot/Vpvtatq9KRGmh5ppazTywuJnyt4zK1eTXLhOSSHFBtdjbqFEshwSHxS0RNBMl3ydOsUuQtRMVsAvfTxtmPpIIVf29NghYJzLBAh/JBDlVyXB+YlAYfybGr5AYRaDeT4z/PAEOvjYrt8dvAv1UL/YjEuCs1mxW/F77/Ox8rz27ZjNROWjnK8ftxLZgltqJDyL0+sN1rdv7Y2w2/wU="
+                },
+                {
+                  "id": "security-policy-engine-dark",
+                  "title": "Policy engine · PE / Motor de políticas · PE [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtd6o4EP41nLP7wXMg+PpREeyb1ur1pf2yJ0CEaCDcEAX89Rs0Wqncbe32bnf39lsymRlmJs8zDCi6EaQ9BiO/T11EFKDa0Fl5jK5DV9G7CgAK0LWaZgFrt1Yj6KH9gboXeAxLTe1ZMMZbqaVJNYeGIXJ4QRMyRpO4IAog9wvuYx+6NDkR6aaiG4xSvl8FqYFIHvchCmmniIDLFbRDIgyF/I02MXLWDPOsElGCnayCQg+H6NyR9B3zjMj8fR4QsVIVvZP4mKNxBJ38KBE1F7IFDbkFA0wyIWszDIkUygoCVe4NSijbudQtzapZrVyOCTmRAxV0q7l+zBldoZOTRtdoWtbxZIbdXZVBLhHx4NATu6bY7e4d5UlrYgeZI8Nolnk19LZl5XribjkU9WDSzqGEwCjG9q4IeUT7smwQ4ygtVkoW9hYf8FZS4Q0ka3RAIzhcUQ/RAHGWCYW0cI1ZYZfIZMVOr0qZj7DnH66sKYVQItE7+i1gQiwkLC6BSIVBTM5x8ld4+s+C54XHIzyKHkMqEt1hJu8H8BkjRexdgBgXOZRBjmlYCpdj75HPKjSS12GkgTMc1UpQVKv/TBTZ0PVQxUWRCOELTBeD6bmR7bKg+ZN4nqde+1yoaa0i1lrnWCtpWTX1p2Pt10QZMECr2vgglP34fVmM6pO7nVYvQrD2L4CgR7LoV2x0EmhvRJ8YjaN8HXMUOpj8xp9Gtkmvk645nat6i5oj2F5fN29H4+i6N+l29Kd4TG6cTBv0FiuS3q9acUK6+R2NQ8837iYw2UBzEiOj496sgs3td7PXG8xwapvQcjQ4FZ7ul+u1S0Lqj7UN5Uay3C63af9bfVavsXZn7GsPy+kkQmx+l4J5O5sa94/RZp6utkH1e7rqEqbXb8UTBeCt9nUfPfTG82ULdwSJ3KvRaLAFlkVWw/U3HjRMPfXgbN12MseYbe2b5Wg7BWRz9VDdTh+DtN23ksUmMWfgaekOqk/2lY06C0Aea/xewLDTmN3NN6zVa/Ung43ZGerDm5uaO4hYsjWF8VBEMHpw7hq+Nxn+fgFdwefSFVQLdAV6yZR7TteD7DK6UnuZf7K9SleeRZKFBNqI7HWHOxUhO7BUVQygdBpiMTRPtP9A4aUGMok+5eKugOrmuiIixdCVdpdjR2T5Q+OI/y3jis3eYV9sfv/7liZYwS/obCeBark5JNjLMUHQghd8l2RxJOnOiSzYhW/UPWjfQ8am+tr4BqolbKyC97BRbCUhLyJnCIMvcn6R8wPImdfqdXL+4yR88b3eqJ+/EdWyCfYjSPjWgXaR/6/8+nB/w1D7maNV48WnUON8uDq07sJw9U4gPf/E3p2d/IXXzT8B"
+                },
+                {
+                  "id": "security-policy-admin-dark",
+                  "title": "Policy admin · PA / Admin. de políticas · PA [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhbd+I2EP41Pqd9oMeWuT4aY5MrIbBckpce2Ra2QLa8QmCbX18JRIID24Q025x28yaNRqOZ0feNxtZMO867DKbRLQ0Q0YDuQX8RMrpKAs3saABowDRqhgvc7VhPYYh2C/pOEDKsNI1nwRBvlJah1HyaJMjnJU3IGM2WJVEMeVQyv4xgQLMDkelops0o5btRnNuISL/3Xqh9mnD4tIKxD4ShhL9xzxL5K4Z5UUkpwX5RgUGMk2M7yvSSF0SFH/GYiJGume0swhwNU+jLpUykXMhmNOEujDEphMxiGBIlVAkEuprblFC2NWm6hltzW1KOCTmQAx10qlJ/yRldoIOVRsduuu7TygQH2yQDKRH+4CQUs6aYba8dyZgNMYPMV240T1m1Tct1pZ64Wg5xgpja51NCYLrE3jYJ0qNdWtaIcZSXM6Xyeo33cDtO8BqSFdpjEewvqItojDgrhEJeusSiNMtUrGJmVpUsQjiM9jfWVEKocBg+2S0hQgwUKM4ASIVBTI5R8jdg+s8i54XFJ2yULSY0QTvAyFoAnwFSBt4ZcAmQTxnkmJ4Gy1PdUWeVisjrIDLAEYpqJzBUq/9EDHkwCFElQKnw4AtK50LpuYZto6DyJC7jNGufCzSjVUZa6xhpJ8pVTf/ZSPslMQZs0Ko2PghjP34oy159cqUz6mUA1j4fgCEp0l+wyCmYvRF7oiFO5XjJUeJj8ht/HHgOvcw6zniqmy3qDKC1umxeD4bpZXfUaZuPyyG58guj150tSH63aC0z0pE3NEzCyL4ZwWwNndES2e3gahGvr7873W5vgnPPga5vwLGwdDdfrQKS0GhorCm3s/lmvslvv9Un9Rqz2sPIuJ+PRyli05scTK1ibN89pOtpvtjE1e/5okOYWb8WJwq4u9blLbrvDqfzFm4LCgUXg0FvA1yXLPqrbzxuOGYewsnK8gvfnmy8q/lgMwZkfXFf3Ywf4ty6dbPZOnMm4HEe9KqP3oWH2jNAHmr8ToCw3ZjcTNes1W3djnprp903+1dXtaCXsmzjiM194cHg3r9pROGo//sZZAWfS1ZQLZEVmCe622Oy7mXnkZV6c/mh9hpZeZGqx4JAD5Gdan+rIY/ccVTXbKC1G2LQtw6U/0TJmfoqAkuq/SHEAZJFghLNNjWrw7EvYvzh7pT/s90Vj73HQLn0/d8rmiAFP6OwHThqyO2Q4FCCgqAZL9k+EcUTR7dGVMLOfE53oH0PF5v6a50bqJ4gYxW8h4xiqvh4DjcTGH9x84ubH8BNmarXufmvc/DFd3qjfvwe6qe614/g4Bub2Zn8Rfn1wf56Q/uZbVXjxUdQ47ix2tftUmP1Thg9/7berh38dzedvwA="
+                },
+                {
+                  "id": "security-policy-enforcement-dark",
+                  "title": "Enforcement · PEP / Aplicación · PEP / Aplicação · PEP [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtc6o6EP41zNz7wRkIvn5UEKqttlar1S93AkTABoIxvuCvP4lGK9VzKp1zT++d9ouTbHaXze7zLIuKbkQbm8Ik6BAPYQWoDnRffEqWsafopgKAAnStpFnA2q3VBPpof6DuBT4Npab2KuiHW6mlSTWXxDFyWUYTUkrWi4wogizIuF8E0CPrE5HeVHSDEsL2q2hjICziPkQh7RQe8GUF7XARimJ2pc0CuUsasrSQEBy6aQHFU0JdFAkPZ97kAxYsxTIJAYswX6mK3lgHIUP9BLriaM0Tz2VTEjMLRiFOuaxOQ4ilUKYRqHJvEEzozqVuaVbJqgl5iPGJHKjALAr9BaPkBZ2cVEyjalnHk1Ho7VINhITHE8Y+31X5bld8JG6u8R2krgyjeslrqW7WDKHHC8xgGCMq7VyCMUwWobNLgohon5YVogxtspmS2b0ND6D7WZpXEC/RAZfgUCwbkQgxmnKFTaagaWa3ljfmO70oZQEK/eBQt6oUQolJ/+g3gw6+kADJDZYChSE+R8y78PrfYumNxyNash5jEqM9hESPgK+QyUIxB4A85BIKWUjii8A59iP5rExzeR9QGjhDVOkCnkrlfx1PDvR8VPBQwuP4htXHYPXa4Xa3IOJJTNxTL30u6LRaFnW1c9RdaGMl9c+g7gvjTavpBs/g78Hbz1+p2ag+uQNq5SwYS/8VMPo4Tb5s85OQuxKHfJhOxHrBUOyG+C88ebizSctvtkbTgAJjAvWuTjpPL9vBpqeyigIaaxgMm/TWHNzdxNvO9rlhtKNkOzJte9Xjx/16p16s2obZKaUWgwlURwtW3Got1i2rTw3EiiCYo+E2GqysIa9yf7xpebfttjtxwuGiaSzMZN59vO/bz6NWsp300lF4402ovk7azxWjXWx4dG33GzNuum5GrD5pz8ZsPBg+RV1nebuszS192dOcQU3t35WLs229PVmZyESdycz07m0y3d5Tw2Fzch87jw9aPFtpSb/mjUqtJzK3B73ReFZHQaXa4g8IQE+r3if8VnNPG94MZ7zfNggvCbBSf9Jejb2G+sI33UehXe+Jsunm3zkoDD6XwqCYoTDQL8zF5xQ+yPJRmDgz8bl3HYVZmsjXCYYOwnuD5ilhVcUASoMDUn1oPpyo/oPiXNryDvWEx8A5pRi60tDjX1gk7NRC6Ncru1+d/NKq4NA8htm29zX6GCcAy9HOTgLVhDnEoS+Kj9GUZXxfuMWRjzsnMmE5X6h7aH6Ed1X1vTkOFC8Qrwg+Qjy+ldzLz8MYRt88/Obh1TwUCXufh3+cb2++1ivl8/ecemlW/R18yzW6TsXfmN+f7deOr585OlXefP5UzoenQ7/ODE8fhNTrH9y7s5N/6PXmDw=="
+                },
+                {
+                  "id": "security-policy-input-dark",
+                  "title": "Policy input / Señal de política / Sinal de política [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7ZhRd6o4EIB/DefsPngOJIL6KCjqrbW2ttXblz0RI0Qj4UIU6K+/icYq1V2159717LZPJpPJOJl8Mwxo0FlkrRhFwS2bYKoBfYy8uR+zZTjRYEMDQAPQMA0XuOuxHiEfbxb0jcCPidI0doIBeVVahlLzWBhijxc0URyzNCmIFogHBfNJgCYs3RPBpgadmDG+GS0yB1Pp99YLtU8TDh9XMLYHiXHIz9yTYG8ZE56XIkaJl5dIGC35oR1lOuE5VccP+IKKka5BOw0Ix4MIeXIpFSEXsikLuYsWhOZCVo8JokqoAgh0NXcYZfHaJHQN13RrUk4o3ZMDHTTKUj/hMZvjvZVKw6m67tvKkEzWQQZSIvwhoS9mVTFbXzuWZzbEDMWecqN6zKprOs0qFCviajkiIY7VPo9RiqKEjNdBkB5twrLCMcdZMVIqrjdki9thgFeILvGWRbC9oBZmC8zjXChkhUvMC7NUnVXMYFnJAkz8YHtjVSVEikP/zW6BCDFQUFwASClGhB5S8g8w/WfJeWfxjY2ixZCFeAOMrAVoB0gRvAtwmWCPxYgTFh6F5a3uqP8qFJHTEBnggCLzCEOm9RsZGqOJj0sTHAkPvlC6FKVdDVufgsl/4vKc0LwuaEatSFrtkLQj5crUfzdpn5Kxsg5NYP4ixv7+QVn06sqVzrCKAJrXB9CnefQJi5zC7Ez2REMcyXHCcegR+sfsuTtuso7v9lMEg2FiTWDS1/1scH/b6mK4uksDPJuDkQseRy8v+LUO3GgImzOnY1gps5o6GTj20HE7Qw3Yvbyx6tNR5z5A0/HrMkK1bpf51PoxoLOX5biadPK0Vq2I67aHbWPk1Z3kMSpz/jC029M2shdWDtzm9DarJZH9bdR9eE7LwHuypwn87pV7T61K7cbu9To6jDNx03aVtEO7abn3jSd+33u4816n6dNILMBZq0/7t/XHpp3dp+mgagfxcgHvrEXbSrzWj5bnoG/W87z3GPVMnnXtF29V/j5fmhnu3LQyR9qoBHUJie05tC1+jG47sf+8IEHBdRMUlAsJCuCRjvYwQbeyyxKUjWfy5exUgvI8Ug8IisaYblT7aw25d5eX6+W/cHhSQ3k5wJoDNdtAskhMsCwAjEpRvcGJh/a3ROqgAxKepV0ax+dsKNap/3v5ETTzC6rQnqOG3I4o8eXdUjzlBdvHTrFNrrURFbALn30b2j6SRFX9VJsFykeyqAw+kkViqhLpkqQK0eIrqT53UslQnU6qfz153r0NV6zDJ5B+rEf8FclzZss4lR8Cv16LT7eN12xkKu9eNSqHrcy24BZamQ9itPs4vF7b+7oNmz8B"
+                },
+                {
+                  "id": "security-application-dark",
+                  "title": "Application / Aplicación / Aplicação [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhNc6M4EP01VO0eUgUSDuZoY5NJSBx/bZzsZUqADNrICAvZhvz6EVh2TOyM49TMpHYmF0rqbjWt1nutBg06s/yCozS+YSGmGtB9FDxGnC2SUIMdDQANQKNhuMCtxnqKIrxW6GtBxImyNJ4FI/KkrAxlFrAkwYGoWSLO2SqriWZIxDX3WYxCttoRwa4GHc6YWI9muYNpGfcmCrVOkwEfNjA2G+E4EW9ck+FgwYkozlCaUhIgQViy70Z5zkRB1e5jMaNypGuwvYqJwKMUBaVqJTMuZVOWCBfNCC2krMUJokqo8gd0NXcYZbxyCV3Dbbh2KSeU7siBDjpmaZ8Jzh7xjsbqOE3X3WomJKxyDEqJjIckkZw15aw6dVxu2ZAzxAMVRvOQV7vjmJVXebICkQRztS5glKI0I36VhDKidVqWmAuc1zOl0uqRDdr28rtEdIE3SASb47nAbIYFL6RBXjvCojZbqa3KGTSVLMYkijcH1lRCpFAYbf3W8CAHChJvh8cZR4TuY+R1JP1vYfPC4xYYdY8JS/AaLWUdQM/oqKPuBKyEOGD8dahsa456V62AHIeQAfYw1DiAoMb5z0OQj8IIn4U4lQF8AulEID2Xr2oXrHyTKPcJGx8LM8Ou48zex9mBUtXQfzLO/kSEAR2aDesHIez1G7Ie1QdXOeO8Dr/Gh8MvokX65xU4BbI3Ik+2wWk5zgROAkL/Su76vssuo25/hSDrGnMNtIOFTL/uXoyG05x59/b0Yck9lDzeyWNpr25WxVOW5zTz4uJuIk8v6EUFGt7cOuZlM3fmczH8dxw+3Yov6XXo/mNhe9QDIbJhPGqEcx+kVptkPcKs6xja9Dpq+0PUtRZP42WYxWYAZrfD9Oo86ZnyZddXbj+Nxg9uIOCEwGWjN/MeR54vVbdFupqOlt7E7TpJT78cD5bAGrS9Zomd1v1VnsbF1dgbS9MLnllwno1Mp08GU+KFeW/o9/vCTmatyaIJou4l6pN+fnP5hcdeN5BLBvGC6Tw6twfT1eTiYXnfyQeplD/aUTgIZP7+PoGo4GOJCswaUQE80NPuE3UjO42ozP+v/Dg7QlRRpOqaoMjHdG3ZesnOSvcVJ99XZxt1qQ2I5kCtDWsmqdg1KQ1aVvWErG525vPvWtZL0W9eYiROxQmVZidQo1yOKInKk6N4Kmq+D+xiS5vKiUrYibfbGkjvoUdTP9ZGAfMAP0zwHn7IqaLICXRJ0OyTLr8tXcpMHafLL6fFi69Y63z/1tAP9Xc/ghZva/em5b+7z8/Zoy3fR7Ye1ouPBGu/+dgU0lrz8U4QPf/OrXQ7/6Nh9xs="
+                },
+                {
+                  "id": "security-service-dark",
+                  "title": "Service / Servicio / Serviço [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhtk6I4EIB/DVV3H6YKAgp+RIQZvXFe1MGb/XIVIAPRQLgQx5dfv0GjAyO7M07tnrW3U2Vp0t2ETufptkHRnXR1yWCeDGmEiALUAIbzmNFFFil6TwFAAbrW0jzgbcdqDmO0U6g7QcywtNReBGO8kVaaNAtplqGQ1ywhY3RZ1EQp5Elt+SKBEV1WRLqr6A6jlO9G6cpBpPR774W8ThEONxto+40wlPF3XlOgcMEwX18UiD3jEB0vIVct+JrInSc8JWKkKnp3mWCOxjkMS9VSRFvInmjGPZhishYym2FIpFDGDqhy7lBC2XZJ3dO8ltcp5ZiQihyooGeU9gVndI4qGrPnWJ530ExxtI0vKCXCH5zFYmaJ2fbEUbldTcwgC6UbVtOqjm57XmknTpVDnCEmrwspITAvcLANQunRLizPiHG0qkdKhvQvnB2CXIntMyQLtCcQ7I/lEtEUcbYWBqva0a1rs6XcppjphpQlCMfJ/rAsKYSSvviwbo0DMZAovA+LCwYxOWajmZ5fFpVXKx5gqK+Y0QztCCnzHr4QUSftBD4iFFIGOaZZIyKHGiPvVSsYb6OjgSN2Wg3ktNo/h5wARjG6iFAubv4J0AkAvZSq7S5oeSde7lNvnRcvrVPnq3PMV0Npaqk/ka/fjSzggI5h/iCyvv0vWPfqzFVNa9exa50Vu5is89+roEm43kmcaG/zclxwlIWY/MH90cil/djtqTci2Mvkxts4Znc9T6ehHeeRCFN3NE56xSq7su4jcGUIgR4A11aDcZ7ewr7RDUb2ejBPwKXN+/lESzGallY+Xdx6yYozf6gFD9HM9sxrPCJYH89uXHV1d902b0bRch7c3zKq+v0vV9wWlwkvWo/dgTEMremDmF+2O45Fi7HLhKrbnpPu0/x6mN4H/VkwVI0WxQv7Wfje5X5G+v5m/JCo10X2mE47yd8Zn1h+Yk6FGjFt4m+4GC1wqrMlfWivZ2JG5+JriPwN+xcWjvvoYHUZT+++CD98a9IXP0GganQSDdzBojDc7u1d5gzEcXnedAbs8kjE588TEhacN2GBUUtYoDf0sMcJu5edlrA0mJUPYd9JWL7OZTYSGCCysxpXs3Qr/wdl31YVVRWmVV3OKzrF0RXbfKW/CFizSb3i/I+riUCQn1BUKo5q5eWQ4Lg8HIKeeG3thl0cMmK7iAzYiX9gO04+Qr6lvtUhAaMBfQN8BH0xlfS/MxMymH5mwq+aCWWU3s6E/5z4V8+cZvu41qtN3dmPIP7tZu2pfKv2+fD53YbtnI2C+aq1N49bhX1trLUKH4Tn5SXrVld5S6y7XwE="
+                },
+                {
+                  "id": "security-api-gateway-dark",
+                  "title": "API gateway / Puerta de enlace API / Gateway de API [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdc6o6EMD/GmfufXAGgqg8+gHWWivVSmtfzgSIkBoIxvhB//obNH5QPdfaOec497ZvyWazbDa/3SQUtEa0ajGYhF3qI1IAigu9ScDoPPYLWrMAQAFoqq5awFq3lQQGaDOgbAQBw1JT3QsG+E1qqVLNo3GMPJ7ThIzR5SwniiAPc+ZnIfTp8kCkmQWtwSjlm1a0aiCS+b31Qs4rCIdPK6jbhTAU8w/OmSFvzjBPizDBxQBytITpsRlpecZTIlcf8oiIllLQ6ssQczRIoJcNLUXEhWxMY27BCJNUyGoMQyKFMn5Akf0GJZStTWqWaumWkckxIQdyoIBmKdOfcUYn6GCk0mxULWs38oT9dYxBJhH+4DgQvarorXcdZUtWRQ8yT7pRPWW1qjYrZkOMiJ3lEMeIyXkeJQQmM+yug5B5tAnLAjGOVvlIybB28Ja2o/guIJmjLYlguz0tRCPEmdBRVrktTHO9pVyq6GklKQsRDsLthlWlEEoKg53dHA+iIZH4OB5FBjE5ZuTnJP1nsXlncQdG3mJMY7ShJasDcE9HnroLWPGRRxnkmMYnUdnVHPmtXAE5j5AKjhjSTxCkl38fQS70A1T0USIc+AbpQpD25Wu9Cpp9iWfr1PTrYqYaec6MY85OlCpd+c2cfUXC1Lqml4xfRNjPT8i8V1eucmo5j59+dfwCkiZfr8BJyD5InrgGJ1l7xlHsYfIXc2xu0nZg3iyhCDq2h0atHlUUq3xLYkw7T8Z45N9Mnf7j4xjUAXh+KYD6Kgy6UanjPHQfF6379G3UH3nW8sGKezQK2YCw0DP0Wl9zH5/IfTNhtlN+7juBj3jvxbudLCwnmbt25PRMi9/Th2g1u4tDbanWRqyFFDNxydjuBR1j8vKc1jS3bd+BZvV2qA6xbsDn7nw6MivKJCyP+w1oxu23dDiYVUj75jXsNwSVdcPVhJtWdyraTktv3b3OR92RPm2/Ge12htbDfFJyx9OmOTI1FfWbzfbA1ocra+mj9sLxU+fVbJbE5KQX2GnvofP3BWkJrpuWoJRLS6CduMEep+VWdllaUvc1e4qdSUueJvJQINBFZKNZs9vZE+8wG9ejP1B8TkG6aM9FeAWzii+sKygmWcICZT1vr53IBba2hjbqR1pFl/2bYr4K/c+ri4CWX1BkDhxVs+mQ4CDbRILGPGf7xCp2ObQ2IgN24cG2oeozuVJVzt2gQOlEspTAZ5JFdGW+XJA7MYy+c+dr5E4WqfO588dz5N1rtlI+Pk+UU/e8X5EjH7v2jbN/eN/P2rNXv2teSirvHguV42vJtqrmriWfhGj/W3c9dvBfWjP/AQ=="
+                },
+                {
+                  "id": "security-waf-dark",
+                  "title": "Web application firewall / Firewall de aplicaciones / Firewall de aplicações [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtd6o4EP41nLP7oecAAV8+qhTr9aX1qlX7ZU+ACNRAaAgi/voNGK1Ue6093fXs3n7hJJOZYTJ5nsmABFrBuk1h5PWJg7Ckyha0ly4lSehIwJBUVVKBoiumahZjOYIu2i7IW4FLfaGpvApG/kZoKULNJmGIbFbShJSSNC6JAsi8kvvYgw5JD0TgVgItSgjbjoJ1C+E87l0Uwk7iAZ9WUHYboShkH7SJkZ1Qn2U3KVwcmwuPMcuw2LXHAsxHsgSaqeczNIqgnS+lPNNctiAhM2Hg44zLGtSHWAhF3lRZzFsEE1q4BKZi6mY9l/sYH8hVWTW0XD9mlCzRwUrVaNVMc78y9Z0it2ou4fH4octnNT4rThvlW1X4DFJbhFE75bWmGNXbFl/hJ8qgHyIq7GyCMYxi3yqSkEe0TcsKUYbW5UyJdHb9Hcr2eV1BnKAd8tTdcbQRCRCjGVdYl44sK81SsUU+A5qQech3vd1B1YQQCtS5e7+l8+cDAYHzcLih0MfHmDhGzH8WHm887gFQ9hiSEG1RkfMcvqKgjK4LMOEgm1DIfBKehMa+poh3lQrEecgo6hFm9BOI0StfjxgLOi66cVDEX/wNnA8C57UsFbsg+ZtYvk+gXxdWSr2Mq/oxrk6UIl3+h3D1OyFKaQJdq38Rot6/6cpRXbmKKZUy3PSrwc3FWfT7FDABqg8ijbetUT6OGQptH//BHseWSTru7UMKgQviWlBV7yqj+VNneddDYDVV1oNotKFqY5UY/Yek2u2M9GSy3qQjb7wM5xgbL/e00XjuoKGuLzutZOhP58thxdoMu14bGx3W7tUHc2gG8xmaj/VE0ZfNTE5efqYNs8eWHXViuoqlAQ3agy4mynNgLxrLCTAnfXeaLHiGf6zUcf++8TRpzx08Dcfm3eTl0TDs1ciEnSkNUrZpzu6f2xkZsvqPoB9ket8xn2b9xycczzbequWgleIY8mCmK8OHeubeO9nkwcqAYXfWWlx7XG9gl90n6brHgQad5qLnDkZ1DpEmVgaDYZvzylxMDG+sGbpTNP3A+PMCaqrXpaaqlaipghNd6TE1d7LLqEms5/xz6h1qsiwSFwGGFsJbjSmy8tdEEfZtsWt54VOUQowPlP9C4YX6InBzvyY7qLDMDW1uyDUO9CP2K32pBaRGNX829bd2Nxa9zLRcxf6nVYoDnV1QrA4CVXJziH03P3GMFqzk+8Qu9rwrnIiEXXghbhH5GX7V5HOdlqqdIJimfoZgfCo49gG+hTD45ts3387xLc/Qeb7967x682VcrRzfW/KpnvIrePXrFnOR/+f7/kR+t828ZrNTffMhUj1ud3aVt9TufBI0r798i7WDf9bg9m8="
+                },
+                {
+                  "id": "security-firewall-dark",
+                  "title": "Network firewall / Firewall de red / Firewall de rede [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc6o6FMc/jTPnPHSGq5dHlWLd3upRq/ZlT4AIlEBoCCJ++hMwWqm01c7e2zmnfUtWFotk5fdfJFTktr/pEBA6A2xBVJEEA5ieTXAcWBVZq0hSRZJFVdQlPW8LIbDhbkDYGWzick/xxTBxt9xL5G4mDgJo0oInIAQnUcHkA+oUwkcOsHByZJJvK3KbYEx3LX/Thiib934W/LkKm3C5g7hfCIEBPfOZCJoxcWl6s3IJTEA29joGDxvRFPGlO9RHrCVU5FbiuBROQmBmQwlLN7OtcEB14LsoZbYmcQHiRp48SeD9NkaY5CFlXdRVvZHZXYSO7JIgaUrmH1GCPXg0UtPadV0/jMxdK0+wlFnYfNzAZr066+VbDrP1iqwHiMmnUS+LWhe12m2bjbBtpcANIOHPmRghEEaukSchm9EuLWtIKNwUM8Vz2nP3qBWTuwYohnsGpf3GdCD2ISUpc9gUNi8t9BK+TtaTFW5zoGs7+92qcyPg/NmHuAUSWIPDcCYYNwS4JXS8AdB/lpZXEQ88FCMGOIA7SDLtgxcoirBdgIgFTUwAdXFQCsmhzvB3FYrGx/CI0gk9agk7avU3sWMAy4Y3FgzZ278RugShl3qVrwJnb6LZOmX1uoCJjSJhjVPCSsqTKvxOwr4cW2JLVpXGL2Lr7Y9hcVZXrmxitQieel3wbJSGX6yocbzOZI4ddMOsHVEYmC76iz5MDR137dv7BMi2HNX9mnRXnSwfu95dH8rrubgZhpMtkZrrWBvcx7Ved6LGs802mThTL1gipD2PSLP51IVjVfW67XjszpfeuGpsxz2ng7Qu7fQbwyXQ/eUCLqdqLKpeKxXi53+Spt6nXlea6bZoKLICzGEPYfHJN1dNbybrs4E9j1cswz/W0nQwaj7OOksLzYOpfjd7ftA0cz3RQXdO/IRuW4vRUyfFY9r44Q/8VB1Y+uNi8PCIosXWWbctuBYtTRguVHF830jtkZXO7o1U1szuRonqD5st6NFRnGz6DDlgtVZ9ezhpMERaSBwOxx2mMH0105ypoqlWfk2Qtb8vEKl0XZFKSkGkklxyej0V6d52mUix8ZRdwN4TKU1D/nFAwIBo5zaENMHEY8aiRnOXnzA4y4vPVD+MCRZ7k0BYkT1yC+mbbrDod2OQ912Lden/XHIYtfSCynM0UTF7HCDXzvYQwRUtxC5ZxUFEeRCesAu/czuyPiOWuvDRUUpSStSiSJ9RC+tywZwrngD43+L5OuLJ0vSxeP64SF7daGvV0y+KUHbu+xUiOeMYuMp+3H1fbd8/Cl7zQFJ7dW2onR5J9gW1cCT5JD4vP3LzsaM/0fLtvw=="
+                },
+                {
+                  "id": "security-resource-dark",
+                  "title": "Protected resource / Recurso protegido [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbd6o4FMc/jWvNPHQtLqLyqCLWu6PVXl5mBQiXQyA0RAE//SQarVRPq13nTNdM+5bs7IRk5/ffbKio7SjvEpD4I+xAVFEkC9ihR/AqdiqqUVGUiqLKmmwq5rYtJcCDuwFpZ/BIIDzlF8M82AgvWbjZOI6hTUuegBCcpSVTBKhfWj71gYOzI5PaqahtgjHdtaK8DRHf934XYl6Fbfi8g7w/CIExvXBOCu0VCWhxQ2CKV8SGp2uIZVNaIHF0n0aItaSK2sr8gMJ5Amw+lLFwM5uLY2qCKEAFszVJAJAwiuApkui3McJku6RqyqZm6tweIHRkVyTFqHL/lBIcwqORutFumOZh5D5wtgFWuIXtJ4g91muw3vbKIT+vzHqA2GIbjXOrak1Db3M/dq0UBDEkYp6NEQJJGljbIPAd7cKyhoTCvBwpEdNBsEetHNw1QCu4Z1DZX0wX4ghSUjCHvHR5RamXiXOynloVNh8Gnr+/rYYwAsGfd1i3RAJrCBguBOOGgACd0vETgP6ztLxa8cBDecUYx3AHCdc+eIGiDNsViDjQxgTQAMdnITnkGfGsUtJ4Hx5ZOaFHO8OOVvtN7FjA8eCNAxP29G+ErkHoJV9tT4H5kyg/p6p9LmCyXiZMPyXsTHrSpN9J2JdjS9bVNovWr2Hr5y/D8q4+ObPJtTJ42ueC56Ei+WJJTeB1IXOs0E14O6UwtgP0R7ycWgj3MmNagHU4HTTcYVqLdWm0eF4md4qpu0M18eZmMUqe3Hk8fjJIPzHvkuVSevyRPc9Tve+2g9YQDLpZOOgmU/g4ftzQejZXDWc2tTu2zmqjWeM+XzxarckGPqtSja7DXJWzdb5weoNwjDfpQ9qZWrDtG7E7K7LuArYkalXt26eAsNhqPUZZa9bJx1rNWw1roX/vDUIv3WhJodvJX6vJJOs2N6M8ul0rPXsBfeyp0sKyGUCWd6dHyzmbP5xMalMJwQ0ax4yTcRgxY8Jc9NsHspnl/ljT+k3GhflgdL3GpKDDKlSSfg2PHsZP08GUjbg+7PXNpUZHsL9cxXU1CjfuiPR6novlutts8otUjT+vELDyuQJWqiUBK+qZyvZUwHvbdQLG1g/+cfaWgGmRCHEiYEG0c5sSTNlElioVqazgrdPfML7QT+x2xh+bYp4k+AwvcPCxW0IvdLuxyJue5az1f05IjFt6RV462qjMpwMUePwOEXRpae0zpzjIaLuICNiVb8EdWx+RS0N6r9BSqmf0UlU+ohfWFZK5VD4xiL7l85Xkw8P0vnz+dZm8+uKt107fKtK5uvBXyOSCMtHlP/a+P33fLhU/syipv/qsqJ+WJfuUWipLPojPy4/e7djRn2q18w8="
+                },
+                {
+                  "id": "security-database-dark",
+                  "title": "Database / Base de datos / Banco de dados [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc9o4FMc/DTO7D5nxBWN4LL4khFDYcCu87AhbvjSy5MgC4376ykZcFGgCmXaZbfPikY6Oj4+Ofn9Zdk23kvUtBWnUIz5ENU1ZAO8ppGSJ/Zpu1zStpumqobqaW7WVFIRwM6BsDCGNhae6Nwzjb8JLFW4ewRh6TPIElJI8k0wJYJEUPouAT/IDk+7UdIsSwjatZG1BVOa9zULcV+MJn3ZQtxOhELMz78mgt6QxK258wMACZPA4hgibsQKJqUcsQbyl1PR2HsUMDlPglUM5Lze3BQQzFyQxKrjtE40BEkZRPE0RfYsgQquQuqu6htsq7TFCB3ZN0ex66Z8xSp7gwYhpW03X3Y1MY78qsFZaeD4xDnmvyXvVksNyvirvAeqJNJqnohqf7JZV+vFlZSDGkIr7PIIQSLN4URWhzGhTlhWkDK7lSomaduMtanJxVwAt4ZZBbbswt5AkkNGCO6ylxSukXi7myXt6XdgiGIfRdrWawggEf+EurkQCbwgYzgTjhoIYHdPxA4D+t7S8iLjjQY6ICYYbSErtgz0UMmyXIAI9QgGLCT4JyW6fEc+SNo234VG1I3qME+wYjV/EzgL4IbzxYcqf/oHQJQjt96tqFqR8EivnqRvXBUxtyYS1jgk7sT0Zyq8k7I9jS23pFq/Wz2Hrxy9DOasr72xqQwbPuC54ISrSP2xTE3idyRw/6KZlO2MQezH6C88Hjw7phI4z5dWOsB+DAgQ0aNj2fa+Y+aMuN1PTnU86zwDmrh/XtPbdnBfQ7edWm1nJ08ThnW/9Wa/vTO/uvR7XwMSeT+dDNV1CcxzCYUI9da4H06i1KJYW+kLVVLfQ020DtbAxvWc0eoS52jHH+udR91nnALQfSN+3+2NnEPQb037axbNiOe4v9bvVAxo0271pOvL6JEkzNtS8YGaGaOYMHtZmsVqTTnv9uYnAw6iTT7qGMnBVvbcIuo+Gs6LjIs/IyrI4JO4/z8Os14Rohp0B7OQjywtyD8O7fNZ5Hn4ZT54zo2XnxOgF3Plru86veYcoY56eYz72eBX/vkCo2nWFqtUloWr6iRPssVC3tsuEShZfy4+w14TKilSIEIEFRBs3W1JnNfAvxK+MiazalV3xqwtgJDt0StnWCXtk7+W/9LpZ0Ncc5R3od95cOJvsgj3mIFG1vB2gOCzXDMGASbFPzGInlSqIKNiFb7QNP++RRFN569Ck1U9ooq69RxO8K2RxrkQwSD4k8rtJpCzT2xL5z6Xw4gvVbBy/HZRT57ifIYUzjnVB+SPu41P19aPdNQ8X5ovPAPP4eLHdNqXjxTvx2f+YrcYO/izrznc="
+                },
+                {
+                  "id": "security-secret-vault-dark",
+                  "title": "Secret vault / Bóveda de secretos / Cofre de segredos [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjfd6o4EP5rPGf3oedAEMXHimJba3vbSrG+7AkQIDYmNESR/vU3aPxBddfac+/27LZvyWQyzEy+bzKhZtjTRY/DNBmwEJEa0HwYPMeczWhYMzo1AGrA0E3dAc5yrKUwRqsFbSWIOVaa+lbwgF+Vlq7UAkYpCkRFE3LO8qwimkKRVMxnCQxZviMyujXD5oyJ1Wi6sBEp/V57ofbVpMOHFfR1IBxR8c49GQpmHIviTA44EmdzOCNi344ynYmCqPATMSVypNWMdp5ggR5SGJRLuUy5lEWMCgdOMSmk7JxjSJRQJRBoam4zwvjSpOHojum0SjkmZEcONNCpl/qZ4OwZ7aw0O7blOJsVD4fLJINSIv3BNJYzS86Wx47KmHU5gzxQbliHrJrnnZZd6smjFRBTxNW+gBEC0wz7yySUHq3SMkdcoEU1UyqvfUy3mX6T4DkkM7TGIlgfUA+xKRK8kAqLyiEWlVmuYpUzo65kCcJxsj4xSwmhwmG8sVtBhBwoUJwAkDMOMdlHyT+A6T+LnDcWN9ioWqSMohVgyloAtwCpAu8EuIQoYBwKzOhBsGzqjvpWpYgcB5EO9lBkHsCQ2fiNGPJhGKOzEKXSg28onQqlbQ1bRsHKL4kyTsP8XKDprSrSWvtIO1CuTO13I+1LYkxvGbbM2q/B2N9flFWvPrnS6Y0qAM3PB2BMivQLFjkFs3diTzbEaTnOBKIBJn/Qx+F9yC7zzg8A5yJyY5l7nhkXLa3XDR6h20pyKTFabnxl340ns/ThzhAamQF87c6zQrvLe4UzS2/O+zm5RvfTDIrrBFAHDGhgDZLcG5FmHrLgxRzPcVy0Xtwr9+JpCKMaaE80a0bFo9b1+zdukxURz1zXj0zcu53R4fkYmb61uIm9kNtZHw61mxdNYqR9+TJ66iYjzzPZgD13wqnfmTTylvlSgHqz18U4Hw3vUcG9Qfch6Ez6duiPInAVjvNg0HBliWq/Nm+04vaJXja0x8IxGrfzC5BM7h2TpfYgmkyGuddDPT24HQdeGAqEJzhy6dOr1bKm55GT0OF0NHic27AQlA/u+03Pq2PP82WmtLu7cd0KL7s/rKF+2x39eQKlwedSGtQrlAbGgR54n9Jr2WmUZv6kfM4do7QoUnWlEOgjslJ9WGosA94webn8F6JHNZSX7Zpt1NrGHIVQroVolWC5iWW76qkK0mYRR1vFmKPwreKZz4/oVmvZ/71ESfyKEyrVjqN6uR0SHJenSVAkKrYPRLGh09KIStiJ9+MKXx+hjaUda8VA/QBv6uAjvJFTRZ1TaETh9JtGX41GZaqO0+hfp8ubN3KzsX/LaIc6x19Bl3c2klH5e/D7sXy8mfzMZqX55gHS3G9X1iW20q58EEbbX8bLtZ1/3kb3Jw=="
+                },
+                {
+                  "id": "security-kms-dark",
+                  "title": "Key management / Gestión de claves / Gestão de chaves [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhbV/MoFP01WWvmwbUSSGzzaC+J9+rUVu3Lt0hCE5SElNBL+usHWnqJrZ/V5YxrRt/gsCGHw96HQwzYTGc+R3lyxSJMDWAGKHyOORtnkQFbBgAGgJZjecBbtM0cxXg5YC4NMScaaW0MXTLXKEvDQpZlOBQVJOKcTYuKKUUiqSxfJChi0y0TbBuwyRkTy1Y6a2Kq/F55oecZ0uH9AGu1EY4zceCcAodjTkR59JwWu9P1ioUoqd51IlIqW6YBG9OECNzNUaiGpjLS0jZkmfBQSmgpbSecIKqNOm7A1P0mo4wvloSe5Tmeq+yE0i07MEHLVvhCcPaMt0ZqrWbd89Yj9yRaxBYoi/SHZLHs1WVvcdpYbdWSPcRD7UZ936rOScttKpw8UYFIhrmeFzJKUV6QYBEE5dEyLBPMBZ5VI6XDeUFWLFvHdYLoGK+YB1bH4WOWYsFLCZhVjqys9KZ6i7IHbW1LMImT1UHVtRFp1sXrdSvnLxuaAm/T4YgjQnc5scuY/yw9Xqy4JkB1xYxleMkKpXO0YUGVXe/gRIRDxpEgLNtLjXVO0d+qJIi3KWOBHc44exjjHH8+YwIUxfgowrn88A9xDiTOJi0tdsHUl4TaJ3S+llaWW+WVu8urPanIMf8hXn0nRlkubMoYfQ6jXr/pql59cRazjqt0c76MbjEt8++TwDSpDmSaLFtz1S4EzkJC/6CDy6DNzuL2GRomWeGZtRHAsdu9u75o93qiZoDG7PGhBW4dcwrKiatOBDTwLD4jzjhEps+smQfOz2/902R666S1M78EXY/3r1xy7o3vKe8/Jp18BOlgcH95z4P0cl785VHX7tEZd1Ecn6B5Z+SjkUcfI3vUu45al0GvO52fD1DZfgrphdv059PGQHly/xiegG7nwSWMlDQo5vZN7+wqHuDolHRq/pNb9p86/vOMdor+rXltdx5lne961oPf9yY+hNL7fChO7+YjbzBum8OH83xs2l7LBCRw6WwydDqpfSdR2OpYNXhjtaegjx3I++ENrfe7rcQGKLtelP2w9ec7xAm+VpzArogTwD116a44V7b3iZMFT+pB9Yo4RZnrq4CiANMl4gKXizdWJh9xqRLsBvALZwdgtIM+LgQxmtBoQBk4M8IqUhRNcLGNzsUGrcAnkK3ByS74KOAH4Kt56X+adyRxxTvSz5ajlpqOKInVaVI8FJW19+xiraPFIjpg77zilgz7iF7q5lu1E7D3CMYGHxGM7GrNHKCfDKU/+vl++lERels//7pOXrxda8e794q5r+r7DJ38vggcqj9xP4/YVwvBryxGai+eCrXdcmSVSSvlyAdJs/kpuxjb+qsM238D"
+                },
+                {
+                  "id": "security-key-dark",
+                  "title": "Cryptographic key / Clave criptográfica / Chave criptográfica [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhdd7I4EP41nLN70XMgQJXLFoVqP2zXqtWb9wSMkDYSDPEDf/0mGK1U+1Z7uuvZbe+SyWSYmTzPZIJmuuOFz2Aa39IhIhrQAxi+RIxOk6Fm1jQANGAatuEBrxjrKYzQakFfCSKGlabxKmjjpdIylFpIkwSFvKQJGaPzrCQaQx6XzGcxHNL5lsisa6bLKOWr0XjhIiL9Xnuh9mnC4f0KxjoQhhJ+4J4MhVOGeX72gvLd7cpixnOioo75mIiRrpmX8xhz1E5hKJfmItNCNqIJ9+AYk1zILhiGRAlV3oCu5i4llBUmTc/wbM+RckzIlhzooGZJ/Ywz+oK2Vio1t+p5m5UeHha5BVIi/MFJJGZVMStOG8lQDTGDLFRuVPdZtS9qjiv1xIlyiBPE1L6QEgLTDAdFEqRHq7TMEONoUc6USuc1XqNsk9cZJFO0Rh5YH4eP6BhxJnT0RenI8tJsrkIUM9NSshjhKF4fVFUJoUJdtLFbOn8xUBD4GA5nDGKyi4ldxPxn4fHG4gYAZYsJTdAKFZLn8BUFZXQdgYkhCimDHNNkLzQ2NUV9q1QgPoaMAXYwY+9BjH3+9YgJ4DBCZ0OUig//AOdA4LyWpSIKKr/EZZymfVpYGU4ZV84urvaUIlv/h3D1nRBlOKYrcvQ1iHr/pit7deIqZpyX4WafDG4RydPvU8AUqA5EmmhbUznOOEpCTP4gg5ugThtRvQFHcZJ5emUCUOS0H++u650Or2jgctF/qoEHW5+DfObIEwGXaBE1sD0Noe5TY+GBZvPBv4rnD/a40vBz0PZY99bBTW/aI6zbj1vpxCSDQe+mx4LxzTL7yyOO1SEL5sAouoDL1sSHE4/0h9akczes3QSd9nzZHMC8/hySa8f1l/PLgfSk1w8vQLv15GCKcxJkS+u+07iNBmh4hVsV/9nJu88t/2VBWln3Qb+zWn3R5zue8eR3vZlvmsL7dMSvHpcTbzCt66OnZjrVLa+mAxw4ZDEb2a2x9Si0kNEyKua9UZ+DLrJN1g3vSbXbrsUWgMld0fabtT+PICc4LTmBVSInMPf0pbvkXMuOIycNnuWD6h1y8jxVVwGBASIrDZflKaeRfO7hUCxtGFro/ELJYWrKTZfAGZI5YrhQ11xTuzBGOITb2qkK0o0P0z4L2CEbyvXpf1p/BID5EWVoy1FDbocER/JICRrxku09UWz4VBhRCTvyqlsh7TO8qeof9VDA2kMcC3yGOGKquHMAjxI4/uHR9+WRzNDHPPrX+fLmLVs5371n9H1d4Ffw5fdN4Uj+mft51L7bGJ6yOam8eTpUdtuTdUUttSefBM3rT9pibesvs1n/Gw=="
+                },
+                {
+                  "id": "security-certificate-dark",
+                  "title": "Certificate / Certificado [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdk6I4EMD/Gqv2HqaKD0F5HHEYV0dXRcePl6sAEaKBcCEK+tdv0OiIuuc4tXvW7c4b6e40nc6vm4SSaobZMwVx0CYexCVFcoC78ClZRl5JrZcUpaSosiZbirV9lmLgw51C2gl8ioSl/Caw0UZYycLMJVEEXVawBJSSNCmIQsCCgvskAB5Jj0TqU0k1KSFs9xRmJsR53PsoxLwSD/iygbxfCIURe+ecBLpLitj6wYWUoRlyAYPnboTnhK2xWH3AQsyfpJJaSwPEoB0DN1elPONcNiMRs0CI8JrLHikCWAhF/hRJjE2CCd26VC3Z0iwjlyOMj+SKpNTLuX3CKFnAI02lblYt66AZIW+bYyWX8HhQ5PNRlY+2uw7zJct8BKgrwqhe8qo91g0zt+M7ywCKIBXzXIIxiBPkbJOQR7RLy4qnDmbFTIm0ttCetrP8rgBewj2Jyn57niEJIaNrbpAVtnBdGKViqXykloUsgMgP9htWFUIgKPQPfgs88AeBxPvxeKAA4XNGfkzS/xabE48HMIoeIxLBHS15HwBvdBSpu4EVD7qEAoZIdBGVQ88R7yo0kOsIycoZQ9oFgjT91xHkAM+HDx6MeQCfIN0I0lv72q6C5G9i+TpV7b6YyUaRM+OcswutSpN+MWd/ImGyoZo8Zz+HsB9/IYtR3bnLyXoRP+3u+Pl4Hf95DU5A9k7y+DE4zp8TBiMX4S9s2nfcpO3Xn17HqWo82s76sdNZNJLpCGTzUdvtV7zZ5NXS5Rk1p5FS07s01Ua9br+VVvVXpdUZ/NNc1qzWyyuUhs3gW0+XPQ2ptKm2G73laOatJm1Da0tDB8rmUIl9eTWxDd8zBhyYmjPKsEa+LTqjmjztsHYr9rovdmBHpJKNQm5Ql0GYzT0Obkvvpx6/PNSycAIkzx41OCRW9KhP02XFGy/a40qShZuGnNZ4LmsTQ9+AZmKmjcSyY2amY2BvpgO0om0Y9JorbsLnr9JmY4k7UiRFbic2plxkD6xhIjMmJVhLmaQag6D5Ne6DOdfpbn+Mffiy7rRaaYusNz4XGk2G53xmrbtYDEzQbbzok6o0kJ4nuj2cI7/nVAbbi4da/+uG8lbuW95KuVDeinrhJHxe3nvZbeVNnHl+pbtS3mwdi7rFwIF4Z2me1vRW9zeM/l2dnKg9cqyO2RX1g0MvWhSb1W/ehDiT7IZedBSonE8HGPn5LmE4YwXfF1ZxKJGtE5GwG79/O2g+UgpV6dpBSylfqIWy8pFa4ENRDjeURgTCz9L4LUojz9T10vjPS+DkTlvRz78G0qXT3s8ogfcd/mb5n7zPy+3VA+A9jxSVkytD5fxQsW+ahUPFByF6+7m71R39nVafvgM="
+                },
+                {
+                  "id": "security-certificate-authority-dark",
+                  "title": "Certificate authority / Autoridad certificadora / Autoridade certificadora [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6o4EMc/jVW7D1ZxEZRHxWFcHT0qOl5etgJEiAbChijqpz9B44XRPaPWqZndmnkjnU7odH7/JqGgmuH6mYI4aBMP4oIiOcBd+JQsI6+g1guKUlBUWZMtxdo9SzHw4b5D2ht8ioSnfDLYaCu8ZOHmkiiCLst5AkpJmuRMIWBBbvokAB5Jz0zqU0E1KSFs/xSuTYizuA9RiHEFHvB1B/mwEAojduOYBLpLitim6ELK0Ay5gMEiWLKAZNbLCcU7ErbBIg8BCzF/kgpqLQ0Qg3YM3Kwr5bnnthmJmAVChDfcVqUIYGEUmVQk0TYJJnQ3pWrJlmYZmR1hfGZXJKVeyvwTRskCnvWU62bFso49I+Ttsq1kFh4PinzeqvDWbv9htniZtwB1RRiVa7Nq1bphZn58jxlAEaRinEswBnGCnF0Ssoj2aVnxJMJ1PlMiwS104O4XmV4BvIQHOpXDlj1DEkJGuY+0zm3rJtdKxaJ5Sy0JWwCRHxy2riKMQJDpH+fNMcIfBCaPIFOkAOFLbm7h7H8L1ZsZj9jkZ4xIBPcsZfUCnNjJM3kHSR50CQUMkegqPsfaJN6VKzTvYyUrF1xpV6jS9I+gygGeD4sejHko33A9DNep4O1WQbI3sWydqva56MlGnj3jkr0rJU2TPoy9r02dbKgmz+Pvoe7fv7P5qD65Gsp6HkntP4SkjzfxVy6EArwbaeRH7Th7ThiMXIT/YNO+4yZtv/70Ok5Vo2o7m2qns2gk0xFYz0dtt1/2ZpNXS5dn1JxGSk3v0lQb9br9VlrRX5VWZ/BPc1mzWi+vUBo2gx89XfY0pNKm2m70lqOZt5q0Da0tDR0om0Ml9uXVxDZ8zxhwiGrOaI018mPRGdXkaYe1W7HXfbEDOyLl9SjkDnUZhOu5x2Fu6f3U4xeU2jqcAMmzRw0OjhVV9Wm6LHvjRXtcTtbhtiGnNZ7L2sTQt6CZmGkjseyYmekY2NvpAK1oGwa95oq78PGrtNlY4o4USZHbiY0pN9kDa5jIjEkJ1lImqcYgaP4V98Gc9+luf4x9+LLptFppi2y2PjcaTYbnfGStu1gMTNBtvOiTijSQnie6PZwjv+eUB7vLjVr/8w7JK58reaWUk7yiXjlZX0r+YLtP8sSZZ9fGmyXPNrH4CGHgQLwfY55cswDySt/5/Q2j213FAqpLxvs84GUZPAzzeKbPnWP2xhn+2rvo0FsG5MvhlylunHV2R407C1TOhgOM/GyfMZyx3NxXVnGU3m4SkbA7v7V7BB+RWEV676CnlK5orKQ8ojHeFDJ7SHIRCL8l9y25C8llOXtfch8urTf397J++fWSrp1Yf4e07j3AzrL/nN8X+Tsu8p95LCq/uQqVLw9GhwKdOxg9CNbpJ/iu7+wvvvr0Ew=="
+                },
+                {
+                  "id": "security-audit-collector-dark",
+                  "title": "Audit collection / Recolección de auditoría / Coleta de auditoria [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcuI4EP0aqnYfqLJlzOURjE1CAklguCQvW7ItbIFseYTAhq8fCQTBwG4gNTuZqeRNarXafTmn3XbBsKKsxWASdqiPSAFoLvRmAaOL2C8YzQIABWDopu4AZ7PWEhig7YG2FQQMK039VdDHa6WlKzWPxjHyeE4TMkbTeU4UQR7mzM9D6NP0QGTYBcNilPLtKsosRKTfOy/UvYJw+LyCvguEoZhfeGeOvAXDfFWECx/zokcJEcFQdmpKWZ/zFVEZCHlExEorGI00xBz1E+jJo1RkXcgmNOYOjDBZCVmdYUiUUOUQaGpvUSIeKE0aju6YTk3KMSEHcqCBZknqzzmjM3RwUmlaVcfZn4ywv8kzkBLhD44DsauK3abySIatix1knnKjes5qVW9WbEuciOpyiGPE1D2ZIJjMsbtJgvRom5YlYhxl+Uyp1N7hHeLO5ngJyQLtEAl2ZWohGiHOVkIhy5VyldulKlyxM0pKFiIchLuiVZUQKjQGe7s5XIiFgsZ1MCkyiMkpVv4bVX8shI4s7kGStxjTGG2RI/sCfEVKHoFX4MZHHmWQYxqfhcy+B6ln5RrK21DSwQmWzDNIMsv/L5Jc6Aeo6KNEOPEFqHcA6rWlbaKg8klcxmmYHws3vZbHW+0Ub2dal6n9Arx9VqTpDcMs1X4S0v797Zn36oO7nl7Ow9D8LWAYkFXyORueAtuFCBTjciLXc45iD5O/+EvPtelt2rSHY82oUbsH64vb6l2vn9y2Bs2G8TLvk7a30rutyYxkD7PaPCVNWad+HITW/QCmS2gP5shq+O1ZtLz7brda3RHOXBs6ng6HwtLDdLHwSUzDvr6k3Eqn6+k663wrj8omqzf6of40HQ4SxMb3GRjXV0Pr4TlZjrPZOip9z2ZNwozynXiiAL1Tv+2gp1Z/PK3hhiCSf9PrddfAccjscfGNRxXbyAI4WtS9lWeN1m572lsPAVnePJXWw+coq3ecdLJM7RF4mfrd0ot746LGBJBnkz8IKDYqo/vxktVatc6gu7Qbj8Zju2363YSla1tcfhQe9J68+0oYDB7/voKy4GMpC0o5ygLjzNR7Stmd7DrKUncqP+MuoCxfJerFQaCLyFa7LpU2EW7U9inYqPyD4ou0lMM9kUZx7OGCZRQahtDRfCQDkrdFxYS03oSHNxMVuqgo4vBIHx+pFl32pna+i32CziTAza9oUAeO6vI6JDiQNSZownO2z0Sx59rGiErYlS/HLfLew6mq9tY0BkpnSFUC7yGV2CpeXcmxGEZfHPvi2N5RcAnHfjmXjr6kK+XT95N2bqb8GVy6fMScyH+KX5/UF42ZHznsVI4+UCqn486uC+fGnXeC6fVX8+bs4F+5Yf8A"
+                },
+                {
+                  "id": "security-siem-dark",
+                  "title": "SIEM [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhtc6o4FMc/jTO7LzoD4UF9KQjqrVqtbfX2zU7ECGgg3BAF+uk3aHyg4lQ79667e/uK5H+SQ3Lyy0mgophB2qIw8npkhnAFSFPoLF1KVuGsojQrAFSAImuyDexNWYqgi7YGaSu41Bct5YMw8t9EK1k0c0gYIocVWkJKSRIXpAAyr+A+9uCMJEeSYlUUkxLCtqUgNRHOx70bhehX4QMubyDvJkJRyC7sEyNnRX2W3cU+Ck77C5cxy7CYtscCzEtSRTESz2doFEEnNyU81Fybk5DZMPBxxrUG9SEWoggckETdJJjQjUvFlm3Nrue6j/GRDiTQVPP2MaNkiY4s1aZZs+29ZezPNsEFucLH44cur9V4bbPcKJ+rzGuQOmIYtTKvNblZtUxu4UvKoB8iKvo5BGMYxf50E4R8RNuwrBFlKC1GSsTz3t9hdgjsGuIV2rEHdgvSQiRAjGa8QVpYtKxQS8QceU1RheYh3/V2K1UTIhTcuXu/BQJ4QUBwARB3FPr4lIoSaP6zhLzzuGeg6DEkIdqCke91eAChCNgVWMyQQyhkPglL4djnFfGuQpL4GBoZnFCjlTCj6b+AmSmcuehuhiL+5i90LkXnkJs2syD5m1g+T0W7LVhyvUhW/ZSsknSkSb+KrN+KKdlQNLX+k5g6f+AVR3XjTCbrReC02wHn4iz6jZKYwOpC1vgFNsrLMUOh4+M/Fi/dqUU6rj1IoOKNY32mxAPJTUfDXquLlPVD4qHFEkxs8DR5fUVvDWBHY8VamB1ZT4huSf7INMam3RlXgNHPmusBnnSGHpxP31YRrHe7xMX6jxFevK6mtbiTJfValS+vMW7LE6dhxk+Rytjj2GjP29AI9AzY1ryX1uPI+DbpPr4kKnCejXmsfHfU/nOrWr83+v2OpNCUr7BR89uhYen2sPnMhv3HB+dtnjxPuEFZtAZ40Gs8WUY6TJJRzfDoKlAe9KCtx07rR8sx4Tf9Zdl/ivoaS7vGq7NWvy9XWoo6963UzH1UvUYOieGYuM0fcrcdG39esSHBbTckUAsbEiglN9LTDbnTrtuQZLrIP6bObUiWReIAwHCK8LbJqGP1jsS/UHhGj8v1iJ3T76a0aComjf9rTuCIsStSw9FA5bw7xL6bLwFGc1bwXTKLPfEbJyJgVx5AWxQ+Q3ZN+uhuA9QStFXwGbR5VdB9CekhDL5I/xeTnofoY9L/caLffQdW9dNcLZXdnn4G0R9cpub5r62vD8LzF6pbHvHVd5fu6ukhv8t6hUP+k9gcfnNubEf/aRXrbw=="
+                },
+                {
+                  "id": "security-alert-dark",
+                  "title": "Alert / Alerta [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdc6IwEMD/GmfuHjoDAfx4VBHbHra2fvflJkDE1EAwpCL96y9orFLpVTt359xdX5xkN9nsbn7ZBEtaM1i1GYxmHeohUgKKA925z+hT6JU0swRACWiqoVrAWreVCPpoo1A2Ap9hOVLdCXr4WY5S5TCXhiFyeW4kZIwmcU4UQD7LmY9n0KPJnkhrlbQmo5RvWsGqiUjm99YLOa8kHC4eoG4DYSjkR86JkfvEME8vIEGMHxqQNmOeEhn3jAdEtJSS1khmmKNeBN1MlYhcC9mUhtyCASapkNUZhkQKZeaAIvtNSihbm9Qs1TKsWibHhOzJgQJMPRsfc0bnaE9TMZtVy3rRjLC3zi7IJMIfHPqiVxW99X6jLFhV9CBzpRvVIquWVTcbhtCIPeUQh4jJeS4lBEYxdtZJyDzapGUpcoZW+UzJhH7DW872MruE5Alt6QPbLWkjGiDOUjFgldu2NNdLZJCip+lSNkPYn223qiqFUJLnv9jNMSAaEoNjkLhgEJNDLoq4+WsheWXxBYO8xZCGaMNGdt7hjoU8YyeQ4SGXMsgxDQvxeKktcq1coXgfGxUccGMUUGOUfwc1DvR8dOGhSCz9Cc/R8OwK1DoKmq3Eszg147xoqbU8W7VDtgpKkqH8Nrb+L6r0Kqhr1V9E1dv3Xt6rM1cztZxHzjgjcj5Jo/+pkEmwjqRNPGWjrB1zFLqYfAkfbKdFr/zWFZzOwtgMyoTFIuOuP77uKJNJv6cxwwrMlDyP78zKrVBdLhN3ZpstS1UaVG1cg6uo32719InFb+/aidZEGIwvR/fohj3cXzt3aay3x95d+4bf6qyXENsm6UBVJjXI0vowQEtjsWjQrrMC9Qlro5T2xSK3xqgzh86cjRbdoWMm40qjh/X7OOAL4zGwo05F88b9PmzZaNB17FUJNFJb/Ojmc93oI7t2rQB1Muyw+qhjmoNvg6naqHoV+8EJblpKyFtiDUybizlfdLKYnMvFUEyfDMz4IXGpEI05e5xMDTzoXnVJebj8esJxBOc9jkDPHUegFbxKD4/jVnbacaTOY/ZJ9eZx5GkkLwACHUQ2Y+q7M7iWfkfhW4p4TwH3NRF/W3PhsNfKfO34ZyuDgI2fUCD2HFWz6ZBgP9sKgqY8Z7soii37ayMyYSdeRBsmPsJ4VXnvlQP0Ash18BHIRVdyfhTzIQw+mf8bmM9y9D7zf5ztV1+HlfJh/VaK3lO/gu33nlfT7F+vz8/EnzyxznnxV149xCuHV/+2Auau/g+Cs/sLdK3b+w9Xa/0A"
+                },
+                {
+                  "id": "security-soc-dark",
+                  "title": "Security operations / Operaciones de seguridad / Operações de segurança [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhRd6I6EP41nHPvQ8+BBFAfBUXdWqu1rW5f7okQAQ2EhSjQX38DRivVbrWnu557ty+aTGaGyeT7hgkSNIOsE6PIu6EOJhKQZ8heujFdhY4EWxIAEoCKpljAKsdyhFy8WZA3Ajf2habyIhj7z0JLEWo2DUNss4omimOaJhVRgJhXcZ94yKHpngi2JWjGlLLNKMhMTIq4t1EIO4kHfFxB2W4kxiE70SbB9ir2WX6VUPvQXHhMWE7Erj0WED6SJWikns/wOEJ2sZTyTHPZnIbMQoFPci5rxj4iQijyBmQxNymhcekSWoqlWY1C7hOyJwcyaKmFfsJiusR7K7WWWbes3crEd8rcgkLC4/FDl8/qfFaeNi62qvAZim0RRv2Y10bLVEuv/EQZ8kMcCzubEoKixJ+VSSgi2qRljWOGs2qmRDqv/S3KdnldI7LCW+SB7XF0MA0wi3OukFWOLK/MUrFFPoOqkHnYd73tQdWFEAnUuTu/lfPnAwGB9+FwFSOfHGLiEDH/WXi88rgDQNVjSEO8QUXBc/SCgiq6zsCEg20aI+bT8Cg0djVFPKtSIN6HjAIOMKMdQYymfz5iZshx8ZWDI/7gL+CcCJyXslTughZPYsU+oXZZWCmNKq4ah7g6Uoo0+Rfh6k9CFJChqtU+CVFvv+mqUV24iil6FW7axeDmkjz6cwqYANWJSONta1SME4ZD2yd/LR77szbtudYwRdCbJLoDk6HsZuPRTaeP4fo29fBiCaYWuJ8+PeHnJrCiCWwvzJ6ip1Rvy/7YNCam1ZtIwBjkrfWQTHsjD81nz6sINfp96hL9x5gsnlazetLL00a9xg/XmHSVqd00k/tIZexuYnTnXWQEeg6s9vwmaySR8W3av3tMVWA/GPMEfrfVwUOn1rg2BoOeDOOMH7BR97uh0datUeuBjQZ3t/bzPH2Y8gW46AzJ8KZ53zayUZqO64YXrwJ4qwddPbE7Pzq2ib7pj8vBfTTQWNY3nuy1+n250jLcu+5kZuGj5jULkBi2Sbr8T+l3E+PvM+gILktHoFboCOCRTvSQjlvZeXSks0VxhXqDjiyPRPEnaIbJRmMsNLiURniz8WRP6x8cnqooQr0tVm2+ygVAdnCZZZfbOsjZ14/Ynr5kQqlZK34N7ZUdCjeLqGp8NYs/YF+tWv/TqsRBzs4oTnuBKoU5Ir5bHDrBc1bxfWQXO86VTkTCznwBbtD4EW7V5fc6K6AeIZcKPkIuPhX8OoFrIQq+uPbFtZ9xrcjQ+1z77Zx6dQuu6YfvK/lY//gZnPp5Ozkvvul9XYffbCkv2eTUXl06aodtzrbqVtqcD4Lm5fNuubb3fRq2/wU="
+                },
+                {
+                  "id": "security-playbook-dark",
+                  "title": "Response playbook / Guía de respuesta / Guia de resposta [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhdd6I6FP01rDXz0LUgiB+PimBrq211/Ghf7goQAQ2ECUHAXz9Bo5XqtNo1c133tm/Jyc7h5GTvwwFJ1YOsQ2Hk9YiDsARkC9oLl5IkdCS1LQEgAVXRFBOY67EcQRdtFuSNwaW+QCovhqG/EihFwGwShshmJSSklKRxyRRA5pXcxx50SLpnUg1J1SkhbDMKMh3hIu5tFGKfxAM+DlC2B6EoZCfuiZGdUJ/lVxGGuUXI4tCHcBuzHIujeyzAfCRLaiv1fIaGEbSLpZSnm9tmJGQmDHycc1uT+hALo0gekMVcJ5jQtUvVVEzNbBR2H+M9O5BBu1LgY0bJAu2t1Np63TR3KxPfWScYFBYejx+6fFbns/WVo+K8Cp9Baosw6se86mrTNAscv1YG/RBRsc8mGMMo9q11EoqINmlZIspQVs6UyOmtv6VaOblLiBO05SDYXkwHkQAxmnNAVrq8vDRLxTn5TK0Im4d819veVl0YoeCfu/NbYgIfCDKcSIwrCn18yI7fEOg/y5ZXHnd8KHsMSYg2JCm0D19IUSbbGRRxkE0oZD4Jj5JkV2fEs0pF433yKOCAPdoR7mjVv8QdCzouunJQxJ/+RaFzKPRSr9anIMWTWHFOVbsswZRGmWGNQ4YdKU+a/DcZ9um4BXTQqNT+ELd+/zIsR3XhyqZUy8TTLks8F+fRJytqgl4nco43ulExjhkKbR9/Y88DyyA3adsYT2W1QYwBbCY39dvBMLrpjNot9Tke4q6dK/3ObIGz+0UjTnG7uJlh6Hr63QimS2iMYqS3nO4iWN7+NDqd/sTPLAOatgLH3NP9PEkcHBJvqCwJ09P5ar7Kej+qk6pGm62hpzzOx6MI0eldBqbNfKzfP0XLabZYBZWf2aKNqVq95U/kNDebNz302BlO5w2/xaXjXA8G/RUwTbx4SH6woGaomQsnSdPObX2ysrrzwWoM8PL6sbIaPwVZs2ems2VqTMDz3OlXnq1rC7VmAD9p7J6Tr1Wb3E2XtNFp9Eb9pdF6UB+6Xc3pRzRdGXzzA49g8Gjf1Tx39PD9DJGCy4oUVEoiBeqR7vVQpFvbeSIl1rz4AHtLpCyPxMsBQwvhDWyA4oiEMSqUWxLpGvMPCk+DiVg7iaSrUrMN+YpTgCnfl6CYwX10xLZovwQkB7gri74NLReo/3Pt4fRlZ5SgvUCVYjvEvlvcJUYzVvJ95BQ7Na2diISd+cLbUOwjqqnL7/VUoHJENhXwEdnwqVDOqSoKYfClok+ooiJN76voX1fLq2/cWvXwHSMf6wT/hFpOaAxnxa+8r4/dt5vDS7YotVcfErXDJmVbWUtNygfp8/Jrd722929aNX4B"
+                },
+                {
+                  "id": "security-quarantine-dark",
+                  "title": "Containment / Contención / Contenção [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6I6EIB/DVXnPEwVEFF59Ibj3aOjc3k5FTBclkCYEAX89RswjjK6Mzq1e6bO7rxYSXfTJJ2vm44SaAVpl8LIHZEVwpIqm9DyHUrW4UoCbUlVJRUommKoRjGWI+ignULeCRzqCUvlIJh7W2GlCDOLhCGyWMkSUkqSuCQKIHNL7mMXrkhyJAIdCbQoIWw3CtIWwvm696sQz0l8wecNlP1GKArZhc/EyFpTj2U3z2tIYci8EJ16EY5jlmGxeZcFmI9kCTQT12NoHkErVyU84Fxmk5AZMPBwxmUN6kEshCJ8qizmLYIJLVwCQzE0Q8/lHsZHclVW25XcPmaU+OhIU2u36obxorn3VkWI1VzC1+OFDp/V+aw4dJTvWOEzSC2xjPo5r4bRaDc1ruEHyyCPBxXPWQRjGMWeWQQhX9EuLBtEGUrLkRJRHXh72F6HdwPxGu05VPeH00UkQIxm3CAtHWBWmiVip3wGKkLmIs9x9+dVF0IoGHRe/JZo4AMBxMVw3FDo4VNCfojR/5aZVx5fqCh7DAnfaIFKXgPgAY0ycleAskIWoZB5JDwLyku9Ee8qFY/3AVLUE4K0M/xo1V/GjwlXDrpZoYi//wuj6zA6VK5iFyR/E8v3CbTPhUzRy5Tpp5SdKVOa/Gsp+wP5qtTVBqj/JL5+/Gksr+qTK5xSLcOnfTZ8Ds6iP664CcQu5I43v1E+jhkKLQ//FS6nJia9pD3N4MafDur2MK6GujxaPC+jO9XQ7SGInLmRjaInex6On9q0Hxl30XIpP35Lnuex3rdbXnMIB93EH3SjKXocP25ZLZmD9mo2tTqWznulWf0+XTyazckWPQO5yjZ+CpRkky5WvYE/Jtv4Ie5MTdRy26E9y5LuAjVlZlas2yeP8thqPU5ac9ZJx1rVWQ+rvnvvDHwn3mpRplvRP+vJJOk2tqM0uN2oPWuBXOIAeWFaHCLTudOD5Zw/P5xMqlMZoy0eh5yUsR9wYcRN9NsHup2l7ljT+g3OhfHQ7jr1ScaGFaRG/SoZPYyfpoMp19gu6vWNpcZGqL9chzUQ+Ft7RHs9xyZKzW408oME7b+vSGL1c5NYrZSSWAVnOt3TJN7LrktiYn7LL2xvJzHLIpGeGJoI7wxbuytBkOf0QfcvCt9Wxwd1jrvUAlIThMcmETs2yQ0ateIXkLLZjUnftCxXqd+7/HBK2RVV6GihSv44xJ6THxxGNiv5PreLfdIUTkTArvzu7Tj6SHLU5ffaK7VyJjsq6keyg09FglyeLCEMvpLld02WPFDvJ8t/nhSvbra16ukXQz7X9/2MpLioDbTzv/K+rrjvtYKf2XTUXl0daqdtx76IltqODyJ0+HO30B39Ow063wE="
+                },
+                {
+                  "id": "security-backup-dark",
+                  "title": "Backup / Respaldo [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbc9o6EIB/DTPtQ2Z8wRgei7ETQiiUa+GlI2zZViNLRhYY99cfGQTBwTmBTFumbV4YabVar1bfrtdUdCva3DIQh13qQVzRlAVwHwNGV8Sr6K2KplU0XTVUR3O2YyUGAdwtKDtBwJDUVJ8EQ/RDaqlSzaWEQJcXNAFjNE0KogjwsGA+CYFH0yORbld0i1HKd6NoY0Gc+733Qu6rCIfLFdT9QRgk/Mw9CXRXDPHsJo/OKj61II0mPMPy4CGPsBgpFb2ZhojDYQzcfCkVwRYynxLugAjhTMg+MQSwFMrQaYqcWxRTtjWpO6pjOI1cjjA+kmuK1qrm+gln9BEerZgtq+44h5Up8rbh1XKJ8AeRQMzqYra9cJifVhUzwFzpRr3MqvGp1bByPXGpHCACmdznUoxBnKDFNgi5R7uwrCHjcFOMlIxoB+1BOw7tGuAV3POn7S/lFtIIcpYJhU3h4rLCLJWnFDO9KmUhREG4v6u6FALJXnCwW6BADCQIZ0FxwwDCp2SUovPHcvLM4oGEokVCCdzhkec8eMKhiNkFcHjQpQxwREkpIIf6Ip9VKBavg6NqJ+QYJdwYtV/CzQJ4AbzxYCye/Y7P+fg8VantKWj+JJ6fUzeuC5faKNLVOKWrpCwZyq+j6x/jSm3olojUz+Hq5ddf0asrVzS1VoTOuCZ0Ac7if6qYSbTO5E00tXE+TjgkLsIfyLw/sGk7sO2piHRIPAQy4DO/1mrdd7OZN+oIMTOd+aS9BDB1PFTRmndzkdZOL7Wa3IoeJ7aY/OjNuj17enfvdgX/k9Z8Oh+q8Qqa4wAOI+aqc92fho1FtrLwV6bGuoUfb2u4QYzpPWfhAKZq2xzrn0edpS4uv/lAe16rN7b7fq827cUdMstW495Kv1s/4H692Z3GI7dHozjhQ831Z2aAZ3b/YWNm6w1tNzef6xg8jNrppGMofUfVuwu/MzDsNRtnaULXliUQcb4sh0m3DvGM2H3YTkeW66cugXfprL0cfh1PlonRaKXU6PpC+XuzKn7TNlXGwj3bHHRFFD9ekKTadZNUqxaSVNNLOtbTJN3LLktSuvief3C9nKQ8i+WLAYMFxDul5lFmbsXfIHlxRfozgCIxsEeP12L+0q6Y3yzY88ViWfl7a4ZAjl9QOo4cVfPtAKMgvw4MfV6wXXKKQwZsjciAXfiS2oHxFtLryms9kFYtQb2qvQV1MZW0n0c+AdE7+X8M+XmQXif/txP+7BvSrJ3WcqWs4/oZhL/agPn5H2TvH5P/14Rdsw0wnzXr5mkjsK+EhUbgjeg8/V26XTv6v1e3/wM="
+                },
+                {
+                  "id": "security-recovery-dark",
+                  "title": "Recovery / Recuperación / Recuperação [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcuI4EP0aV+0+pMqWMJjHYDDXJGzCJeRlStjCNpEtI4uA+fqRjSAoMElIzUxqZ/LikrpbLal1TqtlDdrRuslQElxRDxMN6FPkPvqMLmNPg3UNAA1AwzQc4BRtPUE+3ir0rcBnobQ0ngV34UZaGdLMpXGMXa5YIsboKlVEEeKB4j4NkEdXByLY0KDNKOXbVrS2McnXvVuFHKeJBZ82MHYbYTjm7xyTYnfJQp5dMOzSJ8yyYx/SbcozIrce8IiIlq7B2ioIOb5LkJurViLcQjajMXdQFJJMyC5ZiIgUyuABXfZtSigrXELHcEynmstDQg7kQAf1Um6fckYf8YGmUrctx9lrxqFXBBjkErGeMPZFzxK94shxvl9D9BBz5TKsU17Ny3rVzu3EsXIUxpjJcS4lBCVpOC2CkK9oGxYRM47XaqRkTLvhDmpqcJ8QWeIdBsHuYJqYRpjnNvpaObxM6a3kPkUPlqQswKEf7E7LkkIk8efv/SpIEA0JhncC44KhkByj4wcA+t+i5YXHPR5UjzGN8RYkOffRMyhUsJ0BEU+EjyEe0vgkSPZ5Rs6lJI23wWOAI/SYJ7Bjln8RdqbI8/GFhxMx+xeEzoHQc74qdkHzmXi+T2h+LsCMqoqw6jHCTqQnU/+VCPvrsGVUoS2i9XOw9ePLUF3VJ2c2o6wCz/xc4PkkS/6ypCbh9U7MiUI3ydspx7Ebkn/Yw8Br0LbfaI9nwRP3DbwoV+qw3b0hrVZvrHNQXffcm667mEwf2tYsA879Q++SDs1H1gknhp8NB+1k7vvN1iJgvavRqHvL+fgaJDV3JKwWTvK0oJX7MaLdey+Cjfr1hDVHGajdR/FNwx70hqE3TrsGIlwcd2fVjGeDpNaEm3FrPow8Oo1Ra9wnC3on1JbdmXda2aQ0S0cbFONN+mCXge2D9VADte7S6bf8wWyCzbQbtDMr/c93b54Gl40JXF2V+2kwm1/ZpQd/4/Nqx6xj+7FSWRl9PouWHRS1Uq8uONlbjeCd1Qr6sGJSQS3HnYLeUieWmIGagjaO71hpCdyWakYzvF+1GtfFwwHW/z2DtuBzaQtKCm0BPFHPHtN2JzuPtnQ6z59kr9GWZ4m8LgiaYrI1u1W4Wii+4fgVXbrXLRPMBF80G2o1GB8aJVw1yk0uK8UXUtXwYsresFWz0p+ccARC+Rl552ChRj4ckdDPT47gGVd8n9jFnjCFExmwM2+5LYo+QgxLf6uQAqUTzCiBjzBDdCU53kuUGEVfRPkziZKH6W2i/HZCvHi7VsrHN4V+qsL7GYR4R8E3y3/RfT1iXy/6PrPQqLx4IFSOS41d8lRKjQ/C5/mXbaE7+OcMG98B"
+                },
+                {
+                  "id": "security-pipeline-dark",
+                  "title": "Build pipeline / Canal de compilación / Pipeline de compilação [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhtk6I4EP41Vt19mCoI+PYRUGb0xnlRB2/2y1WADEQD4UIcX379JRgdM7q7OrV71t1OlYVJp7vpdJ6naahZXra8ZrBIBzRGpAaMEEazhNF5HtesTg2AGrDMuukDvxobBUzQZsHYCBKGlab5JhjhtdIylVpE8xxFXNOEjNFFqYkyyFPNfZnCmC72RFa3ZnmMUr4ZZUsPERn3NgplVxMBH1cwtxthKOcn2pQomjPMV1cFLhDBOTr0odyWfEXU1lOeETEyapa7SDFHowJGcmkh0i1kLzTnPswwWQmZwzAkSqiSBww19yihrHJp+aZf99tSjgnZkwMDdGypX3JGZ2hvpdnxWr6/W5nguEowkBIRD84TMWuJWXXkSO7XFDPIIhVG65hXz3J8X+qJY+VQ5IMpu4gSAosSh1USZESbtLwixtFSz5TK6R94CzU9ua+QzNEWg2B7MNeIZoizlVBYaoe30mYLtU8xs2wlSxFO0u1ptZQQKvwlO78aEsRAgeFEYFwxiMkhOr4CoP8sWt553OFB95hTsdEKJJL78A0UOtjOgEiMIsogxzQ/CpJdnVH30orG98FjggP01I9gp974SdgJYZygqxgV4u6fEDoHQm/1qtoFlXficp9W/bIAM9s6wtqHCDtSnurGz0TYL4ct4IG23fxB2Pr6w1CP6sKVzWzowKtfFngJWRW/WFFT8DoRc6LRLeS45CiPMPmNB8Nhl/aSbse4E+lepHf+2mu6q1k2iZykiEWa3OEo7ZTL/Kb1GIMbWwisEHQdIxwV2T3s2W44dFb9WQquHd4rxmaG0URqBXR+76dLzoKBGT7FU8dv3uIhwdZoetc1lg+3jebdMF7Mwsd7Ro2g9+WGO8JMRFF/dvv2IGpNnsT8utH2WrQcdZlYchsz4r7MbgfZY9ibhgPDrlM8d15F7C4PctIL1qOn1Lgt8+ds0k7/zPm4FaTNiVhGzBwHay5Gc5xZbEGfGqupmNGZuAxQsGZ/w9LrPnvYWCSThy8ijqA17om/MDRMOo773f68tLvu/UPu9cVx+f5kChx5JOL3+xmUBZelLLA1ygLrSC97SNmt7DzK0nAqX8e+RVm+KhQdCQwR2aiJMyKxJLHG10rhL5SfoKOi9GAOZcWIUZWnrMBE8KjmWTXXyvcNCrXNh50zzUZaOM3qalHd7ipk55nqtez/XKYEtvkZ1WovUFOaQ4ITedYEvXDN95Fd7KhWOVEJO/PZuMHfRyjVMr7XfgH7CKds8BFOiami1akUy2H2SbFPir0LFJxCsX+dSu/elZuNw6eTcayj/BFUOqHBfJGfBD9fmr/dZF6yuWm+eyFpHrY327KrtTcfhM/bJ+Jqbe8bt9X9Bw=="
+                },
+                {
+                  "id": "security-artifact-dark",
+                  "title": "Artifact / Artefacto / Artefato [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhbk6I6EIB/jVXnPEwVV8FHBXEuXnZ0Vh1fTkWIEAmECVHRX38CRkdGd0ando+1Z+eJpDt0ks7XTYeKakVZi4Ik6BAP4ooiTYEb+pQsYq+i2hVFqSiqrMuO4hRtKQE+3CqkrcCnSIyUXwUDtBGjZDHMJXEMXVYaCSglq7QkigALSubTAHhkdSBSmxXVooSwbSvKLIjzde9WId6r8AWfHiDvNkJhzM58J4XugiK2vgGUoRng+ziyIcymbI3F1gMWYd6SKmpjFSAGBwlwc9WKu5vLZiRmDogQXnNZnSKAhVA4T5FE3yKY0MKk6siO7tRyOcL4QK5Iiq3l41NGSQgPNIZtmY6z14yQVzhYySV8PSj2ec/kveLIYb5fmfcAdcUyzFNWTdk2mhbX8GNlAMWQivdcgjFIUjQtnJCvaOuWJaQMZmVPCZ8+oB1qZecuAV7AHYPK7mBakESQ0TUfkJUOb13qrcQ+eU/VhCyAyA92p2UKIRD8+Xu7JRJ4Q8BwJhg3FCB8TMcPAPptaXljcc9D2WJMYriFJI998ApFGbYLEPGgSyhgiMQnIdnnGTFXKWl8DI+sHNGjn2BHr/4idqbA8+GNBxM++xdClyD0mq+KXZB8JpbvU9WvC5hcKxNWOybsRHrSpV9J2B/HltxQda32k9j68cewvKorZza5WgZPvy54Pl4nf1hSE3idyRwvdJO8nTIYuwj/FQ+/9Zvkzm9+WwE1GD1HidHlbiedx3DTD3C3XVEay7BDNt/pk2NkHjZU3GpY91WSJf7Yfrxr39+2up26Q+xJTxnIDltp7WTEBo3MiySKSdK6N8fJZPLyMMiWGu4M2v1wdmsOHzC1+st6dWE/D52xlWYSVEJroPpVo/vCJ+0Gg40zcsPBomc8oemmFuj1jT3pezOTSKkup96wqfa08YinOmd8u5yzuyWdq8/0Xm9qs6A5H8MnQG8fp4A/aDMKq7FORi/ZxKoTTkhjvDD4XcPph9HYbnmSanlub4aGaAKdqL0Ion7jce6Y9vee3g+XfuPvC0JSuW5IKlopJBX1RK16HJI72WUhSabz/Lr1XkiydSI+BRhMId4Oq5fisFD8A+N3dOleB3MdOVQm7FD5Vnczpcfqcj75P6cKzh+7IGMcLFTOXwcY+fm5YDhjJdsndrEPh8KIcNiF36ctI5/B3pQ+KoEU7QT3mvIZ7vMUuUX/3DCIQfQVBr9jGORu+jgM/nPc39wpjepxlpdOVV4/A/czCrFZ/uvs63L5fjF2zSLBeFO4G8dlwi41lsqET+Lz+iu10B38C1ab/wI="
+                },
+                {
+                  "id": "security-scanner-dark",
+                  "title": "Security scanner / Analizador de seguridad / Analisador de segurança [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VhRd6I6EP41nHPvQ8+BRBAfBUXdWmtrW92+7IkQAQ2EDVHQX3+Dhlaqd6s9u+u5d/tEMjMZJpPvGyYo0I7yDkNJcEM9TBSgTpG78Bldxp4CWwoACoCarjnA2Y7VBPl4p1B3Ap+F0lJ7FYzCjbTSpJlL4xi7vGKJGKNZWhFFiAcV92mAPJrtiWBbgTajlO9GUW5jUsRdRiHXKSLg4wZauRGGY37imhS7Sxby9VXqIrEPduhCek35msidBzwiYqQq0MqCkONRgtxClYlsC9mMxtxBUUjWQtZkISJSKHMHVDm3KaFs6xI6mqM7jUIeErInBypo1Qr7lDO6wHuaess2HedFMw69bX5BIRHxhLEvZqaYbU8cF9vVxAwxV4ZhHvPq6HbbhEIjTpWjsEjIbp1LCUFJGk63SSgi2qVlhRnHeTVTMqXXYYm0Sm5XiCxxiUBQHksH0whzthYGeeXo1pVZJrcpZrAmZQEO/aA8LFMKkUSf/+K3ggMxkFA4DRZXDIXkEBvH0fOfhcobjy9gqHqMaYx3CCl4j14RUUXaGfjwsEsZ4iGNj0LkpcbId1UKxvvQ0cABdvQjyNGNX4OcKfJ8fOXhRLz8E0BnAOi1VG13QYs38WKfUL8svLRGFV+NQ3wdKU26+gvx9achq6ZCHeg/CVn//hWsRnXhqqYZVdjpF4WdT9bJn1XQJLhORJxob5NinHIcuyH5a/7Un7Zpz3eGGYLBODU8mA5VPx/d3XT6GK5uswDPF2DigIfJ8zPeNIGTjGF7bvc0I6NGWw1HtjW2nd5YAdZg3VoNyaR3F6DZdLNMUKPfpz4xvo/I/Hk5NdPeOmuYdXHI1rirTdymnT4kNc7vx1Z31kVWZKyB057d5I00sb5M+vdPWQ24j9YshV/d2uCxU29cW4NBT4UsF4dsmWE3ttqGc9d65HeD+1t3M8seJ0IB550hGd40H9pWfpdlI9MK2DKCt0bUNVK3873j2uiL8bQYPCQDned969ld1b4ulnqOe9ed3C581INmARLLtUlXPLR+N7X+PoOW4LK0BLUKLQE80qke0rKUnUdLOp0XV60f0JKvE/kxIGiKyc5qJK2KfOzTcmvyDccnWclAmzEi4UZc3YRW9fA2xb5Y5yFv3zzhe+bpgTmKFRsqzTqqrrmastOXVQvV/7gICUzzM2rRXqBasVxk0i+OmOAZr/g+touSYlsnMmFnfvd2wPsIlUz1vcYK1I5wqQY+wiUxlXQ6kVoxij6p9UmtMlBwCrV+O4Xe3H3rxuHXSD3WJf4MCr3fNM6Kv3ufl+AfNo6XbGXqb64Y9cNmpiy2lWbmg+B5/dm71e39rYbtfwA="
+                },
+                {
+                  "id": "security-sbom-dark",
+                  "title": "Software inventory / Inventario de software / Inventário de software [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vhbk6I6EP41Vp3zMFUQxMujIjg6o+Poepl5ORUgAhoIGyKgv34DxgujU6NTu8fa3XlLOt2dTuf7Og0lRfPTNoWh2yM2wiUgmdBaOpSsAruktEoAlIAiq7IBjHwshdBB2wVpK3CoJzTlg2DkbYSWLNQsEgTIYgVNSClJooLIh8wtuI9caJPkSKToJUWjhLDtyE81hLO4d1EIuxIP+LyCvDsIRQG70CZC1op6bH0XmcQ/tRcuI7bG4tgu8zEfSSWlmbgeQ6MQWtlSwlPNZXMSMAP6Hl5zWYN6EAuhSByQxFwjmNDcpWLIhmrUM7mH8ZEcSKBVzvQjRskSHa1UW1rNMPYrU8/OkwsyCY/HCxw+q/FZft0oO6vMZ5BaIozaOa+Gquk1ha/wK2XQCxAVdhbBGIaRZ+ZJyCLapiVGlKG0mCmRzwdvB7NDYmOIV2iHPbC7kDYiPmJ0zRXSwqWtC7NEnJHPlLKQuchz3N1N1YQQCtw5e78FBPCBAMEFgLij0MOnqDgDmt8WIW887jFQ9BiQAG2BkXEdHoBQBNgVsLCRRShkHgnOgmNfV8RehSLxMWhkcIIa9Qxm1MovwIwJbQfd2SjkO39B51LoHGpTfgqS7cSycyrqbYEl14vIqp8i60w5UqVfhay/ClNlSVGB+pMw9f6DV4zqxpVMrhQBp94OcA5eh39REROwuhBrvIENs3HEUGB5+B/2OjR10kla+mQmKXWiD2Fj1ak9DEdhpz1uNZXXaIS71lrut+dLnD4t61GCW9mNjALH1R7HMImhPo6Q1rS7Sz9++K632/2pl5o6NCwZTrinp8VqZeOAuCM5JkxLFpvFJu19q0wrKm00R678vJiMQ0RnjymYNdYT7ekljGfpcuOXv6fLFqZK5YHvyOFtNDo99NwezRZ1r8kpY98Ph/0NMAy8HKy+Mb+qK6kDp6uGtba06cbsLoabCcDx/XN5M3nx00bPSOZxok/B68Lul1/NexM15wC/qOyJg65ZnT7OYlpv13vjfqw3B8qg21XtfkiTjc6NBzyC4bP1WHWd8eDfK8gJbktOUC6QEyhnutNTcu5k15GTmIvsw+o9crJ1KB4DDE2EtyojMmcJp2pmFcScsWS3S670Hwou1BORdvJFSD3Cl+xMPdpbHrRDdqxd0pRSQ/7Q5M6kF1sVi9WfWos4nNkVJekoUDkzh9hzsuvFaM4Kvs+dYseu3IlI2JUP3xZ2n2FRTfqopwLlMzQqg8/QiE8Fky5hVQD9L1Z9sWobKLiEVf87e95861Yrp2+QdK5D/Bns+aBhnGe/774+et9vGm/ZulTffFhUT5uXXYUtNC+fhM3hV26+dvQvWtF/AA=="
+                },
+                {
+                  "id": "security-attestation-dark",
+                  "title": "Attestation / Atestación / Atestação [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdk6I4EMD/GqvuHqaKD0F5VBzG09FV0fHj5SpAhGggXIii/vUXMDoyOus4tXvW7c6LlXR32qTz605CSTXDzRMFcdAhHsQlRXKAu/QpWUVeSW2UFKWkqLImW4qVt6UY+HCvkPYCnyJhKb8KbLQTVrIwc0kUQZcVLAGlJE0KohCwoOA+CYBH0hOR+lhSTUoI27fCjQlxNu/DLMS4Ep/wZQP5sBAKI/bBMQl0VxSx7QNgDCYMMESiczfCc8K2WKw+YCHmLamk1tMAMWjHwM1UKY84l81JxCwQIrzlshpFAAuhiJ8iib5JMKG5S9WSLc0yMjnC+ESuSEqjnNknjJIlPNFUGmbVso6aMfLyGCuZhM8HRT7vVXkv33WYLVnmPUBdMY3qJa9arWGYmR3fWQZQBKkY5xKMQZwgJw9CNqN9WNaQMrgpRkqEtY0OtJ3Fdw3wCh5IVA7b8wRJCBndcoNNYQu3hV4qlsp7alnIAoj84LBhVSEEgkL/6LfAA28IJD6OxwMFCJ8z8j5J/1ts3ng8glH0GJEI7mnJ6gB4paNI3Q2seNAl9H1UjjVH/FehgFxHSFbOGNIuEKTpP48gB3g+fPBgzCfwBdKNIL2Wr3wVJPsnlq1T1e6LmWwUOTPOObtQqjTpJ3P2OxImG6rJY/ZjCHv/hCzO6s5VTtaL+Gl3x8/H2/j3K3ACsg+Sx6/BcdZOGIxchP9gs4HjJh2/8fgySVWjZjvbWre7bCazMdgsxh13UPHm0xdLl+fUnEVKXe/RVBv3e4N2WtVflHZ3+E9rVbfazy9QGrWCb31d9jSk0pbaafZX47m3nnYMrSONHCibIyX25fXUNnzPGHJg6s54gzXybdkd1+VZl3Xasdd7tgM7IpXNOOQGDRmEm4XHwW3rg9Tjj4f6JpwCybPHTQ6JFdX0WbqqeJNlZ1JJNuGuKad1Hsv61NB3oJWYaTOx7JiZ6QTYu9kQrWkHBv3Wmpvw8eu01VzhrhRJkduNjRkX2UNrlMiMSQnWUiapxjBo/RUPwILrdHcwwT583nbb7bRNtjufC40Wwws+st5bLocm6DWf9WlVGkpPU90eLZDfdyrD/OGhNv68Ib2V+6a3Ui6kt6JeuAmfp/dBdlt6E2eRPemupDfbxuJwwcCBeG9Ze5vTue5vGH1fnRzUmdZFJVMt1dWCScxOTTKDWiX/VUnR7MGh37UsFrBfvDBxTtkN9elkonI2HGDkZzuH4ZwVfF9YxTFtciciYDeeiXuQPpMeVena5UspX8iPsvKZ/OBdkSI3pEsEwq90+WXTJYvU9XT5z9Pizdu3op+fGtKlW+GPSIuPXRLn2Re/r0fw1YviPa8elTdPi8r55eNQSAuXj09C9PoRONedfMVWH/8F"
+                },
+                {
+                  "id": "security-threat-actor-dark",
+                  "title": "Threat actor / Actor de amenaza / Ator de ameaça [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhfk6I4EMA/DVV3D1bxX3xUkBl1dGfVVWdergJEyBgIxijip9+gcZTRO8ep3bPuZt6STtN0Or/uNEiaHa/vKEijLgkgllTZA/4spGSZBJLmSKoqqZpiKK7qbsdyCkK4W5B3gpAioakcBAO0EVqKUPNJkkCflTQBpSRblEQxYFHJ/CICAcmORFpT0mxKCNuN4rUNceH33gvxnMQdPq+g7DdCYcLe+cwC+kuKWF5hEYWAVYDPCD21I0wvWI7F9iMWYz6SJa2RRYjBQQr8YinjIeeyKUmYC2KEcy6rUwSwEIoAqrKY2wTzFxYmNVdxDbdWyBHGR3JVVh290F8wSmbwaKXq2Jbrvq6MUbANslpIuD8oCfnM4rPtscNizwqfAeoLN6xzVl237jQMvsKPlgGUQCqe8wnGIF0gbxuEwqNdWFaQMrguR0rEtYP2uJ0GeAXwEu5ZVPcHdAdJDBnNucK6dIh5aZaJvfKZpgtZBFEY7U/MEkIgOAxf7ZaI4AMBxRWAVChA+JSSf4DpP0vOG4uvbJQtJiSBO2CKWgAOgJTBuwKXAPqEAoZIchaW17oj3lUqIpchUtQTiowzDBnmb2TIA0EIKwFMuQdfKF2L0qGGbXdBijexYp+acVvQlFqZtNopaWfKlSH/btI+JWO6pdY16xcx9vcXZdmrG1c6xSwDaNwewBDn6ScscgKzd7LHG+K0GC8YTHyE/8DP7V6TtDKnNXqUNwrjoe8tX7R5z54N6MCZO2H1h9Lu5yF5SZeDxwc9fjBmOfrG/PFi1FSch6du7o6bffPJiJtzYC4HEe13g5zg5Vif+8qYDaPVo7lpT/C46k82YYaaVr581qnPT91d19Mnc5bOnwdJrGysAMtd/H2Iba9mjWx+5I0UBS0MCjLUxiyaaPpdm3WQ0TVXsU063nihTWf+98n6fl371hsaydTpe3XvMRndP+nZqFOTZw90/rw2X3q9ZWibGbe0bGjhJLvrbOz7bgt4RmuobyzSvLf0rB/CH2E3Wk26I33aqLXjsN+xRg7iMXf+vCI51dsmp6qXklPVznSzp8m5l12XnMR7KT7MLiUny1NxOWDgQbxTHW41ilcecnK7/BdMLmoIL+u7BTmAhVYME7ABx3qp2F29rAYkW5Pq1TeqFY9e1C6XpP97peHwsisKzpGjSvE4wCgsjhLDKSvZPreLfS5tjYiAXXnN7eD6SM5Y8qWOStXPJI2ufiRp+FTkzTU5lHASv3LoM+VQEarLOfSv58qb79yqeXq/yOe6v1+RK+9sBqfFL76vD97LDeEt25Tqm4+I6mmjsq+vpUblgxgdfvtu147+W2vNnw=="
+                },
+                {
+                  "id": "security-threat-dark",
+                  "title": "Threat / Amenaza / Ameaça [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdc6I6FMD/GmZ2HzoDAfx4VBHbrra2fvflToAIqYFgSIv0r9+g0Uqlt9rZvc7e7QuTnJOcJCe/czig6K1w1WEwDnrUQ0QBqgPdhc/oU+QpuqUAoABdMzUb2Ou2GkMfbRTqRuAzLEdqr4IBfpGjNDnMpVGEXF4YCRmjaVIQhZAHBfNJAD2a7on0tqK3GKV80wpXLUTyfW93IecpYsPlA7TtQRiK+JFzEuQ+McyzCx4wBPmhBWk04RmRBw94SERLVfRmGmCOBjF0c1UqnC1kcxpxG4aYZELWYBgSKZSuA6rstyihbG1StzXbtOu5HBOyJwcqsIx8fMIZXaA9TdVq1Wx7p5lgb+1ekEvEfnDki15N9NYXjvLTaqIHmSu3USuzatsNq2kKjbhUDnGEmJznUkJgnGBn7YR8Rxu3PCPG0aroKenRH3gL2r5rnyF5Qlv+wPZSOoiGiLNMDFgVLi4r9FJ5StHTDSkLEPaD7V3VpBBK9vyd3QIFoiFBOAqKCwYxOSSjFJ0/lpM3FnckFC1GNEIbPPKYh684FDE7AQ4PuZRBjmlUCsguv8i1CsniY3A0cECOWcKNWfkt3DjQ89GFh2Kx9hc+x+PzmqXWp6D5Sjw/p26eFy6tXqSrfkhXSVoy1d9H11/GlVEDDb32i7h6//VX3NWZM5pWKUJnnhM6n2TxX5XMJFpH8iaK2jhvJxxFLibfooeu06ZXfvsKzoMoscIKYYnwuetPr3vqbDYc6My0QysjL9M7q3orVJfPqRt0rbatqU2qNa/BVTzstAfGzOa3d51UbyEMppeTe3TDHu6vnbssMTpT765zw28NNkhJt0uykabO6pBljXGIns3lskn7zgo0ZqyDMjoUi9yak94COgs2WfbHjpVOq80BNu6TkC/Nx7Ab96q6Nx0OYbuLRn2nu1JAM+uKh2G9NMwh6tavVaDNxj3WmPQsa/RjNNeaNa/afXDCm7Ya8bZYA9PWcsGXvfxMzuVyLKbPRlbykLpUiKacPc7mJh71r/qkMn7+fkJAgvMGJDAKAQn0kur0MCC3stMCkjqP+cfV+wHJs1i+BAh0ENkMGu5F4Vr8D4re1cj9NEIUwRe4r4r5TgWVlq40qm/UFw4rHVHMJf/fRCHY4yfki72Navl0SLCf3wtBc16wXXaKbSisjUiHnfhm2hDyGeRr6keFDzBKmDfAZ5gXXYn9cSEQwfArBP68EMid9HEI/Oeov/mCrFYOs7taVm/9CtQ/LL/m+e+xr0/JfyvBzlkYVN+U6tXD0mCbEgulwSfRef1Zutbt/e3V2z8B"
+                },
+                {
+                  "id": "security-vulnerability-dark",
+                  "title": "Vulnerability / Vulnerabilidad / Vulnerabilidade [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Vjfd6I6EP5rPGf3oedA8OcjolRdq3Wx7daXewJESAmEhojiX78BYyuVXWvP7u29u33LTCbDZPJ9kwk1zQg3lwzG/hV1EakBxYZO4DG6itya1qsBUAOa2lBNYBZjJYYe2k0oO4XHsLRUnxUW3korVZo5NIqQw0uWkDG6TkqqEHK/5D7xoUvXByqtX9MMRinfjcKNgUge9z4Kua4mAq42UPcbYSjir1yTIGfFMM8u0hWJEIM2JkI6diR9Jzwjcv8+D4kYKTWtu/YxR1YMnXxqLXIudEsacROGmGRCpzMMiVTKDAJFygYllBUuNVM1G2Yn12NCDvRAAb16bp9wRgN0MNPqGW3TfJq5w26RZZBrRDw48oTUFlJx7ijftCokyBwZRrvKq2nqvW5DzIiz5RCLvMh1DiUExgm2iyTkEe3SkiLG0aacKZnYL3iPt4oMp5Cs0B6NYH9El4iGiDNho2xKx5iVpLXcrJC0utT5CHv+/sjaUgklEr0nvyVMiIGExTkQuWAQk2Oc/AxP/1vwvPD4BI+yx4hGaIeZvB7AZ4yUsXcGYlzkUAY5plElXJ5qj/xWqZCchpEKjnDUqEBRo/k7UWRD10MXLopFCB9gOhtMz4Ws2AXNv8TzfWqN94Wa2iljrXOMtYqS1VB+O9b+TpTV20DX2r8IZT++L8tRvXO1U5tlCDb+AxD0SBb/jYVOAu2V6BOtcZyPE44iB5NPZDF2+3To9Yd3Sz9amfaYamjdseaTL7p+w1s10N0s/JvHjNpRTxPSYAAWih5M1uptb2oGs0vr+mpSD5x+D/pGoOL4rqMAKgyThI1ijrLFbJqipLNV5r2JKBHm6ps5fAi+qo9glIFUx01ddS5j7s6vHtWpWMeH5nTxkCbZwzp1SSZ6fdCdGXwabGduHk7XymI9CdFga5q2dWN/Q/OJHQ4Ud6nduw1kTYRNfTsf3PtR/zYeDJfjuf8ITMO4X2nWWEyGgdHnX0eObcVuN51Nh+A6uFZ7cTNVR0bazOr6jI3aY2vaug1Ww+7nM2gJ3peWoF6iJdAqutljWu5159GS2g/50+wkLXkWy4uBQBuRne3tMReL2X9QdMogOTJwoXtoEfMqC1Q2ubDZD63KVeePryUCpvyMknIQqJovhwR7+aERtOQl31W72LOmcCITduZVtkPRW9jRVk71TaBeQY86eAs9hCgZchZbIhh+sOXPZEueq9Ns+ddZ8eLl2moe3xlKVS/3K1jx2tZumf+5+3jCvqK9e8/mo/XiUdA6bj/2tbTUfrwRSM+/c4u5g//RWv87"
+                },
+                {
+                  "id": "security-control-dark",
+                  "title": "Control / Controle [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdd6I6EMD/Gs+596HnQAA/HhWEaquu1Wr15Z4AEbBAMMQv/vqbaLRS6bb27K5nd/uWzEyGZPKbYaCk6NHGIjDxO9hFYQlINnSePYKXsVtSjBIAJaDImmwCczeWEuihvULaCzwSCEv5RTAIMmElCzMHxzFyaM4SEoLXaU4UQern3Kc+dPH6RKQ0S4pOMKb7UbTRUcj3fdiFWFdiGy42kA8HISimH1yTImdJArq9YcegBIfnLoTXlG5DcXKfRiEbSSWlsfYDigYJdLhqzaLNZDPmyYRREG6ZrE4CGAqhiB2QxFzHISY7l4opm5pZ4/IgDE/kQAKGyu1TtrlndKKpGHrVNI+aceDu4gu4hO0niD02q7LZ7sYRP67MZpA4YhvVIq9a3ajp3I6HAwYxImKdg8MQJmlg74LAd7QPywoRijb5SImQ3gUH0nKxXcFwiQ4EgsO1WAhHiJItM9jkrm6bm63FMdlMUYXMR4HnHy6rKoRQ0Ocd/eY4YAOBwsewuCEwKGCjmJ7fFpVXHo8w5D3GOEZ7Qnjewxci8qRdwIeLHEwgDXBciMixxohn5QrG++jI4IwdrYAcrfxzyLGh66EbFyXs4V8AXQDQS6nanQLzJ1F+TkW7Ll5yLc9X7ZyvgtKkST+Rr7+NLLmm6CxWP4ast9+C+V1duarJ5Tx22lWx88Jt8ncVNAHXB4lj7W3CxylFsROE/4TTb/cWbnnN1njmE6BPodJVcOfxORtu+hKtlEBjDf1Rk9wZw/vbOOtkTw29HSXZ2LCsVZ+pB/VOXa1autHRtiaFCZTGKVUzuUW7ZemxgagK/AUaZdFwZY7YfQ4mm5Z71247UzsYpU09NZJF96E3sJ7GrSSb9rfj4NadEmWdtJ8qelttuGRtDRpztnTdjGh92p5P6GQ4eoy69vJuWVuYyrIv28OaNLgvq/Os3p6uDGSgznRuuD0Lz7Ie0W26wL3Yfvgmx/OVnAxq7lhrPeKFNeyPJ/M68ivVFnuAD/pytZewUy1ceXQ7mrMa2sDsSoC59abt1cRtSM9s0n3g1vU+vzbF+PeCZAXXTVag5pIVKAX963myHmSXJSu25/wD7DvJSreJeEWE0Ebh3ko/zdCd/D8Uv61K31QlNKdCed2NTc7V+SLzBxcQRh69oI6cbFTmy2EYePxOQjSjOd8Fpzgmws6JCNiF76w9Hp8Bviq91xQBtYB4FXyGeDYV0H8wAWIYfSXAb5YAPErvJ8AvB/3V12WlfF7ZpaI+7EeA/n5bNuP/z74+M7/bml2zLai8auIr543BoSTmGoNPwvPyO3WnO/kfrDT/Bw=="
+                },
+                {
+                  "id": "security-risk-dark",
+                  "title": "Risk / Riesgo / Risco [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zhtc6o4FMc/jTO7LzoDAXx4qQK2vdja+tw3OwEipgaCIVXpp9+gQUXtVDv3rrt7+8ZJ/ic5SU5+OQmWtGa4ajEYT9vUR6QEFBd6s4DRt8gvaWYJgBLQVEO1gb0uKzEM0MagbISAYdlS3Qld/C5bqbKZR6MIebzQEjJGl0lBCiGfFtwnU+jT5Z6kWSWtySjlm1K4aiKSzTufhexXEhM+3UDNF8JQxM/skyDvjWGe3jCczI77S5cJT4lc9pSHRJSUktZYTjFH3Rh6mWkpQi20CY24DUNMUqHVGYZEijJwQJH1JiWUrV1qtmobdi3TMSF7OlCAqWftE87oDO1ZKmazattbyxD76+CCTBHzwVEgalVRW283ytaqihpknpxG9ZRX22haVU1YxJZyiCPEZD+PEgLjBLvrIGQz2oRlgRhHq2KkZDx/4ByzXWAXkLyhnD2Qb0gL0RBxlooGq8KmpYXaUq5R1DRdalOEg2m+U1UpQsldsPVbIEAUJARnAHHDICbHVJyA5j9LyIHHLQNFjxGN0AaM7KzDHQhFwC7AwkceZZBjGp2EY5tX5FiFJPE5NCo4osY4wYxR/gXMuNAP0I2PYjHyNzrnorPLTetV0Gwknq1TM64LllorklU7JutEOjKUX0XWb8WUrmgGMH4SUx9feMVZXTmTqeUicMb1gAtIGv9GSUxidSZr4gEbZ+WEo8jD5I/oxXEtehdYd3AyjRIzLBOWiHh7wei+rYzHva7GDDs0U/I+ejIrj8J0u1h6U8e0bFVpULVxD+7iXsvq6mObPz61lloTYTC6HT6jB/byfO8+pYneGvlPrQf+qLPukjgOSfuqMq5BltYHIVoY83mDdtwVqI9ZC6W0JwZ5NIbtGXRnbDjvDFxzOao0ulh/TkI+N15DJ25XNH/U60HLQf2O66xKoJE64kc33+tGDzm1ewWo40Gb1Ydt0+z/6E/URtWvOC9u+GApEbfEGJg25zM+b2drcm/nA9F93DeTl6VHhTTi7HU8MXC/c9ch5cHizwsOI7juYQR64TAC7cRr9Pgw5tplh5G6r9mH1EeHkaexTP4EuohsmjxvT+Ba/AtFH+hJrqMkoPuWmG97eAeGG5cd2IpJ4/+aEwRm/ILUsDdRNesOCQ6ybSBowgu+T60ip37tRAbswgtog8NX6K4qn71tgH4Cbx18BW9RlYSfQ3sEw2/a/+W0ZyH6nPZ/nOqDb8FK+ThnK6deUD+D6k8eVJPs763vj8KPH1XXvOorBw/vyvFln2e+wmX/RWx2f3WubXv/1WrW3w=="
+                },
+                {
+                  "id": "security-residual-risk-dark",
+                  "title": "Residual risk / Riesgo residual / Risco residual [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7VjbcqM4EP0aV+0+uAoE+PJoG3CSwYnju/MyJUDGigXCQgkmX7/Cli/EzjpOzUx2Z/JCSa1Wq9U6p9WipLXCVZvBeN6hPiIloLjQWwSMPkV+STNLAJSAphqqDex1W4lhgDYDykYQMCw11b2gj1+klirVPBpFyOMFTcgYTZOCKIR8XjCfzKFP0wORZpW0FqOUb1rhqoVI7vfWCzmvJBw+raBuN8JQxN85J0HeE8M8KzOUYP8JkjLDyeLYkLSd8IzI/c95SERLKWnNdI456sfQy4dSEXMhm9GI2zDEJBOyBsOQSKGMIFBkv0UJZWuTmq3ahl3P5ZiQAzlQgKnn+glndIEORqpmq2bbu5Ex9tdRBrlE+IOjQPRqorc+d5RvWhU9yDzpRu2UVdtoWTVNjIiz5RBHiMl5HiUExgl210HIPdqE5RkxjlbFSMnAfsNbvJ2I8DMkT2iLRrA9ojaiIeIsEwqrwjFmhV4qNyt6mi5lc4SD+fbIalIIJRKDnd0CJkRDwuISiJQZxOQYJ/+Gp/8teF5Z3MGjaDGiEdpgJs8HcI+RIvYuQIyPPMogxzQ6CZdd7pFrFRLJeRip4AhHxgkUGZWfiSIX+gEq+ygWLnyB6WIw7RPZehc0X4nn+9SMz4WaWi9irX6MtRMpy1B+Otb+TJTpimYA4weh7O37sujVJ2c7tVKEoPEfgGBAsvhPTHQSaO9EnyiN47ydcBR5mPwVPTiuRa8D6xrO5lFihhXCEnECXjC56SjT6aCvMcMOzYy8TO7N6p0YunpOvbljWraqNKnavAHX8aBt9fWpze/u26nWQhhMrsY9dMseejfufZbo7Yl/377ldzrrp8RxSDZUlWkdsqwxCtGzsVw2adddgcaUtVFGB2KRO2PcWUB3wcbL7sg100m12cd6Lwn50ngMnbhT1fzJYAAtBw27rrMqgWbmiI9uvjSMAXLqNwpQp6MOa4w7pjn8NpypzZpfdR7c8NZSIm6JNTBtLRd82cn35F4tR2L6dGgmD6lHhWjC2eN0ZuBh97pLKqPnvy+gJ/hcegK9QE+gnahqj+m5lV1GT+o+5k+0s/TkWSwvCAJdRDa6PakipHtWrse/o+i8inS0h1ES0Fxhp7tXivlWKfHe1im77G21Yhr67ZOLwCu/IMccOKrm0yHBQX52BM14wfapXWzpszYiA3bh3baB00doUlPOFVJAP8ETHXyEJ6IrqXIRbSIYftHmN6dNHqvztPnl9Hj1pq1Wjm8R5VSV9yPo8d6ib5b/0/t63L6j8PvMcqT66rlQPS5Itkm1UJB8EEj7H73rsYM/1Zr1Dw=="
+                },
+                {
+                  "id": "security-evidence-dark",
+                  "title": "Evidence / Evidencia / Evidência [dark]",
+                  "w": 346,
+                  "h": 186,
+                  "xml": "7Zjdd6I6EMD/Gs+596HnQBA/HhXB1lbb6vrRvtwTIEI0EDZEQP/6GzRWqbbVnt317G7fkpnJkEx+MwyUNCPI2gxGfpe6iJSAYkNn7jG6CN2S1ioBUAKaqqsWsNZjJYIe2iiUjcBjWFqqO8EAr6SVKs0cGobI4QVLyBhN44IogNwvuI996NJ0T6SZJc1glPLNKMgMRPJ9b3ch15XEho8bqNuDMBTyE9fEyFkwzJdXKMEuCh106EO6jfmSyKP7PCBipJS0ZupjjgYRdHJVKsItZFMacgsGmCyFrMEwJFIogwcUOTcooWztUrNUS7fquRwTsicHCmiVc/uYMzpHe5pqy6hZ1otmjN11gEEuEfvBoSdmNTFbXznKz6uKGWSO3EbtmFdLN8yaJjTiWjnEIWJynUMJgVGM7XUQ8h1twpIgxlFWjJSM6S3eolYMbgLJAm0ZBNuLaSMaIM6WwiArXN6yMEvlOcVMK0uZj7Dnb2+rJoVQ8ue9+C2QIAYShhPBuGIQk0M63gDot6XllccXHooeQxqiDSR57sMdFEXYzkDERQ5lkGMaHoXkpc7IZxWKxsfwqOCAHv0IO3rlJ7FjQ9dDVy6KxNO/EDoHoV29Wp+C5k/i+Tk1/bKAqfUiYfVDwo6UJ135mYT9dWyVFU0H+g9i6+2XYXFXF65saqUInn5Z8DyyjP6yoibxOpE50ehG+TjmIgyY/MOf+7ZJb9KWOZooWp2afdhY3NRu+4Popj1sNbXneEA6zlLttadzkt3P63FKWvnNDELPN+6GME2gOYyR0XQ78yC5/W62270xzmwTWo4KR8LT/WyxcElI/YGaUG6ks9VslXW/VcYVnTWaA199nI2GEWKTuwxMGsuRcf8UJZNsvgrK37N5izCtciueKDC3Gjdd9NgeTGZ13BSp4173+70VsCwyf1h840HV1DIPjhcNZ+kY45XdmfVXI0CS68fyavQUZI2ulU6T1ByD55nbKz/b1zZqTgF50vm9gK9ZHd9NElZv17vDXmI2H7SHTkd3exFLV6ZY/CB20H907qq+N3z494wkBZdNUlAuJCnQjnSvh0m6lZ2XpNSe5R9g7yUpX0YyAQm0EdmYmYXMXCv+Q+E7urigw3BfGfGdsmRopUbj0OLKZm8ZFavNn1xIBIv8jHqyt1E1Xw4J9vI7ImjKC76PnWKbGmsnMmBnvr02vHwmBWrKRw0SKB/JgTL4TA6IqUyDU1MihMFXSvzuKZGH6eOU+OXov/r6rFYOq79yrEf7Eeif0LJN859sX5+h77dtl2weqq9a/Oph+7Atk4X24ZP47H66rnV7f401838="
+                },
+                {
+                  "id": "security-trust-boundary-dark",
+                  "title": "Trust boundary / Límite de confianza / Limite de confiança [dark]",
+                  "w": 886,
+                  "h": 546,
+                  "xml": "7VZNj5swEP01HCOBSbLsMYFlD91KlVKpx2qACbhrbGScJeyvrw0mCwlq2apSVWlvnjfP4/l6CMcPy/OjhKr4LDJkDnETSJ9zKU48c/zIIcQhvrfxYhJ3Z7eCHHuH2wO5pJbpvQEH+mpZnqWlgnNM1YQJUoqmnkAlqGISvi4gE80I8h8cP5RCqP5UnkNkJu8hC3vP0QnPE7yhEIlcLbxTY3qSVLUrJU+1WiWmPSDb20g2eK1aZhtQqJLpk+v4+6agCg8VpMbV6KZr7Ci4iqGkrNXYTlJgFrQtJK61Q8GE7EL6sRdv4nuDU8ZGOHFJtDb8WknxjCPPXRQGcXzxfKNZ12ZiEJ0P5bm2Am11g0dTtactkKlNY331Ghcc5x6K412032hPBnVxiWOML6AUSt69Q1xD0SuhgHKUlpUKxqCqadK1ztTRN/MFpcLztL92Hp/osKZzg3kBdsJhi8kw2kcUJSrDcc+T8bcTq7E90lYQWKxAmhd20pu1BcFucH6JO9klfbDr1Jki+WFk8NvVWhUImZlLF41BgqznfzU0o9NJqR3hO/IFHJvukxP6zi4q9UpqX4a9Ro8U+CuM+ZWt94nOULsYd1f8VSKXXZlqbSyjX+rtvxWX3mK1REcWHCdqggGjuRkww6OaxB6qONjGeDNVDbp8h6T6pRt/vSFheP0pnhNUr7eLorztraT87a2k1us/UZQ2rajeJzDVVvihrg91ab0ES9Q1ymm/DbfR/T9S05YsUxMJ/oKatPn2r9VRRz+L/sNP"
+                },
+                {
+                  "id": "security-security-zone-dark",
+                  "title": "Security zone / Zona de seguridad / Zona de segurança [dark]",
+                  "w": 886,
+                  "h": 546,
+                  "xml": "7VZNj5swEP01HCOByQd73CVhD1WlSjlU6qUaYBbcNTYyzibsr68NEwJJ2s1WlaqqvXnePI/n6yG8MK4Ojxrq8qPKUXjMTyF7LrTaydwL1x5jHguDRZCwpDv7NRTYO/weKDQnZnACtvyVWAHRMiUlZmbCBK3VvplAFZhyEr4pIVf7ERRuvDDWSpn+VB1iFC7vYxZ0z7MJXycEx0I0SnPjnQazneamnQ2HVyXxMhDFbkwrqP7SVMKefC982Jfc4LaGzLn2tucWe1LSJFBx0VrsXnMQBFIHmU92rITSXcgwCZJFcudwLsQIZz5bzx2/MVo948izWsdRkgyezzzvuswcYvPhsrBWZK1u7uiKDqwFOqM05mevSVf9lYeiYL3axNaTQ1MOcZzxCYxBLbt3mL+wqN0IA1yiJlamhIC64WnXOldH38wX1AYP0/7SFD5weT6g01xeQOzwuMPsONhHVBUa3VrCYTL8dmLtqUXWiiLCSuRFSYNezAkE2t9iiDvZJHugZepMlX5zInhrsWYlQu6m0gUTkKLo6VtiWfRUaOf/ivJtCuX6RUmwYI5dKwtLzyEfE2vzAyJILw69+xVM2bNU33Jhqq2xbn6mr79WTHZrzS26IXCcqAsGghdupgKfzCT2sYotNSa4rGrQ4Tsk1K/Z+GMNqcDzL+81BfUCGyQULC81FC4vNTSf/4qErEkqepeiTFvjfzn9m3IKolvkNMrpYRkv13d/SD5Ldpt8WPQb5GPN079URx39DIab7w=="
+                },
+                {
+                  "id": "security-dfd-process-dark",
+                  "title": "Process / Proceso / Processo [dark]",
+                  "w": 226,
+                  "h": 166,
+                  "xml": "lVPLboMwEPwajpHAbtLk2ECcQ1WpUg49VgYccGMwsp0C/frasCQ4SQ+9eWdmV7MPBziuur2iTfkmcyYCFKY0OxVKnus8wEmAUIBwtIwIIsM7bGjBRiIcgUJxUEZX4MB/QBWBLJN1zTLjKalSstUeVFFTeuV1SXPZziC8C3CspDTjq+piJpzvyQXkBdbwY0E0NaJYbR7nyPTLeb3maJadFTf9Ij/mi0bJjGk95gia2rENovc7/JPVf1N6Tsk51Rgv64ZbpOqe9lud9wbtatMLWElpKuc4DPC2Lblhh4ZmjmrtGVjsKGtDaMVFb7EXxakAEJaKQohjKeRoBZOILMnG4VyIGY5ClDw5vTZKntiMeU7iNSEX5oPnw+KRQ6wfXhc2WtvIdsQbzf5Te7uKV8nmxrWrPI7imynDOn86sN9XPp39zaJhvnsmK2ZUb1M673R6L2qhGxtdsJLxopx2sgKQwhEUl7reHdoH7HQK4TKn8PoPBunsI+PdLw=="
+                },
+                {
+                  "id": "security-dfd-entity-dark",
+                  "title": "External entity / Entidad externa / Entidade externa [dark]",
+                  "w": 286,
+                  "h": 136,
+                  "xml": "lVNNc4MgEP01HjOj0KTJsVHJodNTDj12UInSIDhIqvbXF3RNpF/T3nbfvoXdxyPAcd0fNG2qJ1UwEaAwo/m51OoiiwAnAUIBwtE6IoiMcdjQkk2FcAJKzYEZ3YAjfwdWBLRcScly4zGp1qprPaimpvKObytaqG4B4TTAsVbKTFHdx0y4uecpoC+wA39PiOZFNJPm+x6VvbpZbz0tyy+am2FVnIqVbbPh1CJoZlUbOWlvmJbUXfWF8cLkX0igRWorBS0cZ6IvSY3xSOwn1irTvxF9bZZigD6tGQS8YWVqt2MY4H1XccOODc1dqbO+sdhJSUNozcVgsQfN7XYTCC5AIeSxEmoaCpOIrMnO4VyIBY5ClNw5fmu0OrNF5T6Jt4RcK8+8GJ2CHGLn4bK02fY/J+438SbZfZrVnTcJ8Ma0Yb2vCdjgkc+/w/cDiHpgqmZGWyjsPYMNXtbBCjZDW8AqxstqfggMIAVflNdzPbfaAB5yTsG/c3r7LSN18d1x+gE="
+                },
+                {
+                  "id": "security-dfd-store-dark",
+                  "title": "Data store / Almacén de datos / Armazenamento [dark]",
+                  "w": 286,
+                  "h": 136,
+                  "xml": "jVRNc6MwDP01PmYG7G03OSZQetjZS3vocUcBBbz1B2PcEvrrawfR4E47uxfGenoy70kCJgp9vnfQd79tg4rx7Aj1c+vsi2mYKBnnjIv8Jq94dTlnPbQ4J7IZaJ0kZn4FHuUbsXKi1dYYrH3CBOfsOCSQBt8l1w8dNHZcQeKOicJZ6+eTPheoou5FBdWxIPhrQr4YcWj81zX2+DdqvdYMWL846adNc2o2g7cO5woFx9C0C6UED1Hvp+QfNP/IUwP2SkPNCsH2OxOSDcYHeDusyT0J3jsNb2hABws2JWyO7htO2o61f2rJ4CdFY+u8jr4yJg5jJz0+9lDH1BhWJWAna3wFWqopYHsnQRFIg+cZxYVVdtYjqry6qXYRl0qtcJ7x8kfkD97ZZ1xlfpbFtqo+Mk+yuSwHj0jQI00bom2MOujja4MnH7Q8hOGBaaOXg8KTJyNOtt1y/m8Nh9vittx9chcVzC17RefxnHaRduWXXD6hZGloCvdoNXo3hYJzsoRTEo3kOUR8S1iHZCS+UxAItEbtx73JRocDTX4JaceX8PpFXairX4K4ewc="
+                },
+                {
+                  "id": "security-and-gate-dark",
+                  "title": "AND · all / Y · todas / E · todas [dark]",
+                  "w": 186,
+                  "h": 106,
+                  "xml": "lVNNc4MgEP01HDOj0HwdG405dNpLDp2eOqhUaFAcJFX76wu6JtLJ9OPGvn27vF0eiERld9C05o8qZxLhIKXZqdDqXOWIxAhjhEm4DBOcDOegpgUbE8EIFFoAM7wCR/EJrBBomaoqlhmPSbVWbeNBJTXca99wmqt2BpE9IpFWyoynsouYdLonFVCHrODbhHAaRLPK3K5R6bvTeq1pWHbWwvQLWuWLgho2Fkia2p0NjPun2HWIMNqt3WjuygvllVV/YsEuXuYco3LazFk1iN7/wlqk+ieiv5z5NmBBjeklPCI3pRszQGTXcmHYsaaZS7XWOBZ7U5VJaClkb7F7LagEEGyAA4gjJdUoiiRhsky2DhdSznAc4PjO8Ruj1YnNMus42iTJJfMs8sEq2CFWj6gKG21spLkq03Pzn967VbSKt99Uu87jKj6YNqzztwOOeBDTR5lbA5Z7YKpkRveW33lO672ohVFc9w1gnImCTw8SAEjBIMWlr2dbe4AHnUIw8hRev81Anf17sv8C"
+                },
+                {
+                  "id": "security-or-gate-dark",
+                  "title": "OR · any / O · cualquiera / OU · qualquer [dark]",
+                  "w": 186,
+                  "h": 106,
+                  "xml": "lZRNT8MwDIZ/TY6T2pSPcWQd3QGhSSDEEaWdacPSZrgpXfn1JK3LEoQE3OI3jy3HfluWpPVxg+JQ3ekdKMajXBT7EnXX7FiyZpwznsTnccaz8RwdRAnTRTQJJUoi45PwID+IigkrdNNAYQJSIOq+DaRamCoo31Zip3tPSm5YkqLWZjrVxxSU63vugvKYbfhnIJ4fgtCYn3N0/up6PeW0UHQozbDQuCiFgYlXIrcjG4HtvctPOVtduoc1g0c8Q/MXiAax9ZmiE+qtk4DCRw/U9vbRZ99GFjAkFzn+Bodj8udCo2rNoGidlandiyOWrPpKGng4iMJd9dZCVnvRjclELdVgtWuUQpFIhuARxalWemosyeLsPLtyulTK03nE12eObw3qPXg3l+t0mWVfN09yN5qGO8X2I5vSRksbYaXrvGv/U3t1kV6sr7517SpPo3gHNHAMp0PeuJXzJ+OZhGa7AV2DQbvw6BhYbgiinl7iii9Jq0CW1byPiERBZim/6gb+tQfa5xySo+fw9P2MqPcDSG4+AQ=="
+                },
+                {
+                  "id": "security-data-flow-dark",
+                  "title": "Data flow / Flujo de datos / Fluxo de dados [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb4MwDP01HCsRom7dsaXQwzRpUg87u+BC1IArk36wX78ASSldNe0WPz8/fyaQcXXdMBzLD8pRB1G4g+xQMJ3qPJDrIIqCSIq5SKO0f4dHKHBwhANQsHJMMQJb9e1YwtEyqmvMzIQJzHRpJlAFppzINyXkdLmDZBLImInM8KquMequbl+Fiwtswc8JwjfCWJt/xjSYnViZdpaDgdle24p+iTjdxrTa9V6aSttXGMjVpVQGt0fIOtfFzttiGnaov1TedyxeOtqeapNCpXRroSUr0A50AxULZ8ekifssMhXpPH2zeGOYDnjnWYj1axLfPD5V5HOvbqu+C3LLlivMC9y6ZohNSQXVoJMRXfWh2I1IWAs481V2GbDOl91+rb3TlB0GKFVaO/4wri7LdH5u1O/KX+DDzM+gT+hvM/IL2yBVaLi1BEYNRp2nsuDurLjxbqGfpOwOo/A6MPw1tIMp51OBhk6coYt5uJoHJRn+LWWACzTPpOzjrqUR6s/Sm+MnGOjjL5bJDw=="
+                },
+                {
+                  "id": "security-request-dark",
+                  "title": "Request / Solicitud / Solicitação [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb4MwDP01HCcRsk7rsbCmh2nSpB52TsGDqAF3JpSyX78ACZSumnaLn5+fPxPwpLzsSJ6KN8xAB1F4kOkxJ2yqLOAvQRQFEWcrJiIxvMOTzGF0hCOQk3JMNgN79e1YzNFSrCpIzYIpibCtF1ApTbGQrwuZYXsF8W3AE0I046u8JKD7un0VLi6wBd8nMN8IQWX+GVND2pAy3QPBVwO1+S3hVGvTadd5YUptX2HA47ZQBvYnmfau1k7bYloeQH+obOiXPfW0T6yMkKXSnYU2pKR2oBsne3Z2ghppyMIFEyuxtnhtCI9w5Vm/JI9CTB6fKvK542nRV0Fu1TyGLIe9awbJFJhjJfV2RuMhFPoBMWtJSn2VfQaosk2/XWsfNKbHERJKa8cfx9VnWc7PDfpV+ftbTPwsdQP+LiO/rB1gCYY6SyDQ0qjzUlS6G8sn3hT6jspuMAovI8NfQjeafLUUqLGhFFzMzcXcKPHwbykjKQdzT8o+rlqaoeEkvTl/gJE+/2C+/QE="
+                },
+                {
+                  "id": "security-response-dark",
+                  "title": "Response / Respuesta / Resposta [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6MwEP01HCth3FTbY0NCD9VKlXLY8xRmwarxoLHThP31tcGG0K1We/O8efPm05ks++szw9D9pAZ1VuRvUL+3TGfTZPKQFUVWSLETVVFN73yAFmdHPgMtq8gUK3BSfyJLRFpNxmDtNkxgpovdQD24biNvO2jocgPJYyZLJnLzq7+WqEPdqYoYl/mCvyeI1Aijcf8ZY7E+s3LjHaMdyFj8WyPKWjfq2Hrneu1feSb3l045PA1QB9fFj9tjGt5Q/1LN1LB4CLTfZFwFvdKjh55YgY5gnKf4Ee2SNPGURVai2lWPHreO6R1vPI+H8r6qFk9KVaTc+2XTN0Fx13KPTYun2Ayx66glA/q4ovspFMOEhLeA61RlyICmeQrrDdEDGo80YLuFHYxXcA7Zuw4PfnD3Hp1HGDJvZxqn/6LSUW7X8AH6jOlai7TCZ6QeHY+ewKjBqY+tKsTLaxfeEvpKyq+1yK8zI93HOJtytxWwdOYaY8yXO/qiJPN/SzngFt13Uv5x09IKTYeazPVbzPT1X8vjJw=="
+                },
+                {
+                  "id": "security-control-flow-dark",
+                  "title": "Control plane / Plano de control / Plano de controle [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6MwEP01HCthvNmPY8KGHqpKlXLY8wSmYMUw0eA0YX/9jsGG0Far3jxv3rz5dKLz9vbIcG6eqUKbZOkRylPNdOmqRP9OsizJtNqoIivGd3qGGidHOgE1m8BUC3AwfwNLBVpJXYelWzGBma79CmrBNSv5voGKrneQ3ic6ZyI3vdpbjtbXHasIcYkU/DlBxUYYO/fFmB7LCxs3PEgbjsk+vFop6oNOkO7dYEP7jWutvNJE766NcXg4Q+ldVxm5YBaOaP+Yamxaffe0V8lQQGvsINCWDdgAhpmqn8HOyRKPWXShik3xS/BeijvhnSfX26JQsyemymLu3bztu6Cwb73DqsZDaIbYNVRTB3a/oLsxFP2UfBLgMlbpM2BXbf2KxT5aKk8CVdA3M90bL+AccifID5ncN0GnGfrU66GGFTyZeJkfd/EG9oLxbLO4y0ekFh0PQmC04MzbWhnCCdYzbw59ISO7zdLbxIiHMkym3qwFerpwiSHm3UG9U9Lp/6UccI3uMyl53LW0QOPFRnP5HxN9+eB6/w8="
+                },
+                {
+                  "id": "security-identity-flow-dark",
+                  "title": "Identity flow / Flujo de identidad / Fluxo de identidade [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVPLboMwEPwajpUwVqr2GGjIoapUKYeeHdiAFcOixYTQr68NNoQ0qnpbz87s2wFPquueRFN+YA4qiMKjyM4FYVfnAX8LoiiIONuwNEpHO2xEAZMjnICCpGOyBTjIb8dijpZhXUOmV0xBhH27giqhy1X4thQ59jcQ3wU8IUQ9WdU1AWXr9lU4XWAKfkxgvhGCWv9T00LWkdTDk8yNyBonZar6FcjFbvWgXP+lrpSxwoDHfSk1HBqRWVdvZm4wJY6gvmQ+ds2eLe2EtU5FJdVgoC1JoRzohspe3DtBhTRm4SlLN+mrwVtNeIYbT8K3acpmj08V+dzxvO4bkVs4jyEv4OCaQdIlFlgLtVvQeJSCHZNNIijzVdoMUOdbu2OrbqD+VQU3yDQxm2g9Qjfxd+kP8cHoL0J14M808rvbA1agaTAEAiW0vKxDC3dyxcybpZ8ozSqj8Dox/GEM05Nv1gFa7CgDp7k7oLtIPPw7lBZUgH4Uyhg3LS3QeKH+ufyHib58aL77AQ=="
+                },
+                {
+                  "id": "security-telemetry-dark",
+                  "title": "Telemetry / Telemetría / Telemetria [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb9swDP01Pg6wpGXIjo0X9zAUKJDDzqzN2kJlKaCZD/fXT7IlO06Lojfx8fHxU5kquusjwbF9cjWaTOYvUL015E62ztSfTMpMKrERpSzHd36EBidHPgEN6cgUC3DQ75ElIq1y1mLFKyYQuUu/gjrgdiXft1C7yw2k9pkqyDmeXt21QBPqTlXEuMwX/DlBpEYILX8zpsfqRJqHH4wGO2QaPopE3Z4HE3tvuTP+lWdqd2k14+EIVXBd/Lw9ZuAFzT9djx2LX4H26iyX0GkzeOiBNJgIxoGKbbQLZxyNWVQpyk352+M9k3vDW8+m2G/V7EmpZMq9m1d9ExSXrXZYN3iIzTji1jXOgtkv6G4MxTAi4S2gKlUZMqCtH8J+Q/QRrUdq6NuZHYxnYEayY0ky/+nRaYQh83qmcfx/dbrKuz2cwZww3atMS3xEFzk5oQHW57UsxNtrZt4c+uy036vMrxMjXcgwmWqzFujdiSqMMXeXdKek8q+lGKhB/kzKP25aWqDxVJO5fIyJvvxstf8P"
+                },
+                {
+                  "id": "security-threatens-dark",
+                  "title": "Threatens / Amenaza a / Ameaça [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb9swDP01PhawLGRbj3Ea9zAMKJBDz4zN2UJkMaCZJt6vr2xLdpwVw27i4+PjpxK9a2+vDOfmF1Vokyw9QnmqmS6uSvRLkmVJptVGFVkxvtMz1Dg50gmo2QSmWoCD+RNYKtBKcg5LWTGBma7dCmpBmpV810BF1ztI7xO9YyKZXu1th3aoO1YR4hJf8NcEFRthdPKfMR2WFzbSP0nDCIKu+1sk6HbS29B7I631rzTR+bUxgoczlIPr6uftMQtHtO+mGjtW3wbab3JSQGts76EtG7ABDANVP4K9I0s8ZtGFKjbFs8c7YTrhvafYvuSb2RNTZTF3Pq/6LigsW+dY1XgIzRBLQzU5sPsFzcdQHEakvAVcxiqHDOiq7bBfbx8tlScPVdA1M30w3kAE2Xnku5+c9ug0wyH1eqhh/j9NPMuHRXyAvWA82Cxu8RWpReHeExgtiPlYy0I4vnrmzaFvZPxis/Q2MeKJ9JOpN2uBji5cYoh5OKUHJZ3+W0qAa5SvpPzjrqUFGm81msvPmOjL19b7Tw=="
+                },
+                {
+                  "id": "security-mitigates-dark",
+                  "title": "Mitigates / Mitiga [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNT8MwDP01PSI1jYbguJWVA0JC2oGzaU0bkdaT67GVX0/SJus6EOLmPD8/fybReXt6ZNg3z1ShTbL0DcqPmunQVYl+SLIsybRaqSIrRjvdQ42TI52Amk1gqhnYma/AUoFWUtdhKQsmMNOxX0AtSLOQ7xuo6HgB6W2icyaSyWpPOVpfd6wixCWu4N8JKjbC2Mk/Y3osD2xkuGmNmBoE+58iQbeXwYbeG2mts9JEb46NEdztofSuo5u3wyy8oX011dixuvW0d+qkgNbYwUFrNmADGAaq7sI7J0s8ZtGFKlbFvcN7YfrAC89q/XCfq7Mnpspi7s151RdBYdl6g1WNu9AMsTRUUwd2O6ObMRT9iHwS4DJW6TNgV639fn30HrsfVWiHTBPziZYjDNN+MvEIr8b+CfaA8TyzuLNHpBaFB0dgtCDmcykL4dTqM+8c+kLGrTFLTxMjHsQwPfVqKdDTgUsMMVeHc6Wk07+lBLhG+U3KGRctzdB4mfE5/4OJPn9kvf0G"
+                },
+                {
+                  "id": "security-depends-on-dark",
+                  "title": "Depends on / Depende de [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb6QwDP01HCsRoqnaY4cOPaxWGmkOPbvghagBj4zng/76JpDAMFut9hY/P389O4nO2+sbw7H5TRXaJEs/oPysmU5dlejXJMuSTKuNKrJifKdHqHFypBNQswlMtQAH8xVYKtBK6josZcUEZrr0K6gFaVbp+wYqutxAepfonIlkerXXHK3vO3YR4hLX8M8EFQdh7OQ/Y3osT2xkeKjwiF3VP1D3d5aQuJfBhuEbaa17pYneXhojeDhC6V0XJ7jDLHygfTfVOLJ69LQ/1EkBrbGDg17YgA1gUFQ9BTsnSzxW0YUqNsWzw3th+sRbzybfPenZE0tlsfZ23vVNUNi23mJV4yEMQywN1dSB3S3odgxFr5FyFnAZu/QVnE4vfsE+2onmkAr6ZmZ7Yw8iyM71qp1wvtFJQl95rWnQ/5eJZ3m/iDPYE8aLzeIa35BaFB4cgdGCmPM6L4Trq2feHLon4xabpdeJEW9kmEy9WSfo6cQlhpi7W7rLpNN/pxLgGuWnVO5xM9ICjccazeVrTPTlb+vdNw=="
+                },
+                {
+                  "id": "security-association-dark",
+                  "title": "Association / Asociación / Associação [dark]",
+                  "w": 320,
+                  "h": 70,
+                  "xml": "jVNNb9swDP01Pg6wpGXrjo0b9zAMKJDDzqzN2UJlMaCUJt6vn2RLdtwWQ2/i4+PjpwpVDddHhlP/i1o0hSyfoXnpmM62LdRDIWUhldiJWtbTuzxBh7OjnIGOdWKKFTjqv4klEq0ha7HxGyYw08VtoAF8v5F3PbR0uYHUoVAVE/n5NVwrNLHuXEWKK0LBHxNEboTR+k/GOGzOrP34BZyjRoPXZN/LJGXnR5O67/1gwqss1P7Sa4/HEzTRdQkTD5iBZzS/dTv1LL5F2h+yvoZBmzFA96zBJDCNVNwluyJDPGVRtah39Y+AO8/0gjeeO/Hw/VAtnpxK5tz7Zdk3QWndao9th8fUDLHvqSML5rCi+ykU45BEsICbXGXMgLa9jxsOtiUb6S24fmFH4wm8R7ZTSbL8GtB5hDHzdqZpAT91vst3m3gFc8Z8szIv8hFpQM9jIDCaQH/dCkO6v27hLaFPpMNmZXmdGflKxtlUu62AozM3mGLeXNMbJVX+X8oDd+g/kgqPm5ZWaDrXbK6fY6avv1sd/gE="
+                }
+              ],
+              "tags": "MATIOS Security",
+              "expand": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
