@@ -1,0 +1,185 @@
+{
+  "source_revision": "88de85f92ff9b1faeda0276e428c7f6f007d6ea2",
+  "upstream_readme_sha256": "9f5284ed1f4070a664c99c67785a5a03120490cd676cb1e101282997d425b86b",
+  "libraries": [
+    {
+      "name": "Core",
+      "path": "MATIOS_Core.xml",
+      "entries": 111,
+      "sha256": "3b1710db9cacf3a1b4bbd515c6293a76a195561f4da8a8d7bed53a6786b8c011",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/MATIOS_Core.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml"
+    },
+    {
+      "name": "C4",
+      "path": "MATIOS_C4.xml",
+      "entries": 74,
+      "sha256": "ebc24f0172165e5260fb76cf82537f3e808d2fe5945fbb08d589ef868b1cebdd",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/MATIOS_C4.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml"
+    },
+    {
+      "name": "UML2",
+      "path": "src/Matios.Architecture.Kit.UML2/MATIOS_UML2.xml",
+      "entries": 136,
+      "sha256": "9467c800162bb3be398d48da707af05d218ae4e92ad514c89ff40c2ba7033371",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.UML2/MATIOS_UML2.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml"
+    },
+    {
+      "name": "BPMN",
+      "path": "src/Matios.Architecture.Kit.BPMN/MATIOS_BPMN.xml",
+      "entries": 222,
+      "sha256": "3bcbc707235ce21dd988b4cc5ee2736180aa9f982e5ba6e879dfe5ba1779b2b2",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.BPMN/MATIOS_BPMN.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml"
+    },
+    {
+      "name": "Security",
+      "path": "src/Matios.Architecture.Kit.Security/MATIOS_Security.xml",
+      "entries": 130,
+      "sha256": "87100d3c8d69a1d97063471bfb62e2676b3b90a92f8891925b40014d4ec2b443",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Security/MATIOS_Security.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml"
+    },
+    {
+      "name": "Cloud",
+      "path": "src/Matios.Architecture.Kit.Cloud/MATIOS_Cloud.xml",
+      "entries": 126,
+      "sha256": "d5ff802933d51cce330451ff9c9b80c4fbc32add2ae36b262439c0a9ae98b80e",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Cloud/MATIOS_Cloud.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml"
+    },
+    {
+      "name": "AI",
+      "path": "src/Matios.Architecture.Kit.AI/MATIOS_AI.xml",
+      "entries": 142,
+      "sha256": "31074efd7197aef59f112399a18b9dacb4ad723bc544087b66d3f1337f2829b9",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.AI/MATIOS_AI.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml"
+    },
+    {
+      "name": "Data",
+      "path": "src/Matios.Architecture.Kit.Data/MATIOS_Data.xml",
+      "entries": 154,
+      "sha256": "1c5758d7c2e5d73c4e8c0d33aa18dc489d7de9113a3b8d067af45c53725b96fe",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Data/MATIOS_Data.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml"
+    },
+    {
+      "name": "DevOps",
+      "path": "src/Matios.Architecture.Kit.DevOps/MATIOS_DevOps.xml",
+      "entries": 148,
+      "sha256": "aca33a96344e4378748e1fd045131def2969afb98ad54939060533fcb4109aa0",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.DevOps/MATIOS_DevOps.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml"
+    },
+    {
+      "name": "Integration",
+      "path": "src/Matios.Architecture.Kit.Integration/MATIOS_Integration.xml",
+      "entries": 178,
+      "sha256": "575d4a9b38432566399e371ae09783b280cc281ec8ca27a61dd463282e7f43f3",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Integration/MATIOS_Integration.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml"
+    },
+    {
+      "name": "Observability",
+      "path": "src/Matios.Architecture.Kit.Observability/MATIOS_Observability.xml",
+      "entries": 162,
+      "sha256": "11426c984ed0f4793356782dffcfebb59819560dc2ccd1697df5ebe33454b3bd",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Observability/MATIOS_Observability.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml"
+    }
+  ],
+  "total_entries": 1583,
+  "sample_files": 930,
+  "images": [
+    {
+      "slug": "c4-context",
+      "title": "C4 \u00b7 System context",
+      "caption": "System boundaries and relationships, in the light palette.",
+      "source": "samples/en/base/c4/c1-system-context/light/architecture",
+      "dimensions": [
+        2825,
+        2591
+      ],
+      "sha256": {
+        "png": "07e213a250714e0bac30386cdac9b62c80919388d08df115257ca4f1f685dcad",
+        "svg": "5e9d7727db8311b1da298fb926e75cb67a6eece72a68deca13ffb89cf3507a3c"
+      }
+    },
+    {
+      "slug": "uml-class",
+      "title": "UML2 \u00b7 Class diagram",
+      "caption": "Native compartments and relationships with editable content.",
+      "source": "samples/en/uml2/class/light/architecture",
+      "dimensions": [
+        2702,
+        2672
+      ],
+      "sha256": {
+        "png": "2ad4fb2065dee30acfefe9c70b093b73479f8566863ea800c1e1b8926b668d0e",
+        "svg": "f6a6b8a36ae444009db5a1ca4e8494aa79638909c6774635c8fa12884cbf128d"
+      }
+    },
+    {
+      "slug": "bpmn-approval",
+      "title": "BPMN \u00b7 Approval lanes",
+      "caption": "Process steps, decisions and responsibility lanes.",
+      "source": "samples/en/bpmn/approval-lanes/light/architecture",
+      "dimensions": [
+        3002,
+        4052
+      ],
+      "sha256": {
+        "png": "6f172c55f98a96e9a3291264ba534f8f6b82f90a5e571636667ac57b1024e084",
+        "svg": "a66efc47d7a7588d408554fe8da92008dc0e727bb1d9848cb66ab40d842fd0dc"
+      }
+    },
+    {
+      "slug": "cloud-web",
+      "title": "Cloud \u00b7 Multi-zone web",
+      "caption": "Cloud architecture in the dark palette.",
+      "source": "samples/en/cloud/multi-zone-web/dark/architecture",
+      "dimensions": [
+        3002,
+        6008
+      ],
+      "sha256": {
+        "png": "3b81e4ab51644481cb83ca3ab493773c7c6ab0c66ee7cb35e475bbf3bef7d23b",
+        "svg": "671a0e305bc8d766aa62ebaa576d168ba17f58357c80ed62d16a1f362b6b537a"
+      }
+    },
+    {
+      "slug": "security-zero-trust",
+      "title": "Security \u00b7 Zero Trust",
+      "caption": "Trust boundaries, identity and explicit access paths.",
+      "source": "samples/en/security/zero-trust/dark/architecture",
+      "dimensions": [
+        3002,
+        5702
+      ],
+      "sha256": {
+        "png": "3ab81024b97ab655d95487254d7084740a55acacd11cbcac89ab3d4668df4e13",
+        "svg": "855c4bf5e2b56018a38dbd866d931dc8cade98c7abc9a78cf4e8db93101ae506"
+      }
+    },
+    {
+      "slug": "ai-tenant-rag",
+      "title": "AI \u00b7 Tenant-aware RAG",
+      "caption": "Retrieval architecture with tenant and access boundaries.",
+      "source": "samples/en/ai/tenant-rag/dark/architecture",
+      "dimensions": [
+        3002,
+        4568
+      ],
+      "sha256": {
+        "png": "ab49e5f7588eb9304fa17b68126ff58dfeee9662bb000364e45d1bd5c8faec71",
+        "svg": "5f07640f398c901596716c2313aca45918c58f20bf2abe8e08dea1c81060401a"
+      }
+    }
+  ],
+  "all_libraries_url": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml",
+  "core_c4_url": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml",
+  "public_url_validation": "Pending publication and owner review"
+}
