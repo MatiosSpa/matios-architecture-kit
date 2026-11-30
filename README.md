@@ -109,7 +109,8 @@ matios-architecture-kit/
 │   ├── bpmn/
 │   ├── security/
 │   ├── cloud/
-│   └── ai/
+│   ├── ai/
+│   └── data/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -183,7 +184,20 @@ Interactive editor acceptance remains a separate check.
 
 [![MATIOS Signature AI](samples/en/ai/hybrid-rag/dark/architecture.svg)](samples/en/ai/hybrid-rag/dark/architecture.svg)
 
-Planned modules (not shipped): Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+## Optional Data preview
+
+**[Data installation and guide](src/Matios.Architecture.Kit.Data/README.md)** ·
+**[Browse Data examples](samples/en/data/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.Data/gallery.html)**.
+
+154 MATIOS Signature entries and 96 editable examples cover relational and
+star models, ETL/ELT, CDC, streaming, lakehouse, quality and lineage. Includes
+native field rows, crow's-foot cardinalities, bendable edges, vector SVG and
+3× PNG in EN/ES/PT and light/dark themes. Editor acceptance remains separate.
+
+[![MATIOS Signature Data](samples/en/data/relational-orders/dark/architecture.svg)](samples/en/data/relational-orders/dark/architecture.svg)
+
+Planned modules (not shipped): DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentation
 

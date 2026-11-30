@@ -62,3 +62,12 @@ retain distinct connector contracts. Untrusted content never becomes authority
 because it is inside a context card. Native host/client containment and explicit
 step budgets make responsibility visible. Text remains editable; previews use
 vector SVG and 3× PNG. See the [AI guide](modules/ai-coverage.md).
+
+## Data Signature treatment
+
+Data preserves the layered badges, role accents and native scopes. Entity/table,
+fact and dimension cards add editable field compartments; cardinalities use
+native crow's-foot markers without decorative substitutes. Batch, stream,
+change, metadata, query and policy edges retain distinct contracts. Field text
+and ornaments are non-connectable; relationships attach to semantic parents.
+See the [Data guide](modules/data-coverage.md) for keys, grains and flow semantics.

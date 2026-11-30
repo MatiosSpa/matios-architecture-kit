@@ -7,8 +7,9 @@ Follow the Quick Start in [English](../README.md), [Español](../README.es.md) o
 [UML2](../src/Matios.Architecture.Kit.UML2/README.md),
 [BPMN](../src/Matios.Architecture.Kit.BPMN/README.md),
 [Security](../src/Matios.Architecture.Kit.Security/README.md),
-[Cloud](../src/Matios.Architecture.Kit.Cloud/README.md) and
-[AI](../src/Matios.Architecture.Kit.AI/README.md) have independent XML libraries
+[Cloud](../src/Matios.Architecture.Kit.Cloud/README.md),
+[AI](../src/Matios.Architecture.Kit.AI/README.md) and
+[Data](../src/Matios.Architecture.Kit.Data/README.md) have independent XML libraries
 and JSON configurations. Use File → Open Library from → Device for a palette,
 and File → Open from → Device for an example DRAWIO. Merge optional JSON library
 entries into existing configuration after backing it up. The original installer

@@ -1,12 +1,12 @@
 # Samples
 
-All examples live here, organized first by language and then by six groups.
+All examples live here, organized first by language and then by seven groups.
 
-| Language | Base | UML2 | BPMN | Security | Cloud | AI |
-| --- | --- | --- | --- | --- | --- | --- |
-| English | [22 examples](en/base/README.md) | [32 examples](en/uml2/README.md) | [32 examples](en/bpmn/README.md) | [32 examples](en/security/README.md) | [32 examples](en/cloud/README.md) | [32 examples](en/ai/README.md) |
-| Spanish | [22 examples](es/base/README.md) | [32 examples](es/uml2/README.md) | [32 examples](es/bpmn/README.md) | [32 examples](es/security/README.md) | [32 examples](es/cloud/README.md) | [32 examples](es/ai/README.md) |
-| Portuguese | [22 examples](pt/base/README.md) | [32 examples](pt/uml2/README.md) | [32 examples](pt/bpmn/README.md) | [32 examples](pt/security/README.md) | [32 examples](pt/cloud/README.md) | [32 examples](pt/ai/README.md) |
+| Language | Base | UML2 | BPMN | Security | Cloud | AI | Data |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| English | [22 examples](en/base/README.md) | [32 examples](en/uml2/README.md) | [32 examples](en/bpmn/README.md) | [32 examples](en/security/README.md) | [32 examples](en/cloud/README.md) | [32 examples](en/ai/README.md) | [32 examples](en/data/README.md) |
+| Spanish | [22 examples](es/base/README.md) | [32 examples](es/uml2/README.md) | [32 examples](es/bpmn/README.md) | [32 examples](es/security/README.md) | [32 examples](es/cloud/README.md) | [32 examples](es/ai/README.md) | [32 examples](es/data/README.md) |
+| Portuguese | [22 examples](pt/base/README.md) | [32 examples](pt/uml2/README.md) | [32 examples](pt/bpmn/README.md) | [32 examples](pt/security/README.md) | [32 examples](pt/cloud/README.md) | [32 examples](pt/ai/README.md) | [32 examples](pt/data/README.md) |
 
 ## Folder layout
 
@@ -22,11 +22,12 @@ samples/
     security/<scenario>/<light|dark>/
     cloud/<scenario>/<light|dark>/
     ai/<scenario>/<light|dark>/
+    data/<scenario>/<light|dark>/
 ```
 
 Each theme folder contains `architecture.drawio`, an identical XML counterpart,
-a vector SVG preview and a high-density PNG preview. There are 182 editable
-examples per language, 546 in total. Base includes seven Core scenarios, seven
+a vector SVG preview and a high-density PNG preview. There are 214 editable
+examples per language, 642 in total. Base includes seven Core scenarios, seven
 C4 scenarios in both themes, and one connector scenario. Each additional group
 has 16 scenarios in both themes.
 
@@ -45,7 +46,7 @@ unchanged, and the original base installer is preserved.
 
 The [base catalog](index.json) preserves legacy sample slugs and records each
 new path relative to its language folder. The additional groups use their module
-manifests. The six-group inventory is validated against both sources.
+manifests. The seven-group inventory is validated against both sources.
 
 ## Maintaining previews and indexes
 
@@ -63,7 +64,7 @@ The base export tool accepts `--language`, `--family`, `--sample` and `--theme`:
 python scripts/export_drawio.py --exe drawio --language es --family c4 --sample c1-system-context --theme dark
 ```
 
-Module generators (`build_uml.py`, `build_bpmn.py`, `build_security.py`, `build_cloud.py`, `build_ai.py`) now treat
+Module generators (`build_uml.py`, `build_bpmn.py`, `build_security.py`, `build_cloud.py`, `build_ai.py`, `build_data.py`) now treat
 `--output` as a **workspace root**, containing both `src` and `samples`. The
 default is this repository. To generate an isolated copy, pass a new empty
 workspace directory. Module exports use the paths in the generated manifest.

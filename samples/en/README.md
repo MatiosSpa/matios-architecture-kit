@@ -1,6 +1,6 @@
 # MATIOS samples · EN
 
-All six groups are available as real folders in this directory.
+All seven groups are available as real folders in this directory.
 
 | Group | Examples | Contents |
 | --- | --- | --- |
@@ -10,7 +10,8 @@ All six groups are available as real folders in this directory.
 | [Security](security/README.md) | 32 | Threats, identity, Zero Trust and operations |
 | [Cloud](cloud/README.md) | 32 | Foundations, compute, data and hybrid resilience |
 | [AI](ai/README.md) | 32 | Inference, retrieval, agents/tools and assurance |
+| [Data](data/README.md) | 32 | Modeling, movement, platforms and governance |
 
-182 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
+214 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
 
 Open a group to browse its scenarios and light/dark themes.

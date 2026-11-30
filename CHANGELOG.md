@@ -1,5 +1,18 @@
 # Changelog
 
+## Data Signature preview — local delivery
+
+- Add 63 native shape kinds and 14 connector kinds in both themes (154 entries).
+- Add editable field compartments, keys and crow's-foot cardinality relationships.
+- Deliver 16 scenarios across modeling, movement, platforms and governance:
+  96 EN/ES/PT DRAWIO/XML examples with official SVG and high-density PNG previews.
+- Distinguish ETL/ELT, CDC positions, event-time lateness, quality rejection,
+  lineage identities, governed products and accepted-checkpoint replay.
+- Add the seventh sample group, gallery, coverage/sources, editing guide,
+  semantic tests and deterministic independent package with SHA-256 sidecar.
+- Preserve prior diagram, image, palette and archive bytes. Desktop/web
+  interactive acceptance and publication remain separate gates.
+
 ## AI Signature preview — local delivery
 
 - Add 59 native shape kinds and 12 connector kinds in both themes (142 entries).

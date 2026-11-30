@@ -12,7 +12,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | Security | Threats, identity, Zero Trust and operations; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Cloud | Foundations, compute, data and hybrid resilience; 16 scenarios | Local coverage complete; editor acceptance pending |
 | AI | Inference, retrieval, agents/tools and assurance; 16 scenarios | Local coverage complete; editor acceptance pending |
-| Data | Modeling, ETL/ELT, lakes, warehouses and streaming | Planned |
+| Data | Modeling, movement, platforms and governance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | DevOps | CI/CD, GitOps, repositories and deployments | Planned |
 | Integration | ESB, adapters, brokers and integration patterns | Planned |
 | Observability | Metrics, logs, tracing, alerts and continuity | Planned |
@@ -26,6 +26,7 @@ The [BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md) completes the nex
 The [Security preview](src/Matios.Architecture.Kit.Security/README.md) adds the security review vocabulary.
 The [Cloud preview](src/Matios.Architecture.Kit.Cloud/README.md) adds deployment and hybrid infrastructure views.
 The [AI preview](src/Matios.Architecture.Kit.AI/README.md) adds inference, retrieval, tool authority and evaluation views.
+The [Data preview](src/Matios.Architecture.Kit.Data/README.md) adds native data models, movement and governance contracts.
 The remaining modules are planned work, not shipped features. The sequence below
 defines deliverables and dependencies without committing release dates.
 
@@ -44,6 +45,8 @@ defines deliverables and dependencies without committing release dates.
 | CLOUD-ACCEPTANCE | Interactive acceptance | Import palette, move nested scopes, bend/reconnect arrows, switch language and save/reopen on Desktop/web |
 | AI | Delivered locally: 142 palette entries and 96 examples | Inference, RAG, tool authority, MCP and evaluation contracts; official exports and deterministic packaging |
 | AI-ACCEPTANCE | Interactive acceptance | Import palette, move native scopes, bend/reconnect arrows, switch language and save/reopen on Desktop/web |
+| DATA | Delivered locally: 154 palette entries and 96 examples | Native field rows, cardinalities, pipeline and governance checks; official exports and deterministic packaging |
+| DATA-ACCEPTANCE | Interactive acceptance | Import palette, edit field rows, move scopes, bend/reconnect cardinalities, switch language and save/reopen on Desktop/web |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
@@ -55,7 +58,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 | SECURITY (delivered locally) | [Coverage guide](docs/modules/security-coverage.md): four review views and primary sources | 55 shape kinds, ten connectors, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/security-validation.md) |
 | CLOUD (delivered locally) | [Coverage guide](docs/modules/cloud-coverage.md): four architecture views | 53 shape kinds, ten connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/cloud-validation.md) |
 | AI (delivered locally) | [Coverage guide](docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/ai-validation.md) |
-| DATA | Data models, movement, processing and governance | Sources, transformations, streams, stores and quality controls | Batch ingestion, streaming and governed warehouse |
+| DATA (delivered locally) | [Coverage guide](docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/data-validation.md) |
 | DEVOPS | Build, artifact and deployment lifecycle | Repositories, jobs, approvals, registries and deployment targets | CI/CD, GitOps reconciliation and progressive rollout |
 | INTEGRATION | Messaging, routing, retries and consistency | Adapters, brokers, queues, routing, DLQ and saga steps | Event delivery, retry/DLQ and orchestrated saga |
 | OBSERVABILITY | Signals, collection, service objectives and response | Logs, metrics, traces, collectors, dashboards and alerts | Telemetry pipeline, SLO alert and incident response |

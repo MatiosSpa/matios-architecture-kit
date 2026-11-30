@@ -23,3 +23,9 @@ src/Matios.Architecture.Kit.AI/** text=auto eol=lf
 samples/*/ai/** text=auto eol=lf
 docs/modules/ai-coverage.md text eol=lf
 docs/modules/ai-validation.md text eol=lf
+
+# Data generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.Data/** text=auto eol=lf
+samples/*/data/** text=auto eol=lf
+docs/modules/data-coverage.md text eol=lf
+docs/modules/data-validation.md text eol=lf

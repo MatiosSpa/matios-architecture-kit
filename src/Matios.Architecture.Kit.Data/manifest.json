@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.Data",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral data vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 154,
+  "shapeKinds": 63,
+  "relationshipKinds": 14,
+  "views": [
+    "governance",
+    "modeling",
+    "movement",
+    "platforms"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/relational-orders/light/architecture.drawio",
+      "title": "Relational order model"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/dimensional-sales/light/architecture.drawio",
+      "title": "Sales star schema"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/document-aggregate/light/architecture.drawio",
+      "title": "Bounded document aggregate"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/schema-evolution/light/architecture.drawio",
+      "title": "Compatible schema evolution"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/batch-etl/light/architecture.drawio",
+      "title": "Validated batch ETL"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/warehouse-elt/light/architecture.drawio",
+      "title": "Warehouse ELT orchestration"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/change-data-capture/light/architecture.drawio",
+      "title": "Snapshot and change capture"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/streaming-windows/light/architecture.drawio",
+      "title": "Event-time window processing"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/lakehouse-zones/light/architecture.drawio",
+      "title": "Governed lakehouse zones"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/warehouse-marts/light/architecture.drawio",
+      "title": "Consistent analytical consumption"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/polyglot-storage/light/architecture.drawio",
+      "title": "Polyglot data projections"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/data-product/light/architecture.drawio",
+      "title": "Owned data product"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/quality-gates/light/architecture.drawio",
+      "title": "Quarantine before publication"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/lineage-impact/light/architecture.drawio",
+      "title": "Dataset lineage and impact"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/privacy-retention/light/architecture.drawio",
+      "title": "Controlled data lifecycle"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/data/replay-recovery/light/architecture.drawio",
+      "title": "Safe replay and reconciliation"
+    },
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/relational-orders/dark/architecture.drawio",
+      "title": "Relational order model"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/dimensional-sales/dark/architecture.drawio",
+      "title": "Sales star schema"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/document-aggregate/dark/architecture.drawio",
+      "title": "Bounded document aggregate"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/schema-evolution/dark/architecture.drawio",
+      "title": "Compatible schema evolution"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/batch-etl/dark/architecture.drawio",
+      "title": "Validated batch ETL"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/warehouse-elt/dark/architecture.drawio",
+      "title": "Warehouse ELT orchestration"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/change-data-capture/dark/architecture.drawio",
+      "title": "Snapshot and change capture"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/streaming-windows/dark/architecture.drawio",
+      "title": "Event-time window processing"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/lakehouse-zones/dark/architecture.drawio",
+      "title": "Governed lakehouse zones"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/warehouse-marts/dark/architecture.drawio",
+      "title": "Consistent analytical consumption"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/polyglot-storage/dark/architecture.drawio",
+      "title": "Polyglot data projections"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/data-product/dark/architecture.drawio",
+      "title": "Owned data product"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/quality-gates/dark/architecture.drawio",
+      "title": "Quarantine before publication"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/lineage-impact/dark/architecture.drawio",
+      "title": "Dataset lineage and impact"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/privacy-retention/dark/architecture.drawio",
+      "title": "Controlled data lifecycle"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/data/replay-recovery/dark/architecture.drawio",
+      "title": "Safe replay and reconciliation"
+    },
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/relational-orders/light/architecture.drawio",
+      "title": "Modelo relacional de pedidos"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/dimensional-sales/light/architecture.drawio",
+      "title": "Esquema estrella de ventas"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/document-aggregate/light/architecture.drawio",
+      "title": "Agregado documental delimitado"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/schema-evolution/light/architecture.drawio",
+      "title": "Evolución compatible de esquemas"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/batch-etl/light/architecture.drawio",
+      "title": "ETL por lotes validado"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/warehouse-elt/light/architecture.drawio",
+      "title": "Orquestación ELT en almacén"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/change-data-capture/light/architecture.drawio",
+      "title": "Instantánea y captura de cambios"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/streaming-windows/light/architecture.drawio",
+      "title": "Procesamiento por tiempo de evento"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/lakehouse-zones/light/architecture.drawio",
+      "title": "Zonas de lakehouse gobernadas"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/warehouse-marts/light/architecture.drawio",
+      "title": "Consumo analítico consistente"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/polyglot-storage/light/architecture.drawio",
+      "title": "Proyecciones de datos políglotas"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/data-product/light/architecture.drawio",
+      "title": "Producto de datos con responsable"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/quality-gates/light/architecture.drawio",
+      "title": "Cuarentena antes de publicación"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/lineage-impact/light/architecture.drawio",
+      "title": "Linaje e impacto de datos"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/privacy-retention/light/architecture.drawio",
+      "title": "Ciclo de vida de datos controlado"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/data/replay-recovery/light/architecture.drawio",
+      "title": "Reproceso seguro y conciliación"
+    },
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/relational-orders/dark/architecture.drawio",
+      "title": "Modelo relacional de pedidos"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/dimensional-sales/dark/architecture.drawio",
+      "title": "Esquema estrella de ventas"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/document-aggregate/dark/architecture.drawio",
+      "title": "Agregado documental delimitado"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/schema-evolution/dark/architecture.drawio",
+      "title": "Evolución compatible de esquemas"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/batch-etl/dark/architecture.drawio",
+      "title": "ETL por lotes validado"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/warehouse-elt/dark/architecture.drawio",
+      "title": "Orquestación ELT en almacén"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/change-data-capture/dark/architecture.drawio",
+      "title": "Instantánea y captura de cambios"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/streaming-windows/dark/architecture.drawio",
+      "title": "Procesamiento por tiempo de evento"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/lakehouse-zones/dark/architecture.drawio",
+      "title": "Zonas de lakehouse gobernadas"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/warehouse-marts/dark/architecture.drawio",
+      "title": "Consumo analítico consistente"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/polyglot-storage/dark/architecture.drawio",
+      "title": "Proyecciones de datos políglotas"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/data-product/dark/architecture.drawio",
+      "title": "Producto de datos con responsable"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/quality-gates/dark/architecture.drawio",
+      "title": "Cuarentena antes de publicación"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/lineage-impact/dark/architecture.drawio",
+      "title": "Linaje e impacto de datos"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/privacy-retention/dark/architecture.drawio",
+      "title": "Ciclo de vida de datos controlado"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/data/replay-recovery/dark/architecture.drawio",
+      "title": "Reproceso seguro y conciliación"
+    },
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/relational-orders/light/architecture.drawio",
+      "title": "Modelo relacional de pedidos"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/dimensional-sales/light/architecture.drawio",
+      "title": "Esquema estrela de vendas"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/document-aggregate/light/architecture.drawio",
+      "title": "Agregado documental delimitado"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/schema-evolution/light/architecture.drawio",
+      "title": "Evolução compatível de esquemas"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/batch-etl/light/architecture.drawio",
+      "title": "ETL em lote validado"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/warehouse-elt/light/architecture.drawio",
+      "title": "Orquestração ELT no armazém"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/change-data-capture/light/architecture.drawio",
+      "title": "Snapshot e captura de alterações"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/streaming-windows/light/architecture.drawio",
+      "title": "Processamento por tempo de evento"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/lakehouse-zones/light/architecture.drawio",
+      "title": "Zonas de lakehouse governadas"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/warehouse-marts/light/architecture.drawio",
+      "title": "Consumo analítico consistente"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/polyglot-storage/light/architecture.drawio",
+      "title": "Projeções de dados poliglotas"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/data-product/light/architecture.drawio",
+      "title": "Produto de dados com responsável"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/quality-gates/light/architecture.drawio",
+      "title": "Quarentena antes da publicação"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/lineage-impact/light/architecture.drawio",
+      "title": "Linhagem e impacto de dados"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/privacy-retention/light/architecture.drawio",
+      "title": "Ciclo de vida de dados controlado"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/data/replay-recovery/light/architecture.drawio",
+      "title": "Reprocessamento seguro e conciliação"
+    },
+    {
+      "type": "relational-orders",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/relational-orders/dark/architecture.drawio",
+      "title": "Modelo relacional de pedidos"
+    },
+    {
+      "type": "dimensional-sales",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/dimensional-sales/dark/architecture.drawio",
+      "title": "Esquema estrela de vendas"
+    },
+    {
+      "type": "document-aggregate",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/document-aggregate/dark/architecture.drawio",
+      "title": "Agregado documental delimitado"
+    },
+    {
+      "type": "schema-evolution",
+      "view": "modeling",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/schema-evolution/dark/architecture.drawio",
+      "title": "Evolução compatível de esquemas"
+    },
+    {
+      "type": "batch-etl",
+      "view": "movement",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/batch-etl/dark/architecture.drawio",
+      "title": "ETL em lote validado"
+    },
+    {
+      "type": "warehouse-elt",
+      "view": "movement",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/warehouse-elt/dark/architecture.drawio",
+      "title": "Orquestração ELT no armazém"
+    },
+    {
+      "type": "change-data-capture",
+      "view": "movement",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/change-data-capture/dark/architecture.drawio",
+      "title": "Snapshot e captura de alterações"
+    },
+    {
+      "type": "streaming-windows",
+      "view": "movement",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/streaming-windows/dark/architecture.drawio",
+      "title": "Processamento por tempo de evento"
+    },
+    {
+      "type": "lakehouse-zones",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/lakehouse-zones/dark/architecture.drawio",
+      "title": "Zonas de lakehouse governadas"
+    },
+    {
+      "type": "warehouse-marts",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/warehouse-marts/dark/architecture.drawio",
+      "title": "Consumo analítico consistente"
+    },
+    {
+      "type": "polyglot-storage",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/polyglot-storage/dark/architecture.drawio",
+      "title": "Projeções de dados poliglotas"
+    },
+    {
+      "type": "data-product",
+      "view": "platforms",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/data-product/dark/architecture.drawio",
+      "title": "Produto de dados com responsável"
+    },
+    {
+      "type": "quality-gates",
+      "view": "governance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/quality-gates/dark/architecture.drawio",
+      "title": "Quarentena antes da publicação"
+    },
+    {
+      "type": "lineage-impact",
+      "view": "governance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/lineage-impact/dark/architecture.drawio",
+      "title": "Linhagem e impacto de dados"
+    },
+    {
+      "type": "privacy-retention",
+      "view": "governance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/privacy-retention/dark/architecture.drawio",
+      "title": "Ciclo de vida de dados controlado"
+    },
+    {
+      "type": "replay-recovery",
+      "view": "governance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/data/replay-recovery/dark/architecture.drawio",
+      "title": "Reprocessamento seguro e conciliação"
+    }
+  ]
+}
