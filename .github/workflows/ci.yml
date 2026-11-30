@@ -12,6 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install "Pillow>=10"
-      - run: python scripts/validate.py
-      - run: python -m unittest discover -s tests
+      - run: python -m pip install -r drawio/requirements-dev.txt
+      - run: python -X utf8 drawio/scripts/validate.py
+      - run: python -X utf8 -m unittest discover -s drawio/tests
+      - run: python -X utf8 -m unittest discover -s tests

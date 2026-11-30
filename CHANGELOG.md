@@ -1,5 +1,18 @@
 # Changelog
 
+## Edition layout — 2026-11-30
+
+- Move the complete Draw.io edition under `drawio/`, including configuration,
+  libraries, samples, catalogs, documentation, generators, tests and packages.
+- Keep repository governance and archive tooling at the root; move brand assets
+  to `shared/assets/` and document shared visual principles.
+- Reserve `mermaid/` for future implementation without adding Mermaid diagrams.
+- Update navigation, CI and build instructions. Preserve native diagrams,
+  previews, palette IDs and original installer bytes; refresh optional archive
+  documentation while keeping their standalone internal layout.
+- Retain the documented Preferences selection fix and owner confirmation of
+  all eleven MATIOS panels.
+
 ## Observability Signature preview — local delivery
 
 - Add 68 native shape kinds and 13 relationships in two themes (162 entries).
@@ -37,7 +50,7 @@
 - Preserve shape colors, text, geometry, editable connections, SVG/PNG previews,
   palette libraries and the original Core/C4 installer.
 - Add catalog-wide theme regression checks. Existing copies must be reopened
-  from the updated files; see [theme behavior](docs/installation.md#sample-themes).
+  from the updated files; see [theme behavior](drawio/docs/installation.md#sample-themes).
 
 ## Data Signature preview — local delivery
 

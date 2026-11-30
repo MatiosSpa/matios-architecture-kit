@@ -1,5 +1,13 @@
 # Roadmap · Matios.Architecture.Kit
 
+## Edition organization
+
+The Draw.io edition now lives under `drawio/`; shared brand assets and visual
+principles live under `shared/`. Repository-wide tooling remains at the root.
+The [Mermaid edition](mermaid/README.md) is reserved for the next implementation
+phase. Its scope, templates and rendering checks remain pending; existing
+Draw.io coverage does not imply Mermaid coverage.
+
 ## Initial release candidate — 1.0.0
 Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diagrams. Manual editor compatibility tests are a release gate.
 
@@ -21,12 +29,12 @@ No committed release dates. Extensions are opt-in, vendor-neutral and follow the
 
 ## Delivery plan
 
-The [UML2 preview](src/Matios.Architecture.Kit.UML2/README.md) is the first implementation.
-The [BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md) completes the next local delivery.
-The [Security preview](src/Matios.Architecture.Kit.Security/README.md) adds the security review vocabulary.
-The [Cloud preview](src/Matios.Architecture.Kit.Cloud/README.md) adds deployment and hybrid infrastructure views.
-The [AI preview](src/Matios.Architecture.Kit.AI/README.md) adds inference, retrieval, tool authority and evaluation views.
-The [Data preview](src/Matios.Architecture.Kit.Data/README.md) adds native data models, movement and governance contracts.
+The [UML2 preview](drawio/src/Matios.Architecture.Kit.UML2/README.md) is the first implementation.
+The [BPMN preview](drawio/src/Matios.Architecture.Kit.BPMN/README.md) completes the next local delivery.
+The [Security preview](drawio/src/Matios.Architecture.Kit.Security/README.md) adds the security review vocabulary.
+The [Cloud preview](drawio/src/Matios.Architecture.Kit.Cloud/README.md) adds deployment and hybrid infrastructure views.
+The [AI preview](drawio/src/Matios.Architecture.Kit.AI/README.md) adds inference, retrieval, tool authority and evaluation views.
+The [Data preview](drawio/src/Matios.Architecture.Kit.Data/README.md) adds native data models, movement and governance contracts.
 All planned modules now have local previews. The sequence below records their
 deliverables and separate acceptance gates without committing release dates.
 
@@ -56,7 +64,7 @@ deliverables and separate acceptance gates without committing release dates.
 
 All currently planned modules have local previews. Interactive acceptance, cross-module review and base release gates remain open.
 
-The [2026-11-30 editor review](docs/editor-review-2026-11-30.md) records completed
+The [2026-11-30 editor review](drawio/docs/editor-review-2026-11-30.md) records completed
 web traversal and representative cross-editor checks. Full manual acceptance
 remains open; repository packaging now uses committed content and checksums.
 
@@ -66,14 +74,14 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 
 | Task prefix | SPEC: scope and semantics | BUILD: components | EXAMPLES: fictional scenarios |
 |---|---|---|---|
-| BPMN (delivered locally) | [Coverage guide](docs/modules/bpmn-coverage.md): four views and context-specific notation | 103 shape kinds, eight connector kinds, two themes | 16 scenarios, three languages; [validation and pending editor acceptance](docs/modules/bpmn-validation.md) |
-| SECURITY (delivered locally) | [Coverage guide](docs/modules/security-coverage.md): four review views and primary sources | 55 shape kinds, ten connectors, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/security-validation.md) |
-| CLOUD (delivered locally) | [Coverage guide](docs/modules/cloud-coverage.md): four architecture views | 53 shape kinds, ten connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/cloud-validation.md) |
-| AI (delivered locally) | [Coverage guide](docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/ai-validation.md) |
-| DATA (delivered locally) | [Coverage guide](docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/data-validation.md) |
-| DEVOPS (delivered locally) | [Coverage guide](docs/modules/devops-coverage.md): four lifecycle views | 61 shape kinds, 13 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/devops-validation.md) |
-| INTEGRATION (delivered locally) | [Coverage guide](docs/modules/integration-coverage.md): four integration views | 74 shape kinds, 15 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/integration-validation.md) |
-| OBSERVABILITY (delivered locally) | [Coverage guide](docs/modules/observability-coverage.md): four views | 68 shape kinds, 13 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/observability-validation.md) |
+| BPMN (delivered locally) | [Coverage guide](drawio/docs/modules/bpmn-coverage.md): four views and context-specific notation | 103 shape kinds, eight connector kinds, two themes | 16 scenarios, three languages; [validation and pending editor acceptance](drawio/docs/modules/bpmn-validation.md) |
+| SECURITY (delivered locally) | [Coverage guide](drawio/docs/modules/security-coverage.md): four review views and primary sources | 55 shape kinds, ten connectors, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/security-validation.md) |
+| CLOUD (delivered locally) | [Coverage guide](drawio/docs/modules/cloud-coverage.md): four architecture views | 53 shape kinds, ten connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/cloud-validation.md) |
+| AI (delivered locally) | [Coverage guide](drawio/docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/ai-validation.md) |
+| DATA (delivered locally) | [Coverage guide](drawio/docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/data-validation.md) |
+| DEVOPS (delivered locally) | [Coverage guide](drawio/docs/modules/devops-coverage.md): four lifecycle views | 61 shape kinds, 13 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/devops-validation.md) |
+| INTEGRATION (delivered locally) | [Coverage guide](drawio/docs/modules/integration-coverage.md): four integration views | 74 shape kinds, 15 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/integration-validation.md) |
+| OBSERVABILITY (delivered locally) | [Coverage guide](drawio/docs/modules/observability-coverage.md): four views | 68 shape kinds, 13 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](drawio/docs/modules/observability-validation.md) |
 
 For each prefix:
 
