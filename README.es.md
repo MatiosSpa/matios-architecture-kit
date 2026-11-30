@@ -51,31 +51,33 @@ Para instalación manual portable, usa Archivo → Abrir biblioteca desde → Di
 
 Estas vistas previas se generan a partir de los diagramas editables MATIOS incluidos mediante un renderizador local, sin imágenes externas. Draw.io es el renderizador de referencia. Cada ejemplo incluye PNG, SVG, `.drawio` nativo y `.xml` equivalente.
 
+Las vistas previas usan SVG vectorial para mantener textos y líneas nítidos al ampliar. Haz clic en una vista previa para abrir el vector; las descargas PNG siguen disponibles.
+
 ### 01 · Arquitectura web multicapa
 
-![01 · Arquitectura web multicapa](samples/es/multitier-web/architecture.png)
+[![01 · Arquitectura web multicapa](samples/es/multitier-web/architecture.svg)](samples/es/multitier-web/architecture.svg)
 
-[Draw.io](samples/es/multitier-web/architecture.drawio) · [XML](samples/es/multitier-web/architecture.xml) · [SVG](samples/es/multitier-web/architecture.svg)
+[Draw.io](samples/es/multitier-web/architecture.drawio) · [XML](samples/es/multitier-web/architecture.xml) · [SVG](samples/es/multitier-web/architecture.svg) · [PNG](samples/es/multitier-web/architecture.png)
 ### 02 · Microservicios y eventos
 
-![02 · Microservicios y eventos](samples/es/microservices-events/architecture.png)
+[![02 · Microservicios y eventos](samples/es/microservices-events/architecture.svg)](samples/es/microservices-events/architecture.svg)
 
-[Draw.io](samples/es/microservices-events/architecture.drawio) · [XML](samples/es/microservices-events/architecture.xml) · [SVG](samples/es/microservices-events/architecture.svg)
+[Draw.io](samples/es/microservices-events/architecture.drawio) · [XML](samples/es/microservices-events/architecture.xml) · [SVG](samples/es/microservices-events/architecture.svg) · [PNG](samples/es/microservices-events/architecture.png)
 ### C2 Container · Light
 
-![C2 Container · Light](samples/es/c2-container/architecture.png)
+[![C2 Container · Light](samples/es/c2-container/architecture.svg)](samples/es/c2-container/architecture.svg)
 
-[Draw.io](samples/es/c2-container/architecture.drawio) · [XML](samples/es/c2-container/architecture.xml) · [SVG](samples/es/c2-container/architecture.svg)
+[Draw.io](samples/es/c2-container/architecture.drawio) · [XML](samples/es/c2-container/architecture.xml) · [SVG](samples/es/c2-container/architecture.svg) · [PNG](samples/es/c2-container/architecture.png)
 ### Deployment Diagram · Dark
 
-![Deployment Diagram · Dark](samples/es/deployment-diagram-dark/architecture.png)
+[![Deployment Diagram · Dark](samples/es/deployment-diagram-dark/architecture.svg)](samples/es/deployment-diagram-dark/architecture.svg)
 
-[Draw.io](samples/es/deployment-diagram-dark/architecture.drawio) · [XML](samples/es/deployment-diagram-dark/architecture.xml) · [SVG](samples/es/deployment-diagram-dark/architecture.svg)
+[Draw.io](samples/es/deployment-diagram-dark/architecture.drawio) · [XML](samples/es/deployment-diagram-dark/architecture.xml) · [SVG](samples/es/deployment-diagram-dark/architecture.svg) · [PNG](samples/es/deployment-diagram-dark/architecture.png)
 ### Conectores flexibles
 
-![Conectores flexibles](samples/es/bendable-connectors/architecture.png)
+[![Conectores flexibles](samples/es/bendable-connectors/architecture.svg)](samples/es/bendable-connectors/architecture.svg)
 
-[Draw.io](samples/es/bendable-connectors/architecture.drawio) · [XML](samples/es/bendable-connectors/architecture.xml) · [SVG](samples/es/bendable-connectors/architecture.svg)
+[Draw.io](samples/es/bendable-connectors/architecture.drawio) · [XML](samples/es/bendable-connectors/architecture.xml) · [SVG](samples/es/bendable-connectors/architecture.svg) · [PNG](samples/es/bendable-connectors/architecture.png)
 
 **[Ver los 22 ejemplos](samples/es/README.md)**
 
