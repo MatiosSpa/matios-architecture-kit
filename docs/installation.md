@@ -2,6 +2,31 @@
 
 Follow the Quick Start in [English](../README.md), [Español](../README.es.md) or [Português](../README.pt.md). Use the root JSON for two palettes. Use the separate Core and C4 XML files for manual two-palette installation; Complete XML creates one flat library. Back up and merge unrelated configuration settings. Close duplicate MATIOS libraries. The distribution ZIP contains the original installer with root and module files; the repository adds localized examples and development tools.
 
+## Load all eleven MATIOS palettes
+
+Use [MATIOS_All_Modules_Configuration.json](../MATIOS_All_Modules_Configuration.json)
+to enable Core, C4, UML2, BPMN, Security, Cloud, AI, Data, DevOps, Integration and
+Observability together. It contains 1,583 entries across eleven independent
+palettes and preserves their existing native graphs and translations.
+
+1. Open that JSON in a text editor and copy its entire contents.
+2. Open **Extras → Configuration** in Draw.io; select the **JSON** tab if present.
+3. Replace the previous MATIOS-only configuration with the complete JSON. If
+   unrelated custom settings exist, back them up and merge them first.
+4. Apply the configuration and restart Draw.io. The eleven MATIOS panels should
+   be available; expand a panel to see its entries.
+
+This is an opt-in combined configuration. The original
+`MATIOS_DrawIO_Configuration.json` still installs only Core and C4, and the
+original installer is unchanged. Close manually imported duplicate MATIOS XML
+libraries if they are also open. The combined configuration does not change
+existing diagram page colors; see Sample themes below.
+
+Regenerate the combined file after changing any source configuration with
+`python scripts/build_all_modules_config.py`. Automated tests verify source
+equality, all eleven enabled IDs, entry counts and deterministic generation.
+Interactive loading of the combined configuration remains for owner validation.
+
 ## Optional notation modules
 
 [UML2](../src/Matios.Architecture.Kit.UML2/README.md),

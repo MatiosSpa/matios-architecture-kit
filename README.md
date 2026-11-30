@@ -40,6 +40,11 @@ operations, editor versions and the remaining acceptance checks.
 
 ## Quick Start
 
+**Want every module?** Use [the all-modules JSON](MATIOS_All_Modules_Configuration.json)
+in Extras → Configuration, apply and restart: eleven MATIOS panels and 1,583
+entries. See the [combined installation steps](docs/installation.md#load-all-eleven-matios-palettes).
+The base installation below continues to load only Core and C4.
+
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
 2. Back up your existing Draw.io configuration and close earlier MATIOS palettes.
 3. Open the root `MATIOS_DrawIO_Configuration.json` in a text editor and copy its contents.
