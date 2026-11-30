@@ -92,10 +92,20 @@ which two installed Desktop versions affected launch routing. No JSON or kit
 defect was established. The root JSON intentionally installs only Core and C4;
 optional modules have separate configurations and XML libraries.
 
-Remaining checks include optional JSON installation and configuration merging, the full
+The owner also confirmed successful loading of the combined
+`MATIOS_All_Modules_Configuration.json` on 2026-11-30. Initially only Core and
+C4 appeared because Preferences retained the earlier `libraries` selection.
+After adding the nine optional module IDs to that string and restarting,
+the owner's screenshot showed all eleven MATIOS panels together: Core, C4,
+UML2, BPMN, Security, Cloud, AI, Data, DevOps, Integration and Observability.
+Combined panel loading is therefore owner-confirmed. The exact editor version
+was not specified. The [installation guide](installation.md#existing-profiles-only-core-and-c4-appear)
+documents the saved-selection step without resetting unrelated preferences.
+
+Remaining checks include standalone optional configurations and unrelated-setting merging, the full
 Desktop example matrix, all connector presets, specialized nested editing,
 offline reopening, and independent optional-module regression. The owner took
-over manual testing. The base installation confirmation does not imply that
+over manual testing. These panel-loading confirmations do not imply that
 these other checks or the separate web installation matrix have passed.
 
 No source diagrams, previews, palette definitions or original installers were

@@ -52,7 +52,19 @@ existing diagram page colors; see Sample themes below.
 Regenerate the combined file after changing any source configuration with
 `python scripts/build_all_modules_config.py`. Automated tests verify source
 equality, all eleven enabled IDs, entry counts and deterministic generation.
-Interactive loading of the combined configuration remains for owner validation.
+
+### Confirmed installation — 2026-11-30
+
+The owner confirmed successful loading of all eleven MATIOS panels after
+updating the Preferences `libraries` selection and restarting. The supplied
+screenshot shows Core, C4, UML2, BPMN, Security, Cloud, AI, Data, DevOps,
+Integration and Observability together. The combined JSON was already loaded;
+the saved selection was the missing installation step. No preference reset or
+change to the library definitions was needed.
+
+This confirms combined panel loading in the owner's tested environment. The
+exact editor version was not provided; this result does not certify every
+editing operation or separate installation in another editor.
 
 ## Optional notation modules
 

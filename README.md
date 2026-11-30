@@ -46,6 +46,8 @@ entries. See the [combined installation steps](docs/installation.md#load-all-ele
 Existing profiles may retain their previous palette selection; select the
 additional modules in More Shapes or update the Preferences library list as
 described in that guide.
+The owner confirmed all eleven MATIOS panels loading together on 2026-11-30
+after updating that saved selection and restarting.
 The base installation below continues to load only Core and C4.
 
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
