@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.Observability",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral observability vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 162,
+  "shapeKinds": 68,
+  "relationshipKinds": 13,
+  "views": [
+    "instrumentation",
+    "objectives",
+    "pipelines",
+    "response"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/trace-context/light/architecture.drawio",
+      "title": "Trace a distributed request"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/metric-histograms/light/architecture.drawio",
+      "title": "Aggregate compatible latency histograms"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/structured-logs/light/architecture.drawio",
+      "title": "Correlate minimized structured logs"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/synthetic-probes/light/architecture.drawio",
+      "title": "Observe a bounded external journey"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/collector-pipeline/light/architecture.drawio",
+      "title": "Process telemetry through explicit stages"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/tail-sampling/light/architecture.drawio",
+      "title": "Make bounded tail-sampling decisions"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/resilient-export/light/architecture.drawio",
+      "title": "Bound telemetry buffering and retries"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/tenant-isolation/light/architecture.drawio",
+      "title": "Authorize telemetry by tenant"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/availability-slo/light/architecture.drawio",
+      "title": "Define an availability SLI population"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/latency-slo/light/architecture.drawio",
+      "title": "Measure threshold-based latency success"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/burn-rate-alerts/light/architecture.drawio",
+      "title": "Alert on sustained budget consumption"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/telemetry-health/light/architecture.drawio",
+      "title": "Detect observability blind spots"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/alert-routing/light/architecture.drawio",
+      "title": "Route actionable grouped alerts"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/incident-response/light/architecture.drawio",
+      "title": "Authorize mitigation and verify recovery"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/recovery-verification/light/architecture.drawio",
+      "title": "Measure recovery with an isolated restore"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/observability/retention-governance/light/architecture.drawio",
+      "title": "Govern telemetry access and expiry"
+    },
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/trace-context/dark/architecture.drawio",
+      "title": "Trace a distributed request"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/metric-histograms/dark/architecture.drawio",
+      "title": "Aggregate compatible latency histograms"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/structured-logs/dark/architecture.drawio",
+      "title": "Correlate minimized structured logs"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/synthetic-probes/dark/architecture.drawio",
+      "title": "Observe a bounded external journey"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/collector-pipeline/dark/architecture.drawio",
+      "title": "Process telemetry through explicit stages"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/tail-sampling/dark/architecture.drawio",
+      "title": "Make bounded tail-sampling decisions"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/resilient-export/dark/architecture.drawio",
+      "title": "Bound telemetry buffering and retries"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/tenant-isolation/dark/architecture.drawio",
+      "title": "Authorize telemetry by tenant"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/availability-slo/dark/architecture.drawio",
+      "title": "Define an availability SLI population"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/latency-slo/dark/architecture.drawio",
+      "title": "Measure threshold-based latency success"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/burn-rate-alerts/dark/architecture.drawio",
+      "title": "Alert on sustained budget consumption"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/telemetry-health/dark/architecture.drawio",
+      "title": "Detect observability blind spots"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/alert-routing/dark/architecture.drawio",
+      "title": "Route actionable grouped alerts"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/incident-response/dark/architecture.drawio",
+      "title": "Authorize mitigation and verify recovery"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/recovery-verification/dark/architecture.drawio",
+      "title": "Measure recovery with an isolated restore"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/observability/retention-governance/dark/architecture.drawio",
+      "title": "Govern telemetry access and expiry"
+    },
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/trace-context/light/architecture.drawio",
+      "title": "Trazar una solicitud distribuida"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/metric-histograms/light/architecture.drawio",
+      "title": "Agregar histogramas de latencia compatibles"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/structured-logs/light/architecture.drawio",
+      "title": "Correlacionar registros estructurados mínimos"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/synthetic-probes/light/architecture.drawio",
+      "title": "Observar un recorrido externo acotado"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/collector-pipeline/light/architecture.drawio",
+      "title": "Procesar telemetría por etapas explícitas"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/tail-sampling/light/architecture.drawio",
+      "title": "Decidir muestreo diferido con límites"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/resilient-export/light/architecture.drawio",
+      "title": "Acotar búferes y reintentos de telemetría"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/tenant-isolation/light/architecture.drawio",
+      "title": "Autorizar telemetría por cliente"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/availability-slo/light/architecture.drawio",
+      "title": "Definir población del SLI de disponibilidad"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/latency-slo/light/architecture.drawio",
+      "title": "Medir éxito por umbral de latencia"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/burn-rate-alerts/light/architecture.drawio",
+      "title": "Alertar por consumo sostenido del presupuesto"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/telemetry-health/light/architecture.drawio",
+      "title": "Detectar puntos ciegos de observabilidad"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/alert-routing/light/architecture.drawio",
+      "title": "Enrutar alertas agrupadas y accionables"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/incident-response/light/architecture.drawio",
+      "title": "Autorizar mitigación y verificar recuperación"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/recovery-verification/light/architecture.drawio",
+      "title": "Medir recuperación con restauración aislada"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/observability/retention-governance/light/architecture.drawio",
+      "title": "Gobernar acceso y vencimiento de telemetría"
+    },
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/trace-context/dark/architecture.drawio",
+      "title": "Trazar una solicitud distribuida"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/metric-histograms/dark/architecture.drawio",
+      "title": "Agregar histogramas de latencia compatibles"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/structured-logs/dark/architecture.drawio",
+      "title": "Correlacionar registros estructurados mínimos"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/synthetic-probes/dark/architecture.drawio",
+      "title": "Observar un recorrido externo acotado"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/collector-pipeline/dark/architecture.drawio",
+      "title": "Procesar telemetría por etapas explícitas"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/tail-sampling/dark/architecture.drawio",
+      "title": "Decidir muestreo diferido con límites"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/resilient-export/dark/architecture.drawio",
+      "title": "Acotar búferes y reintentos de telemetría"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/tenant-isolation/dark/architecture.drawio",
+      "title": "Autorizar telemetría por cliente"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/availability-slo/dark/architecture.drawio",
+      "title": "Definir población del SLI de disponibilidad"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/latency-slo/dark/architecture.drawio",
+      "title": "Medir éxito por umbral de latencia"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/burn-rate-alerts/dark/architecture.drawio",
+      "title": "Alertar por consumo sostenido del presupuesto"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/telemetry-health/dark/architecture.drawio",
+      "title": "Detectar puntos ciegos de observabilidad"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/alert-routing/dark/architecture.drawio",
+      "title": "Enrutar alertas agrupadas y accionables"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/incident-response/dark/architecture.drawio",
+      "title": "Autorizar mitigación y verificar recuperación"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/recovery-verification/dark/architecture.drawio",
+      "title": "Medir recuperación con restauración aislada"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/observability/retention-governance/dark/architecture.drawio",
+      "title": "Gobernar acceso y vencimiento de telemetría"
+    },
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/trace-context/light/architecture.drawio",
+      "title": "Rastrear uma solicitação distribuída"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/metric-histograms/light/architecture.drawio",
+      "title": "Agregar histogramas de latência compatíveis"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/structured-logs/light/architecture.drawio",
+      "title": "Correlacionar logs estruturados mínimos"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/synthetic-probes/light/architecture.drawio",
+      "title": "Observar uma jornada externa limitada"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/collector-pipeline/light/architecture.drawio",
+      "title": "Processar telemetria por etapas explícitas"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/tail-sampling/light/architecture.drawio",
+      "title": "Decidir amostragem tardia com limites"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/resilient-export/light/architecture.drawio",
+      "title": "Limitar buffers e tentativas de telemetria"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/tenant-isolation/light/architecture.drawio",
+      "title": "Autorizar telemetria por cliente"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/availability-slo/light/architecture.drawio",
+      "title": "Definir população do SLI de disponibilidade"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/latency-slo/light/architecture.drawio",
+      "title": "Medir sucesso por limite de latência"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/burn-rate-alerts/light/architecture.drawio",
+      "title": "Alertar por consumo sustentado do orçamento"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/telemetry-health/light/architecture.drawio",
+      "title": "Detectar pontos cegos de observabilidade"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/alert-routing/light/architecture.drawio",
+      "title": "Rotear alertas agrupados e acionáveis"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/incident-response/light/architecture.drawio",
+      "title": "Autorizar mitigação e verificar recuperação"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/recovery-verification/light/architecture.drawio",
+      "title": "Medir recuperação com restauração isolada"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/observability/retention-governance/light/architecture.drawio",
+      "title": "Governar acesso e expiração da telemetria"
+    },
+    {
+      "type": "trace-context",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/trace-context/dark/architecture.drawio",
+      "title": "Rastrear uma solicitação distribuída"
+    },
+    {
+      "type": "metric-histograms",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/metric-histograms/dark/architecture.drawio",
+      "title": "Agregar histogramas de latência compatíveis"
+    },
+    {
+      "type": "structured-logs",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/structured-logs/dark/architecture.drawio",
+      "title": "Correlacionar logs estruturados mínimos"
+    },
+    {
+      "type": "synthetic-probes",
+      "view": "instrumentation",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/synthetic-probes/dark/architecture.drawio",
+      "title": "Observar uma jornada externa limitada"
+    },
+    {
+      "type": "collector-pipeline",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/collector-pipeline/dark/architecture.drawio",
+      "title": "Processar telemetria por etapas explícitas"
+    },
+    {
+      "type": "tail-sampling",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/tail-sampling/dark/architecture.drawio",
+      "title": "Decidir amostragem tardia com limites"
+    },
+    {
+      "type": "resilient-export",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/resilient-export/dark/architecture.drawio",
+      "title": "Limitar buffers e tentativas de telemetria"
+    },
+    {
+      "type": "tenant-isolation",
+      "view": "pipelines",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/tenant-isolation/dark/architecture.drawio",
+      "title": "Autorizar telemetria por cliente"
+    },
+    {
+      "type": "availability-slo",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/availability-slo/dark/architecture.drawio",
+      "title": "Definir população do SLI de disponibilidade"
+    },
+    {
+      "type": "latency-slo",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/latency-slo/dark/architecture.drawio",
+      "title": "Medir sucesso por limite de latência"
+    },
+    {
+      "type": "burn-rate-alerts",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/burn-rate-alerts/dark/architecture.drawio",
+      "title": "Alertar por consumo sustentado do orçamento"
+    },
+    {
+      "type": "telemetry-health",
+      "view": "objectives",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/telemetry-health/dark/architecture.drawio",
+      "title": "Detectar pontos cegos de observabilidade"
+    },
+    {
+      "type": "alert-routing",
+      "view": "response",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/alert-routing/dark/architecture.drawio",
+      "title": "Rotear alertas agrupados e acionáveis"
+    },
+    {
+      "type": "incident-response",
+      "view": "response",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/incident-response/dark/architecture.drawio",
+      "title": "Autorizar mitigação e verificar recuperação"
+    },
+    {
+      "type": "recovery-verification",
+      "view": "response",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/recovery-verification/dark/architecture.drawio",
+      "title": "Medir recuperação com restauração isolada"
+    },
+    {
+      "type": "retention-governance",
+      "view": "response",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/observability/retention-governance/dark/architecture.drawio",
+      "title": "Governar acesso e expiração da telemetria"
+    }
+  ]
+}

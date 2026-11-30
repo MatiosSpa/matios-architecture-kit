@@ -15,7 +15,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | Data | Modeling, movement, platforms and governance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | DevOps | Source, build, delivery and operations; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Integration | Connectivity, routing, messaging and reliability; 16 scenarios | Local coverage complete; editor acceptance pending |
-| Observability | Metrics, logs, tracing, alerts and continuity | Planned |
+| Observability | Instrumentation, pipelines, objectives and response; 16 scenarios | Local coverage complete; editor acceptance pending |
 
 No committed release dates. Extensions are opt-in, vendor-neutral and follow the MATIOS visual standard. Preserve old diagrams and stable identifiers; document compatibility changes. Each extension needs translated labels, native geometry, sample diagrams and structural checks. These modules are not included in the original 1.0.0 installer.
 
@@ -51,8 +51,12 @@ defines deliverables and dependencies without committing release dates.
 | DEVOPS-ACCEPTANCE | Interactive acceptance | Import palette, edit native objects, bend/reconnect arrows, switch languages and save/reopen in Desktop/web |
 | INTEGRATION | Delivered locally: 178 entries and 96 examples | Native integration contracts, local atomicity, bounded replay and compensation |
 | INTEGRATION-ACCEPTANCE | Interactive acceptance | Import palette, edit native scopes, bend/reconnect edges, switch language and save/reopen on Desktop/web |
+| OBSERVABILITY | Delivered locally: 162 entries and 96 examples | Signal populations, bounded pipelines, objectives and authorized response |
+| OBSERVABILITY-ACCEPTANCE | Interactive acceptance | Import palette, edit scopes, bend/reconnect arrows, switch languages and save/reopen on Desktop/web |
 
-Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
+All currently planned modules have local previews. Interactive acceptance, cross-module review and base release gates remain open.
+
+Each module follows three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
 EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 
@@ -65,7 +69,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 | DATA (delivered locally) | [Coverage guide](docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/data-validation.md) |
 | DEVOPS (delivered locally) | [Coverage guide](docs/modules/devops-coverage.md): four lifecycle views | 61 shape kinds, 13 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/devops-validation.md) |
 | INTEGRATION (delivered locally) | [Coverage guide](docs/modules/integration-coverage.md): four integration views | 74 shape kinds, 15 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/integration-validation.md) |
-| OBSERVABILITY | Signals, collection, service objectives and response | Logs, metrics, traces, collectors, dashboards and alerts | Telemetry pipeline, SLO alert and incident response |
+| OBSERVABILITY (delivered locally) | [Coverage guide](docs/modules/observability-coverage.md): four views | 68 shape kinds, 13 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/observability-validation.md) |
 
 For each prefix:
 

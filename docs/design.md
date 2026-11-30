@@ -88,3 +88,11 @@ Native scopes distinguish one local transaction from independent saga participan
 confirmations and acknowledgements remain separate. See the
 [coverage guide](modules/integration-coverage.md) and
 [validation evidence](modules/integration-validation.md).
+
+## Optional Observability vocabulary
+
+Observability adds 68 shape kinds and 13 relationships in both themes. Native
+scopes and inline signal glyphs distinguish instrumentation, pipelines, objectives
+and response. Examples preserve population, missing-data and action-authority
+contracts. See [coverage](modules/observability-coverage.md) and
+[validation](modules/observability-validation.md).

@@ -1,5 +1,14 @@
 # Changelog
 
+## Observability Signature preview — local delivery
+
+- Add 68 native shape kinds and 13 relationships in two themes (162 entries).
+- Deliver 16 scenarios and 96 EN/ES/PT DRAWIO/XML examples with SVG and 3× PNG.
+- Cover instrumentation, collection, SLI/SLO, burn-rate alerts and response.
+- Preserve fixed themes and prior assets; add an independent gallery, coverage
+  guide, semantic checks and reproducible package.
+- Complete local previews for the planned modules; editor acceptance stays open.
+
 ## Integration Signature preview — local delivery
 
 - Add 74 native shapes and 15 relationship kinds in both themes (178 entries).

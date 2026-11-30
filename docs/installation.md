@@ -10,8 +10,9 @@ Follow the Quick Start in [English](../README.md), [Español](../README.es.md) o
 [Cloud](../src/Matios.Architecture.Kit.Cloud/README.md),
 [AI](../src/Matios.Architecture.Kit.AI/README.md),
 [Data](../src/Matios.Architecture.Kit.Data/README.md),
-[DevOps](../src/Matios.Architecture.Kit.DevOps/README.md) and
-[Integration](../src/Matios.Architecture.Kit.Integration/README.md) have independent XML libraries
+[DevOps](../src/Matios.Architecture.Kit.DevOps/README.md),
+[Integration](../src/Matios.Architecture.Kit.Integration/README.md) and
+[Observability](../src/Matios.Architecture.Kit.Observability/README.md) have independent XML libraries
 and JSON configurations. Use File → Open Library from → Device for a palette,
 and File → Open from → Device for an example DRAWIO. Merge optional JSON library
 entries into existing configuration after backing it up. The original installer
@@ -25,7 +26,7 @@ installation, editing and acceptance guide.
 The `light` and `dark` folders define the diagram palette independently of the
 editor's own appearance. Every sample page saves `adaptiveColors="none"`, so
 Draw.io does not invert an already-dark MATIOS palette a second time. This
-applies to Core/C4/connectors, UML2, BPMN, Security, Cloud, AI, Data, DevOps and Integration.
+applies to Core/C4/connectors, UML2, BPMN, Security, Cloud, AI, Data, DevOps, Integration and Observability.
 
 Close an older open copy and reopen the updated DRAWIO or XML. For a personal
 diagram created from an older copy, select **Adaptive Colors → None** in the

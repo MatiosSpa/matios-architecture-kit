@@ -112,7 +112,8 @@ matios-architecture-kit/
 │   ├── ai/
 │   ├── data/
 │   ├── devops/
-│   └── integration/
+│   ├── integration/
+│   └── observability/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -225,7 +226,20 @@ Native scopes and bendable arrows preserve explicit message and failure contract
 
 [![MATIOS Signature Integration](samples/pt/integration/transactional-outbox/dark/architecture.svg)](samples/pt/integration/transactional-outbox/dark/architecture.svg)
 
-Planned modules: Observability.
+## Optional Observability preview
+
+**[Observability installation and guide](src/Matios.Architecture.Kit.Observability/README.md)** ·
+**[Browse Observability examples](samples/pt/observability/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.Observability/gallery.html)**.
+
+162 native palette entries and 96 editable examples in EN/ES/PT, light and dark.
+Traces, metrics, logs, collection pipelines, SLI/SLO, burn-rate alerts and incident
+response share MATIOS Signature geometry, native scopes and bendable arrows.
+
+[![MATIOS Signature Observability](samples/pt/observability/burn-rate-alerts/dark/architecture.svg)](samples/pt/observability/burn-rate-alerts/dark/architecture.svg)
+
+All currently planned modules have a local preview; interactive acceptance and
+release gates remain open.
 See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentação

@@ -41,3 +41,9 @@ src/Matios.Architecture.Kit.Integration/** text=auto eol=lf
 samples/*/integration/** text=auto eol=lf
 docs/modules/integration-coverage.md text eol=lf
 docs/modules/integration-validation.md text eol=lf
+
+# Observability generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.Observability/** text=auto eol=lf
+samples/*/observability/** text=auto eol=lf
+docs/modules/observability-coverage.md text eol=lf
+docs/modules/observability-validation.md text eol=lf

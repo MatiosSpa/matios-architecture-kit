@@ -25,7 +25,7 @@ def base_gallery(language):
 
 def gallery(language):
     lines = [f"# MATIOS samples · {language.upper()}", "",
-             "All nine groups are available as real folders in this directory.", "",
+             "All ten groups are available as real folders in this directory.", "",
              "| Group | Examples | Contents |", "| --- | --- | --- |",
              "| [Base](base/README.md) | 22 | Core, C4 and connectors |",
              "| [UML2](uml2/README.md) | 32 | UML structure and behavior |",
@@ -35,8 +35,9 @@ def gallery(language):
              "| [AI](ai/README.md) | 32 | Inference, retrieval, agents/tools and assurance |",
              "| [Data](data/README.md) | 32 | Modeling, movement, platforms and governance |",
              "| [DevOps](devops/README.md) | 32 | Source, builds, delivery and operations |",
-             "| [Integration](integration/README.md) | 32 | Connectivity, routing, messaging and reliability |", "",
-             "278 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.", "",
+             "| [Integration](integration/README.md) | 32 | Connectivity, routing, messaging and reliability |",
+             "| [Observability](observability/README.md) | 32 | Instrumentation, pipelines, objectives and response |", "",
+             "310 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.", "",
              "Open a group to browse its scenarios and light/dark themes."]
     return "\n".join(lines).rstrip() + "\n"
 
