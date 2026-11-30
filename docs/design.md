@@ -53,3 +53,12 @@ editable scope containers. Region/zone placement remains distinct from logical
 network or account scope. Traffic, control, replication, recovery and alternate
 routes retain their own arrow/dash contracts. Decorative elements cannot become
 connection endpoints. See the [Cloud guide](modules/cloud-coverage.md).
+
+## AI Signature treatment
+
+AI uses the same layered vector badges, semantic rails and native containers.
+Inference, retrieval, action proposals, authorized execution and observations
+retain distinct connector contracts. Untrusted content never becomes authority
+because it is inside a context card. Native host/client containment and explicit
+step budgets make responsibility visible. Text remains editable; previews use
+vector SVG and 3× PNG. See the [AI guide](modules/ai-coverage.md).

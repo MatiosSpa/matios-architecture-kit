@@ -1,5 +1,17 @@
 # Changelog
 
+## AI Signature preview — local delivery
+
+- Add 59 native shape kinds and 12 connector kinds in both themes (142 entries).
+- Add 16 scenarios across inference, retrieval, agents/tools and assurance:
+  96 EN/ES/PT DRAWIO/XML examples with official vector SVG and 3× PNG previews.
+- Distinguish untrusted context, tool proposals, authorized execution, bounded
+  agents, MCP host/client/server roles and reviewed evaluation evidence.
+- Add the sixth sample group, offline gallery, coverage, sources, editing guide,
+  validation, deterministic independent package and SHA-256 sidecar.
+- Preserve previous diagram, palette, image and archive bytes. Interactive
+  Desktop/web acceptance and publication remain separate gates.
+
 ## Unreleased
 - Add the optional MATIOS Signature Cloud preview: 126 native light/dark entries and 96 EN/ES/PT examples across foundations, compute, data and hybrid resilience.
 - Include editable regions, zones, networks and clusters, distinct traffic/control/replication/recovery arrows, vector SVG and official 3× PNG, independent packaging and coverage documentation.

@@ -108,7 +108,8 @@ matios-architecture-kit/
 │   ├── uml2/
 │   ├── bpmn/
 │   ├── security/
-│   └── cloud/
+│   ├── cloud/
+│   └── ai/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -169,7 +170,20 @@ compute, data and hybrid resilience, with native scopes and flexible connectors.
 
 [![MATIOS Signature Cloud](samples/en/cloud/multi-zone-web/dark/architecture.svg)](samples/en/cloud/multi-zone-web/dark/architecture.svg)
 
-Planned modules (not shipped): AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+## Optional AI preview
+
+**[AI installation and guide](src/Matios.Architecture.Kit.AI/README.md)** ·
+**[Browse AI examples](samples/en/ai/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.AI/gallery.html)**.
+
+142 MATIOS Signature entries and 96 editable examples cover inference, RAG,
+embeddings, agents, tools, MCP and evaluation in English, Spanish and Portuguese.
+Native scopes, bendable arrows, vector SVG and 3× PNG previews are included.
+Interactive editor acceptance remains a separate check.
+
+[![MATIOS Signature AI](samples/en/ai/hybrid-rag/dark/architecture.svg)](samples/en/ai/hybrid-rag/dark/architecture.svg)
+
+Planned modules (not shipped): Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentation
 

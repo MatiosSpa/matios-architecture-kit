@@ -17,3 +17,9 @@ src/Matios.Architecture.Kit.Cloud/** text=auto eol=lf
 samples/*/cloud/** text=auto eol=lf
 docs/modules/cloud-coverage.md text eol=lf
 docs/modules/cloud-validation.md text eol=lf
+
+# AI generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.AI/** text=auto eol=lf
+samples/*/ai/** text=auto eol=lf
+docs/modules/ai-coverage.md text eol=lf
+docs/modules/ai-validation.md text eol=lf

@@ -11,7 +11,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | BPMN | Four views; events, tasks, gateways, transactions, compensation, choreography and conversation | Local coverage complete; editor acceptance pending |
 | Security | Threats, identity, Zero Trust and operations; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Cloud | Foundations, compute, data and hybrid resilience; 16 scenarios | Local coverage complete; editor acceptance pending |
-| AI | LLM, agents, RAG, MCP, embeddings and vector stores | Planned |
+| AI | Inference, retrieval, agents/tools and assurance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Data | Modeling, ETL/ELT, lakes, warehouses and streaming | Planned |
 | DevOps | CI/CD, GitOps, repositories and deployments | Planned |
 | Integration | ESB, adapters, brokers and integration patterns | Planned |
@@ -25,6 +25,7 @@ The [UML2 preview](src/Matios.Architecture.Kit.UML2/README.md) is the first impl
 The [BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md) completes the next local delivery.
 The [Security preview](src/Matios.Architecture.Kit.Security/README.md) adds the security review vocabulary.
 The [Cloud preview](src/Matios.Architecture.Kit.Cloud/README.md) adds deployment and hybrid infrastructure views.
+The [AI preview](src/Matios.Architecture.Kit.AI/README.md) adds inference, retrieval, tool authority and evaluation views.
 The remaining modules are planned work, not shipped features. The sequence below
 defines deliverables and dependencies without committing release dates.
 
@@ -41,6 +42,8 @@ defines deliverables and dependencies without committing release dates.
 | SECURITY-ACCEPTANCE | Interactive acceptance | Import palette, move boundaries, bend/reconnect edges, switch language, save/reopen on Desktop and web |
 | CLOUD | Delivered locally: 126 palette entries and 96 examples | Native scopes, graph contracts, official exports and deterministic packaging |
 | CLOUD-ACCEPTANCE | Interactive acceptance | Import palette, move nested scopes, bend/reconnect arrows, switch language and save/reopen on Desktop/web |
+| AI | Delivered locally: 142 palette entries and 96 examples | Inference, RAG, tool authority, MCP and evaluation contracts; official exports and deterministic packaging |
+| AI-ACCEPTANCE | Interactive acceptance | Import palette, move native scopes, bend/reconnect arrows, switch language and save/reopen on Desktop/web |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
@@ -51,7 +54,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 | BPMN (delivered locally) | [Coverage guide](docs/modules/bpmn-coverage.md): four views and context-specific notation | 103 shape kinds, eight connector kinds, two themes | 16 scenarios, three languages; [validation and pending editor acceptance](docs/modules/bpmn-validation.md) |
 | SECURITY (delivered locally) | [Coverage guide](docs/modules/security-coverage.md): four review views and primary sources | 55 shape kinds, ten connectors, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/security-validation.md) |
 | CLOUD (delivered locally) | [Coverage guide](docs/modules/cloud-coverage.md): four architecture views | 53 shape kinds, ten connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/cloud-validation.md) |
-| AI | LLM, agents, RAG, MCP, evaluation and trust | Models, stores, tools, agents, evaluation and guardrails | RAG retrieval, tool invocation and evaluation pipeline |
+| AI (delivered locally) | [Coverage guide](docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/ai-validation.md) |
 | DATA | Data models, movement, processing and governance | Sources, transformations, streams, stores and quality controls | Batch ingestion, streaming and governed warehouse |
 | DEVOPS | Build, artifact and deployment lifecycle | Repositories, jobs, approvals, registries and deployment targets | CI/CD, GitOps reconciliation and progressive rollout |
 | INTEGRATION | Messaging, routing, retries and consistency | Adapters, brokers, queues, routing, DLQ and saga steps | Event delivery, retry/DLQ and orchestrated saga |

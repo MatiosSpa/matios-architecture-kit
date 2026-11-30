@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.AI",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral AI architecture vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 142,
+  "shapeKinds": 59,
+  "relationshipKinds": 12,
+  "views": [
+    "agents-tools",
+    "assurance",
+    "inference",
+    "retrieval"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/chat-inference/light/architecture.drawio",
+      "title": "Grounded conversation"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/structured-output/light/architecture.drawio",
+      "title": "Validated structured output"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/multimodal-input/light/architecture.drawio",
+      "title": "Multimodal inspection"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/model-routing/light/architecture.drawio",
+      "title": "Policy-based model routing"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/document-ingestion/light/architecture.drawio",
+      "title": "Versioned knowledge ingestion"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/semantic-retrieval/light/architecture.drawio",
+      "title": "Permission-aware semantic search"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/hybrid-rag/light/architecture.drawio",
+      "title": "Hybrid retrieval augmented generation"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/tenant-rag/light/architecture.drawio",
+      "title": "Isolated tenant knowledge"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/tool-calling/light/architecture.drawio",
+      "title": "Authorized tool execution"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/mcp-integration/light/architecture.drawio",
+      "title": "MCP host and server integration"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/supervised-agent/light/architecture.drawio",
+      "title": "Human-supervised action loop"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/multi-agent/light/architecture.drawio",
+      "title": "Bounded agent delegation"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/offline-evaluation/light/architecture.drawio",
+      "title": "Calibrated offline evaluation"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/prompt-security/light/architecture.drawio",
+      "title": "Untrusted content boundary"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/model-lifecycle/light/architecture.drawio",
+      "title": "Evaluated model promotion"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/ai/production-feedback/light/architecture.drawio",
+      "title": "Reviewed production feedback"
+    },
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/chat-inference/dark/architecture.drawio",
+      "title": "Grounded conversation"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/structured-output/dark/architecture.drawio",
+      "title": "Validated structured output"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/multimodal-input/dark/architecture.drawio",
+      "title": "Multimodal inspection"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/model-routing/dark/architecture.drawio",
+      "title": "Policy-based model routing"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/document-ingestion/dark/architecture.drawio",
+      "title": "Versioned knowledge ingestion"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/semantic-retrieval/dark/architecture.drawio",
+      "title": "Permission-aware semantic search"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/hybrid-rag/dark/architecture.drawio",
+      "title": "Hybrid retrieval augmented generation"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/tenant-rag/dark/architecture.drawio",
+      "title": "Isolated tenant knowledge"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/tool-calling/dark/architecture.drawio",
+      "title": "Authorized tool execution"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/mcp-integration/dark/architecture.drawio",
+      "title": "MCP host and server integration"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/supervised-agent/dark/architecture.drawio",
+      "title": "Human-supervised action loop"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/multi-agent/dark/architecture.drawio",
+      "title": "Bounded agent delegation"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/offline-evaluation/dark/architecture.drawio",
+      "title": "Calibrated offline evaluation"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/prompt-security/dark/architecture.drawio",
+      "title": "Untrusted content boundary"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/model-lifecycle/dark/architecture.drawio",
+      "title": "Evaluated model promotion"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/ai/production-feedback/dark/architecture.drawio",
+      "title": "Reviewed production feedback"
+    },
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/chat-inference/light/architecture.drawio",
+      "title": "Conversación delimitada"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/structured-output/light/architecture.drawio",
+      "title": "Salida estructurada validada"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/multimodal-input/light/architecture.drawio",
+      "title": "Inspección multimodal"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/model-routing/light/architecture.drawio",
+      "title": "Enrutamiento por políticas"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/document-ingestion/light/architecture.drawio",
+      "title": "Ingesta de conocimiento versionada"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/semantic-retrieval/light/architecture.drawio",
+      "title": "Búsqueda semántica con permisos"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/hybrid-rag/light/architecture.drawio",
+      "title": "Generación con recuperación híbrida"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/tenant-rag/light/architecture.drawio",
+      "title": "Conocimiento aislado por cliente"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/tool-calling/light/architecture.drawio",
+      "title": "Ejecución autorizada de herramientas"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/mcp-integration/light/architecture.drawio",
+      "title": "Integración de anfitrión y servidor MCP"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/supervised-agent/light/architecture.drawio",
+      "title": "Ciclo de acción supervisado"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/multi-agent/light/architecture.drawio",
+      "title": "Delegación delimitada entre agentes"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/offline-evaluation/light/architecture.drawio",
+      "title": "Evaluación offline calibrada"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/prompt-security/light/architecture.drawio",
+      "title": "Límite de contenido no confiable"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/model-lifecycle/light/architecture.drawio",
+      "title": "Promoción de modelos evaluados"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/ai/production-feedback/light/architecture.drawio",
+      "title": "Opiniones de producción revisadas"
+    },
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/chat-inference/dark/architecture.drawio",
+      "title": "Conversación delimitada"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/structured-output/dark/architecture.drawio",
+      "title": "Salida estructurada validada"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/multimodal-input/dark/architecture.drawio",
+      "title": "Inspección multimodal"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/model-routing/dark/architecture.drawio",
+      "title": "Enrutamiento por políticas"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/document-ingestion/dark/architecture.drawio",
+      "title": "Ingesta de conocimiento versionada"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/semantic-retrieval/dark/architecture.drawio",
+      "title": "Búsqueda semántica con permisos"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/hybrid-rag/dark/architecture.drawio",
+      "title": "Generación con recuperación híbrida"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/tenant-rag/dark/architecture.drawio",
+      "title": "Conocimiento aislado por cliente"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/tool-calling/dark/architecture.drawio",
+      "title": "Ejecución autorizada de herramientas"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/mcp-integration/dark/architecture.drawio",
+      "title": "Integración de anfitrión y servidor MCP"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/supervised-agent/dark/architecture.drawio",
+      "title": "Ciclo de acción supervisado"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/multi-agent/dark/architecture.drawio",
+      "title": "Delegación delimitada entre agentes"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/offline-evaluation/dark/architecture.drawio",
+      "title": "Evaluación offline calibrada"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/prompt-security/dark/architecture.drawio",
+      "title": "Límite de contenido no confiable"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/model-lifecycle/dark/architecture.drawio",
+      "title": "Promoción de modelos evaluados"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/ai/production-feedback/dark/architecture.drawio",
+      "title": "Opiniones de producción revisadas"
+    },
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/chat-inference/light/architecture.drawio",
+      "title": "Conversa delimitada"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/structured-output/light/architecture.drawio",
+      "title": "Saída estruturada validada"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/multimodal-input/light/architecture.drawio",
+      "title": "Inspeção multimodal"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/model-routing/light/architecture.drawio",
+      "title": "Roteamento por políticas"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/document-ingestion/light/architecture.drawio",
+      "title": "Ingestão de conhecimento versionada"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/semantic-retrieval/light/architecture.drawio",
+      "title": "Busca semântica com permissões"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/hybrid-rag/light/architecture.drawio",
+      "title": "Geração com recuperação híbrida"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/tenant-rag/light/architecture.drawio",
+      "title": "Conhecimento isolado por cliente"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/tool-calling/light/architecture.drawio",
+      "title": "Execução autorizada de ferramentas"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/mcp-integration/light/architecture.drawio",
+      "title": "Integração de host e servidor MCP"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/supervised-agent/light/architecture.drawio",
+      "title": "Ciclo de ação supervisionado"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/multi-agent/light/architecture.drawio",
+      "title": "Delegação delimitada entre agentes"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/offline-evaluation/light/architecture.drawio",
+      "title": "Avaliação offline calibrada"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/prompt-security/light/architecture.drawio",
+      "title": "Limite de conteúdo não confiável"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/model-lifecycle/light/architecture.drawio",
+      "title": "Promoção de modelos avaliados"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/ai/production-feedback/light/architecture.drawio",
+      "title": "Feedback de produção revisado"
+    },
+    {
+      "type": "chat-inference",
+      "view": "inference",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/chat-inference/dark/architecture.drawio",
+      "title": "Conversa delimitada"
+    },
+    {
+      "type": "structured-output",
+      "view": "inference",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/structured-output/dark/architecture.drawio",
+      "title": "Saída estruturada validada"
+    },
+    {
+      "type": "multimodal-input",
+      "view": "inference",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/multimodal-input/dark/architecture.drawio",
+      "title": "Inspeção multimodal"
+    },
+    {
+      "type": "model-routing",
+      "view": "inference",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/model-routing/dark/architecture.drawio",
+      "title": "Roteamento por políticas"
+    },
+    {
+      "type": "document-ingestion",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/document-ingestion/dark/architecture.drawio",
+      "title": "Ingestão de conhecimento versionada"
+    },
+    {
+      "type": "semantic-retrieval",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/semantic-retrieval/dark/architecture.drawio",
+      "title": "Busca semântica com permissões"
+    },
+    {
+      "type": "hybrid-rag",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/hybrid-rag/dark/architecture.drawio",
+      "title": "Geração com recuperação híbrida"
+    },
+    {
+      "type": "tenant-rag",
+      "view": "retrieval",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/tenant-rag/dark/architecture.drawio",
+      "title": "Conhecimento isolado por cliente"
+    },
+    {
+      "type": "tool-calling",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/tool-calling/dark/architecture.drawio",
+      "title": "Execução autorizada de ferramentas"
+    },
+    {
+      "type": "mcp-integration",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/mcp-integration/dark/architecture.drawio",
+      "title": "Integração de host e servidor MCP"
+    },
+    {
+      "type": "supervised-agent",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/supervised-agent/dark/architecture.drawio",
+      "title": "Ciclo de ação supervisionado"
+    },
+    {
+      "type": "multi-agent",
+      "view": "agents-tools",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/multi-agent/dark/architecture.drawio",
+      "title": "Delegação delimitada entre agentes"
+    },
+    {
+      "type": "offline-evaluation",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/offline-evaluation/dark/architecture.drawio",
+      "title": "Avaliação offline calibrada"
+    },
+    {
+      "type": "prompt-security",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/prompt-security/dark/architecture.drawio",
+      "title": "Limite de conteúdo não confiável"
+    },
+    {
+      "type": "model-lifecycle",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/model-lifecycle/dark/architecture.drawio",
+      "title": "Promoção de modelos avaliados"
+    },
+    {
+      "type": "production-feedback",
+      "view": "assurance",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/ai/production-feedback/dark/architecture.drawio",
+      "title": "Feedback de produção revisado"
+    }
+  ]
+}
