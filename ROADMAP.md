@@ -14,7 +14,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | AI | Inference, retrieval, agents/tools and assurance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Data | Modeling, movement, platforms and governance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | DevOps | Source, build, delivery and operations; 16 scenarios | Local coverage complete; editor acceptance pending |
-| Integration | ESB, adapters, brokers and integration patterns | Planned |
+| Integration | Connectivity, routing, messaging and reliability; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Observability | Metrics, logs, tracing, alerts and continuity | Planned |
 
 No committed release dates. Extensions are opt-in, vendor-neutral and follow the MATIOS visual standard. Preserve old diagrams and stable identifiers; document compatibility changes. Each extension needs translated labels, native geometry, sample diagrams and structural checks. These modules are not included in the original 1.0.0 installer.
@@ -49,6 +49,8 @@ defines deliverables and dependencies without committing release dates.
 | DATA-ACCEPTANCE | Interactive acceptance | Import palette, edit field rows, move scopes, bend/reconnect cardinalities, switch language and save/reopen on Desktop/web |
 | DEVOPS | Delivered locally: 148 palette entries and 96 examples | Trust boundaries, artifact identity, progressive delivery and fixed themes |
 | DEVOPS-ACCEPTANCE | Interactive acceptance | Import palette, edit native objects, bend/reconnect arrows, switch languages and save/reopen in Desktop/web |
+| INTEGRATION | Delivered locally: 178 entries and 96 examples | Native integration contracts, local atomicity, bounded replay and compensation |
+| INTEGRATION-ACCEPTANCE | Interactive acceptance | Import palette, edit native scopes, bend/reconnect edges, switch language and save/reopen on Desktop/web |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
@@ -62,7 +64,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 | AI (delivered locally) | [Coverage guide](docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/ai-validation.md) |
 | DATA (delivered locally) | [Coverage guide](docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/data-validation.md) |
 | DEVOPS (delivered locally) | [Coverage guide](docs/modules/devops-coverage.md): four lifecycle views | 61 shape kinds, 13 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/devops-validation.md) |
-| INTEGRATION | Messaging, routing, retries and consistency | Adapters, brokers, queues, routing, DLQ and saga steps | Event delivery, retry/DLQ and orchestrated saga |
+| INTEGRATION (delivered locally) | [Coverage guide](docs/modules/integration-coverage.md): four integration views | 74 shape kinds, 15 relationship kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/integration-validation.md) |
 | OBSERVABILITY | Signals, collection, service objectives and response | Logs, metrics, traces, collectors, dashboards and alerts | Telemetry pipeline, SLO alert and incident response |
 
 For each prefix:

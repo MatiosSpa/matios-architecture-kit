@@ -1,5 +1,14 @@
 # Changelog
 
+## Integration Signature preview — local delivery
+
+- Add 74 native shapes and 15 relationship kinds in both themes (178 entries).
+- Deliver 16 scenarios and 96 EN/ES/PT DRAWIO/XML examples, vector SVG and 3× PNG.
+- Cover adapters, routing, aggregation, fan-out, outbox/inbox atomicity, bounded
+  retries, saga compensation, circuit breakers and authorized payload references.
+- Add an independent gallery, coverage guide, semantic checks and reproducible ZIP.
+- Preserve existing modules and fixed themes; track interactive acceptance separately.
+
 ## DevOps Signature preview — local delivery
 
 - Add 61 native shapes and 13 connector kinds in both themes (148 entries).

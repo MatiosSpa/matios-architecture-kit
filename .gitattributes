@@ -35,3 +35,9 @@ src/Matios.Architecture.Kit.DevOps/** text=auto eol=lf
 samples/*/devops/** text=auto eol=lf
 docs/modules/devops-coverage.md text eol=lf
 docs/modules/devops-validation.md text eol=lf
+
+# Integration generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.Integration/** text=auto eol=lf
+samples/*/integration/** text=auto eol=lf
+docs/modules/integration-coverage.md text eol=lf
+docs/modules/integration-validation.md text eol=lf

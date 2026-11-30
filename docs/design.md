@@ -79,3 +79,12 @@ isolated builds, artifact identity, delivery and recovery. It preserves native
 Signature cards/scopes, inline glyphs, bendable edges and fixed page colors.
 Its 96 examples live in the DevOps group under each language; no runtime plugin
 or external palette dependency is introduced.
+
+## Optional Integration vocabulary
+
+Integration adds 74 shape kinds and 15 relationship kinds in both themes.
+Its 16 scenarios distinguish ingress, routing, delivery and recovery contracts.
+Native scopes distinguish one local transaction from independent saga participants;
+confirmations and acknowledgements remain separate. See the
+[coverage guide](modules/integration-coverage.md) and
+[validation evidence](modules/integration-validation.md).

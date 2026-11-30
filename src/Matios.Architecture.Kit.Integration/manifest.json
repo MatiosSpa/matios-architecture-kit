@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.Integration",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral integration vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 178,
+  "shapeKinds": 74,
+  "relationshipKinds": 15,
+  "views": [
+    "connectivity",
+    "messaging",
+    "reliability",
+    "routing"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/api-request-reply/light/architecture.drawio",
+      "title": "Correlated API request and reply"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/verified-webhook/light/architecture.drawio",
+      "title": "Verify, persist and acknowledge webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/legacy-anticorruption/light/architecture.drawio",
+      "title": "Legacy integration through domain contracts"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/managed-file-exchange/light/architecture.drawio",
+      "title": "Validate partner file exchanges"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/content-based-routing/light/architecture.drawio",
+      "title": "Route by validated message content"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/split-aggregate/light/architecture.drawio",
+      "title": "Split, correlate and complete a batch"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/scatter-gather/light/architecture.drawio",
+      "title": "Query recipients with a bounded gather"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/enrich-and-minimize/light/architecture.drawio",
+      "title": "Enrich eligible messages and minimize data"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/pubsub-fanout/light/architecture.drawio",
+      "title": "Independent durable subscriptions"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/competing-consumers/light/architecture.drawio",
+      "title": "Competing workers on one queue"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/transactional-outbox/light/architecture.drawio",
+      "title": "Commit state and outbox before publishing"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/idempotent-inbox/light/architecture.drawio",
+      "title": "Commit deduplication and local effect together"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/bounded-retry-dlq/light/architecture.drawio",
+      "title": "Bound retries and control dead-letter replay"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/circuit-breaker/light/architecture.drawio",
+      "title": "Isolate remote calls and probe recovery"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/saga-orchestration/light/architecture.drawio",
+      "title": "Orchestrate local steps and compensation"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/integration/claim-check-retention/light/architecture.drawio",
+      "title": "Reference large payloads with bounded retention"
+    },
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/api-request-reply/dark/architecture.drawio",
+      "title": "Correlated API request and reply"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/verified-webhook/dark/architecture.drawio",
+      "title": "Verify, persist and acknowledge webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/legacy-anticorruption/dark/architecture.drawio",
+      "title": "Legacy integration through domain contracts"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/managed-file-exchange/dark/architecture.drawio",
+      "title": "Validate partner file exchanges"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/content-based-routing/dark/architecture.drawio",
+      "title": "Route by validated message content"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/split-aggregate/dark/architecture.drawio",
+      "title": "Split, correlate and complete a batch"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/scatter-gather/dark/architecture.drawio",
+      "title": "Query recipients with a bounded gather"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/enrich-and-minimize/dark/architecture.drawio",
+      "title": "Enrich eligible messages and minimize data"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/pubsub-fanout/dark/architecture.drawio",
+      "title": "Independent durable subscriptions"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/competing-consumers/dark/architecture.drawio",
+      "title": "Competing workers on one queue"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/transactional-outbox/dark/architecture.drawio",
+      "title": "Commit state and outbox before publishing"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/idempotent-inbox/dark/architecture.drawio",
+      "title": "Commit deduplication and local effect together"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/bounded-retry-dlq/dark/architecture.drawio",
+      "title": "Bound retries and control dead-letter replay"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/circuit-breaker/dark/architecture.drawio",
+      "title": "Isolate remote calls and probe recovery"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/saga-orchestration/dark/architecture.drawio",
+      "title": "Orchestrate local steps and compensation"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/integration/claim-check-retention/dark/architecture.drawio",
+      "title": "Reference large payloads with bounded retention"
+    },
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/api-request-reply/light/architecture.drawio",
+      "title": "Solicitud y respuesta API correlacionadas"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/verified-webhook/light/architecture.drawio",
+      "title": "Verificar y confirmar recepción de webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/legacy-anticorruption/light/architecture.drawio",
+      "title": "Integración heredada con contratos de dominio"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/managed-file-exchange/light/architecture.drawio",
+      "title": "Validar intercambio de archivos externos"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/content-based-routing/light/architecture.drawio",
+      "title": "Enrutar por contenido validado"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/split-aggregate/light/architecture.drawio",
+      "title": "Dividir, correlacionar y completar un lote"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/scatter-gather/light/architecture.drawio",
+      "title": "Consultar destinatarios con espera acotada"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/enrich-and-minimize/light/architecture.drawio",
+      "title": "Enriquecer mensajes elegibles y minimizar datos"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/pubsub-fanout/light/architecture.drawio",
+      "title": "Suscripciones durables independientes"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/competing-consumers/light/architecture.drawio",
+      "title": "Ejecutores competidores en una cola"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/transactional-outbox/light/architecture.drawio",
+      "title": "Confirmar estado y salida antes de publicar"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/idempotent-inbox/light/architecture.drawio",
+      "title": "Confirmar deduplicación y efecto local juntos"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/bounded-retry-dlq/light/architecture.drawio",
+      "title": "Acotar reintentos y controlar reenvíos"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/circuit-breaker/light/architecture.drawio",
+      "title": "Aislar llamadas remotas y probar recuperación"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/saga-orchestration/light/architecture.drawio",
+      "title": "Orquestar pasos locales y compensaciones"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/integration/claim-check-retention/light/architecture.drawio",
+      "title": "Referenciar contenido con retención acotada"
+    },
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/api-request-reply/dark/architecture.drawio",
+      "title": "Solicitud y respuesta API correlacionadas"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/verified-webhook/dark/architecture.drawio",
+      "title": "Verificar y confirmar recepción de webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/legacy-anticorruption/dark/architecture.drawio",
+      "title": "Integración heredada con contratos de dominio"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/managed-file-exchange/dark/architecture.drawio",
+      "title": "Validar intercambio de archivos externos"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/content-based-routing/dark/architecture.drawio",
+      "title": "Enrutar por contenido validado"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/split-aggregate/dark/architecture.drawio",
+      "title": "Dividir, correlacionar y completar un lote"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/scatter-gather/dark/architecture.drawio",
+      "title": "Consultar destinatarios con espera acotada"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/enrich-and-minimize/dark/architecture.drawio",
+      "title": "Enriquecer mensajes elegibles y minimizar datos"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/pubsub-fanout/dark/architecture.drawio",
+      "title": "Suscripciones durables independientes"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/competing-consumers/dark/architecture.drawio",
+      "title": "Ejecutores competidores en una cola"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/transactional-outbox/dark/architecture.drawio",
+      "title": "Confirmar estado y salida antes de publicar"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/idempotent-inbox/dark/architecture.drawio",
+      "title": "Confirmar deduplicación y efecto local juntos"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/bounded-retry-dlq/dark/architecture.drawio",
+      "title": "Acotar reintentos y controlar reenvíos"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/circuit-breaker/dark/architecture.drawio",
+      "title": "Aislar llamadas remotas y probar recuperación"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/saga-orchestration/dark/architecture.drawio",
+      "title": "Orquestar pasos locales y compensaciones"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/integration/claim-check-retention/dark/architecture.drawio",
+      "title": "Referenciar contenido con retención acotada"
+    },
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/api-request-reply/light/architecture.drawio",
+      "title": "Solicitação e resposta API correlacionadas"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/verified-webhook/light/architecture.drawio",
+      "title": "Verificar e confirmar recebimento de webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/legacy-anticorruption/light/architecture.drawio",
+      "title": "Integração legada com contratos de domínio"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/managed-file-exchange/light/architecture.drawio",
+      "title": "Validar intercâmbio de arquivos externos"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/content-based-routing/light/architecture.drawio",
+      "title": "Rotear por conteúdo validado"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/split-aggregate/light/architecture.drawio",
+      "title": "Dividir, correlacionar e concluir um lote"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/scatter-gather/light/architecture.drawio",
+      "title": "Consultar destinatários com espera limitada"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/enrich-and-minimize/light/architecture.drawio",
+      "title": "Enriquecer mensagens elegíveis e minimizar dados"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/pubsub-fanout/light/architecture.drawio",
+      "title": "Assinaturas duráveis independentes"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/competing-consumers/light/architecture.drawio",
+      "title": "Executores concorrentes em uma fila"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/transactional-outbox/light/architecture.drawio",
+      "title": "Confirmar estado e saída antes de publicar"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/idempotent-inbox/light/architecture.drawio",
+      "title": "Confirmar deduplicação e efeito local juntos"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/bounded-retry-dlq/light/architecture.drawio",
+      "title": "Limitar tentativas e controlar reenvios"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/circuit-breaker/light/architecture.drawio",
+      "title": "Isolar chamadas remotas e testar recuperação"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/saga-orchestration/light/architecture.drawio",
+      "title": "Orquestrar etapas locais e compensações"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/integration/claim-check-retention/light/architecture.drawio",
+      "title": "Referenciar conteúdo com retenção limitada"
+    },
+    {
+      "type": "api-request-reply",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/api-request-reply/dark/architecture.drawio",
+      "title": "Solicitação e resposta API correlacionadas"
+    },
+    {
+      "type": "verified-webhook",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/verified-webhook/dark/architecture.drawio",
+      "title": "Verificar e confirmar recebimento de webhooks"
+    },
+    {
+      "type": "legacy-anticorruption",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/legacy-anticorruption/dark/architecture.drawio",
+      "title": "Integração legada com contratos de domínio"
+    },
+    {
+      "type": "managed-file-exchange",
+      "view": "connectivity",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/managed-file-exchange/dark/architecture.drawio",
+      "title": "Validar intercâmbio de arquivos externos"
+    },
+    {
+      "type": "content-based-routing",
+      "view": "routing",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/content-based-routing/dark/architecture.drawio",
+      "title": "Rotear por conteúdo validado"
+    },
+    {
+      "type": "split-aggregate",
+      "view": "routing",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/split-aggregate/dark/architecture.drawio",
+      "title": "Dividir, correlacionar e concluir um lote"
+    },
+    {
+      "type": "scatter-gather",
+      "view": "routing",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/scatter-gather/dark/architecture.drawio",
+      "title": "Consultar destinatários com espera limitada"
+    },
+    {
+      "type": "enrich-and-minimize",
+      "view": "routing",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/enrich-and-minimize/dark/architecture.drawio",
+      "title": "Enriquecer mensagens elegíveis e minimizar dados"
+    },
+    {
+      "type": "pubsub-fanout",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/pubsub-fanout/dark/architecture.drawio",
+      "title": "Assinaturas duráveis independentes"
+    },
+    {
+      "type": "competing-consumers",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/competing-consumers/dark/architecture.drawio",
+      "title": "Executores concorrentes em uma fila"
+    },
+    {
+      "type": "transactional-outbox",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/transactional-outbox/dark/architecture.drawio",
+      "title": "Confirmar estado e saída antes de publicar"
+    },
+    {
+      "type": "idempotent-inbox",
+      "view": "messaging",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/idempotent-inbox/dark/architecture.drawio",
+      "title": "Confirmar deduplicação e efeito local juntos"
+    },
+    {
+      "type": "bounded-retry-dlq",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/bounded-retry-dlq/dark/architecture.drawio",
+      "title": "Limitar tentativas e controlar reenvios"
+    },
+    {
+      "type": "circuit-breaker",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/circuit-breaker/dark/architecture.drawio",
+      "title": "Isolar chamadas remotas e testar recuperação"
+    },
+    {
+      "type": "saga-orchestration",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/saga-orchestration/dark/architecture.drawio",
+      "title": "Orquestrar etapas locais e compensações"
+    },
+    {
+      "type": "claim-check-retention",
+      "view": "reliability",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/integration/claim-check-retention/dark/architecture.drawio",
+      "title": "Referenciar conteúdo com retenção limitada"
+    }
+  ]
+}

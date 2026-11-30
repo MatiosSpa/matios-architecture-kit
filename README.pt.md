@@ -111,7 +111,8 @@ matios-architecture-kit/
 │   ├── cloud/
 │   ├── ai/
 │   ├── data/
-│   └── devops/
+│   ├── devops/
+│   └── integration/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -211,7 +212,20 @@ The diagram palette stays fixed when the editor appearance changes.
 
 [![MATIOS Signature DevOps](samples/pt/devops/blue-green-release/dark/architecture.svg)](samples/pt/devops/blue-green-release/dark/architecture.svg)
 
-Planned modules: Integration and Observability.
+## Optional Integration preview
+
+**[Integration installation and guide](src/Matios.Architecture.Kit.Integration/README.md)** ·
+**[Browse Integration examples](samples/pt/integration/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.Integration/gallery.html)**.
+
+178 native palette entries and 96 editable examples in EN/ES/PT, light and dark.
+API/webhook ingress, adapters, routing, aggregation, pub-sub, transactional outbox,
+idempotent inbox, retries, sagas and claim checks share MATIOS Signature geometry.
+Native scopes and bendable arrows preserve explicit message and failure contracts.
+
+[![MATIOS Signature Integration](samples/pt/integration/transactional-outbox/dark/architecture.svg)](samples/pt/integration/transactional-outbox/dark/architecture.svg)
+
+Planned modules: Observability.
 See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentação
