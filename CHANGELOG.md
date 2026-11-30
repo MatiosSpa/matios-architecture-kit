@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Add the optional MATIOS Signature Cloud preview: 126 native light/dark entries and 96 EN/ES/PT examples across foundations, compute, data and hybrid resilience.
+- Include editable regions, zones, networks and clusters, distinct traffic/control/replication/recovery arrows, vector SVG and official 3× PNG, independent packaging and coverage documentation.
+- Add Cloud as the fifth centralized sample group for each language, preserving all existing diagrams and previews.
 - Centralize all 354 examples into four real folders per language: Base, UML2, BPMN and Security. Update module generation, manifests, galleries and standalone archives for the unified layout.
 - Organize root samples by language, family, scenario and theme; add grouped galleries and links to optional modules, preserve all native diagrams and previews, and prevent cross-language export staging collisions.
 - Add the optional MATIOS Signature Security preview: 130 native palette entries and 96 EN/ES/PT examples across threats, identity, Zero Trust and operations, in light/dark themes.

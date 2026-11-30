@@ -107,7 +107,8 @@ matios-architecture-kit/
 │   ├── base/ (core, c4, connectors)
 │   ├── uml2/
 │   ├── bpmn/
-│   └── security/
+│   ├── security/
+│   └── cloud/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -157,7 +158,18 @@ acceptance remains a separate gate.
 
 [![MATIOS Signature Security](samples/en/security/zero-trust/dark/architecture.svg)](samples/en/security/zero-trust/dark/architecture.svg)
 
-Planned modules (not shipped): Cloud, AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+## Optional Cloud preview
+
+**[Cloud installation and guide](src/Matios.Architecture.Kit.Cloud/README.md)** ·
+**[Browse Cloud examples](samples/en/cloud/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.Cloud/gallery.html)**.
+
+126 MATIOS Signature entries and 96 localized examples cover foundations,
+compute, data and hybrid resilience, with native scopes and flexible connectors.
+
+[![MATIOS Signature Cloud](samples/en/cloud/multi-zone-web/dark/architecture.svg)](samples/en/cloud/multi-zone-web/dark/architecture.svg)
+
+Planned modules (not shipped): AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentation
 

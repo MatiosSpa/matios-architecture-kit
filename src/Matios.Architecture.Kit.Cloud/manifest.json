@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.Cloud",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral cloud vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 126,
+  "shapeKinds": 53,
+  "relationshipKinds": 10,
+  "views": [
+    "compute",
+    "data",
+    "foundations",
+    "hybrid-resilience"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/landing-zone/light/architecture.drawio",
+      "title": "Landing zone governance"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/multi-zone-web/light/architecture.drawio",
+      "title": "Multi-zone web service"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/private-service/light/architecture.drawio",
+      "title": "Private service access"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/hub-spoke/light/architecture.drawio",
+      "title": "Hub and spoke routing"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/vm-autoscale/light/architecture.drawio",
+      "title": "Virtual machine autoscaling"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/container-platform/light/architecture.drawio",
+      "title": "Container platform"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/serverless-api/light/architecture.drawio",
+      "title": "Serverless API"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/event-processing/light/architecture.drawio",
+      "title": "Reliable event processing"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/storage-tiers/light/architecture.drawio",
+      "title": "Storage access patterns"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/managed-database/light/architecture.drawio",
+      "title": "Database availability"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/data-pipeline/light/architecture.drawio",
+      "title": "Cloud data pipeline"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/backup-restore/light/architecture.drawio",
+      "title": "Backup and restore drill"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/hybrid-connectivity/light/architecture.drawio",
+      "title": "Hybrid connectivity"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/edge-sync/light/architecture.drawio",
+      "title": "Edge and cloud synchronization"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/multi-region-dr/light/architecture.drawio",
+      "title": "Multi-region recovery"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/cloud/cloud-operations/light/architecture.drawio",
+      "title": "Cloud operations loop"
+    },
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/landing-zone/dark/architecture.drawio",
+      "title": "Landing zone governance"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/multi-zone-web/dark/architecture.drawio",
+      "title": "Multi-zone web service"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/private-service/dark/architecture.drawio",
+      "title": "Private service access"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/hub-spoke/dark/architecture.drawio",
+      "title": "Hub and spoke routing"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/vm-autoscale/dark/architecture.drawio",
+      "title": "Virtual machine autoscaling"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/container-platform/dark/architecture.drawio",
+      "title": "Container platform"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/serverless-api/dark/architecture.drawio",
+      "title": "Serverless API"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/event-processing/dark/architecture.drawio",
+      "title": "Reliable event processing"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/storage-tiers/dark/architecture.drawio",
+      "title": "Storage access patterns"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/managed-database/dark/architecture.drawio",
+      "title": "Database availability"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/data-pipeline/dark/architecture.drawio",
+      "title": "Cloud data pipeline"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/backup-restore/dark/architecture.drawio",
+      "title": "Backup and restore drill"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/hybrid-connectivity/dark/architecture.drawio",
+      "title": "Hybrid connectivity"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/edge-sync/dark/architecture.drawio",
+      "title": "Edge and cloud synchronization"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/multi-region-dr/dark/architecture.drawio",
+      "title": "Multi-region recovery"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/cloud/cloud-operations/dark/architecture.drawio",
+      "title": "Cloud operations loop"
+    },
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/landing-zone/light/architecture.drawio",
+      "title": "Gobierno de la zona base"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/multi-zone-web/light/architecture.drawio",
+      "title": "Servicio web multizona"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/private-service/light/architecture.drawio",
+      "title": "Acceso privado a servicios"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/hub-spoke/light/architecture.drawio",
+      "title": "Enrutamiento hub y radios"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/vm-autoscale/light/architecture.drawio",
+      "title": "Autoescalado de máquinas"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/container-platform/light/architecture.drawio",
+      "title": "Plataforma de contenedores"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/serverless-api/light/architecture.drawio",
+      "title": "API sin servidor"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/event-processing/light/architecture.drawio",
+      "title": "Procesamiento de eventos"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/storage-tiers/light/architecture.drawio",
+      "title": "Patrones de almacenamiento"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/managed-database/light/architecture.drawio",
+      "title": "Disponibilidad de datos"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/data-pipeline/light/architecture.drawio",
+      "title": "Canal de datos en la nube"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/backup-restore/light/architecture.drawio",
+      "title": "Respaldo y restauración"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/hybrid-connectivity/light/architecture.drawio",
+      "title": "Conectividad híbrida"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/edge-sync/light/architecture.drawio",
+      "title": "Sincronización borde y nube"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/multi-region-dr/light/architecture.drawio",
+      "title": "Recuperación multirregión"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/cloud/cloud-operations/light/architecture.drawio",
+      "title": "Operación de la nube"
+    },
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/landing-zone/dark/architecture.drawio",
+      "title": "Gobierno de la zona base"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/multi-zone-web/dark/architecture.drawio",
+      "title": "Servicio web multizona"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/private-service/dark/architecture.drawio",
+      "title": "Acceso privado a servicios"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/hub-spoke/dark/architecture.drawio",
+      "title": "Enrutamiento hub y radios"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/vm-autoscale/dark/architecture.drawio",
+      "title": "Autoescalado de máquinas"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/container-platform/dark/architecture.drawio",
+      "title": "Plataforma de contenedores"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/serverless-api/dark/architecture.drawio",
+      "title": "API sin servidor"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/event-processing/dark/architecture.drawio",
+      "title": "Procesamiento de eventos"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/storage-tiers/dark/architecture.drawio",
+      "title": "Patrones de almacenamiento"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/managed-database/dark/architecture.drawio",
+      "title": "Disponibilidad de datos"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/data-pipeline/dark/architecture.drawio",
+      "title": "Canal de datos en la nube"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/backup-restore/dark/architecture.drawio",
+      "title": "Respaldo y restauración"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/hybrid-connectivity/dark/architecture.drawio",
+      "title": "Conectividad híbrida"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/edge-sync/dark/architecture.drawio",
+      "title": "Sincronización borde y nube"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/multi-region-dr/dark/architecture.drawio",
+      "title": "Recuperación multirregión"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/cloud/cloud-operations/dark/architecture.drawio",
+      "title": "Operación de la nube"
+    },
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/landing-zone/light/architecture.drawio",
+      "title": "Governança da zona base"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/multi-zone-web/light/architecture.drawio",
+      "title": "Serviço web multizona"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/private-service/light/architecture.drawio",
+      "title": "Acesso privado a serviços"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/hub-spoke/light/architecture.drawio",
+      "title": "Roteamento hub e spokes"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/vm-autoscale/light/architecture.drawio",
+      "title": "Escala automática de máquinas"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/container-platform/light/architecture.drawio",
+      "title": "Plataforma de contêineres"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/serverless-api/light/architecture.drawio",
+      "title": "API sem servidor"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/event-processing/light/architecture.drawio",
+      "title": "Processamento de eventos"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/storage-tiers/light/architecture.drawio",
+      "title": "Padrões de armazenamento"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/managed-database/light/architecture.drawio",
+      "title": "Disponibilidade de dados"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/data-pipeline/light/architecture.drawio",
+      "title": "Pipeline de dados na nuvem"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/backup-restore/light/architecture.drawio",
+      "title": "Backup e restauração"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/hybrid-connectivity/light/architecture.drawio",
+      "title": "Conectividade híbrida"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/edge-sync/light/architecture.drawio",
+      "title": "Sincronização borda e nuvem"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/multi-region-dr/light/architecture.drawio",
+      "title": "Recuperação multirregional"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/cloud/cloud-operations/light/architecture.drawio",
+      "title": "Operação da nuvem"
+    },
+    {
+      "type": "landing-zone",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/landing-zone/dark/architecture.drawio",
+      "title": "Governança da zona base"
+    },
+    {
+      "type": "multi-zone-web",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/multi-zone-web/dark/architecture.drawio",
+      "title": "Serviço web multizona"
+    },
+    {
+      "type": "private-service",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/private-service/dark/architecture.drawio",
+      "title": "Acesso privado a serviços"
+    },
+    {
+      "type": "hub-spoke",
+      "view": "foundations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/hub-spoke/dark/architecture.drawio",
+      "title": "Roteamento hub e spokes"
+    },
+    {
+      "type": "vm-autoscale",
+      "view": "compute",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/vm-autoscale/dark/architecture.drawio",
+      "title": "Escala automática de máquinas"
+    },
+    {
+      "type": "container-platform",
+      "view": "compute",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/container-platform/dark/architecture.drawio",
+      "title": "Plataforma de contêineres"
+    },
+    {
+      "type": "serverless-api",
+      "view": "compute",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/serverless-api/dark/architecture.drawio",
+      "title": "API sem servidor"
+    },
+    {
+      "type": "event-processing",
+      "view": "compute",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/event-processing/dark/architecture.drawio",
+      "title": "Processamento de eventos"
+    },
+    {
+      "type": "storage-tiers",
+      "view": "data",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/storage-tiers/dark/architecture.drawio",
+      "title": "Padrões de armazenamento"
+    },
+    {
+      "type": "managed-database",
+      "view": "data",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/managed-database/dark/architecture.drawio",
+      "title": "Disponibilidade de dados"
+    },
+    {
+      "type": "data-pipeline",
+      "view": "data",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/data-pipeline/dark/architecture.drawio",
+      "title": "Pipeline de dados na nuvem"
+    },
+    {
+      "type": "backup-restore",
+      "view": "data",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/backup-restore/dark/architecture.drawio",
+      "title": "Backup e restauração"
+    },
+    {
+      "type": "hybrid-connectivity",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/hybrid-connectivity/dark/architecture.drawio",
+      "title": "Conectividade híbrida"
+    },
+    {
+      "type": "edge-sync",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/edge-sync/dark/architecture.drawio",
+      "title": "Sincronização borda e nuvem"
+    },
+    {
+      "type": "multi-region-dr",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/multi-region-dr/dark/architecture.drawio",
+      "title": "Recuperação multirregional"
+    },
+    {
+      "type": "cloud-operations",
+      "view": "hybrid-resilience",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/cloud/cloud-operations/dark/architecture.drawio",
+      "title": "Operação da nuvem"
+    }
+  ]
+}

@@ -11,3 +11,9 @@ docs/modules/bpmn-validation.md text eol=lf
 src/Matios.Architecture.Kit.Security/** text=auto eol=lf
 docs/modules/security-coverage.md text eol=lf
 docs/modules/security-validation.md text eol=lf
+
+# Cloud generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.Cloud/** text=auto eol=lf
+samples/*/cloud/** text=auto eol=lf
+docs/modules/cloud-coverage.md text eol=lf
+docs/modules/cloud-validation.md text eol=lf

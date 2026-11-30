@@ -1,6 +1,6 @@
 # MATIOS samples · ES
 
-All four groups are available as real folders in this directory.
+All five groups are available as real folders in this directory.
 
 | Group | Examples | Contents |
 | --- | --- | --- |
@@ -8,7 +8,8 @@ All four groups are available as real folders in this directory.
 | [UML2](uml2/README.md) | 32 | UML structure and behavior |
 | [BPMN](bpmn/README.md) | 32 | Processes, collaboration, choreography and conversation |
 | [Security](security/README.md) | 32 | Threats, identity, Zero Trust and operations |
+| [Cloud](cloud/README.md) | 32 | Foundations, compute, data and hybrid resilience |
 
-118 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
+150 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
 
 Open a group to browse its scenarios and light/dark themes.

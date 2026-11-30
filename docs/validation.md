@@ -63,7 +63,8 @@ separate pending release checks in [RELEASING.md](../RELEASING.md).
 
 The full unittest discovery also runs the optional module checks. See
 [UML2 evidence](modules/uml2-validation.md),
-[BPMN evidence](modules/bpmn-validation.md) and
-[Security evidence](modules/security-validation.md) for their inventories, deterministic
+[BPMN evidence](modules/bpmn-validation.md),
+[Security evidence](modules/security-validation.md) and
+[Cloud evidence](modules/cloud-validation.md) for their inventories, deterministic
 generation, official export review, package checks and separate manual acceptance
 matrices. The base validator above continues to check the preserved Core/C4 kit.

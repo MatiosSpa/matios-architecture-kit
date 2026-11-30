@@ -45,3 +45,11 @@ initiators and responders. Pools, lanes and expanded subprocesses retain native
 containment; boundary events move with their activity. Labels use at least 18
 canvas units; vector previews and 3× PNGs preserve readable detail. See the
 [BPMN coverage guide](modules/bpmn-coverage.md) for modeling rules.
+
+## Cloud Signature treatment
+
+Cloud uses layered vector badges, responsibility rails, high-contrast type and
+editable scope containers. Region/zone placement remains distinct from logical
+network or account scope. Traffic, control, replication, recovery and alternate
+routes retain their own arrow/dash contracts. Decorative elements cannot become
+connection endpoints. See the [Cloud guide](modules/cloud-coverage.md).
