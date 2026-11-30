@@ -110,7 +110,8 @@ matios-architecture-kit/
 │   ├── security/
 │   ├── cloud/
 │   ├── ai/
-│   └── data/
+│   ├── data/
+│   └── devops/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -197,7 +198,20 @@ native field rows, crow's-foot cardinalities, bendable edges, vector SVG and
 
 [![MATIOS Signature Data](samples/en/data/relational-orders/dark/architecture.svg)](samples/en/data/relational-orders/dark/architecture.svg)
 
-Planned modules (not shipped): DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+## Optional DevOps preview
+
+**[DevOps installation and guide](src/Matios.Architecture.Kit.DevOps/README.md)** ·
+**[Browse DevOps examples](samples/en/devops/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.DevOps/gallery.html)**.
+
+148 native palette entries and 96 editable examples in EN/ES/PT, light and dark.
+Source review, isolated CI, artifact provenance, OIDC, infrastructure plans,
+GitOps, progressive delivery and recovery share MATIOS Signature geometry.
+The diagram palette stays fixed when the editor appearance changes.
+
+[![MATIOS Signature DevOps](samples/en/devops/blue-green-release/dark/architecture.svg)](samples/en/devops/blue-green-release/dark/architecture.svg)
+
+Planned modules (not shipped): Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentation
 

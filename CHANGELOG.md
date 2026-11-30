@@ -1,5 +1,15 @@
 # Changelog
 
+## DevOps Signature preview — local delivery
+
+- Add 61 native shapes and 13 connector kinds in both themes (148 entries).
+- Deliver 16 scenarios and 96 EN/ES/PT DRAWIO/XML examples, vector SVG and 3× PNG.
+- Model reviewed changes, untrusted CI, artifact evidence, OIDC, infrastructure
+  plans, GitOps, canary/blue-green, schema rollout and audited recovery.
+- Add an independent gallery, coverage guide, semantic tests and reproducible ZIP.
+- Preserve existing modules and fixed sample colors; interactive acceptance stays
+  separate from local automation and image review.
+
 ## Fixed sample themes — local correction
 
 - Preserve the authored light/dark palette when Draw.io changes its editor

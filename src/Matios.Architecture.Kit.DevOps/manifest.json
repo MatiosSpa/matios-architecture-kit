@@ -1,0 +1,795 @@
+{
+  "module": "Matios.Architecture.Kit.DevOps",
+  "status": "preview",
+  "notation": "MATIOS provider-neutral devops vocabulary",
+  "visualStyle": "MATIOS Signature",
+  "libraryEntries": 148,
+  "shapeKinds": 61,
+  "relationshipKinds": 13,
+  "views": [
+    "build",
+    "delivery",
+    "operations",
+    "source"
+  ],
+  "scenarios": 16,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/reviewed-merge/light/architecture.drawio",
+      "title": "Reviewed merge queue"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/untrusted-ci/light/architecture.drawio",
+      "title": "Untrusted change validation"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/dependency-control/light/architecture.drawio",
+      "title": "Controlled dependency inputs"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/reusable-workflows/light/architecture.drawio",
+      "title": "Pinned reusable workflows"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/build-test-package/light/architecture.drawio",
+      "title": "Build, test and package once"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/artifact-attestation/light/architecture.drawio",
+      "title": "Artifact provenance verification"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/oidc-delivery/light/architecture.drawio",
+      "title": "Short-lived delivery identity"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/iac-plan-apply/light/architecture.drawio",
+      "title": "Reviewed infrastructure plan"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/immutable-promotion/light/architecture.drawio",
+      "title": "Promote the same artifact"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/gitops-reconciliation/light/architecture.drawio",
+      "title": "Continuous GitOps reconciliation"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/blue-green-release/light/architecture.drawio",
+      "title": "Blue-green with verified switch"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/canary-analysis/light/architecture.drawio",
+      "title": "Canary with explicit analysis"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/feature-flag-release/light/architecture.drawio",
+      "title": "Separate deployment from exposure"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/expand-contract-schema/light/architecture.drawio",
+      "title": "Expand, migrate and contract"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/ephemeral-preview/light/architecture.drawio",
+      "title": "Bounded preview environments"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "en",
+      "theme": "light",
+      "path": "../../samples/en/devops/release-recovery/light/architecture.drawio",
+      "title": "Audited release recovery"
+    },
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/reviewed-merge/dark/architecture.drawio",
+      "title": "Reviewed merge queue"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/untrusted-ci/dark/architecture.drawio",
+      "title": "Untrusted change validation"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/dependency-control/dark/architecture.drawio",
+      "title": "Controlled dependency inputs"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/reusable-workflows/dark/architecture.drawio",
+      "title": "Pinned reusable workflows"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/build-test-package/dark/architecture.drawio",
+      "title": "Build, test and package once"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/artifact-attestation/dark/architecture.drawio",
+      "title": "Artifact provenance verification"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/oidc-delivery/dark/architecture.drawio",
+      "title": "Short-lived delivery identity"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/iac-plan-apply/dark/architecture.drawio",
+      "title": "Reviewed infrastructure plan"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/immutable-promotion/dark/architecture.drawio",
+      "title": "Promote the same artifact"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/gitops-reconciliation/dark/architecture.drawio",
+      "title": "Continuous GitOps reconciliation"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/blue-green-release/dark/architecture.drawio",
+      "title": "Blue-green with verified switch"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/canary-analysis/dark/architecture.drawio",
+      "title": "Canary with explicit analysis"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/feature-flag-release/dark/architecture.drawio",
+      "title": "Separate deployment from exposure"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/expand-contract-schema/dark/architecture.drawio",
+      "title": "Expand, migrate and contract"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/ephemeral-preview/dark/architecture.drawio",
+      "title": "Bounded preview environments"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "en",
+      "theme": "dark",
+      "path": "../../samples/en/devops/release-recovery/dark/architecture.drawio",
+      "title": "Audited release recovery"
+    },
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/reviewed-merge/light/architecture.drawio",
+      "title": "Integración con revisión"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/untrusted-ci/light/architecture.drawio",
+      "title": "Validación de cambios no confiables"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/dependency-control/light/architecture.drawio",
+      "title": "Entradas de dependencias controladas"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/reusable-workflows/light/architecture.drawio",
+      "title": "Flujos reutilizables fijados"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/build-test-package/light/architecture.drawio",
+      "title": "Construir, probar y empaquetar una vez"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/artifact-attestation/light/architecture.drawio",
+      "title": "Verificación de procedencia"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/oidc-delivery/light/architecture.drawio",
+      "title": "Identidad temporal de entrega"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/iac-plan-apply/light/architecture.drawio",
+      "title": "Plan de infraestructura revisado"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/immutable-promotion/light/architecture.drawio",
+      "title": "Promover el mismo artefacto"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/gitops-reconciliation/light/architecture.drawio",
+      "title": "Reconciliación continua GitOps"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/blue-green-release/light/architecture.drawio",
+      "title": "Blue-green con cambio validado"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/canary-analysis/light/architecture.drawio",
+      "title": "Canary con análisis explícito"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/feature-flag-release/light/architecture.drawio",
+      "title": "Separar despliegue y exposición"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/expand-contract-schema/light/architecture.drawio",
+      "title": "Expandir, migrar y contraer"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/ephemeral-preview/light/architecture.drawio",
+      "title": "Entornos de previsualización acotados"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "es",
+      "theme": "light",
+      "path": "../../samples/es/devops/release-recovery/light/architecture.drawio",
+      "title": "Recuperación de entrega auditada"
+    },
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/reviewed-merge/dark/architecture.drawio",
+      "title": "Integración con revisión"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/untrusted-ci/dark/architecture.drawio",
+      "title": "Validación de cambios no confiables"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/dependency-control/dark/architecture.drawio",
+      "title": "Entradas de dependencias controladas"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/reusable-workflows/dark/architecture.drawio",
+      "title": "Flujos reutilizables fijados"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/build-test-package/dark/architecture.drawio",
+      "title": "Construir, probar y empaquetar una vez"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/artifact-attestation/dark/architecture.drawio",
+      "title": "Verificación de procedencia"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/oidc-delivery/dark/architecture.drawio",
+      "title": "Identidad temporal de entrega"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/iac-plan-apply/dark/architecture.drawio",
+      "title": "Plan de infraestructura revisado"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/immutable-promotion/dark/architecture.drawio",
+      "title": "Promover el mismo artefacto"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/gitops-reconciliation/dark/architecture.drawio",
+      "title": "Reconciliación continua GitOps"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/blue-green-release/dark/architecture.drawio",
+      "title": "Blue-green con cambio validado"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/canary-analysis/dark/architecture.drawio",
+      "title": "Canary con análisis explícito"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/feature-flag-release/dark/architecture.drawio",
+      "title": "Separar despliegue y exposición"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/expand-contract-schema/dark/architecture.drawio",
+      "title": "Expandir, migrar y contraer"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/ephemeral-preview/dark/architecture.drawio",
+      "title": "Entornos de previsualización acotados"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "es",
+      "theme": "dark",
+      "path": "../../samples/es/devops/release-recovery/dark/architecture.drawio",
+      "title": "Recuperación de entrega auditada"
+    },
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/reviewed-merge/light/architecture.drawio",
+      "title": "Integração com revisão"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/untrusted-ci/light/architecture.drawio",
+      "title": "Validação de alterações não confiáveis"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/dependency-control/light/architecture.drawio",
+      "title": "Entradas de dependências controladas"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/reusable-workflows/light/architecture.drawio",
+      "title": "Fluxos reutilizáveis fixados"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/build-test-package/light/architecture.drawio",
+      "title": "Compilar, testar e empacotar uma vez"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/artifact-attestation/light/architecture.drawio",
+      "title": "Verificação de proveniência"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/oidc-delivery/light/architecture.drawio",
+      "title": "Identidade temporária de entrega"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/iac-plan-apply/light/architecture.drawio",
+      "title": "Plano de infraestrutura revisado"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/immutable-promotion/light/architecture.drawio",
+      "title": "Promover o mesmo artefato"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/gitops-reconciliation/light/architecture.drawio",
+      "title": "Reconciliação contínua GitOps"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/blue-green-release/light/architecture.drawio",
+      "title": "Blue-green com troca validada"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/canary-analysis/light/architecture.drawio",
+      "title": "Canary com análise explícita"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/feature-flag-release/light/architecture.drawio",
+      "title": "Separar implantação e exposição"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/expand-contract-schema/light/architecture.drawio",
+      "title": "Expandir, migrar e contrair"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/ephemeral-preview/light/architecture.drawio",
+      "title": "Ambientes de prévia limitados"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "pt",
+      "theme": "light",
+      "path": "../../samples/pt/devops/release-recovery/light/architecture.drawio",
+      "title": "Recuperação de entrega auditada"
+    },
+    {
+      "type": "reviewed-merge",
+      "view": "source",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/reviewed-merge/dark/architecture.drawio",
+      "title": "Integração com revisão"
+    },
+    {
+      "type": "untrusted-ci",
+      "view": "source",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/untrusted-ci/dark/architecture.drawio",
+      "title": "Validação de alterações não confiáveis"
+    },
+    {
+      "type": "dependency-control",
+      "view": "source",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/dependency-control/dark/architecture.drawio",
+      "title": "Entradas de dependências controladas"
+    },
+    {
+      "type": "reusable-workflows",
+      "view": "source",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/reusable-workflows/dark/architecture.drawio",
+      "title": "Fluxos reutilizáveis fixados"
+    },
+    {
+      "type": "build-test-package",
+      "view": "build",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/build-test-package/dark/architecture.drawio",
+      "title": "Compilar, testar e empacotar uma vez"
+    },
+    {
+      "type": "artifact-attestation",
+      "view": "build",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/artifact-attestation/dark/architecture.drawio",
+      "title": "Verificação de proveniência"
+    },
+    {
+      "type": "oidc-delivery",
+      "view": "build",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/oidc-delivery/dark/architecture.drawio",
+      "title": "Identidade temporária de entrega"
+    },
+    {
+      "type": "iac-plan-apply",
+      "view": "build",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/iac-plan-apply/dark/architecture.drawio",
+      "title": "Plano de infraestrutura revisado"
+    },
+    {
+      "type": "immutable-promotion",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/immutable-promotion/dark/architecture.drawio",
+      "title": "Promover o mesmo artefato"
+    },
+    {
+      "type": "gitops-reconciliation",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/gitops-reconciliation/dark/architecture.drawio",
+      "title": "Reconciliação contínua GitOps"
+    },
+    {
+      "type": "blue-green-release",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/blue-green-release/dark/architecture.drawio",
+      "title": "Blue-green com troca validada"
+    },
+    {
+      "type": "canary-analysis",
+      "view": "delivery",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/canary-analysis/dark/architecture.drawio",
+      "title": "Canary com análise explícita"
+    },
+    {
+      "type": "feature-flag-release",
+      "view": "operations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/feature-flag-release/dark/architecture.drawio",
+      "title": "Separar implantação e exposição"
+    },
+    {
+      "type": "expand-contract-schema",
+      "view": "operations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/expand-contract-schema/dark/architecture.drawio",
+      "title": "Expandir, migrar e contrair"
+    },
+    {
+      "type": "ephemeral-preview",
+      "view": "operations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/ephemeral-preview/dark/architecture.drawio",
+      "title": "Ambientes de prévia limitados"
+    },
+    {
+      "type": "release-recovery",
+      "view": "operations",
+      "language": "pt",
+      "theme": "dark",
+      "path": "../../samples/pt/devops/release-recovery/dark/architecture.drawio",
+      "title": "Recuperação de entrega auditada"
+    }
+  ]
+}

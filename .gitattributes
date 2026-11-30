@@ -29,3 +29,9 @@ src/Matios.Architecture.Kit.Data/** text=auto eol=lf
 samples/*/data/** text=auto eol=lf
 docs/modules/data-coverage.md text eol=lf
 docs/modules/data-validation.md text eol=lf
+
+# DevOps generated sources, previews and packaged evidence.
+src/Matios.Architecture.Kit.DevOps/** text=auto eol=lf
+samples/*/devops/** text=auto eol=lf
+docs/modules/devops-coverage.md text eol=lf
+docs/modules/devops-validation.md text eol=lf

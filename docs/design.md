@@ -71,3 +71,11 @@ native crow's-foot markers without decorative substitutes. Batch, stream,
 change, metadata, query and policy edges retain distinct contracts. Field text
 and ornaments are non-connectable; relationships attach to semantic parents.
 See the [Data guide](modules/data-coverage.md) for keys, grains and flow semantics.
+
+## DevOps extension
+
+The optional [DevOps vocabulary](modules/devops-coverage.md) covers reviewed source,
+isolated builds, artifact identity, delivery and recovery. It preserves native
+Signature cards/scopes, inline glyphs, bendable edges and fixed page colors.
+Its 96 examples live in the DevOps group under each language; no runtime plugin
+or external palette dependency is introduced.

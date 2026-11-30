@@ -1,12 +1,12 @@
 # Samples
 
-All examples live here, organized first by language and then by seven groups.
+All examples live here, organized first by language and then by eight groups.
 
-| Language | Base | UML2 | BPMN | Security | Cloud | AI | Data |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| English | [22 examples](en/base/README.md) | [32 examples](en/uml2/README.md) | [32 examples](en/bpmn/README.md) | [32 examples](en/security/README.md) | [32 examples](en/cloud/README.md) | [32 examples](en/ai/README.md) | [32 examples](en/data/README.md) |
-| Spanish | [22 examples](es/base/README.md) | [32 examples](es/uml2/README.md) | [32 examples](es/bpmn/README.md) | [32 examples](es/security/README.md) | [32 examples](es/cloud/README.md) | [32 examples](es/ai/README.md) | [32 examples](es/data/README.md) |
-| Portuguese | [22 examples](pt/base/README.md) | [32 examples](pt/uml2/README.md) | [32 examples](pt/bpmn/README.md) | [32 examples](pt/security/README.md) | [32 examples](pt/cloud/README.md) | [32 examples](pt/ai/README.md) | [32 examples](pt/data/README.md) |
+| Language | Base | UML2 | BPMN | Security | Cloud | AI | Data | DevOps |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| English | [22 examples](en/base/README.md) | [32 examples](en/uml2/README.md) | [32 examples](en/bpmn/README.md) | [32 examples](en/security/README.md) | [32 examples](en/cloud/README.md) | [32 examples](en/ai/README.md) | [32 examples](en/data/README.md) | [32 examples](en/devops/README.md) |
+| Spanish | [22 examples](es/base/README.md) | [32 examples](es/uml2/README.md) | [32 examples](es/bpmn/README.md) | [32 examples](es/security/README.md) | [32 examples](es/cloud/README.md) | [32 examples](es/ai/README.md) | [32 examples](es/data/README.md) | [32 examples](es/devops/README.md) |
+| Portuguese | [22 examples](pt/base/README.md) | [32 examples](pt/uml2/README.md) | [32 examples](pt/bpmn/README.md) | [32 examples](pt/security/README.md) | [32 examples](pt/cloud/README.md) | [32 examples](pt/ai/README.md) | [32 examples](pt/data/README.md) | [32 examples](pt/devops/README.md) |
 
 ## Folder layout
 
@@ -23,11 +23,12 @@ samples/
     cloud/<scenario>/<light|dark>/
     ai/<scenario>/<light|dark>/
     data/<scenario>/<light|dark>/
+    devops/<scenario>/<light|dark>/
 ```
 
 Each theme folder contains `architecture.drawio`, an identical XML counterpart,
-a vector SVG preview and a high-density PNG preview. There are 214 editable
-examples per language, 642 in total. Base includes seven Core scenarios, seven
+a vector SVG preview and a high-density PNG preview. There are 246 editable
+examples per language, 738 in total. Base includes seven Core scenarios, seven
 C4 scenarios in both themes, and one connector scenario. Each additional group
 has 16 scenarios in both themes.
 
@@ -46,7 +47,7 @@ unchanged, and the original base installer is preserved.
 
 The [base catalog](index.json) preserves legacy sample slugs and records each
 new path relative to its language folder. The additional groups use their module
-manifests. The seven-group inventory is validated against both sources.
+manifests. The eight-group inventory is validated against both sources.
 
 ## Maintaining previews and indexes
 
@@ -73,3 +74,8 @@ Rebuilding navigation does not require re-exporting images.
 Each optional preview ZIP contains its module directory and its own centralized
 sample folders. Extract the whole archive and retain the relative layout so its
 gallery, documentation and editable examples remain linked.
+
+## DevOps
+
+Source, build, delivery and operations: 16 scenarios in both themes per language.
+[English](en/devops/README.md) · [Spanish](es/devops/README.md) · [Portuguese](pt/devops/README.md).

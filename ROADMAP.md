@@ -13,7 +13,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 | Cloud | Foundations, compute, data and hybrid resilience; 16 scenarios | Local coverage complete; editor acceptance pending |
 | AI | Inference, retrieval, agents/tools and assurance; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Data | Modeling, movement, platforms and governance; 16 scenarios | Local coverage complete; editor acceptance pending |
-| DevOps | CI/CD, GitOps, repositories and deployments | Planned |
+| DevOps | Source, build, delivery and operations; 16 scenarios | Local coverage complete; editor acceptance pending |
 | Integration | ESB, adapters, brokers and integration patterns | Planned |
 | Observability | Metrics, logs, tracing, alerts and continuity | Planned |
 
@@ -47,6 +47,8 @@ defines deliverables and dependencies without committing release dates.
 | AI-ACCEPTANCE | Interactive acceptance | Import palette, move native scopes, bend/reconnect arrows, switch language and save/reopen on Desktop/web |
 | DATA | Delivered locally: 154 palette entries and 96 examples | Native field rows, cardinalities, pipeline and governance checks; official exports and deterministic packaging |
 | DATA-ACCEPTANCE | Interactive acceptance | Import palette, edit field rows, move scopes, bend/reconnect cardinalities, switch language and save/reopen on Desktop/web |
+| DEVOPS | Delivered locally: 148 palette entries and 96 examples | Trust boundaries, artifact identity, progressive delivery and fixed themes |
+| DEVOPS-ACCEPTANCE | Interactive acceptance | Import palette, edit native objects, bend/reconnect arrows, switch languages and save/reopen in Desktop/web |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;
@@ -59,7 +61,7 @@ EXAMPLES delivers diagrams, documentation, exports and acceptance evidence.
 | CLOUD (delivered locally) | [Coverage guide](docs/modules/cloud-coverage.md): four architecture views | 53 shape kinds, ten connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/cloud-validation.md) |
 | AI (delivered locally) | [Coverage guide](docs/modules/ai-coverage.md): four architecture views | 59 shape kinds, 12 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/ai-validation.md) |
 | DATA (delivered locally) | [Coverage guide](docs/modules/data-coverage.md): four architecture views | 63 shape kinds, 14 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/data-validation.md) |
-| DEVOPS | Build, artifact and deployment lifecycle | Repositories, jobs, approvals, registries and deployment targets | CI/CD, GitOps reconciliation and progressive rollout |
+| DEVOPS (delivered locally) | [Coverage guide](docs/modules/devops-coverage.md): four lifecycle views | 61 shape kinds, 13 connector kinds, two themes | 16 scenarios, three languages; [validation and editor acceptance](docs/modules/devops-validation.md) |
 | INTEGRATION | Messaging, routing, retries and consistency | Adapters, brokers, queues, routing, DLQ and saga steps | Event delivery, retry/DLQ and orchestrated saga |
 | OBSERVABILITY | Signals, collection, service objectives and response | Logs, metrics, traces, collectors, dashboards and alerts | Telemetry pipeline, SLO alert and incident response |
 

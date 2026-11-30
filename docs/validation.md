@@ -66,8 +66,9 @@ The full unittest discovery also runs the optional module checks. See
 [BPMN evidence](modules/bpmn-validation.md),
 [Security evidence](modules/security-validation.md),
 [Cloud evidence](modules/cloud-validation.md),
-[AI evidence](modules/ai-validation.md) and
-[Data evidence](modules/data-validation.md) for their inventories, deterministic
+[AI evidence](modules/ai-validation.md),
+[Data evidence](modules/data-validation.md) and
+[DevOps evidence](modules/devops-validation.md) for their inventories, deterministic
 generation, official export review, package checks and separate manual acceptance
 matrices. The base validator above continues to check the preserved Core/C4 kit.
 
