@@ -206,6 +206,160 @@
                   "xml": "dVNNc4MgFPw1HDOj0I/0GM3HodNTDj12UInSIDhIqvbXF/AZZWo88XbXN++xCyJp3Z80baoPVTCBcJTR/FpqdZMFInuEMcLk6D9/jhpaspGIRqDUHJTxDJz5L6hikOVKSpabQEm1Vl0bQDU1VdC+rWihugVEDoikWikznuo+ZcLNPU0B/yF8fCCIp0U0k2b9H5V9u1nnf261wBupDBuFgmb2rjyTqrp2fWb8i8nHVHunLEM1V0u2MUsWpQTt4n+STaYfqsKFlxvC0q0ZBBhTmdqtECGSdBU37NzQ3FGdDYPFLkqaI625GCy205wKAMFaHEGdKqHGiUi8xbsn7HAuxAKH/JCkNVpd2YLBzy/kkNyZT154+12P1s7DZWmr7WpHsn9b65jGr0m8Xe9Y0caN7n205biIF1PBS+eaYBcT7unp8fJ+mDasD+7T5uKdTy9lyge4cGLWIKMHK+uDmA1B1cGEtiIRYBXjZTU5RwCkkJ3y3jfIrD2A81MJKZ7K+c146eLRk8Mf"
                 },
                 {
+                  "id": "uml2-object-light",
+                  "title": "order : Order / pedido : Pedido [light]",
+                  "w": 346,
+                  "h": 206,
+                  "xml": "7Zpfc6IwEMA/DY8yJAGkj/7Bzs3NzXWmD/d4EyWFXANxQqx6n/4CBjQDPdFqdao+dMhms2azv2yWVAuN0tWjwPPkB48Is6AzxbPXWPBFFllobEFoQTQpP+WzM8cx2XQ4G0EsqNYEW8Ez/au1gFab8SwjM2loYiH4MjdEKZaJYT5PcMSXOyIUWmgkOJebp3Q1IqyYdzULPc6Ck3cUQOWIIJnsOGaRMtjj0z+FB43R2mAu10w7nciUqSfHQsNlQiV5nuNZ0bVUC61kLzyTE5xStlaygaCYaaFeNujo9ogzLkqTCARw4MJCThnbkevYoGEuBX8lOz3Q81E4rHt+0ahc2sJGruZDs1i1gkMs9h88MPKLniooQDU23r8RIcnKWBC1aN9phdHu4r1htiAVXbBa8kfCUyLFWimsjLCsjdZS+6FayNWyhNA40dGAjhZiTVZc2zVirB50mPeGvJcQHBHRjHwDi6/CQBiGwWTQsJjxTM1tqPcynpa+Op0ZiMiMCywpz1o5qJOENmzs+DY+oMEHbPKB/CYfQXByPASm7Ibg2KaBa4ZjX/LwPid1THEUk15E5up774i8h0hZb5BInyhYzCovim/ixTfJwk/3cjiBvpls3AZQbYeRey6gBE1vCKd3LB6H03/KmsasLsSab7LmXJY1muVE3oufg2kDweUqI2dftkKwSVAlOzlB+Tqd8pspkTQoHenpmo6AfUGcfNsECgFbFUs7H9QADDp2S5ICfds/W40lVR3ec+5l1rW9pjXo8SoI9vNie+fFBdxxuXZc3JqMHVyAY7sXwAXecbl6XNw2XJDtGwcW+Bx45HpOvjIyKtTygPJnZ6JldYwZjTPVYORFGrZbvKhx7MYZw1PCGoipdxmJsxk5CrW+eeEYNM8wr6WqhkcVPBUdrVRlONUebLzc3LCL8o5ardxA/f0p6hvrUuc3ybqp6VnOSUQjXus96eZWcS47K/amYo+uuZHuW6Vlonu3yrNeGPeYLfKxnYD8blvBO+qKQjU1AB2u4heM3NARPR6FKBxf+xHtGbA8tP2jpuU2Hpw8beaMy7yRN5VmEUT16KigFdkagc2LOZaLvO57Gnwbt+XTY4fnHxpeZd+jh9c5+UAL90z98aKmdnXEs5yzgvCzZ2wQGJsQOM2UjZyWN6rAPUHKVs3tLzZK1Z2fnKDwHw=="
+                },
+                {
+                  "id": "uml2-structured-classifier-light",
+                  "title": "Structured classifier / Clasificador estructurado / Classificador estruturado [light]",
+                  "w": 446,
+                  "h": 306,
+                  "xml": "7ZlPl5sgEMA/jcf4+KMmPW7SZA99PeXQYx8qq3RR8pBskn76omIiq7sxu22y28QTDOM4wI9hEAfPsu29JKv0u4gpdxAISfSYSLHOYwd/dRByEF5UT1UGK5LQugHUgkQyowkPgiX7bbSgUYtEntNIWZpESrEpLFFGVGqZL1ISi01LhOcOnkkhVF3KtjPKS78bL8x7Dlq8oACbjkiaq4HvrDOORoWS60itJY1HESdFwR4YlV1jxn6hdtyMQaoyrkvAwdNNyhRdrkhUNm30uGvZg8jVgmSM77TsTjLCjdCMIgKmPhNcyMokhhN056FSzjhvyc1U4al2VjzSVgvyAzyf7lt+sLga6dJGof1heaJrk1Msjr/4cBaULc0cQV2pe/9EpaJba0D0GH5jDVWvjOUT4WvasIeaCbmnIqNK7rTC1pq0nVXbmG7pmucZWUpZkprJwcAIieEu2du1CNAFA8GpQIxSSuI+Lo4x9L8AM5/PJ4u7jsVc5Nq3qYkDJKz6CgYDE9NISKKYyHsp2QcYY9iKFn30IIse1KUHB116xsG/hkcSxq8XnUNE+cjoHAs8/kXCTkjihI5iutJu3AAaCFCV59DYbF1ERk0vyi+J8kuq7Kd3Odjg2A5UXjdS9Wxz3plwkyy7XthesPg22F7JrjpeXYjEwCYRfCgSWV5QdUu63ssinFwuIwPHIh1GPTsrOg9fxS4LxbWmZgajgWwNDWXQvSBsgWvjhqGLQPvBHfwQcHsCHBy7wblyO6VPByNwS+8++NGyw5bfIHKcJtc/K0zwBtMng8nbc9OCCQLXuzxM6AbTZ4PJ64MJu4G1FcK/hpYIf5WXAIPQyklGa2uchJTX+su9atn7ZzBVej9pPlzVOD/Trbox0r+xdTugjUO63lZfqYN6R79PfRTKQW/Yy+4q1o/mXp2QZT53lHCWlPPM6YOybDe9WJqBGX4lUVP2lmU1tn8mw+7fZOz3HF38Nx2NddWsoqZ6uAyrVFu3eXj+Bw=="
+                },
+                {
+                  "id": "uml2-part-light",
+                  "title": "part : Type / parte : Tipo [light]",
+                  "w": 296,
+                  "h": 106,
+                  "xml": "7Zlfc6IwEMA/DY8y+YNoH9VqH27uqTdzjzdBUsg1ECbEqvfpL2BQUmhFR6tT9cEhm82S3f0lLMHBk2T1JEkW/xQh5Q4CAZm/RlIs0tDBjw5CDsKz8ldeg4xEdNMBNoJIMqMJd4Jn9s9oQaM2F2lK58rSJFKKZW6JEqJiy3wek1AsayI8dfBECqE2V8lqQnkx72oWZpyDZh8owMoRSVPVccwi4ainR6jmWGMuV2tuXI5VwvUVcPB4GTNFnzMyL7qWOsxa9iJSNSMJ42stG0lGuBGaoCFg2hPBhSxNYjhEIw8VcsZ5TW4yg8e5kuKV1npQ38fT8bbnNwvLwBY2cj0flka6NTzE4uChDyd+0VOlBOrGxvs3KhVdWQHRIfvBKoh2oXsjfEErslAV7icqEqrkWiusrJSsrdbSeKFb6MHIYsqiuMoFMEJiqIq2dq386guT4j3p7sWUhFQ2s/4OiO+S/el0OpyNGhZTkeq5jc0aJkHpK+ic/ZDOhSSKibSVge3mYAxbK72NDWSxgZpsDP0mGwP/xGhIwvjNgLFb/NcMxr5No/8VW0ZAwoj2Qprpu97xaMejrC9oaJ4hRM4rL4o7ieJOqvDTuxxKcGBvMl4DJq/lAeSdBybJkptB6QOLx6H0SRHTmNWFOPNtzsAlOWNpTtW92DmQNDi8XCUE9u1SGDXpqWQnpidfJ4G4kZLIQNKRnK7bEHQviJLv2jBh6CJQ/+FmoQ3ctrewgeufqaZSuubugXtZdV2vYw1y+hUA+1lx++dEBd5RuW5UvC0VNVQgcL0vRwXdUblyVLw2VLDrWw8peDJwRPC3OLBuAyclCd0M5iSgvH7GqQM20v+/1lld4w9NuyjlOyW602KZqGtlqptWL5CfKdqL4ztir3FVB5Rt7ydKOIuKrHH6oizblRfPJjDdj8E3tByzGgb2mSdsOfQELZV+/6j3RN008FfN3feWUrX2wQhP/wM="
+                },
+                {
+                  "id": "uml2-interaction-use-light",
+                  "title": "Interaction / Interacción / Interação [light]",
+                  "w": 326,
+                  "h": 126,
+                  "xml": "7ZhBs9ogEIB/TY46CRiNR7X6ptPpyUOPHZJgQh+BDMGn9tcXImgw6jN2Xm3HenDYZdksy8cS4sFZsX0RqMy/8hRTD/gxSl4zwdcs9eAnDwAPwEX9q9t+iTK87/D3ikwQYxkcFUvy01gFxizhjOFEOpZICL6pHFWBZO64r3KU8k1DBecenAnO5b5VbGeY6rhtFGacBxYXDAI7EYGZvHHMuqCgR5jEAiWScNZbV7jtxniu5I6a2eeyoKrle3C6yYnEyxIlumujMq50K87kAhWE7pRuIgiiRmnyB3wjzzjlonYJgwhMBkDrCaUNvVkkOK2k4K+40QPCIZxPDz3fSFrnWPuoVDyEZUqKungcjcNgNtQ9OSp1oCo/C4EKfOKEcaZV+7S8YSHx1smUGvaFWNDOpvcN0TW2IAK7Oi+YF1iKnTLYOiu4c6SNmamSoNXlmGS5XS+rRAbC7ODXwUE1DBG309HjpRKlSkMLk8sw/bPkqIWV59fe9WmUjUADPRxRkjElULySjm87i6VJTNCe1YHF2yijKNZl7oQtgVdOmUIxxac15xx2gcvdoMXdOGxjB6KPoy5GaYZ7KS5VAM8A3onHY2E6h527uDrQ+pzDqSELicTOQj+J6ydJPc+BfzNfKU642vcqu2cLWHfCxg5h4bhd2oZtxKzu4xATpHhGwC54vA+wK+dqK6oH0Re59IV/CX2EVVg+I3/z+TxaTH6fv/rYfQxTdtjlimYPyD97aFa7Iub06aC69p7WoZ6FHepZ0H8gfaO++842DPt+1EIwiPrnLgxhPxrcwyGPf+jL7zscMn2Dqv3s31Jry89Ho0bfd8yud1dOd0K8GfSm0LEpZdNGG0xG9T/krlkvFlct3a32/6pz4apTB9rpqtP5StNxMwzd430wapdiCNrbYHjXtVmJZhtY8fgVpzZtfIaC818="
+                },
+                {
+                  "id": "uml2-timing-lifeline-light",
+                  "title": "order : Order / pedido : Pedido [light]",
+                  "w": 566,
+                  "h": 256,
+                  "xml": "7ZpLc9owEIB/DUcYS7INPQKFTKbtNNMceuwIrBg1ssXIIkB/fWUjP2SZ4NACecAhY61Wy2r3k7wo6qBxtLkReLn4xgPCOtCZ4fljKPgqDjrocwfCDkTT7JM9O0sckl2HsxOEgmpNUAru6R+tBbTanMcxmUtDEwvB14khirBcGOaTBQ74uiJCkw4aC87l7inajAlL/c690OM6cLpHAeQTESSWLcesIga7kkY0DruMPhBGY2Kb0ZYTuWV69gsZMfXkdNBovaCS3C/xPO1aq4gr2QOP5RRHlG2VbCgoZlqo4wcd3R5zxkVmEoEBHLowlVPGKnKdJDRKpOCPpNIDPR9NRkXPTxpkMU5tJMofNSfVGrzEYv+TB8Z+2pNnB6jGbvZPREiyMQKioveF5jw1RvEJsxXJeYN5Em4Ij4gUW6WwMRK1NVprPSHV8nwtWxAaLnRaoKeFWLMWFnaNrKsHnfj2EHQXBAdE2CzsJ+a94DGZTAbToWUx5mqiaKTXO55lc3Va4xGQORdYUh43klFsJNqwsSs0EQMNYqBNjOfbxPT90wEjMGUfEZdyz3jNuBzcYM68vcxwEJJuQJbKgSs0B6HJ6hYS6BcSFvN8Fuk38fSbZDpP93KAgb65IbkWYm7DK8w9OWKCRh8RsD0WjwPsmTrJ8upC9Pkmfc4roY/GCZHXIup4/sDgchWWc2hHQ9BmKpedjqlkG834xyu1NDoteWq7ZYHeBQHzeyZiCPSgU/0gCzno9Bo2MtDv+aev1aSq8LvOtVx7tT8JLZ68HIvDBPW8MwEErgC9GYDcgpUKQMDpuZcECF4BejsAuU0AoZ5vvObAf8OJz36nh/EHcIpxpPFgeEbYTpOL7LxTBW+o/n4XxelnpvOLxO3UtLtLEtCAF3p3ulkqLmVrxe5MHNA1l9I7XxmKaPmC2rDuKGY0THPJyIM0bOezuNeBaX/0v6PomAXTN49xgX2O6/YbfmQcdzKnmnp9vGCtCPV/gK21WH7UpMXysDu0i19pIhsXwJ1QMd9HfNl5RbwV4tnv5WcRPzXSygMDacezXwCgoQJF52OaBsze/29NYUG0Jdf+3cZ4LulTI9Oqz+4qoK70Xql+o1QPnDNS3a5IliJN/j/XxkSV2vkrUGeiPJxzWlCVJWsfVRY9HvTd/rCRnixbo+LaRjOMWMhhet2i9JbE+TUN4OYqVYHqr41oe1iECtDSIB28ClBJyMF7AIKwdFMwjTZBo4fecRrLCp6uWXeDT7XyOeErMSd6VO1OSM2Wh7xaUVJjWAU0JLLJloor3lY0l6lOst/tYnnU3d7vnTXEuuSiHnZ+lCurCPSexVZeu9mpl/eG0OQv"
+                },
+                {
+                  "id": "uml2-stereotype-light",
+                  "title": "Service / Servicio / Serviço [light]",
+                  "w": 346,
+                  "h": 206,
+                  "xml": "7ZpBd6IwEIB/DUd5JAGkR6XYw749edjjvihZyDYQX4hV99dvwGBJwUq11rbKicyEITP5MhmDFgqz9YPAi/QnjwmzoDPD88dE8GUeW+jegtCCaFJd1b2zwAnZKpytIBFU9wTPgin9p3sB3W3O85zMpdETC8FXhSHKsEwN80WKY75qiFBkoVBwLrd32TokrBx3PQr9nAUnezqA2hFBctnzmWXG4KCQRBAuNwvStqCNFnLDtOOpzJi6cyw0XqVUkukCz0vVSgVbyf7wXE5wRtlGyUaCYqaFOnTQ0e2QMy4qkwgEcOTCUk4Za8j1/KBxIQV/JA0N9HwUjXeaXzSuwlvaKNR4aJ6oVvAWi8M7D4R+qaknBqjG1vsnIiRZGwFRgftBa5ReBvAJsyWpKYN16B8Iz4gUG9VhbUzPxmittC+qhVwtSwlNUj0j0NFCrAlLdnaNuVY3erp7Tf0gJTgmok1AJyLfhYcoioLJqGUx57ka21ivbTyrfHV68xCTORdYUp538rBLGtqwkQG6OIEGJ7DNCfLbnATBWTARmLIrg+Q5NXxmSA4lE+/jUskMxwkZxGSh3n1D5TVUqnqExHq3wWJee1G+iZdvkqWf7uWwAkMz+bgtsLo2KfecYAmaXRlWeyweh9UrpU9rVBdizjeZcy7PHM0LIm/F0VHUgeBylZNzKHsh2Caplp2FpGKTzfhVlVAamJ4U9U1PwL4gVr5tgoWArYqpxoVaoEHH7khaYGj7Z63BpKrXB86tDPuMP+taFHk1DIe5sb3zYwNu2HwFbNwdIQ1sgGO7F8IG3rD5Eti4Xdgg2zc2MvBxEHWfQH8vdNSUyzeUR42BVlU0ZjTJVYORP9Kw3eHFDst+vDE8I6yNWgit0bgRftUej48CcGgeYwbtnc7rqMXhUeURn/0tP8rsZy3HmUZp63fVaUrEE5035b9Jvl9VNFWUN3UL2dBZIbJGwxf6wUx0dzHXym0ltFdCNdCDK2GqAwOOWQGnoY38fmx7R51YqKbGu+eJ/ZKRK9uR78MIRfeffUf2DGjuur7rdBzag7Pkw4JxWbQSIl/l6pMgGinpVIoy3GU6RqCMmYpWUYbC0LYT5ykmipNN1Hn4JBO7VH2ElVs2f5+6ZudqyPOCs5L+s2d1EBgLFDjttI6cjh9ZgfsOaV01n/8MUnVt/JsFRf8B"
+                },
+                {
+                  "id": "uml2-metaclass-light",
+                  "title": "Component [light]",
+                  "w": 346,
+                  "h": 166,
+                  "xml": "7ZnNl5owEMD/Go7ySAJIj0J1D3097aHHvgAppBsIL2RX7V/fgEFJYZW1z3U/9MR8OGRmfgmjWCgqNncCV/l3nhJmQSfGyUMm+GOZWuirBaEF0ar9tNdOhTOyMzg7RSao9gQHxT39o72Adkt4WZJEGp5YCL6uDVWBZW6Er3Oc8nVPhZYWigTncndVbCLCmnV3q9Dfs+DqGQfQJSJIKSd+57FgcFYQiROG63oYQMes5ZbpvHNZMHXlWChc51SS+wonjWmtaq10v3gpV7igbKt0C0Ex00pdOehoOeKMizYkAgFcuLDRU8Z6et0eFNZS8AfSs0DPR8twb/lB07a6TYxarYeWmZKCl0Scf/FA5DeWri9ACbvsn4iQZGMURNXtG+1I+qd+T5g9ko4x2BX+jnDlJ7bKYWM0Z2tIa52KkpCrdTmhWd41xNdKrPnK9nGNTqsL3ewpjZ/lBKdEDPs/xsdHgWG5XAarxSBiyUu1tlDvaxy3uTqTYUhJwgWWlJejNOwPDB3Y2P1jlECDEjikBPlDSoLgEpAITNnnQuRwKrxlRE4dJN6rHSMxTjMyS0mlbn0D5Qgo7RxCUv2YwSLpsmjuxJs7ySZP93pQgbl58LgDrMYeT+4FsRK0+FxQPRPxPKiOTDyDVV2JON8kzrk6cbSsibwNRecwB4LrTUzOqZMLwSFHne4SHNXbIuafaXTSuExkaOrRBOwrQuXbJlYI2NDpf9AAM+jYY7/g5rZ/ydlLqil95tzGrzf4U27AkNehcJoa27s4NOAGzTuAxt3z0YMGOLZ7HWjgDZr3AI07Bg2yfeMRBl4NIbmtyAcHRzVcvmAs6i20nZ0xo1mpBEZ+SSP2SBZ7KKfRxnBM2BC0CFqL8FB9JYbhWfTNzf8sg+EjzhsZwOFZUxGPfzdvX54FrcSFBm2XdesT8aJSVS9lz/KTlMeM9RFjJY8aZ7EYsZvb5LYLBrugXejJXXCvCwPOof//uEb+NLC9s/6hUKJmuxMP7wZb197LTbT8Cw=="
+                },
+                {
+                  "id": "uml2-profile-light",
+                  "title": "ServiceProfile [light]",
+                  "w": 446,
+                  "h": 306,
+                  "xml": "7Zlfk5owEMA/DY8yJOGPfRSr15lOZzrjQx87QSKkFwgTcqf20zdA8EjB4tlanTt9ym6WZbP5ZVnBQvNs9yBwkX7hMWEWdCK8fkwEf8pjC320ILQgWta/euwUOCHNhNMoEkG1JXhRrOhPbQW02ZrnOVlLwxILwbelocqwTA33ZYpjvu2o0MJCc8G5bEbZbk5YFXcbhb7OgssjBqBdiCC5PPGap4zBSSH4hjLSv1x7LOWe6VWnMmNq5Fgo3KZUklWB19XUVmVa6TY8l0ucUbZXupmgmGmlzht0tDznjIvaJQJTOHNhpaeMdfR6c1BYSsEfSWcGej5ahIeZbzSuc1v5KFU8NE+UNH2Nx+CDB+Z+NZPiogp0w1lM1GQocdT6B8BpFJ8ITdIqRXDaXNJsJFBCk7BnIiTZGTlUif5MW/SMhD9j9kRaJGG7Tw+EZ0SKvTLYGXu5N6Stjk1Jrqt1aRueEpGjlVjjmBz8GmCogWZjnJNJSnCVnB4ufZjeCjmLxWK6nPU85jxXsYW6BOCoXqtzMgYxWXOBJeX5IAmH2qIdG4ViiBBoEIJgHxHk9xEJ/H9PiMCUvSc+XurHLfNhVhDULyFenw4YXKCARDhOyCQmhbrxnZKjlNTNCon1owWLdbuK6k68upOs1ulejygQGEh5br/kDDyU3IshJWj2noA64vE8oP7QFPWiuhJtvkmbc2XaaF4SeW+DXs8bmF6vR3LGKlbbNxltNLwUQ+U+i/j76ZU0Kifyc2pJAvYVgfJtEykf2P3OGzr2QGkCge1frruSqgmfOPcG6+b+pvWI8VoMxomxvQsDA+7A3DwwwYGNDjDAsd1rAAPvwNw+MO4QMMj2ne4P/Cd85L4gbxoatdnyFY1PJ9C6M8aMJrkSGNlIw/fAKg5AnkYawxFhfcjm0JqFbe6VEIZncRf89gZy2m+uvYHuGp7VBPHoR/Xd5QhjOc40Rc2Sa4sVEc90Tb52Iaunv5N81KIcsyjkuMUkEseMzINzPxlkINDRk7HSiQHnnIi/o933T6PdO+t9hBI18K348qmwNu1860SLXw=="
+                },
+                {
+                  "id": "uml2-composite-state-light",
+                  "title": "Composite state / Estado compuesto / Estado composto [light]",
+                  "w": 446,
+                  "h": 326,
+                  "xml": "7ZnNl5owEMD/Go7y8oFoj2pxD3097aHHvgBZSDcQXoir9q9vwMCSBbvoq3U/9JSZDONk8sswgINX2e5OkiL9LmLKHQRCEj0mUmzy2MFfHYQchNf1rx6DgiT0MAEOikQyYwmfFffst7GCxiwSeU4jZVkSKcW2tFQZUanlvkxJLLYdFQ4cvJJCqMMo260or+JuojDXOWh9xAA2C5E0VyOv2WQcTSKRFaJkik5KRRTtuzGeS7XnZvWpyrgeAQcvt6m+8r4gUTW11RnXugeRqzXJGN9r3UIywo3S5A8BI68EF7J2ieEcLTxU6RnnHb3ZJLwslRSPtDODpj4Olu3MDxbXOa58lDoelidamp/icfZlCle+nqk5oVWSoJZIWAq+UXQhI7OAWvssVZe0G1rNHRL2RKWiOyuHOuHfWIPgYOKfCN/QBlHU7NsdFRlVcq8Ndtbe7i1pa3KgJc8zupSyJDU7iRtDYvBMWr8WKHpgWBnPzSSlJKayj89xyD4KUUEQzNeLnsdc5Dq2pSkRJKzXCk7HyxtNVEwjIYliIh+EqS1XJhar9gxBhizIUB8y7Pchm/mXY0wSxj8jYW1lGknYW8AFDhSlgZIELliSQhIndBLTQgdwo+bUutRWoGrPl6L6J1Wt07seYXBmVySvj9jAbc+7OGKSZZ8RsCMezwPseDvWj+pK9Pk2feCN0Mfykqpb43U+f3B+vXsmeK2iYTTUyF+aqXKfheLz9VoGnZE8jS1Z0L0iYL5rI4ahi0D3h3vIIeAOFDI4c/3L92pKt/gTcGvX3myT3+Np2mDxOkHu9D8BBG8AvRuAvJaVDkAQuN41AUI3gN4PQN4QQNj1rdsc/Gc4ifBX9c7/FZxykhk8OAkpP1iuGqOamhag2uInzccYmVADPROLOntZsaGlEl2rQg1YiZ7RJJR/sbPPzgc/ChphdUIz+DJQwllSbR+nD8ry3azi3iRm/PeBAzbnnJDZizdx/Te3eDrwVDE960lVi+ZANOLzZ6zatPMdDgd/AA=="
+                },
+                {
+                  "id": "uml2-state-region-light",
+                  "title": "Region / Región / Região [light]",
+                  "w": 406,
+                  "h": 246,
+                  "xml": "1VTLbsIwEPwaH5ESG1KukEIPVS/tocfKgSVxcezIMQ3062snG4h5VKi3+uSdWY/2MTJhabl/MrwqXvQaJKFRxlfb3OidWhP2SCgllC3b096jiufQEVEH5EZgZnwC3sQ3ZsWYttJKwcoGmdwY3dQBVHJbBPJ1wde6GUBsQVhqtLbdrdynIH3dfRX4jtDljYS4b8SAsne+2ZWSjmrLLYwM5EKrSw2Ure1BYuuFLaW7RYTNm0JYeKv4ylONG7fDNlrZJS+FPDhsZgSXCOLwaIRxqqU2rSSLp3Q2ph4XUg5w3BCb19boLQwYOknYYn5k3sW6HbDXqF09QuUumrrI79yX1bXxBcbCPujMzeBZ9K64nMUXlzvoLUP7OT6BLsGag0vYB7M+BFGDZbloHCFWgMgLHK5D0TJol/yoGyzOXXB3baizT++5X/Y4UryETkTyDGSX9jroq4U/QN1k6hNDUkbmLKArG9IzpkN6lJmrGaERh067YcZ/6zxnNHsmrLSCC00EB4XG/jmXIvfbkbCxgfaVLiY0GT/M7nZ5Z4nh/8UzCeef0TWXxzSweXJhc/aQXLF58heXuxCN3oen77FNHfzvbPED"
+                },
+                {
+                  "id": "uml2-shallow-history-light",
+                  "title": "Shallow history / Historia superficial / Histórico superficial [light]",
+                  "w": 58,
+                  "h": 58,
+                  "xml": "lVNNb4MwDP01OVaCZO26Y8vaTZp26mHnDDISNcEoSQvs1y+Aack+pI6T/fzyZD8bwjLTPlley1cohCY0eef5sbRwqgrCHgmlhLL98A1xUvNSjIVkBEqrkJlegYP6RFaKtByqSuQ+YnJroXERZLiXkbyTvIBmBrEdYZkF8GNk2kzovu+pC3xH6P4PQjoNYkXlb3xzMpouQitaQ7OQynmw3U8ZVHa+0zi99EaHKCFs20jlxaHmeV9qguMB+4DK77lRugvYxiquEUT/aIJ5BhrsIMnSNd3c0R5XWs9wXBLbOm/hKGYVulyx3fZSeVPF4HGv4UI/qipDtv6P4v3DMs1WoRJcUrUT37peRcr9DKMxZ2G9aCOvgrEvajq1Xw0+c31CN58v+w83K8AI35OSNlpiF2UNDhuyJR0hKVQpfYxxvMLyohrdQwjwJKb0eoBDbfYHsd0X"
+                },
+                {
+                  "id": "uml2-deep-history-light",
+                  "title": "Deep history / Historia profunda / Histórico profundo [light]",
+                  "w": 58,
+                  "h": 58,
+                  "xml": "lVPBboMwDP2aXCZVgmTtumPL2k2aduph5ww8EjUhKEkL7OsXwLRk1aSNk/2e82Q/G8Iy3T5bXos3U4AiNPng+bG05lQVhD0RSgll++Eb4qTmJYxEMgKllViZXoGD/MKqFMtyU1WQ+6iSW2saF0GaexHJO8EL08wgtiMss8b4MdJtBqrve+oC3xG6/6UgnQaxUPk/vjlpRRcFQL0Q0nlju1sNlHW+Uzi68FqFKCFs2wjp4VDzvKeaYHfAPk3l91xL1QVsYyVXCKJ5NME8M8rYQZKla7q5pz0ulZrhuCG2dd6aI8wYulyx3fbCvMtiMLjXcKEfWZUhW/9H8eFxmWarwASLZO3gR9erSLmfYTTmDNZDG3kVXH2V053dunvm6oRWvtxdVh/OFYwG31clbbS/LsoaHDVkSzpCAmQpfIxxPMDyohqdQgjwGqb0ensDN/t52O4b"
+                },
+                {
+                  "id": "uml2-junction-light",
+                  "title": "Junction / Unión / Junção [light]",
+                  "w": 30,
+                  "h": 30,
+                  "xml": "lVNNb4MwDP01OU6CpGXdsbC2h2mnHnbOwCNZ84FCKLBfvwCBklWTtpzsZ/vJfnYQyWR3MrRir7oAgXD0TvNLaXSjCkSeEcYIk+P4RjuqaAlTIJqA0nCfGd+AM//yWbFPy7VSkNsgkxqj2zqAJLUsoK8ZLXS7gsgBkcxobSdLdhmIoe+5C1+H8PGXhHgexICyf6xppMAPn43KLdfqvt5T1rYXfmxmpXBWhEjaMm7hXNF8CLVOaod9aGWPVHLRO2xvOBUe9MLhyPuZFtqMlCTe4f0GDzgXYoX77ZC0tkZfYBXB24Qc0iXyxotR3IGjdv1wVTpv9x/Gx6dtnCX3FUtvdxVLxAnKqxp+zJkEvQxTT1JewVjoAnXdDl74fJXhLq5UNDCfK553eAItwZreJXTBnvvAa70szsObCWLAS2ZDjPpDLRfW4GSc4a9mdm83OsZWn4wcvgE="
+                },
+                {
+                  "id": "uml2-entry-point-light",
+                  "title": "Entry point / Punto de entrada / Ponto de entrada [light]",
+                  "w": 38,
+                  "h": 38,
+                  "xml": "lVNNb4MwDP01OVaCZGXdsaUfh2mnHnbOwCNRE4JCKLBfPwOhJasmbZzs55cn+9kQluruZHkl3kwOitDog2eXwpqmzAnbE0oJZcfxG+Oo4gVMhWgCCis9M74DZ/nlWbGnZaYsIXMBk1tr2jqANHcikK8Fz027gNiBsNQa46ZIdymooe+5C/+O0OMvhHgexELp/vim0YqukG77VWUkPnuQ8Kq165WfXDitMIoI27VCOjhXPBtKLbqN2Kcp3ZFrqXrEtlZy5UHvHY18nhpl7CjJ4g3dPtEBl0otcL8gtqudNRdYVOg6YYfdrfIu89HfQaPGfmRZYLb5j+LzyzpOE6ygQ7Kq4UfXSaA8zDAZcwXroAu8QlNf5XxmD+ZeuWpgPkE67+UERgMykdAFu+uDrPVzYsboBAmQhXAhxv3xFTfV4Aww8Jcwp/e7G2uLH4cdvgE="
+                },
+                {
+                  "id": "uml2-exit-point-light",
+                  "title": "Exit point / Punto de salida / Ponto de saída [light]",
+                  "w": 38,
+                  "h": 38,
+                  "xml": "lVNNb4MwDP01OVaCZP06tqzdYdqph50z8CBqQlBIC+zXz4BpSadJGyf7PefJfjZMJKZ9cbIq3mwGmvHoQ6bn3NlLmTHxzDhnXByHb4ijSuYwEtEI5E5RZXwHTuqLqmIqS21ZQuqDSumcbeoAMtIXgXxdyMw2M0gcmEictX6MTJuA7vueuqB3jB9/KYinQRyU/o9vLkbzBbTKLyqr8NUPBRKtfadp8MIbjVHExL4plIdTJdOeatBsxD5t6Y/SKN0htnNKagLJOh5Rnlht3SAp4g3fPfEeV1rPcNqP2Nfe2TPMGL5cicP+xryrbLC316ixH1XmmG3+o7jeLuNkhQwapKoaHrpeBcr9DKMxV3Ae2sAr9PRVTVf26O1V6gsZyRLBtuvb6vFcwRrwrsOyNthfF2QNDYuZ4CNUgMoLH2KSDjC/qQangAFdw5Teb2/gZj+POHwD"
+                },
+                {
+                  "id": "uml2-terminate-light",
+                  "title": "Terminate / Terminación / Término [light]",
+                  "w": 46,
+                  "h": 46,
+                  "xml": "lVPLboMwEPwaHyuB3byOCU16qHrKoWcXtmDFj8hsAvTra2BJ4kSVWk67s8PgHQ9MZKZ99fJYvbsCNOPJp8wPpXcnWzDxwjhnXOyGZ6iToyxhHCQjUHpFzPQK7NU3sVKi5c5ayDFiSu9dU0eQkVhF8nUlC9fcQGLLROadw7EybQa6P/d0CnqP8d0vhHRaxIPFP75zMpo/IXijrER4FCDNGjtNe1dodKgSJjZNpRD2R5n3oyZ4HbAvZ3EnjdJdwNZeSU0gOccT6jOnnR8kRbrk62fe40rrG5yuR2xq9O4ANxM+m4vt5jL5UMXgbq9Rh/MoW4Zu+R/FxWqWZvMwQWjxgWCdhbs95tG3+q1Gq87gg0TkXjD5TU2xuzP7LPWJnGWZYKvFJQohvuAMoO8CrY3us4u6hrYP3TNBFaiywhiTFMjyohpFIxSUjqm9ZnGY3fxMYvsD"
+                },
+                {
+                  "id": "uml2-fragment-alt-light",
+                  "title": "alt [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VdLj5swEP41HFNhG5LsMbDJHqqecuixcrAX3DU2Ms6rv742mCwObJekaqWqm0PkGY9H8/jmGxGgtDw9KVwVXyShPIDhDmcvuZJ7QQL0GEAYQLRpfs05rHBO24uwVeSKOUvwqtiyH84KOLNMCkEz7VlipeSx9lQl1oXnvi4wkceeCq0DlCopdXsqTynlNu4uCvcugJs3DECXiKJCT3yzLzmcPSucl+bNDHM99OHc1vrMXeqFLrk5hQFKjgXTdFvhzF4dTbmN7lkKvcEl42ejWymGuVO64sHQyankUjUuEVjCVQStnnHe07sOoaTWSr7Q3g2M52idXG6+MtIU2PqoTTxM5EZa3uJx8RCDdG5vClzZQE1xNgqX9MqJkMKq2rIcqNL05FXKPPvMOpQNa3vAfE87CMKuL09UllSrszE4eb07e9LRpWmkqNMVlOWFaxacOyV28Msvfj0gmIPDwkRczGRFFdamAAOAvIGhfxYwpp96vOW+T6fsBQrsc8xZLozA6bP2fHdZbF1hwDCrCwSngYvjnaW2K1RdOuCoCe84veaZMcABH3HRAHEP8QjglvfgTe6+W878Fd7yPVak9dKm2U5MnJisCNNMiiB+7N1/o+J9k9o3yViQoiBB13aV9u2s1WrR/CM5sJ3t1Pvm/ph9jM9943PzWNw4AlekG8HBDKDlCOsieM8QGNHNwVQOJuzACP0PKHgqePz2hr3dzdnIKxNCDOfRYjUIwXIxwXVBiROmIY3QTJqtaJlmbLffjD8ffgCFnybuffAnt74gH0v/r7JWH0ZxQnlNL0vn9wgNRHAEUeOcFt7Jaa+fMM1d7xsMrX8C"
+                },
+                {
+                  "id": "uml2-fragment-opt-light",
+                  "title": "opt [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VbBbqMwEP0aHyOBHdL0GGjSw2pPOexxNYAD3hobGack+/Vrg0kxpNskt5U2UiPPm+eRZ+bNpIgk1elVQV1+lznlCAcpZG+FkkeRI/KCMEaY7LpPdw5qKGjvCHqgUMwxww9gz347VuhomRSCZtpjglKybTyoAl164ZsSctmOILJFJFFS6v5UnRLK7buHV7h7CO8+IYRDIooKfeOdY8Xx4qCgqMydhaz1PIYL2+gzd6mXuuLmFCAStyXTdF9DZl2tKbfBDlLoHVSMnw22UQy4A13xcODsRHKpupAkXOPNEluccT7CXYdI3Ggl3+jIg6MV2cYXzw+WdwW2MRrzHiYKY63vifj0HIXJynpKqO1DTXF2Cio6CSKksFBflneqND15lTLXvrFBZfPavgM/0kGCeOjLK5UV1epsCCevd2fPal2axloOWElZUbpm4ZUDwcmvuMT1hGAOTgs36sL8UQXaFGAmkE809M8KxvRTX2+5H9OBo4eG9jpwVghjcHrQXuwhi70rTDjP6iLB28TFIbWrbaKqSwfcaoKU0+meuSa40Ffccqa45+iK4NaP6E2mv+zO/JveiiOovI/Sp9lPTBSbrHKmmRQoehn5f1LxNaXxKRlDCUExmfJq7fMsa/PUfRM54y5S9TXdH7P/4/PY+Nw9FneOwGTpLvFsBsj6ytYl+JEhMKabg8H8+PXvqKN/X8j2Dw=="
+                },
+                {
+                  "id": "uml2-fragment-loop-light",
+                  "title": "loop [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VZNb6MwEP01PkYCO6TpMdCkh6qnHPa4MuCAt/5AxinJ/vq1wSQY6DbJbaXNIfK8eR55Zt6MACjhp1eFq/Jd5oQBGKQ4+yiUPIocoBcAIYBo1/7ac1DhgnSOoAMKRR0zvAJ7+tuxQkfLpBAk0x4TKyWb2oM41qUXvi5xLpsBhLYAJUpK3Z34KSHMvrt/hbsH4O4LQtgnoojQN945cgYXB4ULbu4smJTVNIiLW+szc7mXmjNzCgCKm5Jqsq9wZl2NqbfBDlLoHeaUnQ22URQzB7rqwcDZiWRStSFRuIabJbQ4ZWyAuxahuNZKfpCBB0YrtI0vnh80bytsY9TmPVQUxlrfE/HpOQqTlfWUuLIPNdXZKczJKIiQwkJdWT6J0uTkVcpce6O9zGaK+4nZkfQihH1nXonkRKuzIZy87p09q3F5GmvZYyWhRem6BVcOxE6AxSWuJwVzcGq4VRkLWRGFtSnBRCJfyeif1YxpqZ7vuh/TgYOHhvY6ZrQQxmDkoL3YfRZ7V5hwmtVFhbfpi+HUrreRrq4tcPsJp4yMl82c5kJfdMuJ6J6jGc2tH5GcTH/ZxflXyRVHrPIuTJdoNzVRbNLKqaZSgOhl4P9JxPeU2qdkFCQIxGjMq7TPs6zNU/uP5IS7SNX3dH/U/k/QgxN092TcOQSjzbuEkylA65nVi+AjY2BMNwm9ef0IaKmDrxi0/QM="
+                },
+                {
+                  "id": "uml2-fragment-par-light",
+                  "title": "par [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VdLj5swEP41PqYCG5LsMWGTPVQ95dBj5WAvuGtsZJxXf31tMFkMbJekaqWqm0PkeWoe38wIgJLi/KRwmX+RhHIAgz1OXzIlD4IA9AggBBBt61/9Dkqc0UYQNIxMMacZvjJ27IfTCp1aKoWgqfY0sVLyVHmsAuvcc1/lmMhTh4U2ACVKSt28inNCuY27jcLZAbh9QyFsE1FU6Ik2h4LD2bPCWWFsZsZ06MO5rfSFu9RzXXDzCgBan3Km6a7EqRWdTLkN71kKvcUF4xfDWymGuWO64sHA0YnkUtUuUbiEqwhaPuO8w3cdQutKK/lCOxIYz9FmfZV8ZaQusPVRmXiYyAy1vMXj4iEOk7mV5Li0gZribBUuaM+JkMKymrIcqdL07FXKmH1mLcqGtT1ifqAtBGHblycqC6rVxSicvd5dPOrk0jRU1PJyyrLcNQvOHRM7+GVXvx4QzMNhYSIuZrKkCms5ApA3MPTPAsb0U4+33PfpmJ1AQ2uOOcuEITh91p7vNoudK0w4zOoKwWng4nhvV1sPVdcOuNWE95z298wY4EIfcdEAcQ/xCOCW9+BN7r/bnfkrvGUHrEjjpUmzmZh4bbIiTDMpQPzYkX+j4n2VyldJGUgQWKO+Xql9Pau1WtT/SA50Z3v1vro/Zh/jc9/43DwWN45Ab+lGcDADaDmydRG8ZwgM6eZg6g4m7MgI/Q9W8FTw+O0NOrebsxErE0IM59FiNQjB7mKCq5wSR0xDGqGpNFfRbpqx234z/nz4hSj4NPHuh3/y6gvycfT/6tb6XRj1cRTBERyNb7Lgzk32+uFSyzpfXmjzEw=="
+                },
+                {
+                  "id": "uml2-fragment-break-light",
+                  "title": "break [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VbBbuIwEP0aH5ESm1B6JCn0UPXEYY+rSWISL44dOaaB/fq1E4fGhG6B20rLAXnePA8z4zcjEEmq46uCunyXOeUIBylk+0LJg8gReUEYI0w23ac7BzUUtHcEPVAo5pjhJ7Blvx0rdLRMCkEz7TFBKdk2HlSBLr3wTQm5bEcQWSOSKCl1f6qOCeU27yELdw/hzReEcChEUaFvvHOoOJ7tFBSVuTNLFYX9NIoL3OgTd8WXuuLmFCAStyXTdFtDZl2tabjBdlLoDVSMnwy2Ugy4A137cODsRHKpupAkXOLVHFuccT7C3RuRuNFK7unIg6MFWcdnzw+Wdy22MRqTDxOFsZb3RHx6jsJkYT0l1DZR056NgopeBBFSWKh1vxgGtp6+SR9UaXr0+maCvLFBddd6/QH8QAdR4uGlXqmsqFYnQzh6r3nyrCEJY80HrKSsKN3j4YUDwQmyOMf1pGEOTh03K2Uma6pAm5ZMJPOlrv5ZEZlX1ddl4Md04CjR0F4HzgphDE532os9VLF1jQmnVZ1leZvEOKR24V0oa/QGbmVByunl/rkmu9DX3Xyiu+foiuyWj6hOpr/sLv276ooDqLyP05faT04Um7pyppkUKHoZ+X9S8T2l8SkZQwlBMbnk1drnWdbqqfsmcsI1CX9P98ft/xA9OkR3D8edY3Cxfud4MgdkeWX/EvzIIBjTzcJgfv4z6KijvzZk/Qc="
+                },
+                {
+                  "id": "uml2-fragment-critical-light",
+                  "title": "critical [light]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VbBbuIwEP0aH5ESm1B6JCn0sNoThx5XTmISt44dOaaBfv2OE4fGhJbSnlZaDsjz/PyYGb+xQCSpDo+a1uVvlTOBcJDS7KXQai9zRB4QxgiTTffp1kFNC9ZvBD1QaO6Y4Tuw5W+OFTpapqRkmfGYVGvVNh5UUVN68k1Jc9WOILJGJNFKmX5VHRImbN5DFu4cwpsPCOFQiGbSfPHMvhJ4ttO0qODMLNPc8IyKqZDTbsxRuPpLUwlYBYjEbckN29Y0s1st9BywnZJmQysujoCtNAfRHnQdxIGLEyWU7iRJuMSrObY4F2KEu2sicWO0emGjHRwtyDo+7TzxvOuy1WggHy4LiJa3KN7dR2GysDslrW2i0KGNphU7E5FKWqh1vxgGtp6+Sa9MG3bw+gYiv/hgvA/a/UrFng3WxMN9PTJVMaOPQDh4d3r0oiEPiOYDVjJelO7+8MKB1NmyOOl6BoGF88gtfpmpmmlqoDET43xmsH/WTXC95rIffE0HjhIN7XEqeCEhEGxnPO2hiq1rTDit6uTPr3lN0JRN/eVfg3vBaCrY+XN0yX+hb8D5xID30QX/Lb9jP5U+26f1qv2KPdV5L9UX3E9RFENpOXCURNHDaP8Pk9cpjU/JOEoIisk5rzY+z7JWd903URPuLNXX6f7o/Z+mH0zTzVNy4zCcvcZzPJkGsrzwHBP8nXGA0E3EEL7/Xeioo/87ZP0X"
+                },
+                {
                   "id": "uml2-association-light",
                   "title": "Association / Asociación / Associação [light]",
                   "w": 280,
@@ -309,6 +463,48 @@
                   "w": 280,
                   "h": 70,
                   "xml": "jVPLbsIwEPwaH5ESGyjXJAUOVaVKHHo2yTZY2F7kOED69XUSOw/6ULnEnp0ZrWcXwjJ13xt+Ob1iAZLQ6Mjzc2mw1gVhz4RSQtmu+3Xn6MJL6AtRD5RGeGY8Agfx6Vmxp+WoNeR2xuTG4K2aQYrb08y+OvECbxOIbQnLDKLtT+qegWz7Dl14HaG7XwhxeIgBbf+pqZWkixyVqrXIuRWoF5e2029O3ryyjfQBnKyS7hQRlkJRwsFXNGr3SbugofCED9R2x5WQjQMSI7j0oM8z3vh7hhJN58/iDU2WLpa0sgbPMKms6Hr5lAyVd1F02bZcyY8g02HSE5GfdSvixibthMZuQYfJxstAmQKu/qDo42gfPsvH5fkiwob9luuVyxrCEtIwmT2gAmsaRzAgneY6t+Z+ocqBN0jfULg50ejeM8LYm/7KVnODCmuTg9c8rMej0/pvK5dTCfYnK3eYPGmEuv0L13Hbe/r4d2XbLw=="
+                },
+                {
+                  "id": "uml2-link-light",
+                  "title": "Instance link / Enlace de instancias / Vínculo de instâncias [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVPLboMwEPwaHyuBnaS5Ak1yqCpVyqFnF7ZgxfZGxiShX18DNo/0oeaCPTsz8s5uCMvU7WD4uXrBAiSh0TvPT6XBRheEPRFKCWX7/tefozMvYShEA1Aa4ZnxBBzFp2fFnpaj1pDbBZMbg9d6ASluq4V9XfECrzOI7QjLDKIdTuqWgezeHV7hdYTufyHEoRED2v5T0yhJH6TQp+9ab1fbVvqWK6ukO0WEpVCUcPQVjdp90j5aKDzhA7XdcyVk64DECC496BOMt/6eoUTT+7N4S5OVCyKtrcETzCprulk9JmPlTRR9mh1X8neQ6TjbmchPtxNxY5NuJtNrQYdZxqtAmQOufqcY4ugaX+TjEnwWYaemJC9cNhAWjYb0D4AKrGkdwYDkVlyWZtwvTTnyRukrCjcZGt0GRhhtO1zZemlQY2Ny8Jq7Fbh32vxt5ZIpwf5k5Q6zliao37FwnTZ6oE9/Sbb7Ag=="
+                },
+                {
+                  "id": "uml2-connector-light",
+                  "title": "Structure connector / Conector estructural / Conector estrutural [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVPLboMwEPwaHyuBnaS5Ak1yqCpVyqFnB7ZgxdiRMUno19fAmlcfChfWs7ODd3YhLCnvB8MvxZvOQBIanHh6zo2uVUbYC6GUULbvni4OLjyHPhH0QG4EMsMROIovZIVIS7VSkNoZkxujb9UMKrktZvJVwTN9m0BsR1hitLZ9VN4TkO29/S2wjtD9H4TQN2JA2Qdr6lLSJ2xBm58CqFnZRmLfhS2liwLCYshyOGJGaeVececvZEj41MrueSlk44DICC4RRBvDLZ4TLd3XW30Wbmm0cm7ElTX6DJPMmm5Wz9GQ+RBZZ2nLlfwEMh4GPCnCEbdF3NioHcx4W1B+oOHKU6aAyy8qejvaxmf+OBtfhV+shZ1XLmvwK0f9HA6gS7CmcQQDkltxnStyXJ984A2l71q48dDg3jP8kJv+yNZzgUrXJgWsWSzDUmnzv5SzJwf7m5QLJi2NULdt/jjudk8ff062+wY="
+                },
+                {
+                  "id": "uml2-extension-light",
+                  "title": "Stereotype extension / Extensión de estereotipo / Extensão de estereótipo [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVPLboMwEPwaHyuBnaS9Ag05VJUq5dCzA1uwYryRMQn062vA5pE+VC7enZ0d2bMLYUnVHjS/lK+YgyQ0OPHsXGhsVE7YM6GUUJYO3xAHF17AWAhGoNDCMcMZOIpPxwodLUOlIDMrJtcab/UKqrgpV/J1yXO8LSC2JyzRiGaMqjYB2d/b38L1EZr+Qgj9QzQo88+eppL0AVoDqhaovgs4zdp00r27NJW0UUBYDHkBR1dRqOwRD/5C7ggfqEzKKyE7C0RacOlAZ2P45PIEJepBn4VPNNpYN+LaaDzDorKlu81jNFXeRT5Y2nMlP4GMpwEvmtyI+yauTdQPZr4tKD/QcOMpS8DWfcdJYnYeoVTI3oHQZqM7vQ8ru6yrL8Lv2Z27Vy4b8BtI/VgOgBUY3VmCBsmNuK4VudumYuJNrW8o7LRo0I4MP/NuTNl2LVBjozNwPXe7ca+0+1vKulWA+UnKBosnzdCwfD6dV32kz/8q238B"
+                },
+                {
+                  "id": "uml2-profile-application-light",
+                  "title": "Profile application / Aplicación de perfil / Aplicação de perfil [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVTBboMwDP2aHCuVpOt2BTp6mCZN6mHHKQUPsoUYhXRt9/VLSFJgWqdyIbbfc+3HSwnL29NW8655xgokocs9Lz9rjQdVEbYhlBLKiuEZzsuO1+ALS5+otQjIZEzsxHdAJQFWolJQmhmSa43HfpZquWlm7fuGV3icpNgjYblGNP7UnnKQbu44ReARWlwBJHERDcr8zcH9h5t15BxaSRedxnchYcG7ToqSG4HK8yTfW+m8WjklaeYQZ3fMsgniDdQtoP4GUGduAi32+h/cXJ6pHkGi3pxl+IyNad2GS8IyqGrYhYpCZV/ZYBeoAuAdlSl4K+xvsU2qBZchGVyRPIQ4R4l+QJY80HRlR8p6o/ETJpU7ul7dp5fKq6gGhzjssGZ28euEFBzrSFyb1PlsnBZU9GeyipBpwtYjAzv3zVymEDIKUPG+GZZNbOCVcprMpLOGeRLxCl0xTtB/C9iC0WfL0iBt9WveigdD1BfchfqCQjmbnjwi+vjsQ3Y3b9DjQZcQOL/uyO9O6/9bWclqMH+1sofJSmNqcFkMw/2K4XibPXv8O2KPPw=="
+                },
+                {
+                  "id": "uml2-timing-trace-light",
+                  "title": "Timing trace / Traza temporal / Traçado temporal [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVTLboMwEPwaHyNhO0lzBZrkUFWqlEPPDmyJFT8iY5LQr68Bm1eLVC54d2dG69kFRFP5PBp2u7zrHAQi0Zll18LoSuWIviJCEKGH9mnP0Y0V0BWiLlEY7pF4SJz4t0dhD8u0UpDZCZIZox/lJCWZvUzkywvL9WOUontEU6O17U7ymYJo+g5deB4ihwUADhcxoOw/OZUUZGW55KpYWcMy+K3hZUtbC3/1i5XCnSJEE8gLOPmK0sq9ktZiyD3gSyt7YJKL2iViw5nwSe8k3vk41UKbVp/iHYnXzpCktEZfYVTZkO36Je4rnzxvXW2wgp1BJP2MRyQ/5YbEjI2b2QzdggozxesAGSdcfcbo7GguPvHHOfnGw279dvTORAVh8UiYxhG0BGtqBzAgmOX3qSjzS1T0uJ76obmbEImeHSKMuu7CzWYqUOrKZOA5s5WYK22nUngm5RwqwP4l5Yxi9Qh5azDlcs94oenl3uYMPGe4Q9dFiEYeD6n2Iwjh8Ml18OGfQfc/"
+                },
+                {
+                  "id": "uml2-duration-constraint-light",
+                  "title": "Duration constraint / Restricción de duración / Restrição de duração [light]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "hVTLTsMwEPwaHyslcR9ck0B7QEhIPXBEbmJSU8dbOQ40fD1+JnGh0ENrz86s1uNxES7by06S8/EJaspRlhxIdWok9KJG+B5lGcrw1n7sOjmThrpC4oBGMs9MJ2DPvjwr9bQKhKCViphESvjsIqgl6hi1746khs8ZhB8QLiWAcqv2UlJu5g5TeB3KtjcIaTiIpEL9roHDu5l10vQtzxZ1L4liIBb6LJ2ShGm51XFy0NY5tzZFoKHN/az8SsW/jC5iVAyVGBX4mnZWEc2Q8o39xvCDujjIf9mxTXNfvFWdGri/zqNqzUkThAtaN3TvKwKE/ilsbGjtCW8g1Ja0jA8ayCUj3IM+Hemd35fAwY2J07ssX+qRCm0wnOisssrWy00+Vl5YbZNiuPawxZjbmcgn14iIVLnJ2zQtFSGn6TJQfgBBA2dzgQ7bMj6aIOorhkZmdWegsSpyVOfpkYUXdiNX/lp2FFqq5KBVknJN/IhbEZ+aZuSN0mewrZKLY4SYD26LV3GDDnpZUa+5ekLXndZ/t9ImNVT91kovZkeaIBu+sPXPL2ynx+7U078VfvgG"
                 },
                 {
                   "id": "uml2-class-dark",
@@ -486,6 +682,160 @@
                   "xml": "dVPBcoMgFPwajpkRqJP0mJiYQ6enHHrsoBKhQXCQVO3XFxSjTMyNt7u82cc+AE6q7qxJzT5VQQVAUUbyW6nVXRYAHwFCAGEYwxSlwzmqSUlHIhqBUnOvhDNw4X9eBb0sV1LS3ARKorVqmwCqiGFB+4aRQrULCJ8ATrRSZjxVXUKF8z258PeANbwugNMgmkqzfkdlP87rfOdeCbSRytBRKEhm32pgElVVrs+Mf1P5mmoelGWI5mrJ1mbJggSDPXySbDL9UhUOvJzQD92YXvhgmKncCBHAh5ZxQy81yR3V2mWw2FVJk5KKi95ie82J8KCPFkW+TpRQoyOcwjRO3x3OhVjgKELHN6dvjFY3umC2x2SXpg/mixdD/Mgh1g+Xpa12zx3fIhyjeK1jArcHuFvvyEjtrA852nIcZBATwUuXmqBXE8450OPj/VJtaBe8p92LDz79lGk/fApnagMyureyLlizPqha79BWOPIYo7xkU3LYg8TvTvnoG+ysPfjkp9Jv8VTOf2aQLj49Pv0D"
                 },
                 {
+                  "id": "uml2-object-dark",
+                  "title": "order : Order / pedido : Pedido [dark]",
+                  "w": 346,
+                  "h": 206,
+                  "xml": "7Zrdk5owEMD/Gh5l8gGIjxblptPp9GbuoY+dKDmgF4gT4qn96xswcGaglfPjdE59cJLNJmSzv2yWqIWDbP0gyCL5ziPKLARmZP4SC77MIwtPLIQshKELQxRWZbAgMd02gK0gFqnWhG+Cp/SP1oJabc7znM6loUmE4KvCEGVEJsbwRUIivtoR4amFA8G53JaydUBZOe96FrqfpSbcrQBrQwTNZc8+y4yhAZ/9Li1o9dYDFnLDtNGJzJgqAQt/WSWppE8LMi+bVmqhleyZ5zIkWco2SjYWKWFaqJcNAV0POOOiGhKHMHTDUSlPGduRI4AmTqlfSMFf6E7LcBL4Ydi0/EyjamlRKVHzSfNY1fx3jThyYeCVLbVToKpsrX+lQtK1sSBq0b6lNUa7i/dK2JLWdKF6yR8oz6gUG6WwNtyyMWorbYeqYUfLEprGifYGAlpINFlxM67hY1XQbt7r8kFCSURF2/MtLD4NAwEaOcPWiDnP1dy+6L1MZpWtoDcDEZ1zQWTK804OmiChBzZ2fBcfyOADtfnAXpsP3z85HoKk7IbgeAsD1wzHvuDhfkzomJEopoOILtRz74j8C5Eq36CRPlGImNdWlE/i5ZNkaadzOZzg0Aw2TguorsPIORdQIs1uCKew+pwIp/+kNa1ZXYg1z2QNXJa1NC+ovCHaptOpH46Ppw36l8uMwL5ohVGboFp2coKKTTbjN5MiaVB60tM3HEH7gjh5tgkUhrZKlnY+uAUYAnZHkIJD2ztbjiVVHj4A9zTr2l7TWvS4NQT7ebHd8+IC77hcOy5OQ8YOLhDYzgVwQXdcrh4XpwsXbHvGgQU/Bh65WdDPjIxytXxH+rMz0So7JiyNc1Vh9FkaY3dYEeBxGPa/cGZkRlkLMfUuI0k+pwehNjQvHP32GeZ2ZNXooISnpqOTqpxk2oKtldsbdlHdUauVG6vvH6K5sa50ftG8n5qe5YJGacQbvUddfVNcyN6Kg5nYo2tupPtW6Zjo3q3ypBfGOWSLHLcTsNdvK7gHXVGoqgagx1X8ktEbOqId4EJvfO1HtGvAMur6oabjNh6ePGwWjMuiFTeVZulEVQSOavLKH7y3TiJyWTRtj+Ovk654emj34qjudfQ9uHsTk985wj1SH5/UNKYGPC84Kwk/e8SGvrEJIWiHbAw63qh85wQhW1Xf/rFRqe785QRP/wI="
+                },
+                {
+                  "id": "uml2-structured-classifier-dark",
+                  "title": "Structured classifier / Clasificador estructurado / Classificador estruturado [dark]",
+                  "w": 446,
+                  "h": 306,
+                  "xml": "7ZlPd6MgEMA/jcf4+KMmPbY29rBvTznscR8qVbYoeUiaZD/9omISqq+x3W7SbuIJZsZxgB8DiIPDYvMgyTL/LlLKHQRikjxlUqzK1MH3DkIOwtCHEYqaMliSjLYK0AoyyYwl3AsW7LexgsYsEWVJE2VZEinFurJEBVG55b7KSSrWByI8d3AohVBtqdiElNdxd1GY9xwd8LAB7BoiaalGvrMqOJpUSq4StZI0nSScVBV7ZFT2nRn/ldpy0we5KrguAQffrXOm6GJJklq11v2uZY+iVBEpGN9q2a1khBuh6UUETD0UXMjGJY5g5Ec3tZxxfiBHAN17tb0OVjzRA830PpxF0U7zg6VNT6NaouNhZaZrszd5vPFhGNSaboygrrStf6ZS0Y3VIboPv7GOqlf68pnwFe3YQ92APFBRUCW32mBjDdrWqq1Ns3TN84wspyzLzeBgYITEcJft/FoE6IKB4K1ATHJK0iEujjH03wATohtv2vNYilLHdmfyAImbtoLRwKQ0EZIoJspBSnYJxji2ssUQPciiB/XpwUGfnmnwr+GRhPHLRWefUT4zOscSj3+WtBOTNKOTlC51GFeARgLU7HNoapYuIpOuFfWXRP0lVbfTOx9scGonKq+fqQaWOe9EuElWXC5sUfN8EGyv7K56UZ2JxMAmEXwqEllZUXW5LM7n81l0+/cswtn5dmTgWKbDaGBlRafhq9oWsbjUrZnBaCRbY1MZdM8IW+DauGHoInD44B5+CLgDCQ5O3eBUezulTwcTcN3effKjZY8tv0PkOE2uf1KY4BWmLwaTt+PmACYIXO/8MKErTF8NJm8IJuwG1lIIPwwtEf+qLwFGoVWSgrbeOIkpb+0XO9O69S9gaux+0nK8qQk+1FqtTPRvbK0HtAtI1w/Nl2pv3rMfMp/EctQb9rS7iPmjuVdv2GW+DJRwltXjzOmjsnx3rViYjhl/JdFS9p5pNbV/JsP+32TsDxxd/HcdjXXVzKKuur8Ma0wPbvPw/A8="
+                },
+                {
+                  "id": "uml2-part-dark",
+                  "title": "part : Type / parte : Tipo [dark]",
+                  "w": 296,
+                  "h": 106,
+                  "xml": "7Zlfc6IwEMA/DY8ySfijPlqUPtzckzdzjzdBUsg1ECakVe/TX8CgpDCVtrY6VR8cstks2d1fwhIsJ8g29wIX6U8eE2YhEOHVYyL4Ux5bztxCyEIO9GCIwvoaFDghuw6wEySCak14ECzpP60FtdqK5zlZSUMTC8HXpSHKsEwN82WKY75uiZyF5QSCc7m7yjYBYdW8m1nocZaacL8CbBwRJJcDxzxlDI3UCNkdq82Vcsu0y6nMmLoClnO3TqkkywKvqq61CrOSPfBchjijbKtkM0Ex00IdNAR0O+CMi9qkE8LQC6eVnDLWkiOA5m6lX0rBH0mrZzwPJmG47/lN4zqwqJKo+dA8Ua3JmyxOPRj4VU+TEqgaO++fiZBkYwREhewHbSA6hO4ZsyfSkIWacN8TnhEptkphY6Rka7TW2gvVQlMtSwlN0iYXQAuxpirZ2zXyqy50io+ke5QSHBPRzfoLIL5N9gM0dccdiznP1dzu9BrGUe0rGJz9mKy4wJLyvJeB/eagDRsrvY8NZLCBumxM/C4bY//EaAhM2dWAcVj8lwzGsU3D+4otI8JxQkYxKdRdb3j041HXFyTWzxAsVo0X1Z14dSdZ+emeDyU4NjcZtwOT2/MAcj8HJkGzq0EprH8nQumVIqYzqzNx5pucgXNyRvOSyKshbbFYTMLZx0mDk/NVQuDYLuWgLj2N7MT0lNss4ldSEmlIBpIzdBuC9hlR8m0TJgfaCLR/TrfQBnbfW9jY9j+pppKq5h6BW1l1Wa9jHXK8BoDjrNjeZ6ICb6hcNirunooWKhDY7pejgm6oXDgqbh8qju0bDyl4MnB49Lc6sO4DJ8cZ2Q1mOCKsfcapAjZT/7+2RVvjD8mHKJUHJXLQogVvaxVymNYoEq8pmovjO2KvcJVvKNteThQzmlRZY+RBGrYbL5Y6MMOPwXe0vGc1jM0zT9hz6Al6Kn3vXe+Jqqnhb5qH7y21auuDkbP4Dw=="
+                },
+                {
+                  "id": "uml2-interaction-use-dark",
+                  "title": "Interaction / Interacción / Interação [dark]",
+                  "w": 326,
+                  "h": 126,
+                  "xml": "7ZhRk5sgEIB/jY/JqMTEPOa8cNPp9Oke+thB5ZQegoPkkvTXFwxcJHq5eO312knzkGGXZV2Wj0X0QFLt7gSqyy88x9QL/RRlj4XgG5Z74NYLQy8EQRTAELZtv0YFPnT4B0UhiLEMjop78sNYBcYs44zhTDqWSAi+bRxVhWTpuG9KlPNtRwXWHkgE5/LQqnYJpjpuG4UZ56mAhw0COxGBmbxwzKai4YQwiQXKJOFssmlw343x3Mg9NbMvZUVVy/fAzbYkEt/XKNNdW5VxpXvgTEJUEbpXupUgiBqlyV/oGznhlIvWJYABjOBS6wmlHX3oh7czbd9IwR9xp2dxm8QQPvd8JXmb41BrVDyEFUqKR3lcRkEy1z0lqnWgKj9QoAqfOGGcadUhLU9YSLxzMqWGfSYWtMH0PiG6wRbE0K7OHeYVlmKvDHbOCu4daWtmqiRgdSUmRWnXyyqRgbB49uvgoBqGiMvpmPBaiVKloYfJyzD9s+SohZXDa+/6NMpOoIEejigpmBIofpCObzuLe5OYoD+rBKwgDC6mjKJUl7kTtgR+cMoUSik+rTlD2AUud7Med8uoj10Yvx91KcoLPMlxrQK4BvBOPB4L0xB27uLqB7fnHM4NWUhkdhb6SVw/Sep5tkFexleOM672vcruYAEbT9jSISxa9kvbvI+Y1b0fYoJU1wgYbH+/CbAz52ovqg+iL3bpi/4S+ghrsLxG/tbrdQxXv85fe+x+DFN22MsVzR6Qf/bQbPZVyunVQXXuPW1EPYtG1LNg+oH0LabuO9s8mvpxD8Egng5dGKJpPHsLhzz9ri+/r3DI9A2q9XN4S20tPx2NOn3fMDvf3TjdGfES4N0Ax6aWXRttsFq0/4C7ZpNUnLV0t9r/q84LV5020FFXndFXmpGbYe4e77NFvxSDsL8N5m+6NivRbAMrHr/itKadz1Bg/RM="
+                },
+                {
+                  "id": "uml2-timing-lifeline-dark",
+                  "title": "order : Order / pedido : Pedido [dark]",
+                  "w": 566,
+                  "h": 256,
+                  "xml": "7ZpLc9owEIB/DUcYS34AxwRwJtN2mmkOPXYEVowa2WJkJYT++kpGfsgywXkQ8oBDxlqtltXqW3lR1HMnycMFR6vlDxZh2oPOHC1uY87u0qjnTnsQ9qALfBDCMH92VijG2w5nK4g50ZqgElyTf1oLaLUFS1O8EIYm4pytM0OUILE0zGdLFLF1TeTOeu6EMya2T8nDBFPld+GFHteTDrcrgGIiHKei45i7hMK+IAlJ4z4lN5iSFNtmtOVMbKie/VIkVD45Pfd8vSQCX6/QQnWtZcSl7IalIkQJoRspO+MEUS3U8YOObk8YZTw36YYg9MOxkhNKa3LowKmn9DPB2S2u9Qynk1EYlj2/SZTHGCqJ9EfOSbZGT7I49sEkUD3F6gDZ2M7+HnOBH4yAyOh9IwVPrVG8R/QOF7zBYhEuMEuw4Bup8GAs1MZorfWEZMsPtGyJSbzUywJ9LUSatbi0a6y6fNAL3x2C/hKjCHObhd3EfBo8JnDsDS2LKZMTdc91vqN5PlenMx4RXjCOBGFpKxnlRqING7tCGzHQIAbaxPiBTcwwOBwwHBH6FXGp9oz3jMveDeaNt5c5imLcj/BKOnCCZi80ed2CI/1CQnxRzEJ9E1PfJNQ8veMBBobmhuRZiHktrzDv4IhxknxFwML880qAPVInWV4dib7ApM95J/SRNMPiK/I3m81G4dnL+QOj41VYzr4dzYU2U4XscExlm2TOvl6ppdHpyFPXLQsMjghYMDARc8EAOvWPayEHnUHLRgaGg+DwtZqQFX7fOZVr7/YnocWTX2Cxn6CB/0YAgRNAHwYgr2SlBhBwBt4xAYIngD4OQF4bQO4gMF5z4NVwYvO/6jB+D04pSjQeFM0x3Woynp93yuCdyb8/eXn6mev8wWk3Ne3uCkckYqXelW5WiivRWbE/53t0zVT65JkhiRZPqA2bjiJKYrWWFN8Iw3Yxi2sdmO5H/1uKnpMwQ/MYF9jnuN6w5UfG807mZFPnxxNyhcv/A2ysZPnVkJbpYXdoF7+TTLQmwBWXMd9FfNV5QrwT4vnv5UcRPzTS0gMDace3XwCgpQJ1345pElF7/780hSXRllz7d5mihSD3rUzLPrurhLrWe6L6g1I9ct6Q6m5FsuBq8V9cG2NZahevQL0S1eGc04GqfLF2UWXRcx5Mgum4lZ58tc7Laxu1QfrihhqEuDhT1y0qb3FaXNMAXqFSF8j+xoiuh0VuCZoK0t6rALUF2XsPgGOqNgXTaBs0eugVI6mo4emZdTcYN8rnjN3xBdajGndCGrZ8128UJQ2GZUBjLNpsybiiTU1zpXSy3W6X6dF0e7d31hDrkot82PpRZVYZ6B3JVl272apX94bc2X8="
+                },
+                {
+                  "id": "uml2-stereotype-dark",
+                  "title": "Service / Servicio / Serviço [dark]",
+                  "w": 346,
+                  "h": 206,
+                  "xml": "7ZpBd6IwEIB/DUd5JAHEo1LpYd+ePOxxX5QsZBuIL8Sq++s3YLCk0Eq11rbKicyEITP5MhmDFgqzzb3Ay/QnjwmzoDPHi4dE8FUeW+jOgtCCCHggglF17yxxQnYKZydIBNU9wZNgRv/pXkB3W/A8Jwtp9MRC8HVhiDIsU8N8keKYrxsiNLVQKDiXu7tsExJWjrsehX7OUgPu7gBqRwTJZc9nVhmDg0ISQbjcLknbgjZayC3TjqcyY+rOsdBknVJJZku8KFVrFWwl+8NzGeGMsq2SjQXFTAt16KCj2yFnXFQmUQQiLxqVcspYQw4deOeW/Qsp+ANpaIZ3YRBFe80vGlfhhaVEjYfmiWoFb7I48kDol5p6YoBq7Lx/JEKSjREQFbgftEbpeQAfMVuRmjJYh/6e8IxIsVUdNsb0bI3WWvuiWsjVspTQJNUzAh0txJqwZG/XmGt1o6e719QPUoJjItoEdCLybXgI4cgdtizmPFdjm+i1jeeVr05vHmKy4AJLyvNOHvZJQxs2MkAXJ9DgBLY5QX6bkyA4CyYCU3ZlkDylhs8MyaFk4n1cKpnjOCGDmCzVu2+ovIZKVY+QWO82WCxqL8o38fJNsvTTvRxWYGgmH7cFVtcm5Z4TLEGzK8Mqqq53wuqV0qc1qgsx55vMOZdnjuYFkVdG3XQ6DaLx6dSB4HKVk3MoeyHYJqmWnYWkYpvN+VWVUBqYnhT1TU/AviBWvm2ChYCtiqnGhVqgQcfuSFpgaPtnrcGkqtcHzq0M+4w/61oUeTUMh7mxvfNjA27YfAVs3D0hDWyAY7sXwgbesPkS2Lhd2CDbNzYy8HEQdZ9Afy901JTLN5RHjYFWVTRmNMlVg5E/0rDd4UWIxlHU/xCb4TlhbdRCaI0njfCr9mRyFIBD8xgzaO90XkctDo8qj/j8b/lR5mXWcpxplHZ+V51mRDzSRVP+m+Qvq4qmivKmbikbOitE1nj4TD+Yi+4u5lq5rYT2SqgGenAlzHRgjloBp6GN/H5se0edWKimxrvnif2KkSvbkV3HA/74s+/IngHNqOu7TsehPThLPiwYl0UrIfJ1rj4JorGSzqQow12mYwTKmKloFWUoDG07cZ5iojjZRJ2HTzKxT9VHWLll8/epa/auhjwvOCvpP3tWB4GxQIHTTuvI6fiRFbjvkNZV8+nPIFXXxr9Z0PQ/"
+                },
+                {
+                  "id": "uml2-metaclass-dark",
+                  "title": "Component [dark]",
+                  "w": 346,
+                  "h": 166,
+                  "xml": "7ZlPd6IwEMA/DUd5JAGkR0XpYd+eetjjvigpZBsIL6RV99NvwKBkYZXatbZVTswfhszklzCAhcJsfS9wkX7nMWEWdBZ4+ZQI/pzHFppZEFoQAQ9EMKrPnQInZGtwtopEUO0J9ooH+lt7Ae225HlOltLwxELwVWmoMixTI3yZ4pivWio0t1AoOJfbs2wdElaNuxmFvs5SA+53AE0iguRy4DXPGYOjjEi8ZLgsuwF0zFJumM47lRlTZ46FpquUSvJQ4GVlWqlaK90jz2WEM8o2SjcRFDOt1JWDjpZDzrioQ6IIRF50V+kpYy09dODMrfxLKfgTaVnGszCIop3lB43r6sJKo8ZD80RJwasi3nkg9CtLMy9ACdvsX4iQZG0URNXtG21I+qt+L5g9k4Yx2BT+nnDlJzbKYW1MzsaQVjoVJSFX61JCk7SZEF8rseYr2cU1Zlqd6MkeMvGjlOCYiO789/HxZWAI4Z077kTMea7GNtXrGi/qXJ3BMMRkyQWWlOe9NOw2DB3YWP19lECDEtilBPldSoLgHJAITNl1IbLfFT4yIsc2Eu/dtpEFjhMyikmhbn0D5QAodR9CYv2YwWLZZFHdiVd3klWe7uWgAmNz43E7WPU9ntwzYiVodl1QRfXxn6A60PF0RnUh4nyTOOfixNG8JPK6mJvP50E0eTtzILhcx+Qc27kQ7HLU6M7BUbnJFvyaWieNy0CGhm5NwL4gVL5tYoWADZ32gTqYQcfue4Mb2/45ey+puvSRc2u/PuCrXIchr0HhODW2d3ZowA2aTwCNu+OjBQ1wbPcy0MAbNJ8BGrcPGmT7xiMMvBtCclOQLw6OmnD5iraoNdC6d8aMJrkSGHmURuyeLEI0iaLh36sZXhDWBS2E1mS6r74Sp9OT6Bub3yyD7iPO62nA4UldEV/8qv6+/BO0HGcatG3WtU/Is0JVPZcty0+SHzKWB4yFPGgcLUSP3Vwmt1XQWQX1QI+uggddmJPofxvXyB8GtnfSFwolarYbcf9vsHZt/dxE8z8="
+                },
+                {
+                  "id": "uml2-profile-dark",
+                  "title": "ServiceProfile [dark]",
+                  "w": 446,
+                  "h": 306,
+                  "xml": "7Zlfb5swEMA/DY9BtvmXPiY0dNI0aVIe9jiZ4IBXg5HjNsk+/QyYFA+6pGmzRE3y5Dsfx/n883EBywnzzYPAZfaNJ4RZCMR48ZgK/lQklnNvIWQhB3owQlE9BiVOSTMBGkUqqLaEL4o5/a2toDZb8KIgC2lYYiH4emWociwzw/0qwwlfd1TOzHJCwblsRvkmJKyKu41CX2epgIcNYLsQQQp54DVPOUOjUvAlZaR/ufa4klumV53JnKkRsJzpOqOSzEu8qKbWKtNKt+SFjHBO2VbpJoJippU6bwhoOeSMi9qlE8HIi+4qPWWso0cA3buV/UoK/kg6M8F9OI6i3cwPmtS5RZVGxUOLVEnjN3m882DoVzMZLqtAl5wlRE1OJY5b/xCCRvGF0DSrUoTGzSXNRkIlNAl7JkKSjZFDleivtEXPSPgzZk+kRRK1+/RAeE6k2CqDjbGXW0Na69iU5Lpal7XhKdEBWok1junOrwGGGmg29nMyygiuktPDpQ/TpyEnRHdu0PNY8ELFNtUlAMf1WsHBGCRkwQWWlBeDJOxqi3ZsFIohQpBBiIP6iDh+H5HA/3hCBKbsmvh4qR+XzIdZQZx+CfH6dKDgBAUkxklKRgkp1Y1vlLxKSd2skEQ/WrBYtKuo7sSrO8lqne75iIKBgZTn9kvOwEPJPRlSgubXBFRU/z4IqH80Rb2ozkSbb9IGzkwbLVZEXhNvs9lsHE3ezxscn69HAvsqVts3GW00OhVDq20e8+vplTQqB/JzaEmC9hmB8m0TKR/a/c4bAXugNMHA9k/XXUnVhI/ArcG6uL9pPWK8FoP9xNjeiYGBN2AuHphgx0YHGAhs9xzAoBswlw+MOwSMY/ug+4P/CR+5LcmnhkZttnxD49MJtO6MMaNpoQRGltLwPbCK0JlE0eFvnhmOCetDFiJrMm1zr4Tp9Cjugr/eQI77zbU30F2jo5ogHv+qvru8wliBc01Rs+TaYk7EM12Q713I6umfpNhrsdpnUcr9FqNYvGZkHpzbySADge49GXOdmKNOxPto9/3DaPeOeh+hRA18K758KqxNO986ndkf"
+                },
+                {
+                  "id": "uml2-composite-state-dark",
+                  "title": "Composite state / Estado compuesto / Estado composto [dark]",
+                  "w": 446,
+                  "h": 326,
+                  "xml": "7ZlBd6MgEMc/jcf4BNSkx9bGHvbtqYc97kOlyhbFh6RJ9tMvGrRS7cZ0m03bJCcY/k6G4ceIaqEg39wJXGbfeUKYBZ0Ix4+p4KsisdCtBaEFEfBACMOm7ZQ4JbsBZ2dIBdVK8Gy4p7+1CmhZzIuCxNJQYiH4ujJMOZaZ4b7KcMLXPRNaWigQnMtdK98EhNVxt1Ho6ywV8LgAtBMRpJATr1nlDM5inpe8opLMKoklGbrRniu5ZXr2mcyZajkWulln6sr7Esf10FplXNkeeCFDnFO2VbZrQTHTRp0/6Oh+wBkXjUsUgtALr2o7Zaxnhw68dWt9JQV/JL2R+W2wCMNu5AdNmhzD2qLioUWqeouDPF55IPDVSMMJqZMEVA9HFWcrSa5FrCfQWJ979SXdgtZju4Q9ESHJxsihSvg32iI4mvgnzFakRRS263ZHeE6k2CrBxljbrdFb6xyonutqW0ZomumVRK0QazzTzq8BimpoVqZzM8sITogY4vM6ZF+GqABeufOBx4IXKrYbXSJw1MzVORwvdzJRCYm5wJLyYhSmrlzpWIzaMwYZNCCDQ8iQP4Rs7h+PMYEpO0fCuso0kbCPgAsYKUojJck5YkmKcJKSWUJKFcCFmkPrUleB6jW/4fU/yXqe7ukIA3OzIrlDxEZue+7RERM0P0fAwub3ToC9fhwbRnUi+nyTPueD0EeLishz5G+5XC7C63/nDyxOd8909lU0BMcO8sdmqtrmET+/s5ZGZyJPU0sWsE8ImG+biCFgQ6f/QwPkoGOPFDIwt/3jn9WkOuLPnMtx7cMe8gc8eS0W+wmyvf8EELgA9GkAcjtWegABx3ZPCRC8APR5AHLHAEK2b9zmwLvhxKNf9Tv/PTgVONd4MBwRtlMGraihpgOoUfwkxRSRDnWpRhLeZC8vV6SSvK8q5YiKD0SzSPxFZ+6dL74VFMLygMPgy0Axo2m9fIw8SMN3O4t7nZjp3wd22Lxlh8xfvIkbvrlF3shThfemJ1XV1Rui7T5/xmqkve9waPkH"
+                },
+                {
+                  "id": "uml2-state-region-dark",
+                  "title": "Region / Región / Região [dark]",
+                  "w": 406,
+                  "h": 246,
+                  "xml": "1VRNU8IwEP01OTLTJlLkKMVycLzIwaOTwtpG04RJgwV/vUm7lUaKw3jzln3vZWc/3ixhaXVYGb4rH/UWJKFRzjfvhdF7tSVsSSgllMXTOKNZ+452vICOiDqgMAKV8QlYi09UxSjbaKVgYwMlN0Y3dQBV3JZB+rrkW90MIHZPWGq0tt2rOqQgfd19FfiPuILHBXHfiAFlr/yzrySd1JZbmBgohFbnOTBtbY8SWy9tJd0rImzRlMLCesc3nmrcuB32qpXNeCXk0WF3RnCJIA6PRhinWmrTpmRZnE2zuceFlAOcRnR54/W1NfodBsxsmd5m2TfzLLbtgKlHXD1CFS66dZHfuS+ra+MDjIVD0JmbwYPoXXE+iw8u99BbhvZzXIGuwJqjExyCWR+DqMGyXHQTIVaCKEocrkPRMmiX4jtvsDj3wN21oc7fvOd+2eNE8Qq6JJLnIDvZ06CvFn4BdZGpTwxJGVmwgN7ZkL5jOqQnuRlVhEYcOu2CGf+t85zR7I/ESis4y4ngoNDYf+dSFH47El5tkHuki0WSJsv51S7vLDG8XzyX8PMYjbk8poHNkzObs1kyYvPkLy53IRq9D0/nsZUO7ju7/wI="
+                },
+                {
+                  "id": "uml2-shallow-history-dark",
+                  "title": "Shallow history / Historia superficial / Histórico superficial [dark]",
+                  "w": 58,
+                  "h": 58,
+                  "xml": "lVNNU8MgFPw1HDvDh6ntUdOiM46nHjxjgoEphAyhTeKvFxLSBu3B3t7bt+wsywOQXPcvljXi3ZRcAQw/WXGsrDnVJSA7gDHABGWIYjrWsGEVnwZwAiorIxNdgYP8jiwUaYWpa164hMmsNV2bQJo5kci3gpWmW0BkD0hujXFTpfucq+B7dhHPAW/4NgHNF7G8dv88c9IKr7wVpUy3ErJ1xg5/ZaJy6wYVby+cVr6CgDx3Qjp+aFgRRp1P3GNfpnaUaakGjz1ZyVQEY34Yxj43ythRklBEM7oNuFRqgWOIdw+B3zprjnwxedzlG0ovkw9ZjhnjgHg/sq58t7lLcZuhfO0nPiXZtPyX63WiHBSmYM7cOt4nWflg3+S8ajcDPjN1imm+Xt7f7yw3mrtAgn3yiEPSdfGyvsvwBAkuK+FSjMUtrC6qyT74Iq7E3F4XcJwtfhDZ/wA="
+                },
+                {
+                  "id": "uml2-deep-history-dark",
+                  "title": "Deep history / Historia profunda / Histórico profundo [dark]",
+                  "w": 58,
+                  "h": 58,
+                  "xml": "lVPLTsMwEPwaX5Aq+UFKe4S0Bglx6oGzSZbYqhNHjtskfD1O4rQx5QC33ZnxaD1eI5aW3bMVtXwzOWhE8YfIjoU1pypHbIcoRZSRhHDKxxrXooCJwBNQWBWU5Aoc1FdQkSDLTFVB5iKlsNa0TQSVwsnIvpEiN+0CYnvEUmuMm6qyS0EPc89ThHPID/y7gMwXsVC5P545lZqucoB6JVXjjO1vPYJt43odri5dqX2FEXtqpXJwqEU2UK2P22OfpnJclEr3Hnu0SugAhvAoDn1qtLGjJeOEJ3w74ErrBU4x3d0P+sZZc4QF87BLN5xfmHeVjwHTAfHzqKrw3eZfjtuEpGvP+IhU3cCPqdeR8+AwBXMG66CLsvKpvqp5z27TPQt9ClG+3F2e3q8rmBLcoMJd9H591LXhqr5L6ARJUIV0MSbCAhYX12gVfBG2YW6vuzdyi8/D9t8="
+                },
+                {
+                  "id": "uml2-junction-dark",
+                  "title": "Junction / Unión / Junção [dark]",
+                  "w": 30,
+                  "h": 30,
+                  "xml": "lVNNV4MwEPw1OfoeSUptj0qbHnyeevAcIZLYfPBCKOCvN0CgxHrQ2+7M7LKZXQDOVHeytOKvpmASoOSd5pfSmkYXAB8AQgBhmEKCyBgnFS3ZRCQTUFoRlPAGnMVXUMEgy43WLHeRklpr2jqCFHU8al9zWph2BeEjwJk1xk2R6jImh7nnKUId8AP/LoDzQyzT7o81jZLo4bPRuRNG39eHlrXrZXg2d0r6KAH4ueXCsXNF84FqvdUe+zDaEaqE7D32ZAWVAQzGoSTkmZHGji0xgSQl+wEXUq5wlKDDZtDXzpoLWzGPh2xHyMK8iWI0Fw2In0fo0me7f3XcpzDb3lcss91VLIw3VFQ1+/HObTTL8M3JyiuzjnWRu34HL2K+yngXVyobNp8rmnd4YkYxZ3sv6KI991HWBlt8hjYTxJkouYsxGg61XLpGJ+ODcDVzervRkVv9ZPj4DQ=="
+                },
+                {
+                  "id": "uml2-entry-point-dark",
+                  "title": "Entry point / Punto de entrada / Ponto de entrada [dark]",
+                  "w": 38,
+                  "h": 38,
+                  "xml": "lVOxcoMwDP0aj7nDdpMmY0viDL1OGTq7oIIvNuaME6BfXwEmwW2HdpOent5JzzLhqemOTtblq81BE5a8y+xcOHupcsL3hDHCOF1TwcQYJ7UsYCokE1A4FZj0DpzUZ2DRQMtsVUHmI6Z0zrZNBBnpy0i+KWVu2wXED4Snzlo/RaZLQQ9zz1OEPoID/06g8yIOKv/HnovRbIV0169qq7Dth0RQbXyvw+alNxqjhPDntlQeTrXMhlKLbiP2YSsvpFG6R+zJKakDGLxjSchTq60bJbmgYi12A660XuAsYfuHgd94Z8+wqDzu060Qt8qbykd/2YDgPKoqMNv+S3G3pukGK+iQqhv4NvUmUh4UJmOu4Dx0kVdo6ouaz+yHuVepLzCfIJvf5QjWADKR0EVv10dZG/bEjLMJKkEVpY8xGY6vuKlGZ4BBuIQ5vd/dWFt8HH74Ag=="
+                },
+                {
+                  "id": "uml2-exit-point-dark",
+                  "title": "Exit point / Punto de salida / Ponto de saída [dark]",
+                  "w": 38,
+                  "h": 38,
+                  "xml": "lVM9c8MgDP01jLkz0HyNLQkdep0ydKY2NVzA+DCJ7f76yjZOTNuh3aSnp3fSQyDKbPfsRa1eXSENItm7yM+ld5eqQPSACEGE4jXmhI9xVotSToVsAkqvIxPfgZP+jCwcabmrKpmHhCm8d22TQFYElcg3ShSuXUD0iCjzzoUpsh2TZph7niL2IRj4dwKeF/GyCn/suVhDVrLTYVU7DV0/FKJoE3oTF1fBGogyRJ9apYM81SIfSi2YDdiHqwIXVpsesEevhYlgtI5kMWfOOD9KUo75mu8HXBuzwElGDg8DvwneneWisj2wHee3ypsuRnvJgMA8uioh2/1Lcb/GbAMVMEjXjfw29SZRHhQmY67SB9klXoGnL3q+su/eXoW5RCMRo2i/vT09nKt0VgbfA61L3q9PsjYuCxklE6SkLlVIMREPsLypJqcAQbyGOb3f3lhbfB56/AI="
+                },
+                {
+                  "id": "uml2-terminate-dark",
+                  "title": "Terminate / Terminación / Término [dark]",
+                  "w": 46,
+                  "h": 46,
+                  "xml": "lVO7coMwEPwalZkByc8ywVaKTCoXqRW4gMZ6eMTZQL4+AoSN7BRJd7e3LHfLQlim21cnTtW7LUARmnyK/Fg6ezYFYTtCKaEsXaac8qFOTqKEcZCMQOlkYKY34CC/AysNtNwaAzlGTOGcbeoI0gKrSL6uRGGbGcT2hGXOWhwr3Wag+r2nLcJzxC/8OyGdDnFg8I/PnLWiTwhOSyMQHgWCZo2dCndXqJWvEsJemkoiHE4i70eN99pjX9YgF1qqzmPPTgoVwOAcTUKfWWXdIMl4ypd82+NSqRlOE7pb9PwanT3CbLLeZRvOr5MPWQzu0h7x+0hT+m7zL8XtMs1WfoLQ4gPBWAN3d6yid/Wao1UXcF4ics+b/Can2N2ZfRHqHJwlGSPb9TUKPr5gNaDrPK2NvmcXdU243neLAFUgywpjTIRAllfVKBq+COmY2lsWh9nsZ2L7Hw=="
+                },
+                {
+                  "id": "uml2-fragment-alt-dark",
+                  "title": "alt [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VdLj9sgEP41PqYyEGeTY+Ise6h6yqHHihjWpovBwuTVX1+IcdbE3q6TqpWq7sWCmY/RPL6ZkSOUlscnTarii6JMRDDekuwl12onaYTWEYQRRCABGOLzOa5IzhpF3AhyzT0SvAo2/IdHAQ/LlJQsMwGSaK0OdSAqiSkC83VBqDp0ROgxQqlWyjSn8pgy4fxuvfDvIuvwMAC0gWgmzcg3u1LAybMmeWnfTIgwfRvebG1OwodemFLYUxyh1aHghm0qkjnVwabbyp6VNJiUXJysbKk5EV7okwdjf0+VUPpsEmGAE7xwci5ERw5juJ46fG20emEdzcM6nWN80Xzl9Jxg6CTWHy5ze5vfZHGRgHTmNAWpnKM2OViTkl0ZkUo6UZOWPdOGHYNM2Wefecuyfm73ROxYS0HY1uWJqZIZfbKAY1C7U3A7+DDtbdrKCsbzwhcLzryQePrlF7sBEezBc2EkLyaqYpoYm4AeQd7g0D9LGFtPM1zy0KYXdhwF7jkRPJf2ItizCWy3UWx8YkA/qhQtMQajySXI1o22K1ZdKuBHE9kKdj1nhggHQsZNe4xbJAOEm9/DN7X97mbmr/iW74imjZUmzKZjkpWNinLDlYySdUf/jcn3IXUIyXiUomiFrnGVCXEOtXw4f5HqYSdb/T48bLOP9rmvfW5uixtb4GroTmGvB9B8YOoieE8T2Kvvg7EzmPI9p+w/GMFjyROWN+7sbsEHXlkXVrN0tl70XHAzl5K6YNRfxjGNskzZregmzdBuv5l/If0Aij+N3PvgT259ST+W/l+dWl0aJSsmanZZOr830MAUDjBqeKbFd86011+Ys67zD4YefwI="
+                },
+                {
+                  "id": "uml2-fragment-opt-dark",
+                  "title": "opt [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VZNk+IgEP01HK0KYGb0qHGYw9aePOxxiySYsEMgRXCi++sXEuKExNlRb1u1By368ejqj9etACfV6VXTuvyuciYAilKavRVaHWUO8A4gBBCGMSSIdOeopgXrL6IeKDT3TPgB7Plvz4KelikpWWYCJtVatU0AVdSUgfumpLlqRxB+ATjRSpn+VJ0SJlzcQxT+HbABXyfAIRHNpLnxzbESaHHQtKjsm4WqzdyHd9uYs/Cpl6YS9hQBvG1Lbti+ppm7am25LXZQ0hBacXG22EZzKjzoi4cibydKKN25xASSmKwdzoUY4ShCu6XjN0arNza6ed4lK0IuNz943hUYOcTGw2VhrdVdHtcxTJ7cTUlrF6gtDtG0YhMnUkkH9WV5Z9qwU1Ap++wbH1Q2r+07FUc2SBANfXllqmJGny3hFPTuHFitT9NaywErGS9K3yz05EHq5Vdc/AZCsAevhRt1YT9MU2MLMBPIJxr6ZwVj+2mutzz06cFRoNA9p4IX0hqCHUzge8hi7wsD51kleEMIvFlcgqZutU1UdemAX000FWy6Z64JDoaKW84Ut46vCG71iN5U+svtzL/prThSnfde+jT7iYm3NqucG64kiHej+59Mfk1pQkrGQYLBFk95tQl5jrV57r6xmnEXqf6aHo7Z//F5bHzuHos7R2CydJdoNgN4dWXrYvTIEFjTz8Fgfvz6d9TR3xf88gc="
+                },
+                {
+                  "id": "uml2-fragment-loop-dark",
+                  "title": "loop [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VZNj9sgEP01HCMZiHeTY+Ise6h6yqHHCtvEpovBwmSd9NcXbLwxsbeb5FapF4t58xjNxxtkgJPq9KppXX5XORMARSnN3gqtjjIHeAcQAgjDGBJEunNU04L1jqgHCs09E16APf/tWdDTMiUly0zApFqrtgmgipoyCN+UNFftCMIvACdaKdOfqlPChMt7yMLfAzbheQIcCtFMmhvvHCuBFgdNi8reWQil6mkQH7cxZ+FrL00l7CkCeNuW3LB9TTPnam2/LXZQ0hBacXG22EZzKjzou4cibydKKN2FxASSmKwdzoUY4ShCu6XjN0arNzbyPO+SFSEfnh887zqMHGLz4bKw1uquiOsYJk/OU9LaJWq7QzSt2FUQqaSD+ra8M23YKeiUvfaNDzKbae47FUc2iBANk3llqmJGny3hFEzvHFitr9NaywErGS9KPy305EHqBVh8xA2kYA9eDbcqY6FqpqmxLZhI5DMZ/bOasSM181MPY3pwlCh016nghbSGYAcTxB6q2PvGwGlVCd4QAm/Wl6Cpe96udHUZgX+faCrY9WMzpzkYim45Ed06ntHc6hHJqfSXezj/KrniSHXeh+kL7bcm3tqycm64kiDejfw/mfya0oSUjIMEgy2+5tUm5DnW5rn7YjXhLlL9NT1ctf8b9OAG3b0Zdy7B1cu7RJMtwKuZpxejR9bAmn4TBvPyE9BRR38x+OUP"
+                },
+                {
+                  "id": "uml2-fragment-par-dark",
+                  "title": "par [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VdLj5swEP41HFNhO2STY0KWPVQ95dBj5WAH3DU2Ms6rv752MFkMbJek6kqr7gXZM9+M5vHNWAQoLk5PCpf5N0koD2C4xelzpuRekACtAwgDiEAEEphczmGJM1orwlqQKeaQ4EWwYb8cCjhYKoWgqfaQWCl5rDxRgXXuua9yTOSxJUKPAYqVlLo+FaeYcht3E4WzC0zAwwDQJKKo0CNt9gWHk53CWWFsJsa078O5rfSZu9RzXXBzCgO0OuZM002JU6s6mnIb2U4KneCC8bORLRXD3Ald8WDo7rHkUl1cogQkUbKwcsZ5Sw5DuJ5afKWVfKYtzcM6nifJVfOdkUuBoZWYeJjIzG1+k8dFBOKZ1eS4tIGa4iQKF7TjREhhRXVZDlRpevIqZcy+soZl/doeMN/ThoKw6csTlQXV6mwAJ693Z+92dGma27SR5ZRluWsWnDkhdvTLrn49IpiD48JIXkxkSRXWcoAgr3DowxLG9FMPt9z36YStQIE1x5xlwlw43WnPd5PFxhUG9LOK0TJJwGhycby1q63DqmsH3GrCW067e2aIcMBn3LTHuEU0QLj5PXyT2592Z/6Jb9keK1J7qdOsJyZamawI00yKIFq39D+oeBtS+ZCUBTEKVqiLK7WPs6jlw+WLZA872aq34f6YfY7PfeNz81jcOAKdpTuFvRlA84Gti+A9Q2Cubg7G7mDCDozQ/2AFjyWP396w9XZzNmBlQljN4tl60QvB7lyCq5wSdxnHNEJTaV5Fu2mG3vab+efTD6Dwy8h3H/zLV1+Qz0f/XbfW39Koy6MpHODR8CYL79xkLz8uF13rzws9/gY="
+                },
+                {
+                  "id": "uml2-fragment-break-dark",
+                  "title": "break [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VbBjtsgEP0ajpEMxLvJMXGWPVQ95dBjhW1i02CwMFkn/fqCjXdN7O0muVXqJWLePCYzw5uRAU6q86umdfld5UwAFKU0OxZanWQO8A4gBBCGMSSIdOeopgXrHVEPFJp7JvwA9vy3Z0FPy5SULDMBk2qt2iaAKmrKIHxT0ly1Iwi/AJxopUx/qs4JEy7vIQt/D9iE5wlwKEQzaW68c6oEWhw0LSp7Z5FqRo/TKD5wYy7CF1+aSthTBPC2Lblh+5pmztXahlvsoKQhtOLiYrGN5lR40LcPRd5OlFC6C4kJJDFZO5wLMcJRhHZLx2+MVkc28jzvkhUh754fPO9ajBxi8+GysNbqrojrGCZPzlPS2iVq20M0rdhVEKmkg1r/jzBy0fomvTFt2Dnomw3yjQ+qm+v1GxUnNogSDS/1ylTFjL5Ywjl4zUtgDUlYazlgJeNF6R8PPXmQekEW73EDadiDV8fNSlmommlqbEsmkvlUV/+siOyrmnkZhDE9OEoUuutU8EJaQ7CDCWIPVex9Y+C0qgRvCIE3S0zQ1C28K2WN3sCvLJoKdr1/5mQHQ90tJ7pbxzOyWz2iOpX+crv076orTlTnfZy+1H5y4q2tK+eGKwni3cj/k8mvKU1IyThIMNjia15tQp5jbZ67X6wmXJvw1/Rw3P4P0aNDdPdw3DkGV+t3iSZzgFcz+xejRwbBmn4WBvPjy6Cjjj5t8Msf"
+                },
+                {
+                  "id": "uml2-fragment-critical-dark",
+                  "title": "critical [dark]",
+                  "w": 426,
+                  "h": 266,
+                  "xml": "7VbBctsgEP0ajp4RYCX20ZZDDp2efOixgyQs0SDQYBzb/fouEkqE5dZxeupMLx728XjeXd4yQjRrTs+Wt/VXUwqFSJLz4qWy5qBLRDeIEEQoTjEjrFsnLa9Ev5H0QGVlYOJ3YCt/BhYOtMJoLQoXMbm15riPoIa7OpLf17w0xxFEnxDNrDGuXzWnTCif95BFOIcg4esEPBRihXYfPHNoFJntLK8aODMrrHSy4GoqFLT37qxC/bVrFKwSRNfHWjqxbXnht47Qc8B2RjvGG6nOgK2sBNEeDB0kSYgzo4ztJCnDLGVLj0ulRjhJyGbu+XtnzYsY7TxusgVjbzvfZNl1mXgE8pG6gmhxl+IyxdmD36l56xOFDjHLG3Ehoo320DH8I068Wt+kV2GdOEV9A5EvcjDeb9r9ytVBDNYkw309C9MIZ89AOEV3eo6iIQ+I5gNWC1nV4f7IQwB5sGX1phsZBBbBI/f4ZWZaYbmDxkyM8yeD/bNugut11/0QawZwlCj2x7mSlYZAiZ2LtIcqtqExeFpVRleM4Q97TfFcTP0VX0N4wXiuxOVzdM1/ODbgfGLAZXrFf4vP2M/kP/zTetN+1YHbspfqC+6nKF1DaSVwjEbpZrT/XejblH1MKSTKKFrTS17rYp5nrR67X2om3Flub9Pj0fs/TX8xTXdPyZ3DcPEaz8lkGujiynNMyWfGAcIwEUP4/rnQUUffO/TpFw=="
+                },
+                {
                   "id": "uml2-association-dark",
                   "title": "Association / Asociación / Associação [dark]",
                   "w": 280,
@@ -589,6 +939,48 @@
                   "w": 280,
                   "h": 70,
                   "xml": "jVNBboMwEHwNx0jYbqL2GEjIoapUKYeeHdiCFdsbGZOEvr4G7ABpWvWEPTszWs8uEUvVdWf4qXrDAmRE4wPPj6XBRhcR20SURpSRJclo1p/jEy9hKMQDUBrhmWQE9uLLs4in5ag15HbG5MbgpZ5BittqZl9XvMDLBGLbiKUG0Q4ndU1Bdn2HLrwucg0/JpDwEAPa/lPTKEkXOSrVaJFzK1AvTl2nP5y8eW1b6QOorJLuFEcsgaKEva9o1O6T9EFD4QmfqG3GlZCtA9ZGcOlBnyd59vcUJZren2UkW2YvDq+twSNMKskqXW3Gyoco+mxdhInkB5DJbdITkZ91J+LGrrsJjd2CDpMlT4EyBVz9TjHE0T18lo/L81WEDfst1zOXDYQlpGEyO0AF1rSOYEA6zXluzf1ClTfeTfqOws2JxteBEcbeDle2nBvU2JgcvOZuPe6dVn9buZxKsI+s3GHypBHq9y9cx20f6OPvyrbf"
+                },
+                {
+                  "id": "uml2-link-dark",
+                  "title": "Instance link / Enlace de instancias / Vínculo de instâncias [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVPBboMwDP2aHCeRZK22Y6Glh2nSpB52TsGDiBBXIbRlX78ASYGumnbCeX5+sp8N4Ul93RtxKt8xB0VYdBRZVRhsdU74ljBGGKcrmrJ0iKOTKGBMRCNQGOmZdAIO8tuzqKdlqDVkdsEUxuClWUC1sOVCvilFjpcZxHeEJwbRjlF9TUD1fYcufB1xDT8m0DCIAW3/WdPWij0pqavftV6usZ3yI5e2Vi6KCI8hL+DgMxq1+8SDtZB7whdqm4paqs4BGyOF8qB3kL74d4IKzaDPU5qu0leHN9ZgBbNMvE7W2ynzKfPBTWdarMQRVHzb7azIb7cvEsZu+p1M3YIOu6TPgTIHXP6uYrSjH3zhj3PwTYabmpw8C9VCODQW3N8D1mBN5wgGlLDyvBQT/miKG+9W+oHSbYZF15ERVtuNT75aCjTYmgx8zd0J3Cut/5ZyzhRgH0m5YDbSBA03Fp7TRY/06Zfkux8="
+                },
+                {
+                  "id": "uml2-connector-dark",
+                  "title": "Structure connector / Conector estructural / Conector estrutural [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVNNb4MwDP01OU4iyVptx0JLD9OkST3snIIHUUNShdCW/foFcMrHqmmnOs/PD/vZJTypbnsrzuW7yUERFh1FdiqsaXRO+JYwRhinK5qytI+jsyhgSEQDUFiJTDoCB/mNLIq0zGgNmZsxhbXmWs+gSrhyJl+XIjfXCcR3hCfWGDdE1S0B1fUdusA64ht+TKBhEAva/bOmqRR7whGM/S2AmrVrFc5dukr5KCI8hryAA2a00f4n7v2FHAlfRrtUVFK1HthYKRSCaCN9wXdilP96p89Tmq7SV4/XzpoTTDLxOllvx8ynzHtLvXOxEkdQ8X3BkyJccVckrNt0ixm7BR0WSp8DZQr4/KJisKMbfOaPt/FNhsNa2HkRqoFwcizsYQ+mAmdbT7CghJOXuaLA8ynuvHvph5F+PSy6DYyw5HZ48tVcoDaNzQBrFsewVFr/LeXtKcA9kvLBZKQR6q8tPMfbHujjn5PvfgA="
+                },
+                {
+                  "id": "uml2-extension-dark",
+                  "title": "Stereotype extension / Extensión de estereotipo / Extensão de estereótipo [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVPBboMwDP0ajpNIslbbsdDSwzRpUg87p+BB1BBXIbSwr18gSYGumnbCfn5+cp5NxNK622t+rt6xABnR+MjzU6mxVUXEthGlEWVkRTKajXF85iW4QuyAUgvPJBNwEN+eRTwtR6UgNwsm1xqvzQKquakW8k3FC7zOILaLWKoRjYvqLgU5zB2m8H2RHfgxgYSHaFDmnz1tLekTdAZUI1D9FvCajemlf3dlammjOGIJFCUcfEWhsp9k9BcKT/hCZTJeC9lbYKMFlx70NpIXn6coUY/6LCPZKnu1eGM0nmBWSdbpejtVPkUxWmqdSyQ/gkxuC541+RUPTVybzbCYaVpQYaHkOVDmgK2HjqPE/OSgTMjBAWIz587gw8Iu6+qbCHd25+6FyxbCBdKwlj1gDUb3lqBBciMuS0Xur6m88W6tHyjstmjcOUbYee9StloKNNjqHHzP3W3cK63/lrJulWAeSdlg9qQJGo8vpNOpO/r0r7LdDw=="
+                },
+                {
+                  "id": "uml2-profile-application-dark",
+                  "title": "Profile application / Aplicación de perfil / Aplicação de perfil [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVTBboMwDP2aHCs1ZK22Y6Flh2nSpB12nFLwIGuIUUi3sq9fQpICU1f1RGy/Z+zHC4RlzelR87Z+xhIkSZZ7XhwqjUdVErYlSUISRlc0T/LhvGx5Bb6w9IlKi4CkY+JV/AQUDbAClYLCzJBca/zuZqmGm3rWvqt5id+TFNsRlmlE40/NKQPp5o5TBB6xA18G0LiIBmUuc3D/6WYdOcdGJotW44eQsOBtK0XBjUDleZLvrXRerSwhm9QhendM0wniHdQtoO4GUGtuAi32+gpuLs9UjyBRZ3oZPmNtGrfhkrAUygpeQ0Whso90sAuUAfCByuS8EfZdbLvRgsuQDK6g9yHOUKIfkOU0X+UPNt8ZjQeYVNJ1tt6OlTdRDg6x46fDmunZrxNScKwjcW02zmfjtKCiP+ldhEwTth4Z2Lpv5jK5kFGAknf1sCy1gVfKaTKTzhrmScQr9I9xgv6PgA0Y3VuWBmmrX/NWPBiiOuPO1BcUytn05BHRx70P2WreoMOjLiBw/tyRv53W11tZySowl1rZw2SlMTW4LIbhfsVwvM2ePf6O2O4X"
+                },
+                {
+                  "id": "uml2-timing-trace-dark",
+                  "title": "Timing trace / Traza temporal / Traçado temporal [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "jVTLboMwEPwaHyNhu0TtMdCQQ1WpUg49O7AFK35ExiShX18DdngkkXrCnp0ZrWdtEE3ldWfYqfrUBQhEogPLj6XRjSoQfUeEIEJxjDOS9evoxEoYCtEAlIZ7Jh6BPf/1LOxpuVYKcjtjMmP0pZ5BktlqZl9XrNCXCUS3iKZGazus5DUF0fUduvA65Bp+TMDhIAaU/aemkYKsLJdclStrWA73Ht62tq3wR6+sFG4VIZpAUcLeV5RW7pP0EUPhCT9a2YxJLloHbAxnwoM+Sfzq96kW2vT+NMNZnL05vLZGH2FSSdbp+n2sfPOiT9WFlwh2AJHcZjwR+Sl3ImbsppvN2C2oMFP8EihTwNUXiiGO7uCzfFySHzzcrftEz0w0EC4eCdPYgZZgTesIBgSz/Dw3Zf4SlTfeTfqluZsQia4DI4y6HbZxPDeodWNy8JrFlVg6redWeGHlEirBPrJyQbF2wjx1nPp5z/hJ0897WyrwUuEWQxdhN8l4hPpHELbjkxvo4z+Dbv8A"
+                },
+                {
+                  "id": "uml2-duration-constraint-dark",
+                  "title": "Duration constraint / Restricción de duración / Restrição de duração [dark]",
+                  "w": 280,
+                  "h": 70,
+                  "xml": "hVTBcoMgFPwajplRaZL2GE3ModOZzuTQY4coVRrkOYhN0q8vCqjYtLkksG/3zWNZRDipLntJ6vIFcspRFBxJdioktCJHeIuiCEU4XIZplPbroCYFNYXAAIVklhmOwIF9W1ZoaRkIQTPlMYmUcG48qCKq9No3JcnhPIHwDuFEAiizqi4J5d3cbgqrQ3rg24TQHURSoW5r4PjZzTpq2opHi7yVRDEQC32WRknCtLzXcXLU1hm31rGjofV2Un6n4i6j8RgZQwlGMZ7TauXROtJm3f9i+EVdHOVdtm/T1BdrVaOu3F5nqarupAHCMc0LerAVAUL/xX1saG4JHyBUSirGrxrYSEa4BW06wke7T4CDGROnYbpMnzSuDYYTnVTiVbLajpU3lvdJ0ePH/WHjIbcTkU1uJyJSbbq8jdNS4XIaPjjKL8BpoO4u0GAp44MJIp8xNDKpGwM7qzxHdZ6emXthf+TKXsueQkWVvGqVpFwTv/xWxKamGHiD9BX6VsHFMFzMr2aLl36DBlqZUauZPaF5p9X/rbRJBVW3WunF5Egj1IfPbe3zc9vxsRv1+LXCux8="
                 }
               ],
               "tags": "MATIOS UML2 UML",

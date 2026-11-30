@@ -120,7 +120,7 @@ Initial release candidate 1.0.0. Structural validation is automated; sample prev
 ## Roadmap
 
 The optional **[UML2 preview](src/Matios.Architecture.Kit.UML2/README.md)** adds
-80 native palette entries and 48 editable examples in the **MATIOS Signature** style across eight diagram families,
+136 native palette entries and 96 editable examples in the **MATIOS Signature** style across all 14 diagram families,
 three languages and two themes. **[Browse UML2 examples](src/Matios.Architecture.Kit.UML2/samples/en/README.md)**
 or open the **[offline gallery](src/Matios.Architecture.Kit.UML2/gallery.html)** locally.
 It is separate from the original 1.0.0 installer and still requires editor acceptance.

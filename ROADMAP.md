@@ -7,7 +7,7 @@ Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diag
 
 | Module | Scope | Estado / Status |
 |---|---|---|
-| UML2 | Classes, sequence, use cases, activities, states, components, packages and deployment | Optional local preview; editor acceptance pending |
+| UML2 | All 14 diagram families; 16 scenarios including composite states and interaction fragments | Local coverage complete; editor acceptance pending |
 | BPMN | Events, activities, gateways, pools and lanes | Planned |
 | Security | Threat modeling, Zero Trust, IAM, SOC and security controls | Planned |
 | Cloud | Cloud, hybrid, on-premises and serverless infrastructure | Planned |
@@ -29,9 +29,9 @@ defines deliverables and dependencies without committing release dates.
 |---|---|---|
 | BASE-ACCEPTANCE | Core/C4 editor matrix | Desktop/web import, two panels, eight connectors, language switching, save/reopen and offline checks |
 | BASE-RELEASE | Distribution and rights review | Root/installer consistency, reproducible packaging, licensing review and explicit release approval |
-| UML2 | Native library, eight example families, EN/ES/PT and both themes | Deterministic generation, semantic marker checks, official exports, visual review and documentation |
+| UML2 | Native library, 14 diagram families, EN/ES/PT and both themes | Deterministic generation, semantic marker checks, official exports, visual review and documentation |
 | UML2-ACCEPTANCE | Interactive acceptance | Import the optional palette, edit and reconnect native shapes, switch library languages, save/reopen on Desktop and web |
-| UML2-EXPAND | Additional UML notation | Prioritize objects, composite structure, communication, timing, interaction overview, profiles and advanced behavior |
+| UML2-EXPAND | Delivered locally: 136 entries and 96 examples | Objects, composite structure, communication, timing, interaction overview, profiles, composite states and interaction fragments; see coverage guide |
 
 Every remaining module has three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;

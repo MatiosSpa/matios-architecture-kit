@@ -12,6 +12,7 @@ from pathlib import Path
 import urllib.parse
 import xml.etree.ElementTree as ET
 import zlib
+import uml_extended
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE = ROOT / "src/Matios.Architecture.Kit.UML2"
@@ -182,6 +183,8 @@ class Graph:
                         "state": "system", "node": "infrastructure", "artifact": "infrastructure",
                         "note": "note", "partition": "infrastructure"}.get(kind, "service")
         accent, pale, dark, bright = SIGNATURE[role]
+        if kind in uml_extended.SHAPES:
+            return uml_extended.node(self, kind, ident, label, x, y, w, h, parent, body, role, SIGNATURE[role])
         tint, readable = (dark, bright) if self.theme == "dark" else (pale, accent)
         if kind in ("class", "abstract-class", "interface", "enumeration"):
             self.vertex(ident, "", x, y, w, h, "group;", parent, kind)
@@ -317,8 +320,11 @@ def library_entries():
                             "w": w+6, "h": h + (40 if kind == "actor" else 6), "xml": encode(graph.model)})
         for kind, labels in EDGE_NAMES.items():
             graph = Graph(theme=theme, localized=True)
-            label = tr("«include»") if kind == "include" else tr("«extend»") if kind == "extend" else ""
-            graph.edge("uml2-"+kind, None, None, kind, label, [(20, 35), (260, 35)])
+            label = {"include": tr("«include»"), "extend": tr("«extend»"),
+                     "profile-application": tr("«apply»"),
+                     "duration-constraint": tr("{duration}", "{duración}", "{duração}")}.get(kind, "")
+            points = [(20, 55), (120, 55), (120, 15), (260, 15)] if kind == "timing-trace" else [(20, 35), (260, 35)]
+            graph.edge("uml2-"+kind, None, None, kind, label, points)
             entries.append({"id": f"uml2-{kind}-{theme}", "title": " / ".join(dict.fromkeys(labels.values()))+f" [{theme}]",
                             "w": 280, "h": 70, "xml": encode(graph.model)})
     return entries
@@ -457,6 +463,13 @@ def sample_deployment(g):
 
 BUILDERS = dict(zip(TITLES, (sample_class, sample_sequence, sample_use_case, sample_state,
                             sample_activity, sample_component, sample_package, sample_deployment)))
+FAMILIES = {slug: {"composite-state": "state", "sequence-fragments": "sequence"}.get(slug, slug)
+            for slug in (*TITLES, *uml_extended.TITLES)}
+TITLES.update(uml_extended.TITLES)
+SHAPES.update(uml_extended.SHAPES)
+EDGES.update(uml_extended.EDGES)
+EDGE_NAMES.update(uml_extended.EDGE_NAMES)
+BUILDERS.update(uml_extended.BUILDERS)
 
 
 def sample(slug, lang, theme):
@@ -464,7 +477,7 @@ def sample(slug, lang, theme):
     # Native canvas supplies consistent whitespace in every preview format.
     canvas = graph.ornament("signature-canvas", 0, 0, 900, 1200, graph.bg, "1")
     graph.ornament("signature-rule", 40, 12, 64, 4, "#7951C6", "1")
-    graph.text("title", "MATIOS UML2 · " + TITLES[slug][lang], 40, 25, 770, 55, 30, extra="fontStyle=1;")
+    graph.text("title", "MATIOS UML2 · " + TITLES[slug][lang], 40, 25, 770, 55, 26 if slug in uml_extended.TITLES else 30, extra="fontStyle=1;")
     graph.text("subtitle", tr("Order management · Editable example", "Gestión de pedidos · Ejemplo editable",
                               "Gestão de pedidos · Exemplo editável"), 40, 90, 770, 40, 20)
     BUILDERS[slug](graph)
@@ -508,7 +521,7 @@ def validate_signature_output(source, output, fmt):
 
 def generate(destination=MODULE):
     entries = library_entries()
-    library = ET.Element("mxlibrary", tags="MATIOS UML2 UML classes sequence usecase state activity component package deployment")
+    library = ET.Element("mxlibrary", tags="MATIOS UML2 UML classes sequence usecase state activity component package deployment object composite communication timing interaction profile")
     library.text = json.dumps(entries, ensure_ascii=False, separators=(",", ":"))
     write(destination / "MATIOS_UML2.xml", ET.tostring(library, encoding="utf-8", xml_declaration=True))
     titles = {"main": "MATIOS UML2", **{l: "MATIOS UML2" for l in (*LANGUAGES, "pt-br")}}
@@ -526,9 +539,10 @@ def generate(destination=MODULE):
                 data = sample(slug, lang, theme)
                 write(destination / relative, data)
                 write((destination / relative).with_suffix(".xml"), data)
-                index.append({"type": slug, "language": lang, "theme": theme, "path": relative, "title": TITLES[slug][lang]})
+                index.append({"type": slug, "family": FAMILIES[slug], "language": lang, "theme": theme, "path": relative, "title": TITLES[slug][lang]})
     manifest = {"module": "Matios.Architecture.Kit.UML2", "status": "preview", "notation": "UML 2.5.1 subset", "visualStyle": "MATIOS Signature",
                 "libraryEntries": len(entries), "shapeKinds": len(SHAPES), "relationshipKinds": len(EDGES),
+                "diagramFamilies": len(set(FAMILIES.values())), "scenarios": len(TITLES),
                 "languages": list(LANGUAGES), "themes": list(THEMES), "examples": index}
     write(destination / "manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2)+"\n")
     for lang in LANGUAGES:
@@ -548,7 +562,7 @@ def generate(destination=MODULE):
                      + ' · '.join(f'<a href="{prefix}.{ext}">{ext.upper()}</a>' for ext in ("drawio", "xml", "svg", "png")) + '</p></article>')
     gallery = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
     gallery += '<title>MATIOS UML2 — editable examples</title><style>body{margin:0;background:#151f2f;color:#eef6ff;font:18px Arial,sans-serif}header,main{max-width:1100px;margin:auto;padding:28px}a{color:#c3aff1}article{margin:32px 0;padding:24px;border:1px solid #40516a;border-left:5px solid #7951c6;border-radius:12px;background:#202d40;box-shadow:4px 6px 0 #0b1220}img{width:100%;height:auto;display:block}h1{font-size:38px}h2{font-size:26px}</style>'
-    gallery += '<header><p>MATIOS SIGNATURE</p><h1>MATIOS UML2</h1><p>8 diagram families · EN / ES / PT · light / dark · native editable files</p><p>Open DRAWIO in diagrams.net via File → Open from → Device. Click a preview for full-size SVG. Preview module; not a semantic UML modeling engine.</p><nav>'
+    gallery += f'<header><p>MATIOS SIGNATURE</p><h1>MATIOS UML2</h1><p>{manifest["diagramFamilies"]} diagram families · {len(TITLES)} scenarios · EN / ES / PT · light / dark · native editable files</p><p>Open DRAWIO in diagrams.net via File → Open from → Device. Click a preview for full-size SVG. Preview module; not a semantic UML modeling engine.</p><nav>'
     gallery += ' · '.join(f'<a href="#{lang}-class-light">{lang.upper()}</a>' for lang in LANGUAGES) + '</nav></header><main>'
     gallery += ''.join(cards) + '</main></html>'
     write(destination / "gallery.html", gallery)

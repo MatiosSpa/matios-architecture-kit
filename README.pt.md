@@ -120,7 +120,7 @@ Candidato à primeira versão 1.0.0. A validação estrutural é automatizada; a
 ## Roteiro
 
 Optional **[UML2 preview](src/Matios.Architecture.Kit.UML2/README.md)**:
-80 native palette entries and 48 editable examples in the **MATIOS Signature** style; separate from the original
+136 native palette entries and 96 editable examples in the **MATIOS Signature** style; separate from the original
 installer, with editor acceptance pending.
 **[Portuguese examples](src/Matios.Architecture.Kit.UML2/samples/pt/README.md)** ·
 [Offline gallery](src/Matios.Architecture.Kit.UML2/gallery.html).

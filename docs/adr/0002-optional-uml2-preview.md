@@ -13,9 +13,11 @@ a third palette on base users.
 
 Keep UML2 under its own module directory, with a portable XML library, a separate
 JSON configuration and a standalone preview ZIP. `UML2` refers to UML 2.x notation,
-using UML 2.5.1 as a reference; it is not a kit version increment. Use 25 shape and
-15 relationship kinds in explicit light/dark variants. Generate eight example
-families in three languages and two themes from one deterministic Python source.
+using UML 2.5.1 as a reference; it is not a kit version increment. The expanded
+preview uses 47 shape and 21 relationship kinds in explicit light/dark variants.
+Generate 16 scenarios covering 14 diagram families in three languages and two
+themes from deterministic Python sources. Preserve the initial 80 palette IDs
+and the original eight scenarios while extending coverage.
 
 Use native mxGraph cells, editable compartments and terminal references; do not
 embed raster symbols, external fonts or remotely hosted stencils. Library labels

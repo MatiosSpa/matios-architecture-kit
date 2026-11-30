@@ -1,7 +1,9 @@
 # UML2 validation
 
-Scope: the optional native UML2 preview, its 80 palette entries and 48 localized,
-themed examples. The original Core/C4 definitions and installer remain unchanged.
+Scope: the optional native UML2 preview, its 136 palette entries and 96 localized,
+themed examples covering 14 families and 16 scenarios. The original Core/C4
+definitions and installer remain unchanged. Earlier sections retain historical
+counts; the expansion evidence describes the current delivery.
 
 ## Reproducible checks
 
@@ -71,6 +73,38 @@ below remains pending; no stable release or remote CI result is claimed.
 - Rebuilt the independent preview ZIP and its SHA-256 sidecar. No public release,
   push or completion of the interactive acceptance matrix is implied.
 
+## Diagram-family expansion evidence — 2026-11-29
+
+- Completed the authored coverage of all 14 diagram families: 47 shape kinds and
+  21 connector kinds, yielding 136 light/dark library entries. The 16 scenarios
+  produce 96 native examples in EN/ES/PT, each with matching XML, SVG and PNG.
+  See the [coverage guide](uml2-coverage.md) for the family mapping and limits.
+- Preserved the original 80 library entries exactly, including IDs and encoded
+  native content. Compared all 192 assets belonging to the original 48 examples
+  with the preceding revision: native/XML/SVG content and PNG bytes are unchanged
+  (text line endings normalized for the Git comparison).
+- Exported the 48 additional SVGs and 48 PNGs through Draw.io Desktop 28.0.4.
+  All 96 PNGs are 2702 pixels wide, with heights from 2672 to 3827 pixels. The
+  scale/crop guard passes; SVGs contain native vector geometry and text.
+- Visually reviewed all eight new scenarios across six language/theme sheets,
+  including full-width Spanish details, and all 56 new palette entries across
+  seven native review sheets. Corrected message-label margins, profile arrow
+  attachment, fragment guard clearance, operand dividers, long operator tabs
+  and composite-state header corners during review.
+- Expanded automated checks cover instance underlining and slots, typed-part and
+  port containment, numbered messages, profile extension/application direction,
+  interaction uses, nested state/history relationships, nested loop/alt operands
+  and monotonic timing traces with their 180 ms constraint. Structural, preview,
+  localization, reproducibility and packaging checks also cover all new examples.
+- All 18 unittest checks pass locally after the final visual corrections.
+- The independent ZIP contains 392 module files, two supporting guides and the
+  license (395 files total). It includes all examples and previews; rebuilding
+  still requires the repository and development tools. Core/C4 and the original
+  installer pass their existing validation.
+- Interactive Desktop/web acceptance remains pending below. Diagram-family
+  coverage is complete for this drawing kit; this is not full UML metamodel
+  conformance, a stable release or evidence of remote CI execution.
+
 ## Manual editor acceptance
 
 Use fictional examples and a separate copy of any edited diagram. Back up editor
@@ -80,12 +114,14 @@ all environments have already passed.
 | Check | Expected result | Desktop | Web |
 |---|---|---|---|
 | Open every native sample | Editable shapes and connectors; no import error | Pending | Pending |
-| Import XML library | One optional MATIOS UML2 palette, 80 entries | Pending | Pending |
+| Import XML library | One optional MATIOS UML2 palette, 136 entries | Pending | Pending |
 | Use standalone JSON | UML2 appears after restart; unrelated config preserved by explicit merge | Pending | Pending |
 | Drag representative entries | Native geometry; no flattened image or missing shapes | Pending | Pending |
 | Edit class compartments | Header, attributes and operations can be edited separately | Pending | Pending |
 | Reconnect and bend relationships | Endpoints stay attached; UML marker direction retained | Pending | Pending |
 | Resize lifeline and execution bar | Vertical time layout remains editable; adjust message anchors as needed | Pending | Pending |
+| Edit expanded notation | Object slots, part/port containment, nested state regions and fragment operands remain editable | Pending | Pending |
+| Adjust timing and profiles | Trace waypoints retain the time scale; extension and application arrows keep their direction | Pending | Pending |
 | Change library Diagram Language | EN/ES/PT/PT-BR labels follow metadata; technical terms remain stable | Pending | Pending |
 | Save, close and reopen | Labels, geometry and connections persist | Pending | Pending |
 | Offline reopen | No remote asset dependency | Pending | Not applicable |

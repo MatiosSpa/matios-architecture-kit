@@ -3,9 +3,11 @@
   "status": "preview",
   "notation": "UML 2.5.1 subset",
   "visualStyle": "MATIOS Signature",
-  "libraryEntries": 80,
-  "shapeKinds": 25,
-  "relationshipKinds": 15,
+  "libraryEntries": 136,
+  "shapeKinds": 47,
+  "relationshipKinds": 21,
+  "diagramFamilies": 14,
+  "scenarios": 16,
   "languages": [
     "en",
     "es",
@@ -18,6 +20,7 @@
   "examples": [
     {
       "type": "class",
+      "family": "class",
       "language": "en",
       "theme": "light",
       "path": "samples/en/class-light/architecture.drawio",
@@ -25,6 +28,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "en",
       "theme": "light",
       "path": "samples/en/sequence-light/architecture.drawio",
@@ -32,6 +36,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "en",
       "theme": "light",
       "path": "samples/en/use-case-light/architecture.drawio",
@@ -39,6 +44,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "en",
       "theme": "light",
       "path": "samples/en/state-light/architecture.drawio",
@@ -46,6 +52,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "en",
       "theme": "light",
       "path": "samples/en/activity-light/architecture.drawio",
@@ -53,6 +60,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "en",
       "theme": "light",
       "path": "samples/en/component-light/architecture.drawio",
@@ -60,6 +68,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "en",
       "theme": "light",
       "path": "samples/en/package-light/architecture.drawio",
@@ -67,13 +76,79 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "en",
       "theme": "light",
       "path": "samples/en/deployment-light/architecture.drawio",
       "title": "Deployment diagram"
     },
     {
+      "type": "object",
+      "family": "object",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/object-light/architecture.drawio",
+      "title": "Object diagram"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/composite-structure-light/architecture.drawio",
+      "title": "Composite structure"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/communication-light/architecture.drawio",
+      "title": "Communication diagram"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/timing-light/architecture.drawio",
+      "title": "Timing diagram"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/interaction-overview-light/architecture.drawio",
+      "title": "Interaction overview"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/profile-light/architecture.drawio",
+      "title": "Profile diagram"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/composite-state-light/architecture.drawio",
+      "title": "Composite states"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "en",
+      "theme": "light",
+      "path": "samples/en/sequence-fragments-light/architecture.drawio",
+      "title": "Sequence fragments"
+    },
+    {
       "type": "class",
+      "family": "class",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/class-dark/architecture.drawio",
@@ -81,6 +156,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/sequence-dark/architecture.drawio",
@@ -88,6 +164,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/use-case-dark/architecture.drawio",
@@ -95,6 +172,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/state-dark/architecture.drawio",
@@ -102,6 +180,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/activity-dark/architecture.drawio",
@@ -109,6 +188,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/component-dark/architecture.drawio",
@@ -116,6 +196,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/package-dark/architecture.drawio",
@@ -123,13 +204,79 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "en",
       "theme": "dark",
       "path": "samples/en/deployment-dark/architecture.drawio",
       "title": "Deployment diagram"
     },
     {
+      "type": "object",
+      "family": "object",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/object-dark/architecture.drawio",
+      "title": "Object diagram"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/composite-structure-dark/architecture.drawio",
+      "title": "Composite structure"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/communication-dark/architecture.drawio",
+      "title": "Communication diagram"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/timing-dark/architecture.drawio",
+      "title": "Timing diagram"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/interaction-overview-dark/architecture.drawio",
+      "title": "Interaction overview"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/profile-dark/architecture.drawio",
+      "title": "Profile diagram"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/composite-state-dark/architecture.drawio",
+      "title": "Composite states"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "en",
+      "theme": "dark",
+      "path": "samples/en/sequence-fragments-dark/architecture.drawio",
+      "title": "Sequence fragments"
+    },
+    {
       "type": "class",
+      "family": "class",
       "language": "es",
       "theme": "light",
       "path": "samples/es/class-light/architecture.drawio",
@@ -137,6 +284,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "es",
       "theme": "light",
       "path": "samples/es/sequence-light/architecture.drawio",
@@ -144,6 +292,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "es",
       "theme": "light",
       "path": "samples/es/use-case-light/architecture.drawio",
@@ -151,6 +300,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "es",
       "theme": "light",
       "path": "samples/es/state-light/architecture.drawio",
@@ -158,6 +308,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "es",
       "theme": "light",
       "path": "samples/es/activity-light/architecture.drawio",
@@ -165,6 +316,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "es",
       "theme": "light",
       "path": "samples/es/component-light/architecture.drawio",
@@ -172,6 +324,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "es",
       "theme": "light",
       "path": "samples/es/package-light/architecture.drawio",
@@ -179,13 +332,79 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "es",
       "theme": "light",
       "path": "samples/es/deployment-light/architecture.drawio",
       "title": "Diagrama de despliegue"
     },
     {
+      "type": "object",
+      "family": "object",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/object-light/architecture.drawio",
+      "title": "Diagrama de objetos"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/composite-structure-light/architecture.drawio",
+      "title": "Estructura compuesta"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/communication-light/architecture.drawio",
+      "title": "Diagrama de comunicación"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/timing-light/architecture.drawio",
+      "title": "Diagrama de tiempos"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/interaction-overview-light/architecture.drawio",
+      "title": "Vista de interacciones"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/profile-light/architecture.drawio",
+      "title": "Diagrama de perfiles"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/composite-state-light/architecture.drawio",
+      "title": "Estados compuestos"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "es",
+      "theme": "light",
+      "path": "samples/es/sequence-fragments-light/architecture.drawio",
+      "title": "Fragmentos de secuencia"
+    },
+    {
       "type": "class",
+      "family": "class",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/class-dark/architecture.drawio",
@@ -193,6 +412,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/sequence-dark/architecture.drawio",
@@ -200,6 +420,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/use-case-dark/architecture.drawio",
@@ -207,6 +428,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/state-dark/architecture.drawio",
@@ -214,6 +436,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/activity-dark/architecture.drawio",
@@ -221,6 +444,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/component-dark/architecture.drawio",
@@ -228,6 +452,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/package-dark/architecture.drawio",
@@ -235,13 +460,79 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "es",
       "theme": "dark",
       "path": "samples/es/deployment-dark/architecture.drawio",
       "title": "Diagrama de despliegue"
     },
     {
+      "type": "object",
+      "family": "object",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/object-dark/architecture.drawio",
+      "title": "Diagrama de objetos"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/composite-structure-dark/architecture.drawio",
+      "title": "Estructura compuesta"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/communication-dark/architecture.drawio",
+      "title": "Diagrama de comunicación"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/timing-dark/architecture.drawio",
+      "title": "Diagrama de tiempos"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/interaction-overview-dark/architecture.drawio",
+      "title": "Vista de interacciones"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/profile-dark/architecture.drawio",
+      "title": "Diagrama de perfiles"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/composite-state-dark/architecture.drawio",
+      "title": "Estados compuestos"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "es",
+      "theme": "dark",
+      "path": "samples/es/sequence-fragments-dark/architecture.drawio",
+      "title": "Fragmentos de secuencia"
+    },
+    {
       "type": "class",
+      "family": "class",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/class-light/architecture.drawio",
@@ -249,6 +540,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/sequence-light/architecture.drawio",
@@ -256,6 +548,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/use-case-light/architecture.drawio",
@@ -263,6 +556,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/state-light/architecture.drawio",
@@ -270,6 +564,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/activity-light/architecture.drawio",
@@ -277,6 +572,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/component-light/architecture.drawio",
@@ -284,6 +580,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/package-light/architecture.drawio",
@@ -291,13 +588,79 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "pt",
       "theme": "light",
       "path": "samples/pt/deployment-light/architecture.drawio",
       "title": "Diagrama de implantação"
     },
     {
+      "type": "object",
+      "family": "object",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/object-light/architecture.drawio",
+      "title": "Diagrama de objetos"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/composite-structure-light/architecture.drawio",
+      "title": "Estrutura composta"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/communication-light/architecture.drawio",
+      "title": "Diagrama de comunicação"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/timing-light/architecture.drawio",
+      "title": "Diagrama de tempo"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/interaction-overview-light/architecture.drawio",
+      "title": "Visão de interações"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/profile-light/architecture.drawio",
+      "title": "Diagrama de perfis"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/composite-state-light/architecture.drawio",
+      "title": "Estados compostos"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "pt",
+      "theme": "light",
+      "path": "samples/pt/sequence-fragments-light/architecture.drawio",
+      "title": "Fragmentos de sequência"
+    },
+    {
       "type": "class",
+      "family": "class",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/class-dark/architecture.drawio",
@@ -305,6 +668,7 @@
     },
     {
       "type": "sequence",
+      "family": "sequence",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/sequence-dark/architecture.drawio",
@@ -312,6 +676,7 @@
     },
     {
       "type": "use-case",
+      "family": "use-case",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/use-case-dark/architecture.drawio",
@@ -319,6 +684,7 @@
     },
     {
       "type": "state",
+      "family": "state",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/state-dark/architecture.drawio",
@@ -326,6 +692,7 @@
     },
     {
       "type": "activity",
+      "family": "activity",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/activity-dark/architecture.drawio",
@@ -333,6 +700,7 @@
     },
     {
       "type": "component",
+      "family": "component",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/component-dark/architecture.drawio",
@@ -340,6 +708,7 @@
     },
     {
       "type": "package",
+      "family": "package",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/package-dark/architecture.drawio",
@@ -347,10 +716,75 @@
     },
     {
       "type": "deployment",
+      "family": "deployment",
       "language": "pt",
       "theme": "dark",
       "path": "samples/pt/deployment-dark/architecture.drawio",
       "title": "Diagrama de implantação"
+    },
+    {
+      "type": "object",
+      "family": "object",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/object-dark/architecture.drawio",
+      "title": "Diagrama de objetos"
+    },
+    {
+      "type": "composite-structure",
+      "family": "composite-structure",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/composite-structure-dark/architecture.drawio",
+      "title": "Estrutura composta"
+    },
+    {
+      "type": "communication",
+      "family": "communication",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/communication-dark/architecture.drawio",
+      "title": "Diagrama de comunicação"
+    },
+    {
+      "type": "timing",
+      "family": "timing",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/timing-dark/architecture.drawio",
+      "title": "Diagrama de tempo"
+    },
+    {
+      "type": "interaction-overview",
+      "family": "interaction-overview",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/interaction-overview-dark/architecture.drawio",
+      "title": "Visão de interações"
+    },
+    {
+      "type": "profile",
+      "family": "profile",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/profile-dark/architecture.drawio",
+      "title": "Diagrama de perfis"
+    },
+    {
+      "type": "composite-state",
+      "family": "state",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/composite-state-dark/architecture.drawio",
+      "title": "Estados compostos"
+    },
+    {
+      "type": "sequence-fragments",
+      "family": "sequence",
+      "language": "pt",
+      "theme": "dark",
+      "path": "samples/pt/sequence-fragments-dark/architecture.drawio",
+      "title": "Fragmentos de sequência"
     }
   ]
 }

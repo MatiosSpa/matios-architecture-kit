@@ -74,8 +74,8 @@ class UmlTests(unittest.TestCase):
 
     def test_library_and_opt_in_configuration(self):
         entries = library(MODULE / "MATIOS_UML2.xml")
-        self.assertEqual(80, len(entries))
-        self.assertEqual(80, len({e["id"] for e in entries}))
+        self.assertEqual(136, len(entries))
+        self.assertEqual(136, len({e["id"] for e in entries}))
         kinds = set()
         for entry in entries:
             graph = decode(entry)
@@ -108,6 +108,11 @@ class UmlTests(unittest.TestCase):
             "sync-message": {"endArrow": "block", "endFill": "1"},
             "async-message": {"endArrow": "open", "endFill": "0"},
             "return-message": {"endArrow": "open", "dashed": "1"},
+            "extension": {"endArrow": "block", "endFill": "1"},
+            "connector": {"endArrow": "none"},
+            "link": {"endArrow": "none"},
+            "profile-application": {"endArrow": "open", "dashed": "1"},
+            "duration-constraint": {"startArrow": "open", "endArrow": "open"},
         }
         for theme in build_uml.THEMES:
             for kind, properties in expected.items():
@@ -118,7 +123,10 @@ class UmlTests(unittest.TestCase):
 
     def test_sample_topology_and_localization(self):
         manifest = json.loads((MODULE / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(48, len(manifest["examples"]))
+        self.assertEqual(96, len(manifest["examples"]))
+        self.assertEqual(14, manifest["diagramFamilies"])
+        self.assertEqual(16, manifest["scenarios"])
+        self.assertEqual(set(build_uml.FAMILIES.values()), {i["family"] for i in manifest["examples"]})
         for item in manifest["examples"]:
             path = MODULE / item["path"]
             self.assertEqual(path.read_bytes(), path.with_suffix(".xml").read_bytes())
@@ -127,9 +135,14 @@ class UmlTests(unittest.TestCase):
             nodes = cells(graph)
             self.assertIn(build_uml.TITLES[item["type"]][item["language"]], nodes["title"].get("value"))
             for cell in nodes.values():
-                if cell.get("edge") == "1" and not cell.get("id", "").endswith("-axis"):
-                    self.assertIn(cell.get("source"), nodes)
-                    self.assertIn(cell.get("target"), nodes)
+                if cell.get("edge") == "1":
+                    free = cell.get("id", "").endswith("-axis") or cell.get("umlKind") in ("timing-trace", "duration-constraint")
+                    if free:
+                        for endpoint in ("sourcePoint", "targetPoint"):
+                            self.assertIsNotNone(cell.find(f"mxGeometry/mxPoint[@as='{endpoint}']"))
+                    else:
+                        self.assertIn(cell.get("source"), nodes)
+                        self.assertIn(cell.get("target"), nodes)
             if item["type"] == "class":
                 self.assertEqual(("order", "line"), (nodes["owns"].get("source"), nodes["owns"].get("target")))
                 self.assertEqual(("sqlrepo", "repo"), (nodes["implements"].get("source"), nodes["implements"].get("target")))
@@ -151,6 +164,50 @@ class UmlTests(unittest.TestCase):
             for path in destination.rglob("*"):
                 if path.is_file():
                     self.assertEqual(path.read_bytes(), (MODULE / path.relative_to(destination)).read_bytes(), str(path))
+
+    def test_extended_family_notation(self):
+        for lang in build_uml.LANGUAGES:
+            for theme in build_uml.THEMES:
+                def sample(slug):
+                    return cells(ET.fromstring(build_uml.sample(slug, lang, theme)).find("diagram/mxGraphModel"))
+                objects = sample("object")
+                self.assertEqual("4", style(objects["order-instance-name"])["fontStyle"])
+                self.assertIn("total = 120.00", objects["order-instance-slots"].get("value"))
+                self.assertNotIn("order-instance-operations", objects)
+                structure = sample("composite-structure")
+                for ident in ("controller-part", "store-part", "public-port"):
+                    self.assertEqual("checkout-structure", structure[ident].get("parent"))
+                self.assertEqual("controller-part", structure["controller-in"].get("parent"))
+                self.assertEqual(("public-port", "controller-in"), tuple(structure["delegation"].get(k) for k in ("source", "target")))
+                communication = sample("communication")
+                self.assertEqual(["1", "1.1", "1.2"], [communication[k].get("value").split(":")[0] for k in ("message-one", "message-save", "message-reply")])
+                profile = sample("profile")
+                self.assertEqual(("service-stereotype", "component-metaclass"), tuple(profile["extends-metaclass"].get(k) for k in ("source", "target")))
+                self.assertEqual(("orders-model", "service-profile"), tuple(profile["apply-profile"].get(k) for k in ("source", "target")))
+                self.assertIn("«Service»", profile["tagged-service-name"].get("value"))
+                overview = sample("interaction-overview")
+                self.assertEqual("ref", overview["validate-ref-operator"].get("value"))
+                self.assertEqual("[else]", overview["overview-invalid"].get("value"))
+                state = sample("composite-state")
+                self.assertEqual("fulfillment", state["fulfillment-region"].get("parent"))
+                self.assertEqual("fulfillment-region", state["packing"].get("parent"))
+                self.assertEqual("H", state["resume-history"].get("value"))
+                self.assertEqual("", state["complete-composite"].get("value"))
+                sequence = sample("sequence-fragments")
+                self.assertEqual("retry-loop", sequence["result-alt"].get("parent"))
+                self.assertEqual("alt", sequence["result-alt-operator"].get("value"))
+                self.assertEqual("[else]", sequence["result-alt-operand"].get("value"))
+                timing = sample("timing")
+                transitions = []
+                for ident in ("payment-timing-trace", "stock-timing-trace"):
+                    geom = timing[ident].find("mxGeometry")
+                    points = [geom.find("mxPoint[@as='sourcePoint']"), *geom.findall("Array/mxPoint"), geom.find("mxPoint[@as='targetPoint']")]
+                    xs = [float(p.get("x")) for p in points]
+                    self.assertEqual(xs, sorted(xs))
+                    self.assertEqual(xs[1], xs[2])
+                    transitions.append(xs[1])
+                self.assertEqual(180, transitions[1]-transitions[0])
+                self.assertEqual("{180 ms}", timing["duration"].get("value"))
 
     def test_preview_quality_and_label_preservation(self):
         normalize = lambda text: " ".join(text.split())

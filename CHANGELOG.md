@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Complete UML diagram-family coverage: 136 palette entries and 96 editable examples across 14 families, including composite states and nested interaction fragments. Add the coverage guide and expanded notation checks.
 - Apply the MATIOS Signature visual treatment throughout UML2: native layered badges, responsibility colors, subtle depth, clearer class compartments and refreshed examples/gallery.
 - Add an optional UML2 preview with 80 native light/dark palette entries and 48 editable examples covering eight diagram families in EN/ES/PT.
 - Add deterministic UML2 generation, semantic marker tests, an offline gallery, standalone packaging and an explicit editor acceptance checklist.

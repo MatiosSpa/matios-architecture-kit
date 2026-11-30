@@ -25,7 +25,7 @@ def package(destination=None):
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, archive_bytes(path), compresslevel=9)
-        for relative in ("docs/modules/uml2-validation.md", "LICENSE"):
+        for relative in ("docs/modules/uml2-validation.md", "docs/modules/uml2-coverage.md", "LICENSE"):
             info = zipfile.ZipInfo(relative, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16

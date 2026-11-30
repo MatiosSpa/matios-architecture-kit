@@ -50,6 +50,54 @@
 
 [DRAWIO](deployment-light/architecture.drawio) · [XML](deployment-light/architecture.xml) · [SVG](deployment-light/architecture.svg) · [PNG](deployment-light/architecture.png)
 
+## Diagrama de objetos · light
+
+[![Diagrama de objetos](object-light/architecture.svg)](object-light/architecture.svg)
+
+[DRAWIO](object-light/architecture.drawio) · [XML](object-light/architecture.xml) · [SVG](object-light/architecture.svg) · [PNG](object-light/architecture.png)
+
+## Estructura compuesta · light
+
+[![Estructura compuesta](composite-structure-light/architecture.svg)](composite-structure-light/architecture.svg)
+
+[DRAWIO](composite-structure-light/architecture.drawio) · [XML](composite-structure-light/architecture.xml) · [SVG](composite-structure-light/architecture.svg) · [PNG](composite-structure-light/architecture.png)
+
+## Diagrama de comunicación · light
+
+[![Diagrama de comunicación](communication-light/architecture.svg)](communication-light/architecture.svg)
+
+[DRAWIO](communication-light/architecture.drawio) · [XML](communication-light/architecture.xml) · [SVG](communication-light/architecture.svg) · [PNG](communication-light/architecture.png)
+
+## Diagrama de tiempos · light
+
+[![Diagrama de tiempos](timing-light/architecture.svg)](timing-light/architecture.svg)
+
+[DRAWIO](timing-light/architecture.drawio) · [XML](timing-light/architecture.xml) · [SVG](timing-light/architecture.svg) · [PNG](timing-light/architecture.png)
+
+## Vista de interacciones · light
+
+[![Vista de interacciones](interaction-overview-light/architecture.svg)](interaction-overview-light/architecture.svg)
+
+[DRAWIO](interaction-overview-light/architecture.drawio) · [XML](interaction-overview-light/architecture.xml) · [SVG](interaction-overview-light/architecture.svg) · [PNG](interaction-overview-light/architecture.png)
+
+## Diagrama de perfiles · light
+
+[![Diagrama de perfiles](profile-light/architecture.svg)](profile-light/architecture.svg)
+
+[DRAWIO](profile-light/architecture.drawio) · [XML](profile-light/architecture.xml) · [SVG](profile-light/architecture.svg) · [PNG](profile-light/architecture.png)
+
+## Estados compuestos · light
+
+[![Estados compuestos](composite-state-light/architecture.svg)](composite-state-light/architecture.svg)
+
+[DRAWIO](composite-state-light/architecture.drawio) · [XML](composite-state-light/architecture.xml) · [SVG](composite-state-light/architecture.svg) · [PNG](composite-state-light/architecture.png)
+
+## Fragmentos de secuencia · light
+
+[![Fragmentos de secuencia](sequence-fragments-light/architecture.svg)](sequence-fragments-light/architecture.svg)
+
+[DRAWIO](sequence-fragments-light/architecture.drawio) · [XML](sequence-fragments-light/architecture.xml) · [SVG](sequence-fragments-light/architecture.svg) · [PNG](sequence-fragments-light/architecture.png)
+
 ## Diagrama de clases · dark
 
 [![Diagrama de clases](class-dark/architecture.svg)](class-dark/architecture.svg)
@@ -97,3 +145,51 @@
 [![Diagrama de despliegue](deployment-dark/architecture.svg)](deployment-dark/architecture.svg)
 
 [DRAWIO](deployment-dark/architecture.drawio) · [XML](deployment-dark/architecture.xml) · [SVG](deployment-dark/architecture.svg) · [PNG](deployment-dark/architecture.png)
+
+## Diagrama de objetos · dark
+
+[![Diagrama de objetos](object-dark/architecture.svg)](object-dark/architecture.svg)
+
+[DRAWIO](object-dark/architecture.drawio) · [XML](object-dark/architecture.xml) · [SVG](object-dark/architecture.svg) · [PNG](object-dark/architecture.png)
+
+## Estructura compuesta · dark
+
+[![Estructura compuesta](composite-structure-dark/architecture.svg)](composite-structure-dark/architecture.svg)
+
+[DRAWIO](composite-structure-dark/architecture.drawio) · [XML](composite-structure-dark/architecture.xml) · [SVG](composite-structure-dark/architecture.svg) · [PNG](composite-structure-dark/architecture.png)
+
+## Diagrama de comunicación · dark
+
+[![Diagrama de comunicación](communication-dark/architecture.svg)](communication-dark/architecture.svg)
+
+[DRAWIO](communication-dark/architecture.drawio) · [XML](communication-dark/architecture.xml) · [SVG](communication-dark/architecture.svg) · [PNG](communication-dark/architecture.png)
+
+## Diagrama de tiempos · dark
+
+[![Diagrama de tiempos](timing-dark/architecture.svg)](timing-dark/architecture.svg)
+
+[DRAWIO](timing-dark/architecture.drawio) · [XML](timing-dark/architecture.xml) · [SVG](timing-dark/architecture.svg) · [PNG](timing-dark/architecture.png)
+
+## Vista de interacciones · dark
+
+[![Vista de interacciones](interaction-overview-dark/architecture.svg)](interaction-overview-dark/architecture.svg)
+
+[DRAWIO](interaction-overview-dark/architecture.drawio) · [XML](interaction-overview-dark/architecture.xml) · [SVG](interaction-overview-dark/architecture.svg) · [PNG](interaction-overview-dark/architecture.png)
+
+## Diagrama de perfiles · dark
+
+[![Diagrama de perfiles](profile-dark/architecture.svg)](profile-dark/architecture.svg)
+
+[DRAWIO](profile-dark/architecture.drawio) · [XML](profile-dark/architecture.xml) · [SVG](profile-dark/architecture.svg) · [PNG](profile-dark/architecture.png)
+
+## Estados compuestos · dark
+
+[![Estados compuestos](composite-state-dark/architecture.svg)](composite-state-dark/architecture.svg)
+
+[DRAWIO](composite-state-dark/architecture.drawio) · [XML](composite-state-dark/architecture.xml) · [SVG](composite-state-dark/architecture.svg) · [PNG](composite-state-dark/architecture.png)
+
+## Fragmentos de secuencia · dark
+
+[![Fragmentos de secuencia](sequence-fragments-dark/architecture.svg)](sequence-fragments-dark/architecture.svg)
+
+[DRAWIO](sequence-fragments-dark/architecture.drawio) · [XML](sequence-fragments-dark/architecture.xml) · [SVG](sequence-fragments-dark/architecture.svg) · [PNG](sequence-fragments-dark/architecture.png)

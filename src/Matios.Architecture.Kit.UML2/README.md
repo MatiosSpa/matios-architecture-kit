@@ -15,10 +15,10 @@ comments amber. Color supports the labels; it never defines UML semantics.
 
 ## Included
 
-- 25 native shape kinds and 15 relationship kinds, in light and dark variants:
-  **80 library entries** in one optional panel.
-- Eight diagram families, each in EN/ES/PT and light/dark themes:
-  **48 editable examples**, with matching XML, vector SVG and 3× PNG.
+- 47 native shape kinds and 21 relationship kinds, in light and dark variants:
+  **136 library entries** in one optional panel.
+- All 14 diagram families across 16 scenarios, in EN/ES/PT and light/dark themes:
+  **96 editable examples**, with matching XML, vector SVG and 3× PNG.
 - Editable class compartments, actors, use cases, lifelines, execution bars,
   states, activity nodes, components, ports, packages, nodes and artifacts.
 - Native connectors with different markers for generalization, realization,
@@ -69,6 +69,20 @@ translated. Light/dark styling is explicit; it does not follow editor theme chan
 | Component | Portal, orders API and storage | Port square, provided-interface circle and dependency direction |
 | Package | Presentation, application, infrastructure and domain | Package imports point toward imported packages |
 | Deployment | Application and database hosts | Artifacts nested in deployment nodes; communication path |
+| Object | A paid order with customer and line instances | Underlined instance names, slots and links |
+| Composite structure | Checkout internals | Typed parts, boundary ports and delegation |
+| Communication | Client, orders service and storage | Numbered messages alongside communication links |
+| Timing | Payment and inventory readiness | Native state traces, shared time axis and duration constraint |
+| Interaction overview | Validate, pay or reject | ref interaction uses, guarded decision and merge |
+| Profile | ServiceProfile applied to OrdersModel | Stereotype, metaclass, extension and tagged values |
+| State (advanced) | Nested fulfillment workflow | Composite state, region, shallow history and completion |
+| Sequence (advanced) | Payment authorization attempts | Nested loop/alt, operand guards and message anchors |
+
+See the [coverage and editing guide](../../docs/modules/uml2-coverage.md) for the
+family mapping, advanced symbols and explicit scope. The palette includes
+`alt`, `opt`, `loop`, `par`, `break` and `critical` frames; state additions include
+H/H*, junction, entry/exit points and terminate. All connectors support native
+waypoints; timing traces intentionally use a series of editable bends.
 
 ## Notation boundaries
 
@@ -81,10 +95,10 @@ arrowheads, and replies dashed lines. These properties remain editable.
 This module supplies drawing notation, not a semantic repository: it does not
 validate a UML metamodel, synchronize views, generate code, execute behaviors or
 interchange XMI. A C4 container and a UML component remain different concepts.
-The first examples cover eight families; timing, communication, interaction
-overview, composite structure, profile and dedicated object-diagram examples
-remain planned. Advanced interaction operands and composite-state behavior need
-manual composition. A fragment shape alone does not implement an `alt` model.
+The examples cover all 14 diagram families, including nested state and interaction
+scenarios. This does not implement every UML metaclass or optional notation.
+Fragments, guards and nested regions are editable notation; their execution
+semantics are not evaluated by the editor.
 
 ## Build and verification
 
@@ -99,8 +113,8 @@ python -X utf8 -m unittest discover -s tests
 python -X utf8 scripts/package_uml.py
 ```
 
-`scripts/build_uml.py` is the canonical source for shape definitions and example
-geometry. Regeneration overwrites generated module XML/JSON, native examples,
+`scripts/build_uml.py` and `scripts/uml_extended.py` are the canonical sources for
+shape definitions and example geometry. Regeneration overwrites generated module XML/JSON, native examples,
 sample indexes and gallery; preserve personal edits in another file. Image export
 requires the existing development preview dependencies and Draw.io Desktop.
 Exports are staged and validated before replacement. Windows raster capture uses
