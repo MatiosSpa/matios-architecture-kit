@@ -33,6 +33,12 @@ diagram created from an older copy, select **Adaptive Colors → None** in the
 page settings (the location varies by editor version). Repeat for each page.
 You can keep the editor interface in either Light or Dark mode.
 
+In diagrams.net 32.7.10, the observed path is **File → Page Setup → Advanced →
+Adaptive Colors → None → Apply**. With the Spanish interface, use **Archivo →
+Configuración de la Página → Avanzado → Colores adaptables → Ninguno → Aplicar**.
+Repeat this for each page of a personal diagram. Existing catalog samples
+already store this setting.
+
 Importing a palette into an existing document does not change that document's
 page settings. Select None there if you want to preserve the library's authored
 colors. This correction does not overwrite global editor preferences.

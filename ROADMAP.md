@@ -27,8 +27,8 @@ The [Security preview](src/Matios.Architecture.Kit.Security/README.md) adds the 
 The [Cloud preview](src/Matios.Architecture.Kit.Cloud/README.md) adds deployment and hybrid infrastructure views.
 The [AI preview](src/Matios.Architecture.Kit.AI/README.md) adds inference, retrieval, tool authority and evaluation views.
 The [Data preview](src/Matios.Architecture.Kit.Data/README.md) adds native data models, movement and governance contracts.
-The remaining modules are planned work, not shipped features. The sequence below
-defines deliverables and dependencies without committing release dates.
+All planned modules now have local previews. The sequence below records their
+deliverables and separate acceptance gates without committing release dates.
 
 | Task | Deliverable | Acceptance gate |
 |---|---|---|
@@ -55,6 +55,10 @@ defines deliverables and dependencies without committing release dates.
 | OBSERVABILITY-ACCEPTANCE | Interactive acceptance | Import palette, edit scopes, bend/reconnect arrows, switch languages and save/reopen on Desktop/web |
 
 All currently planned modules have local previews. Interactive acceptance, cross-module review and base release gates remain open.
+
+The [2026-11-30 editor review](docs/editor-review-2026-11-30.md) records completed
+web traversal and representative cross-editor checks. Full manual acceptance
+remains open; repository packaging now uses committed content and checksums.
 
 Each module follows three sequential tasks: **SPEC → BUILD → EXAMPLES**.
 SPEC inventories notation and reuse; BUILD produces an independent native library;

@@ -1,5 +1,10 @@
 # Validation
 
+The [cross-module editor review of 2026-11-30](editor-review-2026-11-30.md)
+records web catalog loading, XML library import, representative translations,
+editing and web/Desktop exchange. Its scoped results do not close the broader
+manual acceptance matrices.
+
 Run `python scripts/validate.py` and `python -m unittest discover -s tests` from the repository root. The checks cover 185 compressed native library graphs, references, 315 translated objects, eight edges with waypoints, the two JSON palettes, 66 sample documents, identical XML counterparts, PNG signatures, SVG parseability, README links and the installer ZIP. They do not prove exact rendering or editor behavior. The included local preview renderer is approximate; use Draw.io Desktop CLI for authoritative exports. Manual checks are listed in [RELEASING.md](../RELEASING.md).
 
 ## README preview readability

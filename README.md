@@ -17,6 +17,9 @@ One visual language for software architecture. Use native shapes and connectors 
 
 ## Features
 
+See the [cross-module editor review](docs/editor-review-2026-11-30.md) for tested
+operations, editor versions and the remaining acceptance checks.
+
 | Feature | Description |
 |---|---|
 | Native editing | Groups, shapes and connectors; editable labels and geometry |
