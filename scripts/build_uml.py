@@ -70,10 +70,10 @@ EDGE_NAMES = {
     "communication-path": tr("Communication path", "Ruta de comunicación", "Caminho de comunicação"),
 }
 SHAPES = {
-    "class": (tr("Class", "Clase", "Classe"), 300, 180),
-    "abstract-class": (tr("Abstract class", "Clase abstracta", "Classe abstrata"), 300, 180),
-    "interface": (tr("Interface", "Interfaz", "Interface"), 300, 180),
-    "enumeration": (tr("Enumeration", "Enumeración", "Enumeração"), 300, 180),
+    "class": (tr("Class", "Clase", "Classe"), 340, 240),
+    "abstract-class": (tr("Abstract class", "Clase abstracta", "Classe abstrata"), 340, 240),
+    "interface": (tr("Interface", "Interfaz", "Interface"), 340, 240),
+    "enumeration": (tr("Enumeration", "Enumeración", "Enumeração"), 340, 240),
     "actor": (tr("Actor", "Actor", "Ator"), 90, 130),
     "use-case": (tr("Use case", "Caso de uso", "Caso de uso"), 240, 100),
     "boundary": (tr("System boundary", "Límite del sistema", "Limite do sistema"), 360, 280),
@@ -97,14 +97,26 @@ SHAPES = {
     "note": (tr("Comment", "Comentario", "Comentário"), 300, 130),
 }
 
+# Accent, light tint, dark tint and readable dark-theme accent.
+SIGNATURE = {
+    "system": ("#2563EB", "#E8EFFD", "#203457", "#9DC4FF"),
+    "service": ("#7951C6", "#EEE8FA", "#2C2947", "#C3AFF1"),
+    "data": ("#008C77", "#E1F3ED", "#193C3C", "#5AD9C1"),
+    "infrastructure": ("#007FA5", "#E2F2F7", "#1B3549", "#81D7EC"),
+    "exception": ("#CD4C54", "#FBEAED", "#482A38", "#FFADB5"),
+    "note": ("#C17B18", "#FFF3D9", "#403525", "#F5CE83"),
+}
+
 
 class Graph:
     def __init__(self, lang="en", theme="light", localized=False):
         self.lang, self.theme, self.localized = lang, theme, localized
-        self.bg = "#101D30" if theme == "dark" else "#FFFFFF"
-        self.fill = "#20344C" if theme == "dark" else "#F1F6FC"
+        self.bg = "#151F2F" if theme == "dark" else "#FFFFFF"
+        self.fill = "#202D40" if theme == "dark" else "#FFFFFF"
         self.ink = "#F1F5F9" if theme == "dark" else "#182A42"
         self.accent = "#7DC8FF" if theme == "dark" else "#2563EB"
+        self.line = "#40516A" if theme == "dark" else "#DCE3ED"
+        self.muted = "#B6C6D9" if theme == "dark" else "#52647A"
         self.model = ET.Element("mxGraphModel", background=self.bg, page="0", grid="1",
                                 gridSize="10", connect="1", arrows="1", math="0", shadow="0")
         self.root = ET.SubElement(self.model, "root")
@@ -130,6 +142,8 @@ class Graph:
         base = (f"html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontColor={self.ink};"
                 f"fillColor={self.fill};strokeColor={self.accent};strokeWidth=2;spacing=8;")
         cell = self.cell(ident, label, base + style, parent, vertex="1", umlKind=kind)
+        if kind in ("label", "decoration"):
+            cell.set("connectable", "0")
         ET.SubElement(cell, "mxGeometry", x=str(x), y=str(y), width=str(w), height=str(h), **{"as": "geometry"})
         return ident
 
@@ -137,36 +151,76 @@ class Graph:
         return self.vertex(ident, label, x, y, w, h,
                            f"text;fillColor=none;strokeColor=none;fontSize={size};align=left;spacing=0;{extra}", parent)
 
-    def node(self, kind, ident, label, x, y, w=None, h=None, parent="1", body=None, operations=None):
+    def ornament(self, ident, x, y, w, h, fill, parent, extra=""):
+        return self.vertex(ident, "", x, y, w, h,
+                           f"fillColor={fill};strokeColor=none;connectable=0;{extra}", parent, "decoration")
+
+    def badge(self, ident, parent, x, y, size, role, symbol="class"):
+        accent, pale, _, _ = SIGNATURE[role]
+        self.ornament(ident+"-depth", x+1, y+4, size, size, accent, parent, "rounded=1;arcSize=22;opacity=40;")
+        self.ornament(ident+"-rim", x, y, size, size, "#FFFFFF", parent,
+                      f"rounded=1;arcSize=22;strokeColor={accent};strokeWidth=2;")
+        self.ornament(ident+"-inset", x+4, y+4, size-8, size-8, pale, parent, "rounded=1;arcSize=18;")
+        left, top, width = x+size*.25, y+size*.28, size*.5
+        shape = {"node": "shape=cube;size=5;", "artifact": "shape=note;size=5;",
+                 "package": "shape=folder;tabWidth=9;tabHeight=5;", "action": "rounded=1;arcSize=25;",
+                 "state": "rounded=1;arcSize=25;", "use-case": "ellipse;", "component": ""}.get(symbol, "")
+        self.ornament(ident+"-symbol", left, top, width, size*.44, "none", parent,
+                      f"{shape}strokeColor={accent};strokeWidth=1.8;")
+        if symbol in ("class", "interface", "enumeration", "abstract-class", "lifeline"):
+            for n, (dy, length) in enumerate(((.39, .5), (.50, .26), (.60, .34))):
+                self.ornament(ident+f"-detail-{n}", left, y+size*dy, size*length, 1.5, accent, parent)
+        elif symbol == "component":
+            for n, dy in enumerate((.36, .55)):
+                self.ornament(ident+f"-detail-{n}", left-3, y+size*dy, 8, 5, pale, parent,
+                              f"strokeColor={accent};strokeWidth=1.5;")
+
+    def node(self, kind, ident, label, x, y, w=None, h=None, parent="1", body=None, operations=None, role=None):
         _, dw, dh = SHAPES[kind]
         w, h = w or dw, h or dh
+        role = role or {"actor": "system", "use-case": "system", "boundary": "system",
+                        "state": "system", "node": "infrastructure", "artifact": "infrastructure",
+                        "note": "note", "partition": "infrastructure"}.get(kind, "service")
+        accent, pale, dark, bright = SIGNATURE[role]
+        tint, readable = (dark, bright) if self.theme == "dark" else (pale, accent)
         if kind in ("class", "abstract-class", "interface", "enumeration"):
             self.vertex(ident, "", x, y, w, h, "group;", parent, kind)
-            self.vertex(ident+"-frame", "", 0, 0, w, h, "connectable=0;", ident)
-            stereotype = {"interface": "«interface»\n", "enumeration": "«enumeration»\n"}.get(kind, "")
-            title = {l: stereotype+label[l] for l in LANGUAGES} if isinstance(label, dict) else stereotype+label
-            self.vertex(ident+"-name", title, 0, 0, w, 60, "fontStyle=" + ("3;" if kind == "abstract-class" else "1;"), ident)
+            self.ornament(ident+"-shadow", 4, 5, w, h, "#070F1C" if self.theme == "dark" else "#CAD3E2", ident, "opacity=40;")
+            self.ornament(ident+"-frame", 0, 0, w, h, self.fill, ident, f"strokeColor={self.line};strokeWidth=1.5;")
+            self.ornament(ident+"-header", 0, 0, w, 90, tint, ident)
+            self.ornament(ident+"-rail", 0, 0, 5, h, accent, ident)
+            self.badge(ident+"-badge", ident, 16, 20, 48, role, kind)
+            stereotype = {"interface": "«interface»", "enumeration": "«enumeration»", "abstract-class": "abstract"}.get(kind, "class")
+            self.text(ident+"-type", stereotype, 80, 12, w-94, 26, 18, ident, f"fontColor={readable};")
+            self.text(ident+"-name", label, 80, 38, w-94, 46, 20, ident,
+                      "fontStyle=" + ("3;" if kind == "abstract-class" else "1;"))
+            self.ornament(ident+"-rule", 5, 90, w-5, 1, self.line, ident)
             if kind == "enumeration":
-                self.vertex(ident+"-literals", body or tr("PENDING\nCONFIRMED\nCANCELLED"),
-                            0, 60, w, h-60, "align=left;fontSize=18;", ident)
+                self.text(ident+"-literals", body or tr("PENDING\nCONFIRMED\nCANCELLED"),
+                          18, 104, w-36, h-116, 18, ident, "fontFamily=Consolas;")
                 return ident
-            self.vertex(ident+"-attributes", body if body is not None else tr("" if kind == "interface" else "- id: UUID"), 0, 60, w, 60,
-                        "align=left;fontSize=18;", ident)
-            self.vertex(ident+"-operations", operations or tr("+ execute(): void"), 0, 120, w, h-120,
-                        "align=left;fontSize=18;", ident)
+            self.text(ident+"-attributes", body if body is not None else tr("" if kind == "interface" else "- id: UUID"),
+                      18, 100, w-36, 54, 18, ident, f"fontFamily=Consolas;fontColor={self.muted};")
+            self.ornament(ident+"-rule-operations", 5, 164, w-5, 1, self.line, ident)
+            self.text(ident+"-operations", operations or tr("+ execute(): void"), 18, 177, w-36, h-187,
+                      18, ident, "fontFamily=Consolas;")
             return ident
         if kind == "fragment":
-            self.vertex(ident, "", x, y, w, h, "shape=umlFrame;fillColor=none;", parent, kind)
-            self.text(ident+"-operator", tr("alt"), 8, 3, 65, 24, 18, ident, "fontStyle=1;")
+            self.vertex(ident, "", x, y, w, h, f"shape=umlFrame;fillColor={tint};strokeColor={accent};", parent, kind)
+            self.text(ident+"-operator", tr("alt"), 8, 3, 65, 24, 18, ident, f"fontStyle=1;fontColor={readable};")
             self.text(ident+"-guard", tr("[condition]", "[condición]", "[condição]"), 20, 50, w-40, 36, 18, ident)
             self.edge(ident+"-divider", None, None, "association", "", [(0, h/2), (w, h/2)], parent=ident, extra="dashed=1;")
             self.text(ident+"-else", tr("[else]"), 20, h/2+20, w-40, 36, 18, ident)
             return ident
         if kind == "lifeline":
             self.vertex(ident, "", x, y, w, h, "group;", parent, kind)
-            self.vertex(ident+"-head", label, 0, 0, w, 70, "fontSize=18;", ident)
-            self.edge(ident+"-axis", None, None, "association", "", [(w/2, 70), (w/2, h)],
-                      parent=ident, extra="dashed=1;strokeColor="+self.ink+";")
+            self.ornament(ident+"-shadow", 3, 4, w, 100, "#070F1C" if self.theme == "dark" else "#CAD3E2", ident, "opacity=40;")
+            self.ornament(ident+"-head", 0, 0, w, 100, tint, ident, f"strokeColor={self.line};")
+            self.ornament(ident+"-rail", 0, 0, 4, 100, accent, ident)
+            self.badge(ident+"-badge", ident, 12, 27, 36, role, kind)
+            self.text(ident+"-name", label, 60, 12, w-70, 76, 18, ident, "fontStyle=1;")
+            self.edge(ident+"-axis", None, None, "association", "", [(w/2, 100), (w/2, h)],
+                      parent=ident, extra="dashed=1;strokeColor="+self.muted+";")
             return ident
         if kind == "final":
             self.vertex(ident, "", x, y, w, h, "ellipse;fillColor="+self.bg+";strokeColor="+self.ink+";", parent, kind)
@@ -194,15 +248,33 @@ class Graph:
             "artifact": "shape=note;size=18;",
             "note": "shape=note;size=18;align=left;fontSize=18;",
         }
-        if kind in ("component", "artifact"):
-            prefix = "«" + kind + "»\n"
-            label = {l: prefix+label[l] for l in LANGUAGES} if isinstance(label, dict) else prefix+label
+        base = f"fillColor={tint};strokeColor={accent};strokeWidth=2;"
+        if kind in ("component", "package", "node", "artifact", "state", "action", "use-case"):
+            # Keep the UML outline as the connectable parent; decoration is native children.
+            self.vertex(ident, "", x, y, w, h, base + styles[kind] + "shadow=1;", parent, kind)
+            if kind in ("component", "artifact"):
+                prefix = "«"+kind+"»\n"
+                label = {l: prefix+label[l] for l in LANGUAGES} if isinstance(label, dict) else prefix+label
+            size = 44 if kind in ("component", "node", "package") else 36
+            bx = 30 if kind == "node" else 18 if kind != "use-case" else 30
+            by = 38 if kind == "node" else 58 if kind == "package" else (h-size)/2
+            self.badge(ident+"-badge", ident, bx, by, size, role, kind)
+            if kind == "component":
+                self.ornament(ident+"-rail", 0, 0, 5, h, accent, ident)
+            tx = bx+size+14
+            ty, th = (32, 72) if kind == "node" else (48, 86) if kind == "package" else (12, h-24)
+            self.text(ident+"-name", label, tx, ty, w-tx-20, th, 20, ident, "fontStyle=1;")
+            return ident
+        if kind == "actor":
+            base += "strokeWidth=2.5;"
+        if kind in ("boundary", "partition"):
+            base += f"fontColor={readable};"
         hidden_labels = ("initial", "decision", "choice", "activation", "fork-join", "port", "provided-interface")
-        return self.vertex(ident, "" if kind in hidden_labels else label, x, y, w, h, styles[kind], parent, kind)
+        return self.vertex(ident, "" if kind in hidden_labels else label, x, y, w, h, base+styles[kind], parent, kind)
 
     def edge(self, ident, source, target, kind="dependency", label="", points=None, parent="1", extra=""):
         style = (f"html=0;edgeStyle=none;rounded=0;fontFamily=Arial;fontSize=18;fontColor={self.ink};"
-                 f"strokeColor={self.ink};strokeWidth=2;labelBackgroundColor={self.bg};"
+                 f"strokeColor={self.muted};strokeWidth=2;labelBackgroundColor={self.bg};"
                  f"startArrow=none;endSize=14;startSize=14;{EDGES[kind]}{extra}")
         attrs = {"edge": "1", "umlKind": kind}
         if source:
@@ -242,7 +314,7 @@ def library_entries():
             graph = Graph(theme=theme, localized=True)
             graph.node(kind, "uml2-"+kind, labels, 0, 0)
             entries.append({"id": f"uml2-{kind}-{theme}", "title": " / ".join(dict.fromkeys(labels.values()))+f" [{theme}]",
-                            "w": w, "h": h + (40 if kind == "actor" else 0), "xml": encode(graph.model)})
+                            "w": w+6, "h": h + (40 if kind == "actor" else 6), "xml": encode(graph.model)})
         for kind, labels in EDGE_NAMES.items():
             graph = Graph(theme=theme, localized=True)
             label = tr("«include»") if kind == "include" else tr("«extend»") if kind == "extend" else ""
@@ -255,8 +327,8 @@ def library_entries():
 def sample_class(g):
     g.node("class", "order", tr("Order", "Pedido", "Pedido"), 40, 190, body=tr("- id: UUID\n- total: Decimal"), operations=tr("+ confirm(): void"))
     g.node("class", "line", tr("OrderLine", "LíneaPedido", "ItemPedido"), 510, 190, body=tr("- quantity: Integer"), operations=tr("+ subtotal(): Decimal"))
-    g.node("interface", "repo", tr("OrderRepository", "RepositorioPedidos", "RepositorioPedidos"), 40, 530, body=tr(""), operations=tr("+ save(order): void"))
-    g.node("class", "sqlrepo", tr("SqlOrderRepository", "RepositorioSQL", "RepositorioSQL"), 510, 530, body=tr("- connection: Connection"), operations=tr("+ save(order): void"))
+    g.node("interface", "repo", tr("OrderRepository", "RepositorioPedidos", "RepositorioPedidos"), 40, 530, body=tr(""), operations=tr("+ save(order): void"), role="data")
+    g.node("class", "sqlrepo", tr("SqlOrderRepository", "RepositorioSQL", "RepositorioSQL"), 510, 530, body=tr("- connection: Connection"), operations=tr("+ save(order): void"), role="data")
     g.edge("owns", "order", "line", "composition")
     g.endpoint_label("owns", "whole-count", "1", -.7)
     g.endpoint_label("owns", "part-count", "1..*", .7)
@@ -271,9 +343,9 @@ def sample_sequence(g):
     for ident, label, x in (("client", tr("ui : Client", "ui : Cliente", "ui : Cliente"), 40),
                             ("service", tr("svc : Orders", "svc : Pedidos", "svc : Pedidos"), 335),
                             ("storage", tr("repo : Storage", "repo : Almacén", "repo : Armazém"), 630)):
-        g.node("lifeline", ident, label, x, 150, h=650)
+        g.node("lifeline", ident, label, x, 150, h=650, role={"client": "system", "service": "service", "storage": "data"}[ident])
     g.node("activation", "service-execution", "", 413, 280, h=330)
-    g.node("activation", "storage-execution", "", 708, 390, h=110)
+    g.node("activation", "storage-execution", "", 708, 390, h=110, role="data")
     def msg(ident, source, target, y, kind, label):
         fraction = (y-150)/650
         g.edge(ident, source, target, kind, label, extra=f"exitX=0.5;exitY={fraction};entryX=0.5;entryY={fraction};exitPerimeter=0;entryPerimeter=0;verticalAlign=bottom;")
@@ -306,7 +378,7 @@ def sample_state(g):
     g.node("state", "draft", tr("Draft", "Borrador", "Rascunho"), 300, 270)
     g.node("state", "paid", tr("Paid", "Pagado", "Pago"), 300, 480)
     g.node("state", "shipped", tr("Shipped", "Enviado", "Enviado"), 300, 690)
-    g.node("state", "cancelled", tr("Cancelled", "Cancelado", "Cancelado"), 35, 480, 210)
+    g.node("state", "cancelled", tr("Cancelled", "Cancelado", "Cancelado"), 35, 480, 210, role="exception")
     g.node("final", "final", "", 406, 900)
     g.edge("begin", "initial", "draft", "transition")
     g.edge("payment", "draft", "paid", "transition", "pay [approved] / receipt()")
@@ -323,7 +395,7 @@ def sample_activity(g):
     g.node("initial", "initial", "", 409, 150)
     g.node("action", "receive", tr("Receive order", "Recibir pedido", "Receber pedido"), 300, 240)
     g.node("decision", "decision", "", 385, 410)
-    g.node("action", "reject", tr("Reject order", "Rechazar pedido", "Rejeitar pedido"), 40, 405, 240)
+    g.node("action", "reject", tr("Reject order", "Rechazar pedido", "Rejeitar pedido"), 40, 405, 240, role="exception")
     g.node("fork-join", "fork", "", 245, 600, 360)
     g.node("action", "reserve", tr("Reserve stock", "Reservar inventario", "Reservar estoque"), 90, 700)
     g.node("action", "charge", tr("Charge payment", "Cobrar pago", "Cobrar pagamento"), 510, 700)
@@ -345,9 +417,9 @@ def sample_activity(g):
 
 
 def sample_component(g):
-    g.node("component", "portal", tr("Web portal", "Portal web", "Portal web"), 40, 200, 280)
+    g.node("component", "portal", tr("Web portal", "Portal web", "Portal web"), 40, 200, 280, role="system")
     g.node("component", "orders", tr("Orders API", "API de pedidos", "API de pedidos"), 530, 200, 280)
-    g.node("component", "storage", tr("Order storage", "Almacén de pedidos", "Armazenamento"), 530, 570, 280)
+    g.node("component", "storage", tr("Order storage", "Almacén de pedidos", "Armazenamento"), 530, 570, 280, role="data")
     g.node("port", "api-port", "", -12, 58, parent="orders")
     g.node("provided-interface", "contract", "", 405, 250)
     g.edge("provides", "api-port", "contract", "association")
@@ -360,9 +432,9 @@ def sample_component(g):
 
 
 def sample_package(g):
-    g.node("package", "presentation", tr("Presentation", "Presentación", "Apresentação"), 40, 200)
+    g.node("package", "presentation", tr("Presentation", "Presentación", "Apresentação"), 40, 200, role="system")
     g.node("package", "application", tr("Application", "Aplicación", "Aplicação"), 510, 200)
-    g.node("package", "infrastructure", tr("Infrastructure", "Infraestructura", "Infraestrutura"), 40, 600)
+    g.node("package", "infrastructure", tr("Infrastructure", "Infraestructura", "Infraestrutura"), 40, 600, role="infrastructure")
     g.node("package", "domain", tr("Domain", "Dominio", "Domínio"), 510, 600)
     g.edge("ui-app", "presentation", "application", "dependency", "«import»")
     g.edge("app-domain", "application", "domain", "dependency", "«import»")
@@ -375,8 +447,8 @@ def sample_package(g):
 def sample_deployment(g):
     g.node("node", "web-node", tr("«device»\nWeb host", "«device»\nServidor web", "«device»\nServidor web"), 40, 180, 770, 270)
     g.node("artifact", "web-artifact", "orders-api.jar", 220, 120, 330, 110, parent="web-node")
-    g.node("node", "db-node", tr("«device»\nDatabase host", "«device»\nServidor de datos", "«device»\nServidor de dados"), 40, 660, 770, 270)
-    g.node("artifact", "db-artifact", "orders-schema.sql", 220, 120, 330, 110, parent="db-node")
+    g.node("node", "db-node", tr("«device»\nDatabase host", "«device»\nServidor de datos", "«device»\nServidor de dados"), 40, 660, 770, 270, role="data")
+    g.node("artifact", "db-artifact", "orders-schema.sql", 220, 120, 330, 110, parent="db-node", role="data")
     g.edge("connection", "web-node", "db-node", "communication-path", "TCP / TLS")
     g.text("legend", tr("Artifacts nested in a node represent deployment. Line: communication path.",
                          "Los artefactos dentro de un nodo representan despliegue. Línea: comunicación.",
@@ -389,10 +461,17 @@ BUILDERS = dict(zip(TITLES, (sample_class, sample_sequence, sample_use_case, sam
 
 def sample(slug, lang, theme):
     graph = Graph(lang, theme)
+    # Native canvas supplies consistent whitespace in every preview format.
+    canvas = graph.ornament("signature-canvas", 0, 0, 900, 1200, graph.bg, "1")
+    graph.ornament("signature-rule", 40, 12, 64, 4, "#7951C6", "1")
     graph.text("title", "MATIOS UML2 · " + TITLES[slug][lang], 40, 25, 770, 55, 30, extra="fontStyle=1;")
     graph.text("subtitle", tr("Order management · Editable example", "Gestión de pedidos · Ejemplo editable",
                               "Gestão de pedidos · Exemplo editável"), 40, 90, 770, 40, 20)
     BUILDERS[slug](graph)
+    bottom = max(float(c.find("mxGeometry").get("y", 0)) + float(c.find("mxGeometry").get("height", 0))
+                 for c in graph.root.findall("mxCell")
+                 if c.get("parent") == "1" and c.get("vertex") == "1" and c.get("id") != canvas)
+    graph.root.find(f"mxCell[@id='{canvas}']/mxGeometry").set("height", str(bottom+30))
     file = ET.Element("mxfile", host="app.diagrams.net", version="28.0.4", type="device")
     page = ET.SubElement(file, "diagram", id=f"uml2-{slug}-{lang}-{theme}", name=TITLES[slug][lang])
     page.append(graph.model)
@@ -402,6 +481,29 @@ def sample(slug, lang, theme):
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data if isinstance(data, bytes) else data.encode("utf-8"))
+
+
+def validate_signature_output(source, output, fmt):
+    if fmt != "png":
+        return
+    from PIL import Image
+    native = ET.parse(source)
+    canvas = native.find(".//mxCell[@id='signature-canvas']/mxGeometry")
+    with Image.open(output) as original:
+        original.verify()
+    with Image.open(output) as original:
+        image = original.convert("RGB")
+        # The 64-unit Signature mark is a scale reference independent of text/fonts.
+        width = None
+        for y in range(min(160, image.height)):
+            row = image.crop((0, y, image.width, y+1)).load()
+            xs = [x for x in range(image.width) if row[x, 0] == (121, 81, 198)]
+            if xs:
+                width = max(xs)-min(xs)+1
+                break
+        expected = 64 * image.width / float(canvas.get("width"))
+        if width is None or abs(width-expected) > expected*.08:
+            raise ValueError(f"PNG scale/crop mismatch: {output.name}; mark={width}, expected={expected:.1f}")
 
 
 def generate(destination=MODULE):
@@ -425,7 +527,7 @@ def generate(destination=MODULE):
                 write(destination / relative, data)
                 write((destination / relative).with_suffix(".xml"), data)
                 index.append({"type": slug, "language": lang, "theme": theme, "path": relative, "title": TITLES[slug][lang]})
-    manifest = {"module": "Matios.Architecture.Kit.UML2", "status": "preview", "notation": "UML 2.5.1 subset",
+    manifest = {"module": "Matios.Architecture.Kit.UML2", "status": "preview", "notation": "UML 2.5.1 subset", "visualStyle": "MATIOS Signature",
                 "libraryEntries": len(entries), "shapeKinds": len(SHAPES), "relationshipKinds": len(EDGES),
                 "languages": list(LANGUAGES), "themes": list(THEMES), "examples": index}
     write(destination / "manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2)+"\n")
@@ -445,8 +547,8 @@ def generate(destination=MODULE):
                      f'<img loading="lazy" src="{prefix}.svg" alt="{title}"></a><p>'
                      + ' · '.join(f'<a href="{prefix}.{ext}">{ext.upper()}</a>' for ext in ("drawio", "xml", "svg", "png")) + '</p></article>')
     gallery = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
-    gallery += '<title>MATIOS UML2 — editable examples</title><style>body{margin:0;background:#101d30;color:#eef6ff;font:18px Arial,sans-serif}header,main{max-width:1100px;margin:auto;padding:28px}a{color:#7dc8ff}article{margin:32px 0;padding:24px;border:1px solid #486280;border-radius:12px}img{width:100%;height:auto;display:block}h1{font-size:38px}h2{font-size:26px}</style>'
-    gallery += '<header><h1>MATIOS UML2</h1><p>8 diagram families · EN / ES / PT · light / dark · native editable files</p><p>Open DRAWIO in diagrams.net via File → Open from → Device. Click a preview for full-size SVG. Preview module; not a semantic UML modeling engine.</p><nav>'
+    gallery += '<title>MATIOS UML2 — editable examples</title><style>body{margin:0;background:#151f2f;color:#eef6ff;font:18px Arial,sans-serif}header,main{max-width:1100px;margin:auto;padding:28px}a{color:#c3aff1}article{margin:32px 0;padding:24px;border:1px solid #40516a;border-left:5px solid #7951c6;border-radius:12px;background:#202d40;box-shadow:4px 6px 0 #0b1220}img{width:100%;height:auto;display:block}h1{font-size:38px}h2{font-size:26px}</style>'
+    gallery += '<header><p>MATIOS SIGNATURE</p><h1>MATIOS UML2</h1><p>8 diagram families · EN / ES / PT · light / dark · native editable files</p><p>Open DRAWIO in diagrams.net via File → Open from → Device. Click a preview for full-size SVG. Preview module; not a semantic UML modeling engine.</p><nav>'
     gallery += ' · '.join(f'<a href="#{lang}-class-light">{lang.upper()}</a>' for lang in LANGUAGES) + '</nav></header><main>'
     gallery += ''.join(cards) + '</main></html>'
     write(destination / "gallery.html", gallery)
@@ -461,7 +563,8 @@ def main():
     manifest = generate(args.output)
     if args.export:
         from export_drawio import export
-        export(args.export, [args.output / item["path"] for item in manifest["examples"]])
+        export(args.export, [args.output / item["path"] for item in manifest["examples"]],
+               png_border=0, validate_output=validate_signature_output)
     print(f"UML2: {manifest['libraryEntries']} library entries, {len(manifest['examples'])} native examples.")
 
 

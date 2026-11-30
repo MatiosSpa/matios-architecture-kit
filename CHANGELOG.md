@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Apply the MATIOS Signature visual treatment throughout UML2: native layered badges, responsibility colors, subtle depth, clearer class compartments and refreshed examples/gallery.
 - Add an optional UML2 preview with 80 native light/dark palette entries and 48 editable examples covering eight diagram families in EN/ES/PT.
 - Add deterministic UML2 generation, semantic marker tests, an offline gallery, standalone packaging and an explicit editor acceptance checklist.
 - Expand the extension roadmap into specification, implementation and example/acceptance tasks for every planned module.

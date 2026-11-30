@@ -15,7 +15,10 @@ All SVG/PNG outputs are staged before replacement. Check every theme and languag
 at a readable display width, including the longest translated text, edge labels,
 actor captions, class compartments, nested nodes and direction markers.
 
-## Local evidence — 2026-11-29
+## Initial preview evidence — 2026-11-29
+
+Historical results before the Signature refinement; current image dimensions
+and the extended test count are recorded in the next section.
 
 - The repository structural validator passes for the original 185 entries,
   315 translated objects, eight connector presets and 66 base examples.
@@ -43,6 +46,30 @@ actor captions, class compartments, nested nodes and direction markers.
 
 These results establish a locally validated preview. The interactive matrix
 below remains pending; no stable release or remote CI result is claimed.
+
+## Signature refinement evidence — 2026-11-29
+
+- Applied the approved MATIOS Signature design to the 80-entry optional library,
+  its JSON configuration and all 48 examples. Classifiers have layered native
+  badges, separate type/name labels and editable member compartments. Other
+  symbols retain their UML outlines with responsibility colors and subtle depth.
+- Preserved every pre-existing sample cell ID, semantic parent, relationship
+  endpoint and label across the 48 native examples. Core/C4 files and the original
+  installer remain unchanged.
+- Draw.io Desktop 28.0.4 exported all 48 vector SVGs and 48 PNGs at 3x. Current
+  PNGs are 2702 pixels wide and 2672–3632 pixels high. Six language/theme contact
+  sheets and eight palette sheets covering all 80 entries were visually reviewed.
+- Fixed a Windows raster capture scale/crop issue observed during class-preview
+  export by forcing a consistent device scale. A native 64-unit Signature mark
+  now validates raster scale before replacing staged images. Native canvases
+  supply margins; the UML2 exporter does not request extra PNG borders.
+- All 17 unittest checks pass. The new checks reject a simulated cropped raster
+  and verify that decorative children cannot become connection targets. Existing
+  checks cover UML markers, translated labels, deterministic generation, preview
+  fidelity, links and deterministic packaging. Raster tests require Pillow; CI
+  now installs it explicitly. Remote CI has not been run in this local delivery.
+- Rebuilt the independent preview ZIP and its SHA-256 sidecar. No public release,
+  push or completion of the interactive acceptance matrix is implied.
 
 ## Manual editor acceptance
 

@@ -120,10 +120,12 @@ def preserve_svg_background(path, source):
     for element in root.iter():
         if element.get("font-family") in ("Helvetica", "Arial"):
             element.set("font-family", "Arial, Helvetica, sans-serif")
+        elif element.get("font-family") == "Consolas":
+            element.set("font-family", "Consolas, Liberation Mono, monospace")
     tree.write(path, encoding="utf-8", xml_declaration=True)
 
 
-def export(exe, paths, png_scale=3):
+def export(exe, paths, png_scale=3, png_border=16, validate_output=None):
     with tempfile.TemporaryDirectory(prefix="matios-drawio-export-") as temporary:
         stage = Path(temporary)
         source_dir = stage / "source"
@@ -136,8 +138,16 @@ def export(exe, paths, png_scale=3):
         for fmt in ("svg", "png"):
             output_dir = stage / fmt
             output_dir.mkdir()
-            command = [exe, "--export", "--format", fmt, "--scale", str(png_scale if fmt == "png" else 1),
-                       "--border", "16", "--svg-theme", "light", "--embed-svg-fonts", "false", "--output", str(output_dir), str(source_dir)]
+            command = [exe, "--export", "--format", fmt, "--scale", str(png_scale if fmt == "png" else 1)]
+            if fmt == "svg" or png_border:
+                command += ["--border", str(png_border if fmt == "png" else 16)]
+            if fmt == "svg":
+                command += ["--svg-theme", "light", "--embed-svg-fonts", "false"]
+            command += ["--output", str(output_dir), str(source_dir)]
+            if os.name == "nt" and fmt == "png":
+                # Keep capturePage bounds and pixels consistent on mixed-DPI displays.
+                # Unknown Chromium switches must follow the input for Draw.io's parser.
+                command.append("--force-device-scale-factor=1")
             print(f"Exporting {len(paths)} {fmt.upper()} files...", flush=True)
             result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace",
                                     timeout=max(120, 15 * len(paths)),
@@ -148,6 +158,8 @@ def export(exe, paths, png_scale=3):
                 if fmt == "svg":
                     preserve_svg_background(output_dir / (name + ".svg"), names[name])
                 check_image(output_dir / (name + "." + fmt), fmt)
+                if validate_output:
+                    validate_output(names[name], output_dir / (name + "." + fmt), fmt)
         # Do not replace any asset until every output has passed validation.
         for name, path in names.items():
             for fmt in ("svg", "png"):

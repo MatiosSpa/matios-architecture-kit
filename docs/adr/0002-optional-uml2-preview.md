@@ -31,3 +31,12 @@ existing configuration. Shapes and sample labels are editable, but automatic UML
 semantic validation, code generation, XMI interchange and synchronized views are
 out of scope. Interactive Desktop/web acceptance is a separate release gate.
 Future modules follow the same independent delivery pattern.
+
+## Visual refinement
+
+The approved MATIOS Signature direction extends the existing Core/C4 identity
+with layered native badges, responsibility accents and subtle depth. UML outlines
+and marker semantics remain recognizable. Decorative children cannot become
+connection targets; class members and localized names remain editable. The native
+canvas provides margins, while PNG scale validation prevents clipped exports on
+Windows displays with different DPI settings.

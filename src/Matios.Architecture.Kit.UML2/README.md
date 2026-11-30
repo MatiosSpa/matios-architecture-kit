@@ -3,6 +3,13 @@
 An optional **UML 2.x notation library**, based on UML 2.5.1. This is a local
 preview module, not a kit 2.0 release or a certified UML modeling tool.
 
+The **MATIOS Signature** treatment extends the existing kit identity: layered
+native badges, subtle depth, responsibility accents and a clear hierarchy between
+type, name and members. Class compartments remain rectangular and editable;
+other symbols retain their UML outlines. Services use violet, persistence teal,
+users/systems blue and infrastructure cyan. Exception examples use red and
+comments amber. Color supports the labels; it never defines UML semantics.
+
 **[Open the offline gallery](gallery.html)** · [English examples](samples/en/README.md) ·
 [Spanish examples](samples/es/README.md) · [Portuguese examples](samples/pt/README.md)
 
@@ -81,9 +88,10 @@ manual composition. A fragment shape alone does not implement an `alt` model.
 
 ## Build and verification
 
-From the repository root:
+From the repository root (install the development dependencies first):
 
 ```text
+python -m pip install -r requirements-dev.txt
 python -X utf8 scripts/build_uml.py
 python -X utf8 scripts/build_uml.py --export "<Draw.io executable>"
 python -X utf8 scripts/validate.py
@@ -95,7 +103,9 @@ python -X utf8 scripts/package_uml.py
 geometry. Regeneration overwrites generated module XML/JSON, native examples,
 sample indexes and gallery; preserve personal edits in another file. Image export
 requires the existing development preview dependencies and Draw.io Desktop.
-Exports are staged and validated before replacement. The generator never modifies
+Exports are staged and validated before replacement. Windows raster capture uses
+a fixed device scale; the Signature mark also checks the final PNG scale so a
+cropped render is rejected before replacing any image. The generator never modifies
 Core/C4 or the historical installer. The separate preview ZIP contains this module,
 including examples and documentation; it is not the base installer.
 The preview ZIP is for editor use. Rebuild commands require the full repository

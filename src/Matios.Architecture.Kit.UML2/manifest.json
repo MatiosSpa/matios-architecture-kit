@@ -2,6 +2,7 @@
   "module": "Matios.Architecture.Kit.UML2",
   "status": "preview",
   "notation": "UML 2.5.1 subset",
+  "visualStyle": "MATIOS Signature",
   "libraryEntries": 80,
   "shapeKinds": 25,
   "relationshipKinds": 15,

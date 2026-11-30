@@ -1,4 +1,4 @@
-# Development-only image exports (Pillow) and legacy preview renderer (CairoSVG)
-# Not required for structural checks or installing the Draw.io libraries
+# Development-only image exports and raster regression checks (Pillow)
+# Legacy preview renderer (CairoSVG); neither is needed to install the libraries
 Pillow>=10
 CairoSVG>=2.7

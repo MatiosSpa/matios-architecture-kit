@@ -32,6 +32,42 @@ def style(cell):
 
 
 class UmlTests(unittest.TestCase):
+    def test_signature_decoration_preserves_connection_targets(self):
+        for entry in library(MODULE / "MATIOS_UML2.xml"):
+            graph = decode(entry)
+            nodes = cells(graph)
+            decorations = {key for key, cell in nodes.items() if cell.get("umlKind") == "decoration"}
+            for key in decorations:
+                self.assertEqual("0", style(nodes[key]).get("connectable"), key)
+                self.assertEqual("0", nodes[key].get("connectable"), key)
+            for cell in nodes.values():
+                if cell.get("edge") == "1":
+                    self.assertNotIn(cell.get("source"), decorations)
+                    self.assertNotIn(cell.get("target"), decorations)
+            for cell in nodes.values():
+                if cell.get("vertex") == "1":
+                    geometry = cell.find("mxGeometry")
+                    self.assertGreater(float(geometry.get("width", "1")), 0)
+                    self.assertGreater(float(geometry.get("height", "1")), 0)
+        for theme in build_uml.THEMES:
+            graph = ET.fromstring(build_uml.sample("class", "es", theme))
+            nodes = cells(graph.find("diagram/mxGraphModel"))
+            self.assertEqual("order", nodes["order-name"].get("parent"))
+            self.assertEqual("order", nodes["order-attributes"].get("parent"))
+            self.assertEqual("order", nodes["order-operations"].get("parent"))
+            self.assertEqual(("order", "line"), (nodes["owns"].get("source"), nodes["owns"].get("target")))
+
+    def test_png_scale_guard_rejects_cropped_render(self):
+        from PIL import Image, ImageDraw
+        source = MODULE / "samples/en/class-light/architecture.drawio"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "cropped.png"
+            canvas = Image.new("RGB", (2700, 2700), "white")
+            ImageDraw.Draw(canvas).rectangle((120, 36, 407, 47), fill="#7951C6")
+            canvas.save(path)
+            with self.assertRaisesRegex(ValueError, "scale/crop mismatch"):
+                build_uml.validate_signature_output(source, path, "png")
+
     def test_reserved_codec_identifier_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Unsafe native cell identifier"):
             build_uml.Graph().node("fork-join", "join", "", 0, 0)
@@ -121,6 +157,7 @@ class UmlTests(unittest.TestCase):
         for path in MODULE.glob("samples/*/*/architecture.drawio"):
             with self.subTest(path=str(path)):
                 export_drawio.check_image(path.with_suffix(".png"), "png")
+                build_uml.validate_signature_output(path, path.with_suffix(".png"), "png")
                 export_drawio.check_image(path.with_suffix(".svg"), "svg")
                 graph = ET.parse(path).find("diagram/mxGraphModel")
                 svg = ET.parse(path.with_suffix(".svg")).getroot()
