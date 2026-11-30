@@ -33,3 +33,25 @@ library-import and editing matrix.
 The legacy approximate renderer is not the source of the README previews. Running
 it over the samples would replace the authoritative exports; regenerate with the
 Draw.io export script before committing any sample image changes.
+
+## Gallery validation results — 2026-11-29
+
+The gallery correction in commit `cc998f8` passed the following checks:
+
+- Structural validation: `python -X utf8 scripts/validate.py` passed.
+- Unit tests: `python -X utf8 -m unittest discover -s tests` passed all seven tests.
+- All 66 PNG files passed image integrity checks; widths range from 2375 to
+  3054 pixels. SVG canvas widths range from 818 to 1045 units.
+- At an 830-pixel README column width, the smallest text in each SVG renders
+  between 13.36 and 17.25 pixels.
+- All 951 local README links resolved. Native diagram identities, labels,
+  translations, parents and connection endpoints were preserved, and applying
+  the layout script again produced identical files.
+- Browser review covered all 22 examples in English, Spanish and Portuguese.
+  The final text-bound and label-overlap checks reported no findings across
+  the 66 previews; visual review also covered routing and theme contrast.
+
+Browser review used local gallery pages. Live GitHub rendering was not verified
+because the page returned an error during review. Interactive Desktop/web
+library import, editing, language switching and offline acceptance remain
+separate pending release checks in [RELEASING.md](../RELEASING.md).
