@@ -15,8 +15,9 @@ def archive_bytes(path):
 def package(destination=None):
     destination = destination or ROOT / "dist/MATIOS_UML2_preview.zip"
     destination.parent.mkdir(parents=True, exist_ok=True)
-    files = sorted(p for p in MODULE.rglob("*") if p.is_file())
-    if not files or not (MODULE / "samples/en/class-light/architecture.svg").is_file():
+    files = sorted([p for p in MODULE.rglob("*") if p.is_file()] +
+                   [p for base in (ROOT / "samples").glob("*/uml2") for p in base.rglob("*") if p.is_file()])
+    if not files or not (ROOT / "samples/en/uml2/class/light/architecture.svg").is_file():
         raise RuntimeError("Generate and export UML2 before packaging")
     with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for path in files:

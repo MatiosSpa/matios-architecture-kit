@@ -41,7 +41,7 @@ def main():
         g=decode(e); edges=[c for c in g.iter('mxCell') if c.get('edge')=='1'];assert len(edges)==1,e['title']
         assert edges[0].find('mxGeometry/Array[@as="points"]') is not None,e['title']
     files=sample_paths(); assert len(files)==66,len(files)
-    assert set(files)==set((ROOT/'samples').rglob('architecture.drawio')), 'Sample inventory differs from catalog'
+    assert set(files)==set((ROOT/'samples').glob('*/base/*/*/*/architecture.drawio')), 'Sample inventory differs from catalog'
     index=catalog();assert len(index)==22
     for lang in ('en','es','pt'):
         for sample in index:

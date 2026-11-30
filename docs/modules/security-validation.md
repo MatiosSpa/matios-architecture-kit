@@ -69,3 +69,10 @@ acceptance. Use copies of the examples for this separate matrix.
 
 No public release, remote CI result, security certification, protocol conformance
 or complete Desktop/web acceptance is implied by this local drawing preview.
+
+## Unified sample layout
+
+Examples now reside under the root `samples/<language>/security/<scenario>/<theme>/`
+folders. Manifests, galleries and standalone preview packages use the same relative
+layout. Native diagram and preview content is preserved. Generator output is a
+workspace containing `src` and `samples`; the original base installer is unchanged.

@@ -5,8 +5,8 @@ style: layered task badges, responsibility accents, subtle depth, clear labels
 and distinct light/dark surfaces. Standard event rings, gateway markers and flow
 arrowheads retain their meaning. Color supplements notation; it does not define it.
 
-**[Open the offline gallery](gallery.html)** · [English examples](samples/en/README.md) ·
-[Spanish examples](samples/es/README.md) · [Portuguese examples](samples/pt/README.md)
+**[Open the offline gallery](gallery.html)** · [English examples](../../samples/en/bpmn/README.md) ·
+[Spanish examples](../../samples/es/bpmn/README.md) · [Portuguese examples](../../samples/pt/bpmn/README.md)
 
 ## Included
 
@@ -27,9 +27,9 @@ See the [palette inventory](CATALOG.md) and
 
 ## Preview
 
-[![Order process in MATIOS Signature](samples/en/order-process-light/architecture.svg)](samples/en/order-process-light/architecture.svg)
+[![Order process in MATIOS Signature](../../samples/en/bpmn/order-process/light/architecture.svg)](../../samples/en/bpmn/order-process/light/architecture.svg)
 
-[![Collaboration in dark MATIOS Signature](samples/en/collaboration-dark/architecture.svg)](samples/en/collaboration-dark/architecture.svg)
+[![Collaboration in dark MATIOS Signature](../../samples/en/bpmn/collaboration/dark/architecture.svg)](../../samples/en/bpmn/collaboration/dark/architecture.svg)
 
 Click an image for its full vector size. Open the gallery locally to filter by
 language, theme and view. SVG stays sharp when enlarged; PNG is provided for

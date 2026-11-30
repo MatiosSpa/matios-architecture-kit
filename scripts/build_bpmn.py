@@ -48,7 +48,9 @@ def sample(slug,lang,theme):
     return ET.tostring(file,encoding="utf-8",xml_declaration=True)
 
 
-def generate(destination=MODULE):
+def generate(destination=ROOT):
+    workspace = destination
+    destination = workspace / "src/Matios.Architecture.Kit.BPMN"
     entries=library_entries()
     library=ET.Element("mxlibrary",tags="MATIOS BPMN process collaboration choreography conversation workflow")
     library.text=json.dumps(entries,ensure_ascii=False,separators=(",",":"))
@@ -62,7 +64,7 @@ def generate(destination=MODULE):
     for lang in LANGUAGES:
         for theme in THEMES:
             for slug in TITLES:
-                relative=f"samples/{lang}/{slug}-{theme}/architecture.drawio"
+                relative=f"../../samples/{lang}/bpmn/{slug}/{theme}/architecture.drawio"
                 data=sample(slug,lang,theme)
                 write(destination/relative,data);write((destination/relative).with_suffix(".xml"),data)
                 index.append({"type":slug,"view":VIEWS[slug],"language":lang,"theme":theme,"path":relative,"title":TITLES[slug][lang]})
@@ -72,13 +74,13 @@ def generate(destination=MODULE):
               "languages":list(LANGUAGES),"themes":list(THEMES),"examples":index}
     write(destination/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     for lang in LANGUAGES:
-        lines=[f"# MATIOS BPMN · {lang.upper()}","","[Offline gallery](../../gallery.html) · [Module guide](../../README.md)","",
+        lines=[f"# MATIOS BPMN · {lang.upper()}","","[Offline gallery](../../../src/Matios.Architecture.Kit.BPMN/gallery.html) · [Module guide](../../../src/Matios.Architecture.Kit.BPMN/README.md)","",
                "Open DRAWIO or XML in diagrams.net. SVG and PNG are previews.",""]
         for item in (i for i in index if i["language"]==lang):
-            prefix=item["path"].split(f"samples/{lang}/")[1].removesuffix(".drawio")
+            prefix=item["path"].split(f"samples/{lang}/bpmn/")[1].removesuffix(".drawio")
             lines += [f"## {item['title']} · {item['theme']}","",f"[![{item['title']}]({prefix}.svg)]({prefix}.svg)","",
                       " · ".join(f"[{ext.upper()}]({prefix}.{ext})" for ext in ("drawio","xml","svg","png")),""]
-        write(destination/f"samples/{lang}/README.md","\n".join(lines))
+        write(workspace/f"samples/{lang}/bpmn/README.md","\n".join(lines))
     catalog=["# BPMN palette inventory","",f"{len(SHAPES)} shape kinds and {len(EDGES)} connector kinds, each in light and dark themes.","",
              "## Event context matrix","","| Kind | Context | Trigger |","| --- | --- | --- |"]
     catalog += [f"| {k} | {c} | {t} |" for k,(c,t,_) in EVENTS.items()]
@@ -124,7 +126,7 @@ filters.forEach(filter => filter.addEventListener('change', filterExamples));
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output",type=Path,default=MODULE)
+    parser.add_argument("--output",type=Path,default=ROOT,help="Output workspace root (contains src and samples)")
     parser.add_argument("--export",metavar="DRAWIO_EXE")
     parser.add_argument("--language",choices=LANGUAGES)
     parser.add_argument("--theme",choices=THEMES)
@@ -132,7 +134,7 @@ def main():
     args=parser.parse_args(); manifest=generate(args.output)
     if args.export:
         from export_drawio import export
-        paths=[args.output/i["path"] for i in manifest["examples"] if (not args.language or i["language"]==args.language)
+        paths=[args.output/"src/Matios.Architecture.Kit.BPMN"/i["path"] for i in manifest["examples"] if (not args.language or i["language"]==args.language)
                and (not args.theme or i["theme"]==args.theme) and (not args.sample or i["type"]==args.sample)]
         # Small batches avoid Windows Electron capture exhaustion on large collections.
         for start in range(0,len(paths),16):

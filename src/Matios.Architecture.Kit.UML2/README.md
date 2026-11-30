@@ -10,8 +10,8 @@ other symbols retain their UML outlines. Services use violet, persistence teal,
 users/systems blue and infrastructure cyan. Exception examples use red and
 comments amber. Color supports the labels; it never defines UML semantics.
 
-**[Open the offline gallery](gallery.html)** · [English examples](samples/en/README.md) ·
-[Spanish examples](samples/es/README.md) · [Portuguese examples](samples/pt/README.md)
+**[Open the offline gallery](gallery.html)** · [English examples](../../samples/en/uml2/README.md) ·
+[Spanish examples](../../samples/es/uml2/README.md) · [Portuguese examples](../../samples/pt/uml2/README.md)
 
 ## Included
 

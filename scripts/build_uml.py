@@ -519,7 +519,9 @@ def validate_signature_output(source, output, fmt):
             raise ValueError(f"PNG scale/crop mismatch: {output.name}; mark={width}, expected={expected:.1f}")
 
 
-def generate(destination=MODULE):
+def generate(destination=ROOT):
+    workspace = destination
+    destination = workspace / "src/Matios.Architecture.Kit.UML2"
     entries = library_entries()
     library = ET.Element("mxlibrary", tags="MATIOS UML2 UML classes sequence usecase state activity component package deployment object composite communication timing interaction profile")
     library.text = json.dumps(entries, ensure_ascii=False, separators=(",", ":"))
@@ -535,7 +537,7 @@ def generate(destination=MODULE):
         for theme in THEMES:
             for slug in TITLES:
                 name = f"{slug}-{theme}"
-                relative = f"samples/{lang}/{name}/architecture.drawio"
+                relative = f"../../samples/{lang}/uml2/{slug}/{theme}/architecture.drawio"
                 data = sample(slug, lang, theme)
                 write(destination / relative, data)
                 write((destination / relative).with_suffix(".xml"), data)
@@ -546,12 +548,12 @@ def generate(destination=MODULE):
                 "languages": list(LANGUAGES), "themes": list(THEMES), "examples": index}
     write(destination / "manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2)+"\n")
     for lang in LANGUAGES:
-        markdown = [f"# MATIOS UML2 · {lang.upper()}", "", "[Offline gallery](../../gallery.html) · [Module guide](../../README.md)", ""]
+        markdown = [f"# MATIOS UML2 · {lang.upper()}", "", "[Offline gallery](../../../src/Matios.Architecture.Kit.UML2/gallery.html) · [Module guide](../../../src/Matios.Architecture.Kit.UML2/README.md)", ""]
         for item in (i for i in index if i["language"] == lang):
-            prefix = item["path"].split(f"samples/{lang}/")[1].removesuffix(".drawio")
+            prefix = item["path"].split(f"samples/{lang}/uml2/")[1].removesuffix(".drawio")
             markdown += [f"## {item['title']} · {item['theme']}", "", f"[![{item['title']}]({prefix}.svg)]({prefix}.svg)", "",
                          " · ".join(f"[{ext.upper()}]({prefix}.{ext})" for ext in ("drawio", "xml", "svg", "png")), ""]
-        write(destination / f"samples/{lang}/README.md", "\n".join(markdown))
+        write(workspace / f"samples/{lang}/uml2/README.md", "\n".join(markdown))
     cards = []
     for item in index:
         prefix = item["path"].removesuffix(".drawio")
@@ -571,13 +573,13 @@ def generate(destination=MODULE):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=MODULE)
+    parser.add_argument("--output", type=Path, default=ROOT, help="Output workspace root (contains src and samples)")
     parser.add_argument("--export", metavar="DRAWIO_EXE", help="Export SVG and 3x PNG using the installed Draw.io executable")
     args = parser.parse_args()
     manifest = generate(args.output)
     if args.export:
         from export_drawio import export
-        export(args.export, [args.output / item["path"] for item in manifest["examples"]],
+        export(args.export, [args.output / "src/Matios.Architecture.Kit.UML2" / item["path"] for item in manifest["examples"]],
                png_border=0, validate_output=validate_signature_output)
     print(f"UML2: {manifest['libraryEntries']} library entries, {len(manifest['examples'])} native examples.")
 

@@ -18,7 +18,8 @@ def package(destination=None, module=MODULE):
         for suffix in ('.drawio','.xml','.svg','.png'):
             if not native.with_suffix(suffix).is_file():
                 raise RuntimeError(f"Missing Security delivery asset: {native.with_suffix(suffix)}")
-    files=sorted(p for p in module.rglob('*') if p.is_file())
+    files=sorted([p for p in module.rglob('*') if p.is_file()] +
+                 [p for base in (module.parent.parent/'samples').glob('*/security') for p in base.rglob('*') if p.is_file()])
     files += [ROOT/'docs/modules/security-coverage.md',ROOT/'docs/modules/security-validation.md',ROOT/'LICENSE']
     # Preflight every read before touching a previous package.
     payload=[(p.relative_to(ROOT).as_posix(),archive_bytes(p)) for p in files]

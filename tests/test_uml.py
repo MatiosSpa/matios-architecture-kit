@@ -59,7 +59,7 @@ class UmlTests(unittest.TestCase):
 
     def test_png_scale_guard_rejects_cropped_render(self):
         from PIL import Image, ImageDraw
-        source = MODULE / "samples/en/class-light/architecture.drawio"
+        source = ROOT / "samples/en/uml2/class/light/architecture.drawio"
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "cropped.png"
             canvas = Image.new("RGB", (2700, 2700), "white")
@@ -163,7 +163,7 @@ class UmlTests(unittest.TestCase):
             build_uml.generate(destination)
             for path in destination.rglob("*"):
                 if path.is_file():
-                    self.assertEqual(path.read_bytes(), (MODULE / path.relative_to(destination)).read_bytes(), str(path))
+                    self.assertEqual(path.read_bytes(), (ROOT / path.relative_to(destination)).read_bytes(), str(path))
 
     def test_extended_family_notation(self):
         for lang in build_uml.LANGUAGES:
@@ -211,7 +211,7 @@ class UmlTests(unittest.TestCase):
 
     def test_preview_quality_and_label_preservation(self):
         normalize = lambda text: " ".join(text.split())
-        for path in MODULE.glob("samples/*/*/architecture.drawio"):
+        for path in ROOT.glob("samples/*/uml2/*/*/architecture.drawio"):
             with self.subTest(path=str(path)):
                 export_drawio.check_image(path.with_suffix(".png"), "png")
                 build_uml.validate_signature_output(path, path.with_suffix(".png"), "png")

@@ -1,10 +1,14 @@
 """Check sample navigation and export isolation after directory reorganization."""
 from pathlib import Path
+import json
+import posixpath
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,13 +19,53 @@ from sample_catalog import LANGUAGES, sample_paths
 
 
 class SampleCatalogTests(unittest.TestCase):
+    def test_all_four_groups_are_real_folders_and_match_module_manifests(self):
+        expected = set(sample_paths())
+        for language in LANGUAGES:
+            base = ROOT / "samples" / language
+            self.assertEqual({"base", "uml2", "bpmn", "security"},
+                             {p.name for p in base.iterdir() if p.is_dir()})
+            self.assertEqual(118, len(list(base.rglob("architecture.drawio"))))
+            for group in ("base", "uml2", "bpmn", "security"):
+                self.assertFalse((base / group).is_symlink())
+                self.assertTrue((base / group / "README.md").is_file())
+        for module, group in (("UML2", "uml2"), ("BPMN", "bpmn"), ("Security", "security")):
+            directory = ROOT / "src" / ("Matios.Architecture.Kit." + module)
+            manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(96, len(manifest["examples"]))
+            self.assertFalse(list(directory.rglob("architecture.drawio")))
+            for item in manifest["examples"]:
+                path = (directory / item["path"]).resolve()
+                self.assertEqual(ROOT / "samples" / item["language"] / group /
+                                 item["type"] / item["theme"] / "architecture.drawio", path)
+                expected.add(path)
+                for extension in ("drawio", "xml", "svg", "png"):
+                    self.assertTrue(path.with_suffix("." + extension).is_file())
+        self.assertEqual(354, len(expected))
+        self.assertEqual(expected, set((ROOT / "samples").rglob("architecture.drawio")))
+
+    def test_standalone_archives_contain_all_gallery_and_documentation_links(self):
+        for module in ("UML2", "BPMN", "Security"):
+            with zipfile.ZipFile(ROOT / "dist" / f"MATIOS_{module}_preview.zip") as archive:
+                names = set(archive.namelist())
+                self.assertEqual(96, sum(n.endswith("/architecture.drawio") for n in names))
+                for name in names:
+                    if not name.endswith((".md", ".html")):
+                        continue
+                    for pair in re.findall(r'\]\(([^)]+)\)|(?:href|src)="([^"]+)"',
+                                           archive.read(name).decode("utf-8")):
+                        link = next(s for s in pair if s).split("#")[0]
+                        if link and not link.startswith(("http:", "https:", "mailto:")):
+                            target = posixpath.normpath(posixpath.join(posixpath.dirname(name), link))
+                            self.assertIn(target, names, (module, name, link))
+
     def test_inventory_selection_and_generated_navigation(self):
-        self.assertEqual(set((ROOT / "samples").rglob("architecture.drawio")), set(sample_paths()))
+        self.assertEqual(set((ROOT / "samples").glob("*/base/*/*/*/architecture.drawio")), set(sample_paths()))
         self.assertEqual(66, len(sample_paths()))
         self.assertEqual(21, len(sample_paths(family="core")))
         self.assertEqual(42, len(sample_paths(family="c4")))
         self.assertEqual(3, len(sample_paths(family="connectors")))
-        expected = [ROOT / "samples/es/c4/c1-system-context/dark/architecture.drawio"]
+        expected = [ROOT / "samples/es/base/c4/c1-system-context/dark/architecture.drawio"]
         self.assertEqual(expected, sample_paths("es", "c1-system-context-dark"))
         self.assertEqual(expected, sample_paths("es", "c1-system-context", "c4", "dark"))
         self.assertEqual(2, len(sample_paths("es", "c1-system-context")))

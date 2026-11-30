@@ -55,31 +55,31 @@ Previews use scalable SVG for sharp text and lines at any zoom level. Click a pr
 
 ### 01 · Multitier web architecture
 
-[![01 · Multitier web architecture](samples/en/core/multitier-web/light/architecture.svg)](samples/en/core/multitier-web/light/architecture.svg)
+[![01 · Multitier web architecture](samples/en/base/core/multitier-web/light/architecture.svg)](samples/en/base/core/multitier-web/light/architecture.svg)
 
-[Draw.io](samples/en/core/multitier-web/light/architecture.drawio) · [XML](samples/en/core/multitier-web/light/architecture.xml) · [SVG](samples/en/core/multitier-web/light/architecture.svg) · [PNG](samples/en/core/multitier-web/light/architecture.png)
+[Draw.io](samples/en/base/core/multitier-web/light/architecture.drawio) · [XML](samples/en/base/core/multitier-web/light/architecture.xml) · [SVG](samples/en/base/core/multitier-web/light/architecture.svg) · [PNG](samples/en/base/core/multitier-web/light/architecture.png)
 ### 02 · Microservices and events
 
-[![02 · Microservices and events](samples/en/core/microservices-events/light/architecture.svg)](samples/en/core/microservices-events/light/architecture.svg)
+[![02 · Microservices and events](samples/en/base/core/microservices-events/light/architecture.svg)](samples/en/base/core/microservices-events/light/architecture.svg)
 
-[Draw.io](samples/en/core/microservices-events/light/architecture.drawio) · [XML](samples/en/core/microservices-events/light/architecture.xml) · [SVG](samples/en/core/microservices-events/light/architecture.svg) · [PNG](samples/en/core/microservices-events/light/architecture.png)
+[Draw.io](samples/en/base/core/microservices-events/light/architecture.drawio) · [XML](samples/en/base/core/microservices-events/light/architecture.xml) · [SVG](samples/en/base/core/microservices-events/light/architecture.svg) · [PNG](samples/en/base/core/microservices-events/light/architecture.png)
 ### C2 Container · Light
 
-[![C2 Container · Light](samples/en/c4/c2-container/light/architecture.svg)](samples/en/c4/c2-container/light/architecture.svg)
+[![C2 Container · Light](samples/en/base/c4/c2-container/light/architecture.svg)](samples/en/base/c4/c2-container/light/architecture.svg)
 
-[Draw.io](samples/en/c4/c2-container/light/architecture.drawio) · [XML](samples/en/c4/c2-container/light/architecture.xml) · [SVG](samples/en/c4/c2-container/light/architecture.svg) · [PNG](samples/en/c4/c2-container/light/architecture.png)
+[Draw.io](samples/en/base/c4/c2-container/light/architecture.drawio) · [XML](samples/en/base/c4/c2-container/light/architecture.xml) · [SVG](samples/en/base/c4/c2-container/light/architecture.svg) · [PNG](samples/en/base/c4/c2-container/light/architecture.png)
 ### Deployment Diagram · Dark
 
-[![Deployment Diagram · Dark](samples/en/c4/deployment-diagram/dark/architecture.svg)](samples/en/c4/deployment-diagram/dark/architecture.svg)
+[![Deployment Diagram · Dark](samples/en/base/c4/deployment-diagram/dark/architecture.svg)](samples/en/base/c4/deployment-diagram/dark/architecture.svg)
 
-[Draw.io](samples/en/c4/deployment-diagram/dark/architecture.drawio) · [XML](samples/en/c4/deployment-diagram/dark/architecture.xml) · [SVG](samples/en/c4/deployment-diagram/dark/architecture.svg) · [PNG](samples/en/c4/deployment-diagram/dark/architecture.png)
+[Draw.io](samples/en/base/c4/deployment-diagram/dark/architecture.drawio) · [XML](samples/en/base/c4/deployment-diagram/dark/architecture.xml) · [SVG](samples/en/base/c4/deployment-diagram/dark/architecture.svg) · [PNG](samples/en/base/c4/deployment-diagram/dark/architecture.png)
 ### Bendable connectors
 
-[![Bendable connectors](samples/en/connectors/bendable-connectors/light/architecture.svg)](samples/en/connectors/bendable-connectors/light/architecture.svg)
+[![Bendable connectors](samples/en/base/connectors/bendable-connectors/light/architecture.svg)](samples/en/base/connectors/bendable-connectors/light/architecture.svg)
 
-[Draw.io](samples/en/connectors/bendable-connectors/light/architecture.drawio) · [XML](samples/en/connectors/bendable-connectors/light/architecture.xml) · [SVG](samples/en/connectors/bendable-connectors/light/architecture.svg) · [PNG](samples/en/connectors/bendable-connectors/light/architecture.png)
+[Draw.io](samples/en/base/connectors/bendable-connectors/light/architecture.drawio) · [XML](samples/en/base/connectors/bendable-connectors/light/architecture.xml) · [SVG](samples/en/base/connectors/bendable-connectors/light/architecture.svg) · [PNG](samples/en/base/connectors/bendable-connectors/light/architecture.png)
 
-**[Browse all 22 examples](samples/en/README.md)**
+**[Browse all 22 examples](samples/en/base/README.md)**
 
 ---
 
@@ -104,7 +104,10 @@ matios-architecture-kit/
 ├── src/Matios.Architecture.Kit.Security/
 ├── catalogs/
 ├── samples/en/ | es/ | pt/
-│   └── core/ | c4/ | connectors/
+│   ├── base/ (core, c4, connectors)
+│   ├── uml2/
+│   ├── bpmn/
+│   └── security/
 │       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
@@ -128,7 +131,7 @@ Initial release candidate 1.0.0. Structural validation is automated; sample prev
 
 The optional **[UML2 preview](src/Matios.Architecture.Kit.UML2/README.md)** adds
 136 native palette entries and 96 editable examples in the **MATIOS Signature** style across all 14 diagram families,
-three languages and two themes. **[Browse UML2 examples](src/Matios.Architecture.Kit.UML2/samples/en/README.md)**
+three languages and two themes. **[Browse UML2 examples](samples/en/uml2/README.md)**
 or open the **[offline gallery](src/Matios.Architecture.Kit.UML2/gallery.html)** locally.
 It is separate from the original 1.0.0 installer and still requires editor acceptance.
 
@@ -136,23 +139,23 @@ The optional **[BPMN preview](src/Matios.Architecture.Kit.BPMN/README.md)** adds
 **222 native palette entries** and **96 editable examples** in the same
 **MATIOS Signature** style: process, collaboration, choreography and conversation,
 with events, typed tasks, gateways, lanes, transactions and compensation.
-**[Browse BPMN examples](src/Matios.Architecture.Kit.BPMN/samples/en/README.md)** ·
+**[Browse BPMN examples](samples/en/bpmn/README.md)** ·
 **[Open the offline gallery](src/Matios.Architecture.Kit.BPMN/gallery.html)**.
 Each example includes DRAWIO/XML, vector SVG and high-resolution PNG.
 The palette is optional; interactive editor acceptance remains pending.
 
-[![MATIOS Signature BPMN](src/Matios.Architecture.Kit.BPMN/samples/en/collaboration-dark/architecture.svg)](src/Matios.Architecture.Kit.BPMN/samples/en/collaboration-dark/architecture.svg)
+[![MATIOS Signature BPMN](samples/en/bpmn/collaboration/dark/architecture.svg)](samples/en/bpmn/collaboration/dark/architecture.svg)
 
 The optional **[Security preview](src/Matios.Architecture.Kit.Security/README.md)** adds
 **130 native palette entries** and **96 editable examples** in **MATIOS Signature**:
 threats, identity and access, Zero Trust and security operations. Includes native
 trust boundaries, OAuth/PKCE and passkey flows, policy enforcement and recovery reviews.
-**[Browse Security examples](src/Matios.Architecture.Kit.Security/samples/en/README.md)** ·
+**[Browse Security examples](samples/en/security/README.md)** ·
 **[Open the offline gallery](src/Matios.Architecture.Kit.Security/gallery.html)**.
 DRAWIO/XML, vector SVG and high-resolution PNG are included. Interactive editor
 acceptance remains a separate gate.
 
-[![MATIOS Signature Security](src/Matios.Architecture.Kit.Security/samples/en/zero-trust-dark/architecture.svg)](src/Matios.Architecture.Kit.Security/samples/en/zero-trust-dark/architecture.svg)
+[![MATIOS Signature Security](samples/en/security/zero-trust/dark/architecture.svg)](samples/en/security/zero-trust/dark/architecture.svg)
 
 Planned modules (not shipped): Cloud, AI, Data, DevOps, Integration and Observability. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 

@@ -68,3 +68,10 @@ CLI rendering and structural checks. Use copies of the fictional examples.
 
 No public release, remote CI execution, executable BPMN conformance or complete
 Desktop/web acceptance is implied by this local delivery.
+
+## Unified sample layout
+
+Examples now reside under the root `samples/<language>/bpmn/<scenario>/<theme>/`
+folders. Manifests, galleries and standalone preview packages use the same relative
+layout. Native diagram and preview content is preserved. Generator output is a
+workspace containing `src` and `samples`; the original base installer is unchanged.

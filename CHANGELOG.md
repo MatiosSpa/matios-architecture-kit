@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Centralize all 354 examples into four real folders per language: Base, UML2, BPMN and Security. Update module generation, manifests, galleries and standalone archives for the unified layout.
 - Organize root samples by language, family, scenario and theme; add grouped galleries and links to optional modules, preserve all native diagrams and previews, and prevent cross-language export staging collisions.
 - Add the optional MATIOS Signature Security preview: 130 native palette entries and 96 EN/ES/PT examples across threats, identity, Zero Trust and operations, in light/dark themes.
 - Include trust containers, STRIDE review, attack trees, OAuth/PKCE, passkeys, contextual authorization, mTLS, credential rotation, incident response, recovery and supply-chain reviews.

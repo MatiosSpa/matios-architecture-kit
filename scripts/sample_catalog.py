@@ -16,7 +16,7 @@ def catalog():
         assert item["theme"] in THEMES, item
         scenario = item["scenario"]
         assert scenario and all(c in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in scenario), item
-        assert item["path"] == f'{item["family"]}/{scenario}/{item["theme"]}/architecture.drawio', item
+        assert item["path"] == f'base/{item["family"]}/{scenario}/{item["theme"]}/architecture.drawio', item
         assert item["slug"] not in slugs and item["path"] not in paths, item
         slugs.add(item["slug"])
         paths.add(item["path"])

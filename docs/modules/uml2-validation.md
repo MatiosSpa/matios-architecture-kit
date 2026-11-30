@@ -132,3 +132,10 @@ all environments have already passed.
 SVG/PNG exports verify rendering through Draw.io Desktop, not interactive behavior
 in every supported editor. No XMI, code generation or semantic model validation is
 implemented. The module remains a preview until the manual matrix is accepted.
+
+## Unified sample layout
+
+Examples now reside under the root `samples/<language>/uml2/<scenario>/<theme>/`
+folders. Manifests, galleries and standalone preview packages use the same relative
+layout. Native diagram and preview content is preserved. Generator output is a
+workspace containing `src` and `samples`; the original base installer is unchanged.

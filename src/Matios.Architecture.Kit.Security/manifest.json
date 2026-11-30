@@ -28,7 +28,7 @@
       "view": "threats",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/threat-model-light/architecture.drawio",
+      "path": "../../samples/en/security/threat-model/light/architecture.drawio",
       "title": "Data and trust boundaries"
     },
     {
@@ -36,7 +36,7 @@
       "view": "threats",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/stride-analysis-light/architecture.drawio",
+      "path": "../../samples/en/security/stride-analysis/light/architecture.drawio",
       "title": "STRIDE threat review"
     },
     {
@@ -44,7 +44,7 @@
       "view": "threats",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/attack-tree-light/architecture.drawio",
+      "path": "../../samples/en/security/attack-tree/light/architecture.drawio",
       "title": "Attack tree"
     },
     {
@@ -52,7 +52,7 @@
       "view": "threats",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/risk-treatment-light/architecture.drawio",
+      "path": "../../samples/en/security/risk-treatment/light/architecture.drawio",
       "title": "Risk treatment"
     },
     {
@@ -60,7 +60,7 @@
       "view": "identity",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/identity-lifecycle-light/architecture.drawio",
+      "path": "../../samples/en/security/identity-lifecycle/light/architecture.drawio",
       "title": "Identity lifecycle"
     },
     {
@@ -68,7 +68,7 @@
       "view": "identity",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/authorization-code-light/architecture.drawio",
+      "path": "../../samples/en/security/authorization-code/light/architecture.drawio",
       "title": "OAuth code with PKCE"
     },
     {
@@ -76,7 +76,7 @@
       "view": "identity",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/passkey-authentication-light/architecture.drawio",
+      "path": "../../samples/en/security/passkey-authentication/light/architecture.drawio",
       "title": "Passkey authentication"
     },
     {
@@ -84,7 +84,7 @@
       "view": "identity",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/access-policy-light/architecture.drawio",
+      "path": "../../samples/en/security/access-policy/light/architecture.drawio",
       "title": "Contextual authorization"
     },
     {
@@ -92,7 +92,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/zero-trust-light/architecture.drawio",
+      "path": "../../samples/en/security/zero-trust/light/architecture.drawio",
       "title": "Zero Trust control plane"
     },
     {
@@ -100,7 +100,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/service-mtls-light/architecture.drawio",
+      "path": "../../samples/en/security/service-mtls/light/architecture.drawio",
       "title": "Service identity and mTLS"
     },
     {
@@ -108,7 +108,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/network-segmentation-light/architecture.drawio",
+      "path": "../../samples/en/security/network-segmentation/light/architecture.drawio",
       "title": "Layered segmentation"
     },
     {
@@ -116,7 +116,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/secret-rotation-light/architecture.drawio",
+      "path": "../../samples/en/security/secret-rotation/light/architecture.drawio",
       "title": "Secret rotation"
     },
     {
@@ -124,7 +124,7 @@
       "view": "operations",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/detection-pipeline-light/architecture.drawio",
+      "path": "../../samples/en/security/detection-pipeline/light/architecture.drawio",
       "title": "Detection and triage"
     },
     {
@@ -132,7 +132,7 @@
       "view": "operations",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/incident-response-light/architecture.drawio",
+      "path": "../../samples/en/security/incident-response/light/architecture.drawio",
       "title": "Incident response"
     },
     {
@@ -140,7 +140,7 @@
       "view": "operations",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/recovery-assurance-light/architecture.drawio",
+      "path": "../../samples/en/security/recovery-assurance/light/architecture.drawio",
       "title": "Recovery assurance"
     },
     {
@@ -148,7 +148,7 @@
       "view": "operations",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/software-supply-chain-light/architecture.drawio",
+      "path": "../../samples/en/security/software-supply-chain/light/architecture.drawio",
       "title": "Software supply chain"
     },
     {
@@ -156,7 +156,7 @@
       "view": "threats",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/threat-model-dark/architecture.drawio",
+      "path": "../../samples/en/security/threat-model/dark/architecture.drawio",
       "title": "Data and trust boundaries"
     },
     {
@@ -164,7 +164,7 @@
       "view": "threats",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/stride-analysis-dark/architecture.drawio",
+      "path": "../../samples/en/security/stride-analysis/dark/architecture.drawio",
       "title": "STRIDE threat review"
     },
     {
@@ -172,7 +172,7 @@
       "view": "threats",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/attack-tree-dark/architecture.drawio",
+      "path": "../../samples/en/security/attack-tree/dark/architecture.drawio",
       "title": "Attack tree"
     },
     {
@@ -180,7 +180,7 @@
       "view": "threats",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/risk-treatment-dark/architecture.drawio",
+      "path": "../../samples/en/security/risk-treatment/dark/architecture.drawio",
       "title": "Risk treatment"
     },
     {
@@ -188,7 +188,7 @@
       "view": "identity",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/identity-lifecycle-dark/architecture.drawio",
+      "path": "../../samples/en/security/identity-lifecycle/dark/architecture.drawio",
       "title": "Identity lifecycle"
     },
     {
@@ -196,7 +196,7 @@
       "view": "identity",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/authorization-code-dark/architecture.drawio",
+      "path": "../../samples/en/security/authorization-code/dark/architecture.drawio",
       "title": "OAuth code with PKCE"
     },
     {
@@ -204,7 +204,7 @@
       "view": "identity",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/passkey-authentication-dark/architecture.drawio",
+      "path": "../../samples/en/security/passkey-authentication/dark/architecture.drawio",
       "title": "Passkey authentication"
     },
     {
@@ -212,7 +212,7 @@
       "view": "identity",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/access-policy-dark/architecture.drawio",
+      "path": "../../samples/en/security/access-policy/dark/architecture.drawio",
       "title": "Contextual authorization"
     },
     {
@@ -220,7 +220,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/zero-trust-dark/architecture.drawio",
+      "path": "../../samples/en/security/zero-trust/dark/architecture.drawio",
       "title": "Zero Trust control plane"
     },
     {
@@ -228,7 +228,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/service-mtls-dark/architecture.drawio",
+      "path": "../../samples/en/security/service-mtls/dark/architecture.drawio",
       "title": "Service identity and mTLS"
     },
     {
@@ -236,7 +236,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/network-segmentation-dark/architecture.drawio",
+      "path": "../../samples/en/security/network-segmentation/dark/architecture.drawio",
       "title": "Layered segmentation"
     },
     {
@@ -244,7 +244,7 @@
       "view": "zero-trust",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/secret-rotation-dark/architecture.drawio",
+      "path": "../../samples/en/security/secret-rotation/dark/architecture.drawio",
       "title": "Secret rotation"
     },
     {
@@ -252,7 +252,7 @@
       "view": "operations",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/detection-pipeline-dark/architecture.drawio",
+      "path": "../../samples/en/security/detection-pipeline/dark/architecture.drawio",
       "title": "Detection and triage"
     },
     {
@@ -260,7 +260,7 @@
       "view": "operations",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/incident-response-dark/architecture.drawio",
+      "path": "../../samples/en/security/incident-response/dark/architecture.drawio",
       "title": "Incident response"
     },
     {
@@ -268,7 +268,7 @@
       "view": "operations",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/recovery-assurance-dark/architecture.drawio",
+      "path": "../../samples/en/security/recovery-assurance/dark/architecture.drawio",
       "title": "Recovery assurance"
     },
     {
@@ -276,7 +276,7 @@
       "view": "operations",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/software-supply-chain-dark/architecture.drawio",
+      "path": "../../samples/en/security/software-supply-chain/dark/architecture.drawio",
       "title": "Software supply chain"
     },
     {
@@ -284,7 +284,7 @@
       "view": "threats",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/threat-model-light/architecture.drawio",
+      "path": "../../samples/es/security/threat-model/light/architecture.drawio",
       "title": "Datos y límites de confianza"
     },
     {
@@ -292,7 +292,7 @@
       "view": "threats",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/stride-analysis-light/architecture.drawio",
+      "path": "../../samples/es/security/stride-analysis/light/architecture.drawio",
       "title": "Revisión de amenazas STRIDE"
     },
     {
@@ -300,7 +300,7 @@
       "view": "threats",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/attack-tree-light/architecture.drawio",
+      "path": "../../samples/es/security/attack-tree/light/architecture.drawio",
       "title": "Árbol de ataque"
     },
     {
@@ -308,7 +308,7 @@
       "view": "threats",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/risk-treatment-light/architecture.drawio",
+      "path": "../../samples/es/security/risk-treatment/light/architecture.drawio",
       "title": "Tratamiento del riesgo"
     },
     {
@@ -316,7 +316,7 @@
       "view": "identity",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/identity-lifecycle-light/architecture.drawio",
+      "path": "../../samples/es/security/identity-lifecycle/light/architecture.drawio",
       "title": "Ciclo de vida de identidad"
     },
     {
@@ -324,7 +324,7 @@
       "view": "identity",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/authorization-code-light/architecture.drawio",
+      "path": "../../samples/es/security/authorization-code/light/architecture.drawio",
       "title": "Código OAuth con PKCE"
     },
     {
@@ -332,7 +332,7 @@
       "view": "identity",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/passkey-authentication-light/architecture.drawio",
+      "path": "../../samples/es/security/passkey-authentication/light/architecture.drawio",
       "title": "Autenticación con passkey"
     },
     {
@@ -340,7 +340,7 @@
       "view": "identity",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/access-policy-light/architecture.drawio",
+      "path": "../../samples/es/security/access-policy/light/architecture.drawio",
       "title": "Autorización contextual"
     },
     {
@@ -348,7 +348,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/zero-trust-light/architecture.drawio",
+      "path": "../../samples/es/security/zero-trust/light/architecture.drawio",
       "title": "Plano de control Zero Trust"
     },
     {
@@ -356,7 +356,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/service-mtls-light/architecture.drawio",
+      "path": "../../samples/es/security/service-mtls/light/architecture.drawio",
       "title": "Identidad de servicio y mTLS"
     },
     {
@@ -364,7 +364,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/network-segmentation-light/architecture.drawio",
+      "path": "../../samples/es/security/network-segmentation/light/architecture.drawio",
       "title": "Segmentación por capas"
     },
     {
@@ -372,7 +372,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/secret-rotation-light/architecture.drawio",
+      "path": "../../samples/es/security/secret-rotation/light/architecture.drawio",
       "title": "Rotación de secretos"
     },
     {
@@ -380,7 +380,7 @@
       "view": "operations",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/detection-pipeline-light/architecture.drawio",
+      "path": "../../samples/es/security/detection-pipeline/light/architecture.drawio",
       "title": "Detección y clasificación"
     },
     {
@@ -388,7 +388,7 @@
       "view": "operations",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/incident-response-light/architecture.drawio",
+      "path": "../../samples/es/security/incident-response/light/architecture.drawio",
       "title": "Respuesta a incidentes"
     },
     {
@@ -396,7 +396,7 @@
       "view": "operations",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/recovery-assurance-light/architecture.drawio",
+      "path": "../../samples/es/security/recovery-assurance/light/architecture.drawio",
       "title": "Verificación de recuperación"
     },
     {
@@ -404,7 +404,7 @@
       "view": "operations",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/software-supply-chain-light/architecture.drawio",
+      "path": "../../samples/es/security/software-supply-chain/light/architecture.drawio",
       "title": "Cadena de suministro de software"
     },
     {
@@ -412,7 +412,7 @@
       "view": "threats",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/threat-model-dark/architecture.drawio",
+      "path": "../../samples/es/security/threat-model/dark/architecture.drawio",
       "title": "Datos y límites de confianza"
     },
     {
@@ -420,7 +420,7 @@
       "view": "threats",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/stride-analysis-dark/architecture.drawio",
+      "path": "../../samples/es/security/stride-analysis/dark/architecture.drawio",
       "title": "Revisión de amenazas STRIDE"
     },
     {
@@ -428,7 +428,7 @@
       "view": "threats",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/attack-tree-dark/architecture.drawio",
+      "path": "../../samples/es/security/attack-tree/dark/architecture.drawio",
       "title": "Árbol de ataque"
     },
     {
@@ -436,7 +436,7 @@
       "view": "threats",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/risk-treatment-dark/architecture.drawio",
+      "path": "../../samples/es/security/risk-treatment/dark/architecture.drawio",
       "title": "Tratamiento del riesgo"
     },
     {
@@ -444,7 +444,7 @@
       "view": "identity",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/identity-lifecycle-dark/architecture.drawio",
+      "path": "../../samples/es/security/identity-lifecycle/dark/architecture.drawio",
       "title": "Ciclo de vida de identidad"
     },
     {
@@ -452,7 +452,7 @@
       "view": "identity",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/authorization-code-dark/architecture.drawio",
+      "path": "../../samples/es/security/authorization-code/dark/architecture.drawio",
       "title": "Código OAuth con PKCE"
     },
     {
@@ -460,7 +460,7 @@
       "view": "identity",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/passkey-authentication-dark/architecture.drawio",
+      "path": "../../samples/es/security/passkey-authentication/dark/architecture.drawio",
       "title": "Autenticación con passkey"
     },
     {
@@ -468,7 +468,7 @@
       "view": "identity",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/access-policy-dark/architecture.drawio",
+      "path": "../../samples/es/security/access-policy/dark/architecture.drawio",
       "title": "Autorización contextual"
     },
     {
@@ -476,7 +476,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/zero-trust-dark/architecture.drawio",
+      "path": "../../samples/es/security/zero-trust/dark/architecture.drawio",
       "title": "Plano de control Zero Trust"
     },
     {
@@ -484,7 +484,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/service-mtls-dark/architecture.drawio",
+      "path": "../../samples/es/security/service-mtls/dark/architecture.drawio",
       "title": "Identidad de servicio y mTLS"
     },
     {
@@ -492,7 +492,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/network-segmentation-dark/architecture.drawio",
+      "path": "../../samples/es/security/network-segmentation/dark/architecture.drawio",
       "title": "Segmentación por capas"
     },
     {
@@ -500,7 +500,7 @@
       "view": "zero-trust",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/secret-rotation-dark/architecture.drawio",
+      "path": "../../samples/es/security/secret-rotation/dark/architecture.drawio",
       "title": "Rotación de secretos"
     },
     {
@@ -508,7 +508,7 @@
       "view": "operations",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/detection-pipeline-dark/architecture.drawio",
+      "path": "../../samples/es/security/detection-pipeline/dark/architecture.drawio",
       "title": "Detección y clasificación"
     },
     {
@@ -516,7 +516,7 @@
       "view": "operations",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/incident-response-dark/architecture.drawio",
+      "path": "../../samples/es/security/incident-response/dark/architecture.drawio",
       "title": "Respuesta a incidentes"
     },
     {
@@ -524,7 +524,7 @@
       "view": "operations",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/recovery-assurance-dark/architecture.drawio",
+      "path": "../../samples/es/security/recovery-assurance/dark/architecture.drawio",
       "title": "Verificación de recuperación"
     },
     {
@@ -532,7 +532,7 @@
       "view": "operations",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/software-supply-chain-dark/architecture.drawio",
+      "path": "../../samples/es/security/software-supply-chain/dark/architecture.drawio",
       "title": "Cadena de suministro de software"
     },
     {
@@ -540,7 +540,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/threat-model-light/architecture.drawio",
+      "path": "../../samples/pt/security/threat-model/light/architecture.drawio",
       "title": "Dados e limites de confiança"
     },
     {
@@ -548,7 +548,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/stride-analysis-light/architecture.drawio",
+      "path": "../../samples/pt/security/stride-analysis/light/architecture.drawio",
       "title": "Revisão de ameaças STRIDE"
     },
     {
@@ -556,7 +556,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/attack-tree-light/architecture.drawio",
+      "path": "../../samples/pt/security/attack-tree/light/architecture.drawio",
       "title": "Árvore de ataque"
     },
     {
@@ -564,7 +564,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/risk-treatment-light/architecture.drawio",
+      "path": "../../samples/pt/security/risk-treatment/light/architecture.drawio",
       "title": "Tratamento de risco"
     },
     {
@@ -572,7 +572,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/identity-lifecycle-light/architecture.drawio",
+      "path": "../../samples/pt/security/identity-lifecycle/light/architecture.drawio",
       "title": "Ciclo de vida da identidade"
     },
     {
@@ -580,7 +580,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/authorization-code-light/architecture.drawio",
+      "path": "../../samples/pt/security/authorization-code/light/architecture.drawio",
       "title": "Código OAuth com PKCE"
     },
     {
@@ -588,7 +588,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/passkey-authentication-light/architecture.drawio",
+      "path": "../../samples/pt/security/passkey-authentication/light/architecture.drawio",
       "title": "Autenticação com passkey"
     },
     {
@@ -596,7 +596,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/access-policy-light/architecture.drawio",
+      "path": "../../samples/pt/security/access-policy/light/architecture.drawio",
       "title": "Autorização contextual"
     },
     {
@@ -604,7 +604,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/zero-trust-light/architecture.drawio",
+      "path": "../../samples/pt/security/zero-trust/light/architecture.drawio",
       "title": "Plano de controle Zero Trust"
     },
     {
@@ -612,7 +612,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/service-mtls-light/architecture.drawio",
+      "path": "../../samples/pt/security/service-mtls/light/architecture.drawio",
       "title": "Identidade de serviço e mTLS"
     },
     {
@@ -620,7 +620,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/network-segmentation-light/architecture.drawio",
+      "path": "../../samples/pt/security/network-segmentation/light/architecture.drawio",
       "title": "Segmentação em camadas"
     },
     {
@@ -628,7 +628,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/secret-rotation-light/architecture.drawio",
+      "path": "../../samples/pt/security/secret-rotation/light/architecture.drawio",
       "title": "Rotação de segredos"
     },
     {
@@ -636,7 +636,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/detection-pipeline-light/architecture.drawio",
+      "path": "../../samples/pt/security/detection-pipeline/light/architecture.drawio",
       "title": "Detecção e triagem"
     },
     {
@@ -644,7 +644,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/incident-response-light/architecture.drawio",
+      "path": "../../samples/pt/security/incident-response/light/architecture.drawio",
       "title": "Resposta a incidentes"
     },
     {
@@ -652,7 +652,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/recovery-assurance-light/architecture.drawio",
+      "path": "../../samples/pt/security/recovery-assurance/light/architecture.drawio",
       "title": "Verificação de recuperação"
     },
     {
@@ -660,7 +660,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/software-supply-chain-light/architecture.drawio",
+      "path": "../../samples/pt/security/software-supply-chain/light/architecture.drawio",
       "title": "Cadeia de suprimentos de software"
     },
     {
@@ -668,7 +668,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/threat-model-dark/architecture.drawio",
+      "path": "../../samples/pt/security/threat-model/dark/architecture.drawio",
       "title": "Dados e limites de confiança"
     },
     {
@@ -676,7 +676,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/stride-analysis-dark/architecture.drawio",
+      "path": "../../samples/pt/security/stride-analysis/dark/architecture.drawio",
       "title": "Revisão de ameaças STRIDE"
     },
     {
@@ -684,7 +684,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/attack-tree-dark/architecture.drawio",
+      "path": "../../samples/pt/security/attack-tree/dark/architecture.drawio",
       "title": "Árvore de ataque"
     },
     {
@@ -692,7 +692,7 @@
       "view": "threats",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/risk-treatment-dark/architecture.drawio",
+      "path": "../../samples/pt/security/risk-treatment/dark/architecture.drawio",
       "title": "Tratamento de risco"
     },
     {
@@ -700,7 +700,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/identity-lifecycle-dark/architecture.drawio",
+      "path": "../../samples/pt/security/identity-lifecycle/dark/architecture.drawio",
       "title": "Ciclo de vida da identidade"
     },
     {
@@ -708,7 +708,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/authorization-code-dark/architecture.drawio",
+      "path": "../../samples/pt/security/authorization-code/dark/architecture.drawio",
       "title": "Código OAuth com PKCE"
     },
     {
@@ -716,7 +716,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/passkey-authentication-dark/architecture.drawio",
+      "path": "../../samples/pt/security/passkey-authentication/dark/architecture.drawio",
       "title": "Autenticação com passkey"
     },
     {
@@ -724,7 +724,7 @@
       "view": "identity",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/access-policy-dark/architecture.drawio",
+      "path": "../../samples/pt/security/access-policy/dark/architecture.drawio",
       "title": "Autorização contextual"
     },
     {
@@ -732,7 +732,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/zero-trust-dark/architecture.drawio",
+      "path": "../../samples/pt/security/zero-trust/dark/architecture.drawio",
       "title": "Plano de controle Zero Trust"
     },
     {
@@ -740,7 +740,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/service-mtls-dark/architecture.drawio",
+      "path": "../../samples/pt/security/service-mtls/dark/architecture.drawio",
       "title": "Identidade de serviço e mTLS"
     },
     {
@@ -748,7 +748,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/network-segmentation-dark/architecture.drawio",
+      "path": "../../samples/pt/security/network-segmentation/dark/architecture.drawio",
       "title": "Segmentação em camadas"
     },
     {
@@ -756,7 +756,7 @@
       "view": "zero-trust",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/secret-rotation-dark/architecture.drawio",
+      "path": "../../samples/pt/security/secret-rotation/dark/architecture.drawio",
       "title": "Rotação de segredos"
     },
     {
@@ -764,7 +764,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/detection-pipeline-dark/architecture.drawio",
+      "path": "../../samples/pt/security/detection-pipeline/dark/architecture.drawio",
       "title": "Detecção e triagem"
     },
     {
@@ -772,7 +772,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/incident-response-dark/architecture.drawio",
+      "path": "../../samples/pt/security/incident-response/dark/architecture.drawio",
       "title": "Resposta a incidentes"
     },
     {
@@ -780,7 +780,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/recovery-assurance-dark/architecture.drawio",
+      "path": "../../samples/pt/security/recovery-assurance/dark/architecture.drawio",
       "title": "Verificação de recuperação"
     },
     {
@@ -788,7 +788,7 @@
       "view": "operations",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/software-supply-chain-dark/architecture.drawio",
+      "path": "../../samples/pt/security/software-supply-chain/dark/architecture.drawio",
       "title": "Cadeia de suprimentos de software"
     }
   ]

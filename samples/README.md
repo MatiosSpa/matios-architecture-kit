@@ -1,60 +1,53 @@
 # Samples
 
-Choose a language, then a diagram family:
+All examples live here, organized first by language and then by four groups.
 
-| Language | Core, C4 and connectors | UML2 | BPMN | Security |
+| Language | Base | UML2 | BPMN | Security |
 | --- | --- | --- | --- | --- |
-| English | [Gallery](en/README.md) | [Examples](../src/Matios.Architecture.Kit.UML2/samples/en/README.md) | [Examples](../src/Matios.Architecture.Kit.BPMN/samples/en/README.md) | [Examples](../src/Matios.Architecture.Kit.Security/samples/en/README.md) |
-| Spanish | [Gallery](es/README.md) | [Examples](../src/Matios.Architecture.Kit.UML2/samples/es/README.md) | [Examples](../src/Matios.Architecture.Kit.BPMN/samples/es/README.md) | [Examples](../src/Matios.Architecture.Kit.Security/samples/es/README.md) |
-| Portuguese | [Gallery](pt/README.md) | [Examples](../src/Matios.Architecture.Kit.UML2/samples/pt/README.md) | [Examples](../src/Matios.Architecture.Kit.BPMN/samples/pt/README.md) | [Examples](../src/Matios.Architecture.Kit.Security/samples/pt/README.md) |
+| English | [22 examples](en/base/README.md) | [32 examples](en/uml2/README.md) | [32 examples](en/bpmn/README.md) | [32 examples](en/security/README.md) |
+| Spanish | [22 examples](es/base/README.md) | [32 examples](es/uml2/README.md) | [32 examples](es/bpmn/README.md) | [32 examples](es/security/README.md) |
+| Portuguese | [22 examples](pt/base/README.md) | [32 examples](pt/uml2/README.md) | [32 examples](pt/bpmn/README.md) | [32 examples](pt/security/README.md) |
 
 ## Folder layout
-
-Root samples follow `language/family/scenario/theme/`:
 
 ```text
 samples/
   en/ | es/ | pt/
-    core/
-      multitier-web/light/
-      ...
-    c4/
-      c1-system-context/light/
-      c1-system-context/dark/
-      ...
-    connectors/
-      bendable-connectors/light/
+    base/
+      core/<scenario>/light/
+      c4/<scenario>/<light|dark>/
+      connectors/bendable-connectors/light/
+    uml2/<scenario>/<light|dark>/
+    bpmn/<scenario>/<light|dark>/
+    security/<scenario>/<light|dark>/
 ```
 
-Each theme folder contains `architecture.drawio`, its identical XML counterpart,
-a vector SVG preview, a high-density PNG preview and a README. Core has seven
-scenarios, C4 has seven scenarios in both themes, and Connectors has one scenario:
-22 variants per language, 66 in total. Themes without an existing example are
-not added by this reorganization.
+Each theme folder contains `architecture.drawio`, an identical XML counterpart,
+a vector SVG preview and a high-density PNG preview. There are 118 editable
+examples per language, 354 in total. Base includes seven Core scenarios, seven
+C4 scenarios in both themes, and one connector scenario. Each additional group
+has 16 scenarios in both themes.
 
-UML2, BPMN and Security retain their canonical examples inside their independent
-modules. The language galleries link directly to those examples.
+Libraries, configuration, manifests and offline galleries remain under their
+module directories in `src`. Their manifests link to the centralized examples.
+There are no duplicated example trees, shortcuts or symbolic links.
 
 ## Migrating existing paths
 
-The previous `language/slug/` folders have moved. The [catalog](index.json)
-preserves each legacy `slug` and records its new `family`, `scenario`, `theme`
-and `path` relative to the language folder. For example:
+The previous base folders now have a `base/` prefix within each language.
+Examples previously under a module's `samples/<language>/<scenario>-<theme>/`
+now live here under `<language>/<group>/<scenario>/<theme>/`.
+Repository links, generators and standalone preview archives use this layout.
+External bookmarks to old paths need updating. Diagram and image content is
+unchanged, and the original base installer is preserved.
 
-| Previous folder within a language | Current folder |
-| --- | --- |
-| `multitier-web/` | `core/multitier-web/light/` |
-| `c1-system-context/` | `c4/c1-system-context/light/` |
-| `c1-system-context-dark/` | `c4/c1-system-context/dark/` |
-| `bendable-connectors/` | `connectors/bendable-connectors/light/` |
-
-Repository links use the new locations. External bookmarks to old folders need
-updating; there are no duplicate files or redirects. Native diagrams and image
-bytes are unchanged, and the original installer remains intact.
+The [base catalog](index.json) preserves legacy sample slugs and records each
+new path relative to its language folder. The additional groups use their module
+manifests. The four-group inventory is validated against both sources.
 
 ## Maintaining previews and indexes
 
-Run these commands from the repository root:
+Run from the repository root:
 
 ```sh
 python scripts/build_sample_index.py
@@ -62,13 +55,18 @@ python scripts/validate.py
 python -m unittest discover -s tests
 ```
 
-The export tool reads the catalog and supports `--language`, `--family`,
-`--sample` and `--theme`. A scenario selects its available themes; a legacy
-`-dark` slug still selects only that dark variant. For example:
+The base export tool accepts `--language`, `--family`, `--sample` and `--theme`:
 
 ```sh
 python scripts/export_drawio.py --exe drawio --language es --family c4 --sample c1-system-context --theme dark
 ```
 
-Use the layout and export tools only when intentionally changing diagram geometry
-or previews. Rebuilding navigation does not require re-exporting images.
+Module generators (`build_uml.py`, `build_bpmn.py`, `build_security.py`) now treat
+`--output` as a **workspace root**, containing both `src` and `samples`. The
+default is this repository. To generate an isolated copy, pass a new empty
+workspace directory. Module exports use the paths in the generated manifest.
+Rebuilding navigation does not require re-exporting images.
+
+Each optional preview ZIP contains its module directory and its own centralized
+sample folders. Extract the whole archive and retain the relative layout so its
+gallery, documentation and editable examples remain linked.

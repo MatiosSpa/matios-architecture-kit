@@ -29,7 +29,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/order-process-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/order-process/light/architecture.drawio",
       "title": "Order process"
     },
     {
@@ -37,7 +37,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/approval-lanes-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/approval-lanes/light/architecture.drawio",
       "title": "Approval responsibilities"
     },
     {
@@ -45,7 +45,7 @@
       "view": "collaboration",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/collaboration-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/collaboration/light/architecture.drawio",
       "title": "Participant collaboration"
     },
     {
@@ -53,7 +53,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/parallel-fulfillment-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/parallel-fulfillment/light/architecture.drawio",
       "title": "Parallel fulfillment"
     },
     {
@@ -61,7 +61,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/inclusive-routing-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/inclusive-routing/light/architecture.drawio",
       "title": "Inclusive routing"
     },
     {
@@ -69,7 +69,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/event-race-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/event-race/light/architecture.drawio",
       "title": "Waiting for an event"
     },
     {
@@ -77,7 +77,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/boundary-timeout-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/boundary-timeout/light/architecture.drawio",
       "title": "Deadlines and reminders"
     },
     {
@@ -85,7 +85,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/error-recovery-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/error-recovery/light/architecture.drawio",
       "title": "Error recovery"
     },
     {
@@ -93,7 +93,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/event-subprocess-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/event-subprocess/light/architecture.drawio",
       "title": "Event subprocess"
     },
     {
@@ -101,7 +101,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/transaction-cancel-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/transaction-cancel/light/architecture.drawio",
       "title": "Transaction cancellation"
     },
     {
@@ -109,7 +109,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/compensation-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/compensation/light/architecture.drawio",
       "title": "Compensation"
     },
     {
@@ -117,7 +117,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/data-artifacts-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/data-artifacts/light/architecture.drawio",
       "title": "Data and artifacts"
     },
     {
@@ -125,7 +125,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/loop-multi-instance-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/loop-multi-instance/light/architecture.drawio",
       "title": "Loops and multiple instances"
     },
     {
@@ -133,7 +133,7 @@
       "view": "process",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/subprocesses-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/subprocesses/light/architecture.drawio",
       "title": "Subprocess composition"
     },
     {
@@ -141,7 +141,7 @@
       "view": "choreography",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/choreography-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/choreography/light/architecture.drawio",
       "title": "Order choreography"
     },
     {
@@ -149,7 +149,7 @@
       "view": "conversation",
       "language": "en",
       "theme": "light",
-      "path": "samples/en/conversation-light/architecture.drawio",
+      "path": "../../samples/en/bpmn/conversation/light/architecture.drawio",
       "title": "Business conversations"
     },
     {
@@ -157,7 +157,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/order-process-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/order-process/dark/architecture.drawio",
       "title": "Order process"
     },
     {
@@ -165,7 +165,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/approval-lanes-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/approval-lanes/dark/architecture.drawio",
       "title": "Approval responsibilities"
     },
     {
@@ -173,7 +173,7 @@
       "view": "collaboration",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/collaboration-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/collaboration/dark/architecture.drawio",
       "title": "Participant collaboration"
     },
     {
@@ -181,7 +181,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/parallel-fulfillment-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/parallel-fulfillment/dark/architecture.drawio",
       "title": "Parallel fulfillment"
     },
     {
@@ -189,7 +189,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/inclusive-routing-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/inclusive-routing/dark/architecture.drawio",
       "title": "Inclusive routing"
     },
     {
@@ -197,7 +197,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/event-race-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/event-race/dark/architecture.drawio",
       "title": "Waiting for an event"
     },
     {
@@ -205,7 +205,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/boundary-timeout-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/boundary-timeout/dark/architecture.drawio",
       "title": "Deadlines and reminders"
     },
     {
@@ -213,7 +213,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/error-recovery-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/error-recovery/dark/architecture.drawio",
       "title": "Error recovery"
     },
     {
@@ -221,7 +221,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/event-subprocess-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/event-subprocess/dark/architecture.drawio",
       "title": "Event subprocess"
     },
     {
@@ -229,7 +229,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/transaction-cancel-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/transaction-cancel/dark/architecture.drawio",
       "title": "Transaction cancellation"
     },
     {
@@ -237,7 +237,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/compensation-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/compensation/dark/architecture.drawio",
       "title": "Compensation"
     },
     {
@@ -245,7 +245,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/data-artifacts-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/data-artifacts/dark/architecture.drawio",
       "title": "Data and artifacts"
     },
     {
@@ -253,7 +253,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/loop-multi-instance-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/loop-multi-instance/dark/architecture.drawio",
       "title": "Loops and multiple instances"
     },
     {
@@ -261,7 +261,7 @@
       "view": "process",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/subprocesses-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/subprocesses/dark/architecture.drawio",
       "title": "Subprocess composition"
     },
     {
@@ -269,7 +269,7 @@
       "view": "choreography",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/choreography-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/choreography/dark/architecture.drawio",
       "title": "Order choreography"
     },
     {
@@ -277,7 +277,7 @@
       "view": "conversation",
       "language": "en",
       "theme": "dark",
-      "path": "samples/en/conversation-dark/architecture.drawio",
+      "path": "../../samples/en/bpmn/conversation/dark/architecture.drawio",
       "title": "Business conversations"
     },
     {
@@ -285,7 +285,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/order-process-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/order-process/light/architecture.drawio",
       "title": "Proceso de pedidos"
     },
     {
@@ -293,7 +293,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/approval-lanes-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/approval-lanes/light/architecture.drawio",
       "title": "Responsables de aprobación"
     },
     {
@@ -301,7 +301,7 @@
       "view": "collaboration",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/collaboration-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/collaboration/light/architecture.drawio",
       "title": "Colaboración entre participantes"
     },
     {
@@ -309,7 +309,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/parallel-fulfillment-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/parallel-fulfillment/light/architecture.drawio",
       "title": "Preparación en paralelo"
     },
     {
@@ -317,7 +317,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/inclusive-routing-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/inclusive-routing/light/architecture.drawio",
       "title": "Rutas inclusivas"
     },
     {
@@ -325,7 +325,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/event-race-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/event-race/light/architecture.drawio",
       "title": "Espera de eventos"
     },
     {
@@ -333,7 +333,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/boundary-timeout-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/boundary-timeout/light/architecture.drawio",
       "title": "Plazos y recordatorios"
     },
     {
@@ -341,7 +341,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/error-recovery-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/error-recovery/light/architecture.drawio",
       "title": "Recuperación de errores"
     },
     {
@@ -349,7 +349,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/event-subprocess-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/event-subprocess/light/architecture.drawio",
       "title": "Subproceso de evento"
     },
     {
@@ -357,7 +357,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/transaction-cancel-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/transaction-cancel/light/architecture.drawio",
       "title": "Cancelación de transacción"
     },
     {
@@ -365,7 +365,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/compensation-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/compensation/light/architecture.drawio",
       "title": "Compensación"
     },
     {
@@ -373,7 +373,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/data-artifacts-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/data-artifacts/light/architecture.drawio",
       "title": "Datos y artefactos"
     },
     {
@@ -381,7 +381,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/loop-multi-instance-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/loop-multi-instance/light/architecture.drawio",
       "title": "Bucles e instancias múltiples"
     },
     {
@@ -389,7 +389,7 @@
       "view": "process",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/subprocesses-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/subprocesses/light/architecture.drawio",
       "title": "Composición de subprocesos"
     },
     {
@@ -397,7 +397,7 @@
       "view": "choreography",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/choreography-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/choreography/light/architecture.drawio",
       "title": "Coreografía de pedidos"
     },
     {
@@ -405,7 +405,7 @@
       "view": "conversation",
       "language": "es",
       "theme": "light",
-      "path": "samples/es/conversation-light/architecture.drawio",
+      "path": "../../samples/es/bpmn/conversation/light/architecture.drawio",
       "title": "Conversaciones de negocio"
     },
     {
@@ -413,7 +413,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/order-process-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/order-process/dark/architecture.drawio",
       "title": "Proceso de pedidos"
     },
     {
@@ -421,7 +421,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/approval-lanes-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/approval-lanes/dark/architecture.drawio",
       "title": "Responsables de aprobación"
     },
     {
@@ -429,7 +429,7 @@
       "view": "collaboration",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/collaboration-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/collaboration/dark/architecture.drawio",
       "title": "Colaboración entre participantes"
     },
     {
@@ -437,7 +437,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/parallel-fulfillment-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/parallel-fulfillment/dark/architecture.drawio",
       "title": "Preparación en paralelo"
     },
     {
@@ -445,7 +445,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/inclusive-routing-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/inclusive-routing/dark/architecture.drawio",
       "title": "Rutas inclusivas"
     },
     {
@@ -453,7 +453,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/event-race-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/event-race/dark/architecture.drawio",
       "title": "Espera de eventos"
     },
     {
@@ -461,7 +461,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/boundary-timeout-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/boundary-timeout/dark/architecture.drawio",
       "title": "Plazos y recordatorios"
     },
     {
@@ -469,7 +469,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/error-recovery-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/error-recovery/dark/architecture.drawio",
       "title": "Recuperación de errores"
     },
     {
@@ -477,7 +477,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/event-subprocess-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/event-subprocess/dark/architecture.drawio",
       "title": "Subproceso de evento"
     },
     {
@@ -485,7 +485,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/transaction-cancel-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/transaction-cancel/dark/architecture.drawio",
       "title": "Cancelación de transacción"
     },
     {
@@ -493,7 +493,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/compensation-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/compensation/dark/architecture.drawio",
       "title": "Compensación"
     },
     {
@@ -501,7 +501,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/data-artifacts-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/data-artifacts/dark/architecture.drawio",
       "title": "Datos y artefactos"
     },
     {
@@ -509,7 +509,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/loop-multi-instance-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/loop-multi-instance/dark/architecture.drawio",
       "title": "Bucles e instancias múltiples"
     },
     {
@@ -517,7 +517,7 @@
       "view": "process",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/subprocesses-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/subprocesses/dark/architecture.drawio",
       "title": "Composición de subprocesos"
     },
     {
@@ -525,7 +525,7 @@
       "view": "choreography",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/choreography-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/choreography/dark/architecture.drawio",
       "title": "Coreografía de pedidos"
     },
     {
@@ -533,7 +533,7 @@
       "view": "conversation",
       "language": "es",
       "theme": "dark",
-      "path": "samples/es/conversation-dark/architecture.drawio",
+      "path": "../../samples/es/bpmn/conversation/dark/architecture.drawio",
       "title": "Conversaciones de negocio"
     },
     {
@@ -541,7 +541,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/order-process-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/order-process/light/architecture.drawio",
       "title": "Processo de pedidos"
     },
     {
@@ -549,7 +549,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/approval-lanes-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/approval-lanes/light/architecture.drawio",
       "title": "Responsáveis pela aprovação"
     },
     {
@@ -557,7 +557,7 @@
       "view": "collaboration",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/collaboration-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/collaboration/light/architecture.drawio",
       "title": "Colaboração entre participantes"
     },
     {
@@ -565,7 +565,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/parallel-fulfillment-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/parallel-fulfillment/light/architecture.drawio",
       "title": "Preparação em paralelo"
     },
     {
@@ -573,7 +573,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/inclusive-routing-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/inclusive-routing/light/architecture.drawio",
       "title": "Rotas inclusivas"
     },
     {
@@ -581,7 +581,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/event-race-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/event-race/light/architecture.drawio",
       "title": "Espera por eventos"
     },
     {
@@ -589,7 +589,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/boundary-timeout-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/boundary-timeout/light/architecture.drawio",
       "title": "Prazos e lembretes"
     },
     {
@@ -597,7 +597,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/error-recovery-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/error-recovery/light/architecture.drawio",
       "title": "Recuperação de erros"
     },
     {
@@ -605,7 +605,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/event-subprocess-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/event-subprocess/light/architecture.drawio",
       "title": "Subprocesso de evento"
     },
     {
@@ -613,7 +613,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/transaction-cancel-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/transaction-cancel/light/architecture.drawio",
       "title": "Cancelamento de transação"
     },
     {
@@ -621,7 +621,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/compensation-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/compensation/light/architecture.drawio",
       "title": "Compensação"
     },
     {
@@ -629,7 +629,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/data-artifacts-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/data-artifacts/light/architecture.drawio",
       "title": "Dados e artefatos"
     },
     {
@@ -637,7 +637,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/loop-multi-instance-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/loop-multi-instance/light/architecture.drawio",
       "title": "Ciclos e múltiplas instâncias"
     },
     {
@@ -645,7 +645,7 @@
       "view": "process",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/subprocesses-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/subprocesses/light/architecture.drawio",
       "title": "Composição de subprocessos"
     },
     {
@@ -653,7 +653,7 @@
       "view": "choreography",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/choreography-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/choreography/light/architecture.drawio",
       "title": "Coreografia de pedidos"
     },
     {
@@ -661,7 +661,7 @@
       "view": "conversation",
       "language": "pt",
       "theme": "light",
-      "path": "samples/pt/conversation-light/architecture.drawio",
+      "path": "../../samples/pt/bpmn/conversation/light/architecture.drawio",
       "title": "Conversações de negócio"
     },
     {
@@ -669,7 +669,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/order-process-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/order-process/dark/architecture.drawio",
       "title": "Processo de pedidos"
     },
     {
@@ -677,7 +677,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/approval-lanes-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/approval-lanes/dark/architecture.drawio",
       "title": "Responsáveis pela aprovação"
     },
     {
@@ -685,7 +685,7 @@
       "view": "collaboration",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/collaboration-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/collaboration/dark/architecture.drawio",
       "title": "Colaboração entre participantes"
     },
     {
@@ -693,7 +693,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/parallel-fulfillment-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/parallel-fulfillment/dark/architecture.drawio",
       "title": "Preparação em paralelo"
     },
     {
@@ -701,7 +701,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/inclusive-routing-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/inclusive-routing/dark/architecture.drawio",
       "title": "Rotas inclusivas"
     },
     {
@@ -709,7 +709,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/event-race-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/event-race/dark/architecture.drawio",
       "title": "Espera por eventos"
     },
     {
@@ -717,7 +717,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/boundary-timeout-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/boundary-timeout/dark/architecture.drawio",
       "title": "Prazos e lembretes"
     },
     {
@@ -725,7 +725,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/error-recovery-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/error-recovery/dark/architecture.drawio",
       "title": "Recuperação de erros"
     },
     {
@@ -733,7 +733,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/event-subprocess-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/event-subprocess/dark/architecture.drawio",
       "title": "Subprocesso de evento"
     },
     {
@@ -741,7 +741,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/transaction-cancel-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/transaction-cancel/dark/architecture.drawio",
       "title": "Cancelamento de transação"
     },
     {
@@ -749,7 +749,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/compensation-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/compensation/dark/architecture.drawio",
       "title": "Compensação"
     },
     {
@@ -757,7 +757,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/data-artifacts-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/data-artifacts/dark/architecture.drawio",
       "title": "Dados e artefatos"
     },
     {
@@ -765,7 +765,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/loop-multi-instance-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/loop-multi-instance/dark/architecture.drawio",
       "title": "Ciclos e múltiplas instâncias"
     },
     {
@@ -773,7 +773,7 @@
       "view": "process",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/subprocesses-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/subprocesses/dark/architecture.drawio",
       "title": "Composição de subprocessos"
     },
     {
@@ -781,7 +781,7 @@
       "view": "choreography",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/choreography-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/choreography/dark/architecture.drawio",
       "title": "Coreografia de pedidos"
     },
     {
@@ -789,7 +789,7 @@
       "view": "conversation",
       "language": "pt",
       "theme": "dark",
-      "path": "samples/pt/conversation-dark/architecture.drawio",
+      "path": "../../samples/pt/bpmn/conversation/dark/architecture.drawio",
       "title": "Conversações de negócio"
     }
   ]

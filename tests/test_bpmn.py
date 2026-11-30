@@ -172,11 +172,11 @@ class BpmnTests(unittest.TestCase):
             output=Path(temp);bpmn.generate(output)
             for source in output.rglob("*"):
                 if source.is_file():
-                    self.assertEqual(source.read_bytes(),(bpmn.MODULE/source.relative_to(output)).read_bytes())
+                    self.assertEqual(source.read_bytes(),(ROOT/source.relative_to(output)).read_bytes())
 
     def test_previews_keep_vector_text_and_raster_scale(self):
         normalize=lambda value:" ".join(value.split())
-        for path in bpmn.MODULE.glob("samples/*/*/architecture.drawio"):
+        for path in ROOT.glob("samples/*/bpmn/*/*/architecture.drawio"):
             with self.subTest(path=str(path)):
                 export_drawio.check_image(path.with_suffix(".png"),"png")
                 bpmn.validate_signature_output(path,path.with_suffix(".png"),"png")

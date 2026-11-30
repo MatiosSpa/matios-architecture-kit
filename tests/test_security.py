@@ -130,11 +130,11 @@ class SecurityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             output=Path(temp);security.generate(output)
             for source in output.rglob('*'):
-                if source.is_file():self.assertEqual(source.read_bytes(),(security.MODULE/source.relative_to(output)).read_bytes())
+                if source.is_file():self.assertEqual(source.read_bytes(),(ROOT/source.relative_to(output)).read_bytes())
 
     def test_previews_preserve_text_vector_content_and_scale(self):
         normalize=lambda value:' '.join(value.split())
-        for path in security.MODULE.glob('samples/*/*/architecture.drawio'):
+        for path in ROOT.glob('samples/*/security/*/*/architecture.drawio'):
             with self.subTest(path=str(path)):
                 width,height=export_drawio.check_image(path.with_suffix('.png'),'png')
                 security.validate_signature_output(path,path.with_suffix('.png'),'png')

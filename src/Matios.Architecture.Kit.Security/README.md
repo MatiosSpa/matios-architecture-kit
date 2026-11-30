@@ -6,8 +6,8 @@ surfaces. Native shapes express threats, identities, policies, trust boundaries
 and operational evidence. This module is independent of the Matios.Security
 NuGet package.
 
-**[Open the offline gallery](gallery.html)** · [English examples](samples/en/README.md) ·
-[Spanish examples](samples/es/README.md) · [Portuguese examples](samples/pt/README.md)
+**[Open the offline gallery](gallery.html)** · [English examples](../../samples/en/security/README.md) ·
+[Spanish examples](../../samples/es/security/README.md) · [Portuguese examples](../../samples/pt/security/README.md)
 
 ## Included
 
@@ -23,9 +23,9 @@ and [validation evidence](../../docs/modules/security-validation.md).
 
 ## Preview
 
-[![Zero Trust in MATIOS Signature](samples/en/zero-trust-dark/architecture.svg)](samples/en/zero-trust-dark/architecture.svg)
+[![Zero Trust in MATIOS Signature](../../samples/en/security/zero-trust/dark/architecture.svg)](../../samples/en/security/zero-trust/dark/architecture.svg)
 
-[![OAuth code with PKCE](samples/en/authorization-code-light/architecture.svg)](samples/en/authorization-code-light/architecture.svg)
+[![OAuth code with PKCE](../../samples/en/security/authorization-code/light/architecture.svg)](../../samples/en/security/authorization-code/light/architecture.svg)
 
 Click a preview for its full vector size. The offline gallery filters language,
 theme and view; SVG stays sharp when enlarged. PNG is available for raster-only
