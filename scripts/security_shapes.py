@@ -81,6 +81,13 @@ EDGES = {
 
 class SecurityGraph(Graph):
     def cell(self, ident, label, style, parent="1", **flags):
+        reserved = {"__proto__", "constructor", "length", "at", "concat", "copyWithin", "entries", "every", "fill", "filter",
+                    "find", "findIndex", "findLast", "findLastIndex", "flat", "flatMap", "forEach", "includes", "indexOf",
+                    "join", "keys", "lastIndexOf", "map", "pop", "push", "reduce", "reduceRight", "reverse", "shift",
+                    "slice", "some", "sort", "splice", "toLocaleString", "toReversed", "toSorted", "toSpliced", "toString",
+                    "unshift", "values", "with"}
+        if ident in reserved:
+            raise ValueError(f"Unsafe native cell identifier: {ident}")
         if "umlKind" in flags:
             flags["securityKind"] = flags.pop("umlKind")
         return super().cell(ident, label, style, parent, **flags)

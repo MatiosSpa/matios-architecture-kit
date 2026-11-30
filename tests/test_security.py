@@ -1,16 +1,21 @@
 """Security example semantics, native editability and delivery contracts."""
 import json
+import hashlib
 from pathlib import Path
+import re
 import sys
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 import build_security as security
-from security_shapes import SHAPES, EDGES
+from security_shapes import SHAPES, EDGES, SecurityGraph
 from validate import library, decode, check_graph
+import export_drawio
+import package_security
 
 
 def nodes(graph):
@@ -45,6 +50,9 @@ def check_native(graph):
 
 class SecurityTests(unittest.TestCase):
     def test_palette_configuration_and_native_shapes(self):
+        for ident in ('keys','entries','values','constructor','toString'):
+            with self.assertRaisesRegex(ValueError,'Unsafe native cell identifier'):
+                SecurityGraph().node('service',ident,'Example',0,0)
         entries=library(security.MODULE/"MATIOS_Security.xml")
         self.assertEqual(130,len(entries));self.assertEqual(130,len({e['id'] for e in entries}))
         config=json.loads((security.MODULE/"MATIOS_Security_Configuration.json").read_text(encoding="utf-8"))
@@ -123,6 +131,51 @@ class SecurityTests(unittest.TestCase):
             output=Path(temp);security.generate(output)
             for source in output.rglob('*'):
                 if source.is_file():self.assertEqual(source.read_bytes(),(security.MODULE/source.relative_to(output)).read_bytes())
+
+    def test_previews_preserve_text_vector_content_and_scale(self):
+        normalize=lambda value:' '.join(value.split())
+        for path in security.MODULE.glob('samples/*/*/architecture.drawio'):
+            with self.subTest(path=str(path)):
+                width,height=export_drawio.check_image(path.with_suffix('.png'),'png')
+                security.validate_signature_output(path,path.with_suffix('.png'),'png')
+                self.assertGreaterEqual(width,3000)
+                export_drawio.check_image(path.with_suffix('.svg'),'svg')
+                svg=ET.parse(path.with_suffix('.svg')).getroot()
+                self.assertLessEqual(float(svg.get('viewBox').split()[2]),1050)
+                model=ET.parse(path).find('diagram/mxGraphModel')
+                self.assertEqual(model.get('background'),svg.find("{http://www.w3.org/2000/svg}rect[@id='matios-background']").get('fill'))
+                rendered={e.get('data-cell-id'):normalize(' '.join(t.text or '' for t in e.iter('{http://www.w3.org/2000/svg}text'))) for e in svg.iter() if e.get('data-cell-id')}
+                for cell in model.iter('mxCell'):
+                    if cell.get('value'):self.assertIn(normalize(cell.get('value')),rendered.get(cell.get('id'),''),cell.get('id'))
+                self.assertGreaterEqual(min(float(e.get('font-size').removesuffix('px')) for e in svg.iter() if e.get('font-size')),18)
+
+    def test_documentation_links_and_gallery_matrix(self):
+        for path in [*security.MODULE.rglob('*.md'),security.MODULE/'gallery.html',ROOT/'docs/modules/security-coverage.md',ROOT/'docs/modules/security-validation.md']:
+            for pair in re.findall(r'\]\(([^)]+)\)|(?:href|src)="([^"]+)"',path.read_text(encoding='utf-8')):
+                link=next(s for s in pair if s).split('#')[0]
+                if link and not link.startswith(('http:','https:','mailto:')):self.assertTrue((path.parent/link).exists(),(path,link))
+        html=(security.MODULE/'gallery.html').read_text(encoding='utf-8')
+        self.assertEqual(96,html.count('<article '))
+        for view in ('threats','identity','zero-trust','operations'):self.assertEqual(24,html.count(f'data-view="{view}"'))
+
+    def test_package_integrity_reproducibility_and_missing_asset_guard(self):
+        shipped=ROOT/'dist/MATIOS_Security_preview.zip'
+        self.assertEqual(hashlib.sha256(shipped.read_bytes()).hexdigest(),shipped.with_suffix('.zip.sha256').read_text().split()[0])
+        with tempfile.TemporaryDirectory() as temp:
+            temp=Path(temp)
+            a=package_security.package(temp/'a.zip');b=package_security.package(temp/'b.zip')
+            self.assertEqual(a.read_bytes(),b.read_bytes());self.assertEqual(a.read_bytes(),shipped.read_bytes())
+            with zipfile.ZipFile(shipped) as archive:
+                self.assertIsNone(archive.testzip())
+                for name in archive.namelist():
+                    self.assertFalse(Path(name).is_absolute());self.assertNotIn('..',Path(name).parts)
+                    self.assertEqual(package_security.archive_bytes(ROOT/name),archive.read(name))
+            missing=temp/'incomplete';missing.mkdir()
+            (missing/'manifest.json').write_bytes((security.MODULE/'manifest.json').read_bytes())
+            a.write_bytes(b'preserve-existing-package')
+            with self.assertRaisesRegex(RuntimeError,'Missing Security delivery asset'):
+                package_security.package(a,module=missing)
+            self.assertEqual(b'preserve-existing-package',a.read_bytes())
 
 
 if __name__=='__main__':unittest.main()

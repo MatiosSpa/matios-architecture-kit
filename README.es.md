@@ -101,6 +101,7 @@ matios-architecture-kit/
 ├── src/Matios.Architecture.Kit.C4/
 ├── src/Matios.Architecture.Kit.UML2/
 ├── src/Matios.Architecture.Kit.BPMN/
+├── src/Matios.Architecture.Kit.Security/
 ├── catalogs/
 ├── samples/en/ | es/ | pt/
 ├── locales/
@@ -138,7 +139,18 @@ Independent optional palette; interactive editor acceptance remains pending.
 
 [![MATIOS Signature BPMN](src/Matios.Architecture.Kit.BPMN/samples/es/collaboration-dark/architecture.svg)](src/Matios.Architecture.Kit.BPMN/samples/es/collaboration-dark/architecture.svg)
 
-Planned modules: Security, Cloud, AI, Data, DevOps, Integration and Observability.
+The optional **[Security preview](src/Matios.Architecture.Kit.Security/README.md)** adds
+**130 native palette entries** and **96 editable examples** in **MATIOS Signature**:
+threats, identity and access, Zero Trust and security operations. Includes native
+trust boundaries, OAuth/PKCE and passkey flows, policy enforcement and recovery reviews.
+**[Browse Security examples](src/Matios.Architecture.Kit.Security/samples/es/README.md)** ·
+**[Open the offline gallery](src/Matios.Architecture.Kit.Security/gallery.html)**.
+DRAWIO/XML, vector SVG and high-resolution PNG are included. Interactive editor
+acceptance remains a separate gate.
+
+[![MATIOS Signature Security](src/Matios.Architecture.Kit.Security/samples/es/zero-trust-dark/architecture.svg)](src/Matios.Architecture.Kit.Security/samples/es/zero-trust-dark/architecture.svg)
+
+Planned modules: Cloud, AI, Data, DevOps, Integration and Observability.
 See the delivery tasks in [ROADMAP.md](ROADMAP.md).
 
 ## Documentación

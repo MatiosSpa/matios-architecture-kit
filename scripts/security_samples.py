@@ -35,7 +35,7 @@ def card(g, kind, ident, name, x,y,detail="",w=380,parent="1"):
     return g.node(kind,ident,name,x,y,w,190,parent,detail)
 
 
-def chain(g, rows, legend):
+def chain(g, rows, legend, telemetry_steps=0):
     """Alternating review rows keep native arrows readable at README width."""
     for i,(kind,ident,name,detail) in enumerate(rows):
         y=190+i*285
@@ -45,18 +45,19 @@ def chain(g, rows, legend):
         if i:
             before=rows[i-1][1];prevx=270 if (i-1)%2==0 else 730
             newx=x+190
-            g.edge(f"flow-{i}",before,ident,"control-flow",points=[(prevx,y-48),(newx,y-48)],
+            g.edge(f"flow-{i}",before,ident,"telemetry" if i<=telemetry_steps else "control-flow",points=[(prevx,y-48),(newx,y-48)],
                    extra="exitX=0.5;exitY=1;entryX=0.5;entryY=0;")
     note(g,legend,190+len(rows)*285)
 
 
 def threat_model(g):
     g.node("trust-boundary","internet",tr("Untrusted client", "Cliente no confiable", "Cliente não confiável"),60,185,880,270)
-    g.node("dfd-entity","customer",tr("Customer browser", "Navegador del cliente", "Navegador do cliente"),355,115,280,120,"internet")
+    g.node("dfd-entity","customer",tr("Customer browser", "Navegador del cliente", "Navegador do cliente"),300,115,280,120,"internet")
     g.node("trust-boundary","platform",tr("Application boundary", "Límite de aplicación", "Limite da aplicação"),60,585,880,570)
     g.node("dfd-process","api",tr("Validate order", "Validar pedido", "Validar pedido"),330,120,220,150,"platform")
     g.node("dfd-store","orders",tr("Orders", "Pedidos", "Pedidos"),300,380,280,110,"platform")
-    g.edge("crossing","customer","api","data-flow",tr("Order data · HTTPS\nValidate identity + input", "Datos del pedido · HTTPS\nValidar identidad + entrada", "Dados do pedido · HTTPS\nValidar identidade + entrada"),extra="exitX=0.5;exitY=1;entryX=0.5;entryY=0;")
+    g.edge("crossing","customer","api","data-flow",extra="exitX=0.5;exitY=1;entryX=0.5;entryY=0;")
+    g.text("crossing-label",tr("Order data · HTTPS\nValidate identity + input", "Datos del pedido · HTTPS\nValidar identidad + entrada", "Dados do pedido · HTTPS\nValidar identidade + entrada"),540,475,350,90,18)
     g.get("crossing").set("trustCrossing","internet/platform")
     g.edge("store-write","api","orders","data-flow",tr("Authorized write", "Escritura autorizada", "Escrita autorizada"))
     card(g,"threat","spoof",tr("Identity spoofing", "Suplantación de identidad", "Falsificação de identidade"),60,1255,tr("Review assumption A1", "Revisar supuesto A1", "Revisar premissa A1"))
@@ -170,7 +171,7 @@ def access_policy(g):
         ("permit","pep","allowed","data-flow",tr("permit","permitir","permitir")),
         ("reject","decision","denied","control-flow",tr("deny / error","denegar / error","negar / erro")),
     ]: g.edge(ident,s,t,k,label)
-    g.edge("decision-return","decision","pep","response",tr("decision", "decisión", "decisão"),points=[(750,820),(250,820)],extra="exitX=0.5;exitY=1;entryX=1;entryY=0.9;")
+    g.edge("decision-return","decision","pep","response",tr("decision", "decisión", "decisão"),extra="exitX=0;exitY=0.8;entryX=1;entryY=0.8;")
     note(g,tr("Roles identify possible privileges; contextual rules narrow each grant.\nA failed or missing decision never creates an allow path.","Los roles definen privilegios posibles; las reglas contextuales los restringen.\nUna decisión ausente o fallida nunca crea una ruta de acceso permitido.","Papéis definem privilégios possíveis; regras contextuais os restringem.\nUma decisão ausente ou com falha nunca cria uma rota de acesso permitido."),1240)
 
 
@@ -211,7 +212,8 @@ def segmentation(g):
         g.node("trust-boundary",zone,label,60,190+i*445,880,340)
         card(g,kind,ident,name,250,120,tr("Explicit allow rules", "Reglas explícitas de permiso", "Regras explícitas de permissão"),parent=zone)
         if i:
-            edge=g.edge(f"segment-{i}",zones[i-1][3],ident,"data-flow",tr("Allow listed service / port", "Permitir servicio / puerto listado", "Permitir serviço / porta listado"))
+            edge=g.edge(f"segment-{i}",zones[i-1][3],ident,"data-flow")
+            g.text(f"segment-label-{i}",tr("Allow listed service / port", "Permitir servicio / puerto listado", "Permitir serviço / porta listado"),540,95+i*445,350,65,18)
             g.get(edge).set("trustCrossing",zones[i-1][0]+"/"+zone)
     note(g,tr("No public-to-database route. A network allow rule does not replace\nauthentication, per-resource authorization, egress controls or monitoring.","Sin ruta pública directa a la base de datos. Una regla de red no reemplaza\nautenticación, autorización por recurso, control de salida ni monitoreo.","Sem rota pública direta ao banco. Uma regra de rede não substitui\nautenticação, autorização por recurso, controle de saída ou monitoramento."),1550)
 
@@ -235,10 +237,7 @@ def detection(g):
         ("alert","alert",tr("Suspicious access pattern", "Patrón de acceso sospechoso", "Padrão de acesso suspeito"),tr("Rule + evidence references", "Regla + referencias de evidencia", "Regra + referências de evidência")),
         ("soc","analyst",tr("Analyst triage", "Clasificación por analista", "Triagem pelo analista"),tr("Validate before escalation", "Validar antes de escalar", "Validar antes de escalar")),
         ("playbook","case",tr("Create incident if justified", "Crear incidente si corresponde", "Criar incidente se necessário"),tr("Feedback improves detections", "Mejorar reglas con resultados", "Melhorar regras com resultados")),
-    ],tr("An alert is not a confirmed incident. Minimize personal data and exclude\npasswords, tokens and secret values. Protect evidence integrity and access.","Una alerta no confirma un incidente. Minimiza datos personales y excluye\ncontraseñas, tokens y secretos. Protege la integridad y el acceso a la evidencia.","Um alerta não confirma um incidente. Minimize dados pessoais e exclua\nsenhas, tokens e segredos. Proteja a integridade e o acesso às evidências."))
-    for i in range(1,4):
-        cell=g.get(f"flow-{i}");cell.set("securityKind","telemetry")
-        cell.set("style",cell.get("style").replace("dashPattern=7 4","dashPattern=2 4"))
+    ],tr("An alert is not a confirmed incident. Minimize personal data and exclude\npasswords, tokens and secret values. Protect evidence integrity and access.","Una alerta no confirma un incidente. Minimiza datos personales y excluye\ncontraseñas, tokens y secretos. Protege la integridad y el acceso a la evidencia.","Um alerta não confirma um incidente. Minimize dados pessoais e exclua\nsenhas, tokens e segredos. Proteja a integridade e o acesso às evidências."),telemetry_steps=3)
 
 
 def incident(g):
@@ -256,7 +255,7 @@ def recovery(g):
     chain(g,[
         ("database","production",tr("Production data", "Datos de producción", "Dados de produção"),tr("Define RPO + RTO with owner", "Definir RPO + RTO con dueño", "Definir RPO + RTO com dono")),
         ("backup","backup",tr("Isolated immutable backup", "Respaldo aislado e inmutable", "Backup isolado e imutável"),tr("Separate access + retention", "Acceso + retención separados", "Acesso + retenção separados")),
-        ("kms","keys",tr("Protect recovery keys", "Proteger claves de recuperación", "Proteger chaves de recuperação"),tr("Recovery access procedure", "Procedimiento de recuperación", "Procedimento de recuperação")),
+        ("kms","recovery-keys",tr("Protect recovery keys", "Proteger claves de recuperación", "Proteger chaves de recuperação"),tr("Recovery access procedure", "Procedimiento de recuperación", "Procedimento de recuperação")),
         ("recovery","sandbox",tr("Restore to isolated target", "Restaurar en destino aislado", "Restaurar em destino isolado"),tr("Check malware + integrity", "Revisar malware + integridad", "Verificar malware + integridade")),
         ("evidence","measure",tr("Measure actual recovery", "Medir recuperación real", "Medir recuperação real"),tr("Compare with RPO + RTO", "Comparar con RPO + RTO", "Comparar com RPO + RTO")),
         ("control","approve",tr("Approve service return", "Aprobar retorno del servicio", "Aprovar retorno do serviço"),tr("Owner signs off evidence", "Responsable aprueba evidencia", "Responsável aprova evidências")),

@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Add the optional MATIOS Signature Security preview: 130 native palette entries and 96 EN/ES/PT examples across threats, identity, Zero Trust and operations, in light/dark themes.
+- Include trust containers, STRIDE review, attack trees, OAuth/PKCE, passkeys, contextual authorization, mTLS, credential rotation, incident response, recovery and supply-chain reviews.
+- Add independent Security installation, primary-source coverage, native semantic checks, official SVG/3× PNG previews, an offline gallery and deterministic packaging.
 - Add the optional MATIOS Signature BPMN preview: 222 native light/dark palette entries, 62 event variants and 96 editable EN/ES/PT examples across process, collaboration, choreography and conversation views.
 - Include transaction/cancellation, compensation, event subprocesses, message races, data artifacts and editable double-line conversation links, with vector SVG and 3× PNG previews.
 - Add BPMN installation/modeling guides, an offline filtered gallery, semantic scope checks, deterministic generation/packaging and a separate Desktop/web acceptance checklist.
