@@ -1,0 +1,37 @@
+---
+config: {"theme":"base","look":"classic","layout":"dagre","fontFamily":"Arial, Helvetica, sans-serif","htmlLabels":false,"deterministicIds":true,"deterministicIDSeed":"matios-ai-tool-authority-en-dark","themeVariables":{"darkMode":true,"background":"#0A1120","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"18px","primaryColor":"#302344","primaryTextColor":"#EDF3FF","primaryBorderColor":"#B69AEF","secondaryColor":"#123A36","secondaryTextColor":"#EDF3FF","secondaryBorderColor":"#008C77","tertiaryColor":"#16233B","tertiaryTextColor":"#EDF3FF","tertiaryBorderColor":"#334864","lineColor":"#ABBDD5","textColor":"#EDF3FF","mainBkg":"#302344","nodeBorder":"#B69AEF","clusterBkg":"#16233B","clusterBorder":"#334864","edgeLabelBackground":"#111C30","titleColor":"#EDF3FF","actorBkg":"#172B50","actorBorder":"#2563EB","actorTextColor":"#EDF3FF","actorLineColor":"#ABBDD5","signalColor":"#EDF3FF","signalTextColor":"#EDF3FF","labelBoxBkgColor":"#16233B","labelBoxBorderColor":"#334864","labelTextColor":"#EDF3FF","loopTextColor":"#EDF3FF","noteBkgColor":"#16233B","noteBorderColor":"#B69AEF","noteTextColor":"#EDF3FF","activationBkgColor":"#123A36","activationBorderColor":"#008C77","relationColor":"#ABBDD5","attributeBackgroundColorOdd":"#111C30","attributeBackgroundColorEven":"#16233B"},"flowchart":{"htmlLabels":false,"curve":"basis","padding":22,"nodeSpacing":42,"wrappingWidth":320,"rankSpacing":66,"useMaxWidth":false},"sequence":{"useMaxWidth":false,"actorFontSize":18,"messageFontSize":18,"noteFontSize":18,"width":190,"actorMargin":70,"messageMargin":45},"class":{"useMaxWidth":false,"htmlLabels":false},"state":{"useMaxWidth":false},"er":{"useMaxWidth":false,"fontSize":18},"themeCSS":".node rect, .node polygon, .node path {filter: drop-shadow(0px 3px 2px #00000018);} .node rect {rx: 12px; ry: 12px;} .cluster rect {rx: 16px; ry: 16px;} .edgeLabel {font-size: 16px;} .flowchart-link {stroke-width: 2px;} .nodeLabel {font-weight: 500;} .cluster-label {font-weight: 700;}"}
+---
+flowchart TB
+    accTitle: MATIOS AI · Tool authority boundary
+    accDescr: The model proposes an action. Only the application can authorize execution; approval is scoped to exact arguments.
+    model["`SERVICE
+**Model proposal**
+Untrusted arguments`"]:::service
+    policy["`CONTROL
+**Application policy**
+Schema + scope + budget`"]:::security
+    approve{"`CONTROL
+**Authorized?**
+Human approval when required`"}:::security
+    tool["`INFRA
+**Tool executor**
+Least privilege + timeout`"]:::infra
+    reject["`EXTERNAL
+**Reject proposal**
+No side effect`"]:::external
+    audit[("`EVIDENCE
+**Execution evidence**
+Outcome + correlation ID`")]:::observability
+    model -->|"Proposed call"| policy
+    policy -->|"Policy result"| approve
+    approve -->|"Yes: exact approved call"| tool
+    approve -->|"No"| reject
+    tool -.->|"Record outcome"| audit
+    classDef system fill:#172B50,stroke:#9CBFFF,color:#EDF3FF,stroke-width:2px;
+    classDef service fill:#302344,stroke:#CDB5FF,color:#EDF3FF,stroke-width:2px;
+    classDef data fill:#123A36,stroke:#69DDC7,color:#EDF3FF,stroke-width:2px;
+    classDef infra fill:#153545,stroke:#78D5F4,color:#EDF3FF,stroke-width:2px;
+    classDef security fill:#432932,stroke:#FFABB3,color:#EDF3FF,stroke-width:2px;
+    classDef observability fill:#3C311D,stroke:#F3CC82,color:#EDF3FF,stroke-width:2px;
+    classDef external fill:#273346,stroke:#C1CEDF,color:#EDF3FF,stroke-width:2px;
+    linkStyle 3 stroke:#FFABB3,stroke-width:2px;

@@ -4,9 +4,12 @@
 
 The Draw.io edition now lives under `drawio/`; shared brand assets and visual
 principles live under `shared/`. Repository-wide tooling remains at the root.
-The [Mermaid edition](mermaid/README.md) is reserved for the next implementation
-phase. Its scope, templates and rendering checks remain pending; existing
-Draw.io coverage does not imply Mermaid coverage.
+The [Mermaid edition](mermaid/README.md) now has its first local delivery:
+23 scenarios in eleven groups, five native grammars, EN/ES/PT and both themes,
+138 source files and matching SVG/PNG previews. Its own themes, offline gallery,
+build tooling and checks are included. Public-editor acceptance remains separate;
+Draw.io coverage does not imply Mermaid coverage. C4 and process views use
+flowchart adaptations, as documented in the Mermaid compatibility matrix.
 
 ## Initial release candidate — 1.0.0
 Core (111) and C4 (74), EN/ES/PT labels, flexible edges and editable sample diagrams. Manual editor compatibility tests are a release gate.

@@ -25,4 +25,6 @@ The current responsibility accents are:
 These are semantic base accents, not a requirement to use the same foreground
 color on every surface. Theme-specific contrast adjustments remain necessary.
 The [Draw.io design standard](../../drawio/docs/design.md) describes the existing
-native Signature geometry and notation. Mermaid implementation remains pending.
+native Signature geometry and notation. The [Mermaid design guide](../../mermaid/docs/design.md)
+describes its native themes and Signature export frame. Each edition keeps its
+own notation coverage and rendering acceptance.

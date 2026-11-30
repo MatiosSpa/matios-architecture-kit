@@ -7,7 +7,7 @@ One MATIOS Signature visual identity, with separate editions for diagramming too
 | Edition | Status | Start here |
 |---|---|---|
 | Draw.io / diagrams.net | Eleven MATIOS panels, 1,583 entries and 930 editable examples | [Guide and gallery](drawio/README.md) |
-| Mermaid | Reserved for future implementation | [Scope](mermaid/README.md) |
+| Mermaid | MATIOS Signature · 23 scenarios · 138 EN/ES/PT examples in light/dark | [Guide and gallery](mermaid/README.md) |
 
 Draw.io documentation: [English](drawio/README.md) · [Español](drawio/README.es.md) · [Português](drawio/README.pt.md).
 
@@ -30,7 +30,7 @@ retains its original contents.
 
 ```text
 drawio/          Libraries, configuration, samples, docs, generators, tests and distributions
-mermaid/         Reserved edition; no Mermaid implementation yet
+mermaid/         Themes, Mermaid sources, SVG/PNG previews, docs, generators and tests
 shared/          Brand assets and shared visual principles
 scripts/         Repository-wide archive tooling
 tests/           Repository layout and archive checks
@@ -53,6 +53,13 @@ python -X utf8 -m unittest discover -s tests
 ```
 
 Module build commands in the Draw.io guides run from the `drawio/` directory.
+The Mermaid edition has its own pinned Node toolchain and Python checks; follow
+its [development guide](mermaid/README.md#development). Browse the
+[offline Mermaid gallery](mermaid/gallery.html) or jump to
+[Spanish Mermaid examples](mermaid/samples/es/README.md).
+The [standalone Mermaid preview](mermaid/dist/MATIOS_Mermaid_preview.zip) includes
+its sources, images, documentation and tools, with a
+[SHA-256 sidecar](mermaid/dist/MATIOS_Mermaid_preview.zip.sha256).
 Repository archives still use `python scripts/package.py <new-output.zip>` from
 the repository root. See [Contributing](CONTRIBUTING.md), [Roadmap](ROADMAP.md),
 [Changelog](CHANGELOG.md) and [Releasing](RELEASING.md).

@@ -1,5 +1,15 @@
 # Changelog
 
+## Mermaid Signature preview — 2026-11-30
+
+- Deliver 23 scenarios across eleven topic groups using five native Mermaid
+  grammars; include EN/ES/PT and light/dark variants (138 editable sources).
+- Add reusable themes, SVG previews, PNGs at 3× scale, an offline filterable
+  gallery, source/image provenance and deterministic standalone packaging.
+- Pin Mermaid 12.4.0, Mermaid CLI 12.2.0 and Puppeteer 25.19.0 with a lockfile.
+- Document local compatibility, C4/process adaptations, editing and host-specific
+  acceptance boundaries. Keep the existing Draw.io edition unchanged.
+
 ## Edition layout — 2026-11-30
 
 - Move the complete Draw.io edition under `drawio/`, including configuration,

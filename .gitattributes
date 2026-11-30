@@ -1,3 +1,8 @@
+# Mermaid source generation and preview packaging use canonical LF text.
+mermaid/** text=auto eol=lf
+mermaid/**/*.png -text
+mermaid/dist/*.zip -text
+
 # Keep generated UML2 text deterministic across Windows and Unix checkouts.
 drawio/src/Matios.Architecture.Kit.UML2/** text=auto eol=lf
 drawio/docs/modules/uml2-validation.md text eol=lf
