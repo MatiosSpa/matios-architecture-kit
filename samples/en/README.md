@@ -1,6 +1,6 @@
 # Visual gallery
 
-The previews below are generated from the included editable MATIOS diagrams by a local renderer, not external imagery. Draw.io is the authoritative renderer. Each sample has its own PNG, SVG, native `.drawio` and equivalent `.xml`.
+The previews below are exported with Draw.io Desktop from the included editable MATIOS diagrams. Larger components, readable labels and compact portrait layouts fit the README column. Each sample includes a vector SVG, a high-resolution PNG exported at 3× scale, native `.drawio` and equivalent `.xml`.
 
 Previews use scalable SVG for sharp text and lines at any zoom level. Click a preview to open the vector image; PNG downloads remain available.
 

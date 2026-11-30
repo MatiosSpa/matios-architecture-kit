@@ -1,6 +1,6 @@
 # Galeria visual
 
-As prévias são geradas a partir dos diagramas editáveis MATIOS incluídos por um renderizador local, sem imagens externas. Draw.io é o renderizador de referência. Cada exemplo inclui PNG, SVG, `.drawio` nativo e `.xml` equivalente.
+As prévias são exportadas com Draw.io Desktop a partir dos diagramas editáveis MATIOS incluídos. Componentes maiores, textos legíveis e composições verticais compactas se adaptam à largura do README. Cada exemplo inclui SVG vetorial, PNG de alta resolução exportado na escala 3×, `.drawio` nativo e `.xml` equivalente.
 
 As prévias usam SVG vetorial para manter textos e linhas nítidos em qualquer nível de zoom. Clique em uma prévia para abrir o vetor; os downloads PNG continuam disponíveis.
 

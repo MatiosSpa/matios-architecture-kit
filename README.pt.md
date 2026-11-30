@@ -49,7 +49,7 @@ Para instalação manual portátil, use Arquivo → Abrir biblioteca de → Disp
 
 ## Galeria visual
 
-As prévias são geradas a partir dos diagramas editáveis MATIOS incluídos por um renderizador local, sem imagens externas. Draw.io é o renderizador de referência. Cada exemplo inclui PNG, SVG, `.drawio` nativo e `.xml` equivalente.
+As prévias são exportadas com Draw.io Desktop a partir dos diagramas editáveis MATIOS incluídos. Componentes maiores, textos legíveis e composições verticais compactas se adaptam à largura do README. Cada exemplo inclui SVG vetorial, PNG de alta resolução exportado na escala 3×, `.drawio` nativo e `.xml` equivalente.
 
 As prévias usam SVG vetorial para manter textos e linhas nítidos em qualquer nível de zoom. Clique em uma prévia para abrir o vetor; os downloads PNG continuam disponíveis.
 
@@ -115,7 +115,7 @@ matios-architecture-kit/
 
 ## Estado e compatibilidade
 
-Candidato à primeira versão 1.0.0. A validação estrutural é automatizada; ainda é necessário testar manualmente importação, idioma, edição e renderização exata no Draw.io Desktop e diagrams.net. As visões C4 são diagramas manuais, não um modelo semântico sincronizado. Sem dependências de execução além do Draw.io; ferramentas de prévia são opcionais.
+Candidato à primeira versão 1.0.0. A validação estrutural é automatizada; as prévias são exportadas com Draw.io Desktop. Ainda é necessário testar manualmente a importação de bibliotecas, a troca de idioma e a edição no Draw.io Desktop e diagrams.net. As visões C4 são diagramas manuais, não um modelo semântico sincronizado. Sem dependências de execução além do Draw.io; ferramentas de prévia são opcionais.
 
 ## Roteiro
 

@@ -1,3 +1,4 @@
-# Optional local preview renderer (not required for structural checks)
+# Development-only image exports (Pillow) and legacy preview renderer (CairoSVG)
+# Not required for structural checks or installing the Draw.io libraries
 Pillow>=10
 CairoSVG>=2.7

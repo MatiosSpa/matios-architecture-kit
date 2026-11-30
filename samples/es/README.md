@@ -1,6 +1,6 @@
 # Galería visual
 
-Estas vistas previas se generan a partir de los diagramas editables MATIOS incluidos mediante un renderizador local, sin imágenes externas. Draw.io es el renderizador de referencia. Cada ejemplo incluye PNG, SVG, `.drawio` nativo y `.xml` equivalente.
+Estas vistas previas se exportan con Draw.io Desktop a partir de los diagramas editables MATIOS incluidos. Los componentes más grandes, los textos legibles y las composiciones verticales compactas se adaptan al ancho del README. Cada ejemplo incluye SVG vectorial, PNG de alta resolución exportado a escala 3×, `.drawio` nativo y `.xml` equivalente.
 
 Las vistas previas usan SVG vectorial para mantener textos y líneas nítidos al ampliar. Haz clic en una vista previa para abrir el vector; las descargas PNG siguen disponibles.
 
