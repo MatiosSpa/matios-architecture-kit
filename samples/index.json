@@ -2,111 +2,177 @@
   {
     "slug": "multitier-web",
     "theme": "light",
-    "name": "01 · Multitier web architecture"
+    "name": "01 · Multitier web architecture",
+    "scenario": "multitier-web",
+    "family": "core",
+    "path": "core/multitier-web/light/architecture.drawio"
   },
   {
     "slug": "microservices-events",
     "theme": "light",
-    "name": "02 · Microservices and events"
+    "name": "02 · Microservices and events",
+    "scenario": "microservices-events",
+    "family": "core",
+    "path": "core/microservices-events/light/architecture.drawio"
   },
   {
     "slug": "batch-integration",
     "theme": "light",
-    "name": "03 · Batch processing and integration"
+    "name": "03 · Batch processing and integration",
+    "scenario": "batch-integration",
+    "family": "core",
+    "path": "core/batch-integration/light/architecture.drawio"
   },
   {
     "slug": "high-availability",
     "theme": "light",
-    "name": "04 · High availability"
+    "name": "04 · High availability",
+    "scenario": "high-availability",
+    "family": "core",
+    "path": "core/high-availability/light/architecture.drawio"
   },
   {
     "slug": "hexagonal",
     "theme": "light",
-    "name": "05 · Hexagonal architecture"
+    "name": "05 · Hexagonal architecture",
+    "scenario": "hexagonal",
+    "family": "core",
+    "path": "core/hexagonal/light/architecture.drawio"
   },
   {
     "slug": "clean-architecture",
     "theme": "light",
-    "name": "06 · Clean Architecture"
+    "name": "06 · Clean Architecture",
+    "scenario": "clean-architecture",
+    "family": "core",
+    "path": "core/clean-architecture/light/architecture.drawio"
   },
   {
     "slug": "perimeter-security",
     "theme": "light",
-    "name": "07 · Perimeter security"
+    "name": "07 · Perimeter security",
+    "scenario": "perimeter-security",
+    "family": "core",
+    "path": "core/perimeter-security/light/architecture.drawio"
   },
   {
     "slug": "c1-system-context-dark",
     "theme": "dark",
-    "name": "C1 System Context · Dark"
+    "name": "C1 System Context · Dark",
+    "scenario": "c1-system-context",
+    "family": "c4",
+    "path": "c4/c1-system-context/dark/architecture.drawio"
   },
   {
     "slug": "c1-system-context",
     "theme": "light",
-    "name": "C1 System Context · Light"
+    "name": "C1 System Context · Light",
+    "scenario": "c1-system-context",
+    "family": "c4",
+    "path": "c4/c1-system-context/light/architecture.drawio"
   },
   {
     "slug": "c2-container-dark",
     "theme": "dark",
-    "name": "C2 Container · Dark"
+    "name": "C2 Container · Dark",
+    "scenario": "c2-container",
+    "family": "c4",
+    "path": "c4/c2-container/dark/architecture.drawio"
   },
   {
     "slug": "c2-container",
     "theme": "light",
-    "name": "C2 Container · Light"
+    "name": "C2 Container · Light",
+    "scenario": "c2-container",
+    "family": "c4",
+    "path": "c4/c2-container/light/architecture.drawio"
   },
   {
     "slug": "c3-component-dark",
     "theme": "dark",
-    "name": "C3 Component · Dark"
+    "name": "C3 Component · Dark",
+    "scenario": "c3-component",
+    "family": "c4",
+    "path": "c4/c3-component/dark/architecture.drawio"
   },
   {
     "slug": "c3-component",
     "theme": "light",
-    "name": "C3 Component · Light"
+    "name": "C3 Component · Light",
+    "scenario": "c3-component",
+    "family": "c4",
+    "path": "c4/c3-component/light/architecture.drawio"
   },
   {
     "slug": "c4-code-uml-dark",
     "theme": "dark",
-    "name": "C4 Code UML · Dark"
+    "name": "C4 Code UML · Dark",
+    "scenario": "c4-code-uml",
+    "family": "c4",
+    "path": "c4/c4-code-uml/dark/architecture.drawio"
   },
   {
     "slug": "c4-code-uml",
     "theme": "light",
-    "name": "C4 Code UML · Light"
+    "name": "C4 Code UML · Light",
+    "scenario": "c4-code-uml",
+    "family": "c4",
+    "path": "c4/c4-code-uml/light/architecture.drawio"
   },
   {
     "slug": "deployment-diagram-dark",
     "theme": "dark",
-    "name": "Deployment Diagram · Dark"
+    "name": "Deployment Diagram · Dark",
+    "scenario": "deployment-diagram",
+    "family": "c4",
+    "path": "c4/deployment-diagram/dark/architecture.drawio"
   },
   {
     "slug": "deployment-diagram",
     "theme": "light",
-    "name": "Deployment Diagram · Light"
+    "name": "Deployment Diagram · Light",
+    "scenario": "deployment-diagram",
+    "family": "c4",
+    "path": "c4/deployment-diagram/light/architecture.drawio"
   },
   {
     "slug": "dynamic-diagram-dark",
     "theme": "dark",
-    "name": "Dynamic Diagram · Dark"
+    "name": "Dynamic Diagram · Dark",
+    "scenario": "dynamic-diagram",
+    "family": "c4",
+    "path": "c4/dynamic-diagram/dark/architecture.drawio"
   },
   {
     "slug": "dynamic-diagram",
     "theme": "light",
-    "name": "Dynamic Diagram · Light"
+    "name": "Dynamic Diagram · Light",
+    "scenario": "dynamic-diagram",
+    "family": "c4",
+    "path": "c4/dynamic-diagram/light/architecture.drawio"
   },
   {
     "slug": "system-landscape-dark",
     "theme": "dark",
-    "name": "System Landscape · Dark"
+    "name": "System Landscape · Dark",
+    "scenario": "system-landscape",
+    "family": "c4",
+    "path": "c4/system-landscape/dark/architecture.drawio"
   },
   {
     "slug": "system-landscape",
     "theme": "light",
-    "name": "System Landscape · Light"
+    "name": "System Landscape · Light",
+    "scenario": "system-landscape",
+    "family": "c4",
+    "path": "c4/system-landscape/light/architecture.drawio"
   },
   {
     "slug": "bendable-connectors",
     "theme": "light",
-    "name": "Bendable connectors"
+    "name": "Bendable connectors",
+    "scenario": "bendable-connectors",
+    "family": "connectors",
+    "path": "connectors/bendable-connectors/light/architecture.drawio"
   }
 ]

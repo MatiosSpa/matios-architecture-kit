@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import export_drawio
 import layout_samples
+from sample_catalog import sample_paths
 
 
 def semantics(path):
@@ -29,7 +30,7 @@ def semantics(path):
 
 class PreviewTests(unittest.TestCase):
     def test_all_exports_are_vector_and_high_density(self):
-        paths = sorted((ROOT / "samples").glob("*/*/architecture.drawio"))
+        paths = sample_paths()
         self.assertEqual(66, len(paths))
         for path in paths:
             with self.subTest(sample=str(path.relative_to(ROOT))):
@@ -53,7 +54,7 @@ class PreviewTests(unittest.TestCase):
 
     def test_exports_preserve_every_sample_label(self):
         normalize = lambda value: " ".join(value.split())
-        for path in sorted((ROOT / "samples").glob("*/*/architecture.drawio")):
+        for path in sample_paths():
             svg = ET.parse(path.with_suffix(".svg"))
             rendered = {element.get("data-cell-id"): normalize(" ".join(
                 text.text or "" for text in element.iter("{http://www.w3.org/2000/svg}text")))
@@ -70,9 +71,9 @@ class PreviewTests(unittest.TestCase):
 
     def test_layout_is_repeatable_and_preserves_semantics(self):
         with tempfile.TemporaryDirectory() as temporary:
-            for path in sorted((ROOT / "samples").glob("*/*/architecture.drawio")):
+            for path in sample_paths():
                 with self.subTest(sample=str(path.relative_to(ROOT))):
-                    target = Path(temporary) / path.parent.parent.name / path.parent.name / path.name
+                    target = Path(temporary) / path.relative_to(ROOT / "samples")
                     target.parent.mkdir(parents=True)
                     shutil.copyfile(path, target)
                     before = semantics(target)
@@ -91,7 +92,7 @@ class PreviewTests(unittest.TestCase):
             channels = [v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in channels]
             return sum(v * weight for v, weight in zip(channels, (.2126, .7152, .0722)))
         background = luminance("#26374A")
-        for path in (ROOT / "samples").glob("*/*-dark/architecture.drawio"):
+        for path in sample_paths(theme="dark"):
             for cell in ET.parse(path).iter("mxCell"):
                 if not cell.get("value"):
                     continue

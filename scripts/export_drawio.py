@@ -5,6 +5,7 @@ text export avoids SVG foreignObject fallbacks in image viewers such as GitHub.
 Only the temporary export copies normalize HTML labels; native files stay intact.
 """
 import argparse
+from sample_catalog import sample_paths, FAMILIES, THEMES
 from html.parser import HTMLParser
 import os
 from pathlib import Path
@@ -131,8 +132,8 @@ def export(exe, paths, png_scale=3, png_border=16, validate_output=None):
         source_dir = stage / "source"
         source_dir.mkdir()
         names = {}
-        for path in paths:
-            name = path.parent.parent.name + "__" + path.parent.name
+        for index, path in enumerate(paths):
+            name = f"{index:04d}__{path.parent.name}"
             names[name] = path
             prepare_source(path, source_dir / (name + ".drawio"))
         for fmt in ("svg", "png"):
@@ -172,11 +173,13 @@ def main():
     parser.add_argument("--exe", default="drawio")
     parser.add_argument("--png-scale", type=float, default=3)
     parser.add_argument("--language", choices=("en", "es", "pt"))
-    parser.add_argument("--sample", help="Export one sample slug in each selected language")
+    parser.add_argument("--sample", help="Export a scenario or legacy sample slug")
+    parser.add_argument("--family", choices=FAMILIES)
+    parser.add_argument("--theme", choices=THEMES)
     args = parser.parse_args()
     if args.png_scale < 3:
         parser.error("--png-scale must be at least 3 for readable high-density previews")
-    paths = sorted((ROOT / "samples").glob(f"{args.language or '*'}/{args.sample or '*'}/architecture.drawio"))
+    paths = sample_paths(args.language, args.sample, args.family, args.theme)
     if not paths:
         parser.error("No matching native samples")
     export(args.exe, paths, args.png_scale)

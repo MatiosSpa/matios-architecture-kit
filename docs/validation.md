@@ -21,7 +21,10 @@ on Windows. Exporting requires Pillow (listed in `requirements-dev.txt`) and Ari
 or DejaVu Sans for consistent explicit line wrapping. These are development-only
 requirements. Both export formats use the same temporary plain-text copy of each
 native diagram. The script validates every staged output before replacing the
-repository images. `--language` and `--sample` can limit a review export.
+repository images. `--language`, `--family`, `--sample` and `--theme` can limit a review export.
+Samples use the catalog paths described in [the sample guide](../samples/README.md).
+`--sample` accepts a scenario (both available themes) or a legacy dark slug.
+Run `python scripts/build_sample_index.py` to rebuild the grouped language galleries.
 
 The preview tests check all 66 PNG dimensions, vector-only SVG content, minimum
 font sizes, bounded canvas widths, explicit backgrounds, matching editable XML,

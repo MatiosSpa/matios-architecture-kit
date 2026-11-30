@@ -55,29 +55,29 @@ Previews use scalable SVG for sharp text and lines at any zoom level. Click a pr
 
 ### 01 · Multitier web architecture
 
-[![01 · Multitier web architecture](samples/en/multitier-web/architecture.svg)](samples/en/multitier-web/architecture.svg)
+[![01 · Multitier web architecture](samples/en/core/multitier-web/light/architecture.svg)](samples/en/core/multitier-web/light/architecture.svg)
 
-[Draw.io](samples/en/multitier-web/architecture.drawio) · [XML](samples/en/multitier-web/architecture.xml) · [SVG](samples/en/multitier-web/architecture.svg) · [PNG](samples/en/multitier-web/architecture.png)
+[Draw.io](samples/en/core/multitier-web/light/architecture.drawio) · [XML](samples/en/core/multitier-web/light/architecture.xml) · [SVG](samples/en/core/multitier-web/light/architecture.svg) · [PNG](samples/en/core/multitier-web/light/architecture.png)
 ### 02 · Microservices and events
 
-[![02 · Microservices and events](samples/en/microservices-events/architecture.svg)](samples/en/microservices-events/architecture.svg)
+[![02 · Microservices and events](samples/en/core/microservices-events/light/architecture.svg)](samples/en/core/microservices-events/light/architecture.svg)
 
-[Draw.io](samples/en/microservices-events/architecture.drawio) · [XML](samples/en/microservices-events/architecture.xml) · [SVG](samples/en/microservices-events/architecture.svg) · [PNG](samples/en/microservices-events/architecture.png)
+[Draw.io](samples/en/core/microservices-events/light/architecture.drawio) · [XML](samples/en/core/microservices-events/light/architecture.xml) · [SVG](samples/en/core/microservices-events/light/architecture.svg) · [PNG](samples/en/core/microservices-events/light/architecture.png)
 ### C2 Container · Light
 
-[![C2 Container · Light](samples/en/c2-container/architecture.svg)](samples/en/c2-container/architecture.svg)
+[![C2 Container · Light](samples/en/c4/c2-container/light/architecture.svg)](samples/en/c4/c2-container/light/architecture.svg)
 
-[Draw.io](samples/en/c2-container/architecture.drawio) · [XML](samples/en/c2-container/architecture.xml) · [SVG](samples/en/c2-container/architecture.svg) · [PNG](samples/en/c2-container/architecture.png)
+[Draw.io](samples/en/c4/c2-container/light/architecture.drawio) · [XML](samples/en/c4/c2-container/light/architecture.xml) · [SVG](samples/en/c4/c2-container/light/architecture.svg) · [PNG](samples/en/c4/c2-container/light/architecture.png)
 ### Deployment Diagram · Dark
 
-[![Deployment Diagram · Dark](samples/en/deployment-diagram-dark/architecture.svg)](samples/en/deployment-diagram-dark/architecture.svg)
+[![Deployment Diagram · Dark](samples/en/c4/deployment-diagram/dark/architecture.svg)](samples/en/c4/deployment-diagram/dark/architecture.svg)
 
-[Draw.io](samples/en/deployment-diagram-dark/architecture.drawio) · [XML](samples/en/deployment-diagram-dark/architecture.xml) · [SVG](samples/en/deployment-diagram-dark/architecture.svg) · [PNG](samples/en/deployment-diagram-dark/architecture.png)
+[Draw.io](samples/en/c4/deployment-diagram/dark/architecture.drawio) · [XML](samples/en/c4/deployment-diagram/dark/architecture.xml) · [SVG](samples/en/c4/deployment-diagram/dark/architecture.svg) · [PNG](samples/en/c4/deployment-diagram/dark/architecture.png)
 ### Bendable connectors
 
-[![Bendable connectors](samples/en/bendable-connectors/architecture.svg)](samples/en/bendable-connectors/architecture.svg)
+[![Bendable connectors](samples/en/connectors/bendable-connectors/light/architecture.svg)](samples/en/connectors/bendable-connectors/light/architecture.svg)
 
-[Draw.io](samples/en/bendable-connectors/architecture.drawio) · [XML](samples/en/bendable-connectors/architecture.xml) · [SVG](samples/en/bendable-connectors/architecture.svg) · [PNG](samples/en/bendable-connectors/architecture.png)
+[Draw.io](samples/en/connectors/bendable-connectors/light/architecture.drawio) · [XML](samples/en/connectors/bendable-connectors/light/architecture.xml) · [SVG](samples/en/connectors/bendable-connectors/light/architecture.svg) · [PNG](samples/en/connectors/bendable-connectors/light/architecture.png)
 
 **[Browse all 22 examples](samples/en/README.md)**
 
@@ -104,6 +104,8 @@ matios-architecture-kit/
 ├── src/Matios.Architecture.Kit.Security/
 ├── catalogs/
 ├── samples/en/ | es/ | pt/
+│   └── core/ | c4/ | connectors/
+│       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
 ├── scripts/
@@ -115,6 +117,8 @@ matios-architecture-kit/
 ├── MATIOS_Complete.xml
 └── README.md | README.es.md | README.pt.md
 ```
+
+[Sample folder guide and module index](samples/README.md)
 
 ## Status and compatibility
 

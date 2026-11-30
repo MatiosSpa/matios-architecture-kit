@@ -2,6 +2,7 @@
 Not the Draw.io engine; use export_drawio.py for authoritative exports.
 """
 from pathlib import Path
+from sample_catalog import sample_paths
 import xml.etree.ElementTree as E
 import html, re, math, textwrap, sys
 from PIL import ImageFont
@@ -106,4 +107,4 @@ def render(p):
  svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}"><defs>{"".join(defs)}</defs><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{bg}"/>{"".join(out+edges+edge_text)}</svg>'
  p.with_suffix('.svg').write_text(svg,encoding='utf-8');cairosvg.svg2png(bytestring=svg.encode(),write_to=str(p.with_suffix('.png')),output_width=round(min(1800,w*1.6)))
 if __name__=='__main__':
- for p in sorted((ROOT/'samples').glob('*/*/architecture.drawio')):render(p)
+ for p in sample_paths():render(p)

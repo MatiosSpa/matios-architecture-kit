@@ -5,6 +5,7 @@ shapes remain intact; child geometry is converted back to parent coordinates.
 Running the script again produces the same output.
 """
 from pathlib import Path
+from sample_catalog import sample_paths
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -122,7 +123,7 @@ def layout(path):
         cell = node if node.tag == "mxCell" else node.find("mxCell")
         if cell is not None:
             cells[node.get("id") or cell.get("id")] = cell
-    slug = path.parent.name.removesuffix("-dark")
+    slug = path.parent.parent.name
     if slug == "bendable-connectors":
         for cell in cells.values():
             if cell.get("edge") == "1":
@@ -227,7 +228,7 @@ def layout(path):
                 g.set("x", "-0.4")
                 ET.SubElement(g, "mxPoint", {"x": "30", "y": "0", "as": "offset"})
             set_style(c, s)
-    if path.parent.name.endswith("-dark"):
+    if path.parent.name == "dark":
         # Brighter text variants preserve semantic colors on dark card fills.
         colors = {"#2563eb": "#93C5FD", "#7951c6": "#C4B5FD", "#008c77": "#6EE7B7",
                   "#007fa5": "#67E8F9", "#0891b2": "#67E8F9", "#64748b": "#CBD5E1", "#cd4c54": "#FDA4AF", "#c17b18": "#FCD34D"}
@@ -244,7 +245,7 @@ def layout(path):
 
 
 def main():
-    paths = sorted((ROOT / "samples").glob("*/*/architecture.drawio"))
+    paths = sample_paths()
     for path in paths:
         layout(path)
     print(f"Updated {len(paths)} native samples and matching XML files.")

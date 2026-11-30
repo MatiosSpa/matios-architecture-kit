@@ -1,5 +1,6 @@
 """Offline structural checks; no third-party packages required."""
 from pathlib import Path
+from sample_catalog import sample_paths, catalog
 import base64, json, re, urllib.parse, xml.etree.ElementTree as ET, zipfile, zlib
 ROOT=Path(__file__).resolve().parents[1]
 def library(p):
@@ -39,17 +40,18 @@ def main():
     for e in core[-8:]:
         g=decode(e); edges=[c for c in g.iter('mxCell') if c.get('edge')=='1'];assert len(edges)==1,e['title']
         assert edges[0].find('mxGeometry/Array[@as="points"]') is not None,e['title']
-    files=list((ROOT/'samples').glob('*/*/architecture.drawio')); assert len(files)==66,len(files)
-    index=json.loads((ROOT/'samples/index.json').read_text());assert len(index)==22
+    files=sample_paths(); assert len(files)==66,len(files)
+    assert set(files)==set((ROOT/'samples').rglob('architecture.drawio')), 'Sample inventory differs from catalog'
+    index=catalog();assert len(index)==22
     for lang in ('en','es','pt'):
         for sample in index:
-            p=ROOT/'samples'/lang/sample['slug']/'architecture.drawio'
+            p=ROOT/'samples'/lang/sample['path']
             assert p.is_file()
             assert p.read_bytes()==p.with_suffix('.xml').read_bytes(),p
             for graph in ET.parse(p).getroot().iter('mxGraphModel'):check_graph(graph)
             assert p.with_suffix('.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),p
             ET.parse(p.with_suffix('.svg'))
-    for p in [ROOT/'README.md',ROOT/'README.es.md',ROOT/'README.pt.md',*(ROOT/'samples').glob('*/README.md')]:
+    for p in [ROOT/'README.md',ROOT/'README.es.md',ROOT/'README.pt.md',*(ROOT/'samples').rglob('README.md')]:
         for link in re.findall(r'\]\(([^)]+)\)|(?:href|src)="([^"]+)"',p.read_text()):
             s=next(x for x in link if x);s=s.split('#')[0]
             if s and not s.startswith(('http://','https://','mailto:')):assert (p.parent/s).exists(),(p,s)

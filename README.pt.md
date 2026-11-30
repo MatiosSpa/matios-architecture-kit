@@ -55,29 +55,29 @@ As prévias usam SVG vetorial para manter textos e linhas nítidos em qualquer n
 
 ### 01 · Arquitetura web multicamadas
 
-[![01 · Arquitetura web multicamadas](samples/pt/multitier-web/architecture.svg)](samples/pt/multitier-web/architecture.svg)
+[![01 · Arquitetura web multicamadas](samples/pt/core/multitier-web/light/architecture.svg)](samples/pt/core/multitier-web/light/architecture.svg)
 
-[Draw.io](samples/pt/multitier-web/architecture.drawio) · [XML](samples/pt/multitier-web/architecture.xml) · [SVG](samples/pt/multitier-web/architecture.svg) · [PNG](samples/pt/multitier-web/architecture.png)
+[Draw.io](samples/pt/core/multitier-web/light/architecture.drawio) · [XML](samples/pt/core/multitier-web/light/architecture.xml) · [SVG](samples/pt/core/multitier-web/light/architecture.svg) · [PNG](samples/pt/core/multitier-web/light/architecture.png)
 ### 02 · Microsserviços e eventos
 
-[![02 · Microsserviços e eventos](samples/pt/microservices-events/architecture.svg)](samples/pt/microservices-events/architecture.svg)
+[![02 · Microsserviços e eventos](samples/pt/core/microservices-events/light/architecture.svg)](samples/pt/core/microservices-events/light/architecture.svg)
 
-[Draw.io](samples/pt/microservices-events/architecture.drawio) · [XML](samples/pt/microservices-events/architecture.xml) · [SVG](samples/pt/microservices-events/architecture.svg) · [PNG](samples/pt/microservices-events/architecture.png)
+[Draw.io](samples/pt/core/microservices-events/light/architecture.drawio) · [XML](samples/pt/core/microservices-events/light/architecture.xml) · [SVG](samples/pt/core/microservices-events/light/architecture.svg) · [PNG](samples/pt/core/microservices-events/light/architecture.png)
 ### C2 Contêineres · Claro
 
-[![C2 Contêineres · Claro](samples/pt/c2-container/architecture.svg)](samples/pt/c2-container/architecture.svg)
+[![C2 Contêineres · Claro](samples/pt/c4/c2-container/light/architecture.svg)](samples/pt/c4/c2-container/light/architecture.svg)
 
-[Draw.io](samples/pt/c2-container/architecture.drawio) · [XML](samples/pt/c2-container/architecture.xml) · [SVG](samples/pt/c2-container/architecture.svg) · [PNG](samples/pt/c2-container/architecture.png)
+[Draw.io](samples/pt/c4/c2-container/light/architecture.drawio) · [XML](samples/pt/c4/c2-container/light/architecture.xml) · [SVG](samples/pt/c4/c2-container/light/architecture.svg) · [PNG](samples/pt/c4/c2-container/light/architecture.png)
 ### Diagrama de implantação · Escuro
 
-[![Diagrama de implantação · Escuro](samples/pt/deployment-diagram-dark/architecture.svg)](samples/pt/deployment-diagram-dark/architecture.svg)
+[![Diagrama de implantação · Escuro](samples/pt/c4/deployment-diagram/dark/architecture.svg)](samples/pt/c4/deployment-diagram/dark/architecture.svg)
 
-[Draw.io](samples/pt/deployment-diagram-dark/architecture.drawio) · [XML](samples/pt/deployment-diagram-dark/architecture.xml) · [SVG](samples/pt/deployment-diagram-dark/architecture.svg) · [PNG](samples/pt/deployment-diagram-dark/architecture.png)
+[Draw.io](samples/pt/c4/deployment-diagram/dark/architecture.drawio) · [XML](samples/pt/c4/deployment-diagram/dark/architecture.xml) · [SVG](samples/pt/c4/deployment-diagram/dark/architecture.svg) · [PNG](samples/pt/c4/deployment-diagram/dark/architecture.png)
 ### Conectores flexíveis
 
-[![Conectores flexíveis](samples/pt/bendable-connectors/architecture.svg)](samples/pt/bendable-connectors/architecture.svg)
+[![Conectores flexíveis](samples/pt/connectors/bendable-connectors/light/architecture.svg)](samples/pt/connectors/bendable-connectors/light/architecture.svg)
 
-[Draw.io](samples/pt/bendable-connectors/architecture.drawio) · [XML](samples/pt/bendable-connectors/architecture.xml) · [SVG](samples/pt/bendable-connectors/architecture.svg) · [PNG](samples/pt/bendable-connectors/architecture.png)
+[Draw.io](samples/pt/connectors/bendable-connectors/light/architecture.drawio) · [XML](samples/pt/connectors/bendable-connectors/light/architecture.xml) · [SVG](samples/pt/connectors/bendable-connectors/light/architecture.svg) · [PNG](samples/pt/connectors/bendable-connectors/light/architecture.png)
 
 **[Veja os 22 exemplos](samples/pt/README.md)**
 
@@ -104,6 +104,8 @@ matios-architecture-kit/
 ├── src/Matios.Architecture.Kit.Security/
 ├── catalogs/
 ├── samples/en/ | es/ | pt/
+│   └── core/ | c4/ | connectors/
+│       └── <scenario>/<light|dark>/
 ├── locales/
 ├── docs/
 ├── scripts/
@@ -115,6 +117,8 @@ matios-architecture-kit/
 ├── MATIOS_Complete.xml
 └── README.md | README.es.md | README.pt.md
 ```
+
+[Sample folder guide and module index](samples/README.md)
 
 ## Estado e compatibilidade
 

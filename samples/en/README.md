@@ -1,137 +1,181 @@
-# Visual gallery
+# Sample gallery
 
-The previews below are exported with Draw.io Desktop from the included editable MATIOS diagrams. Larger components, readable labels and compact portrait layouts fit the README column. Each sample includes a vector SVG, a high-resolution PNG exported at 3× scale, native `.drawio` and equivalent `.xml`.
+Browse by family, scenario and theme. Open Draw.io or XML to edit; open SVG for a scalable preview or PNG for a high-density image.
 
-Previews use scalable SVG for sharp text and lines at any zoom level. Click a preview to open the vector image; PNG downloads remain available.
+[Core](#core) · [C4](#c4) · [Connectors](#connectors) · [Optional modules](#optional-modules)
 
-## 01 · Multitier web architecture
+## Core
 
-[![01 · Multitier web architecture](multitier-web/architecture.svg)](multitier-web/architecture.svg)
+### multitier-web
 
-[Draw.io](multitier-web/architecture.drawio) · [XML](multitier-web/architecture.xml) · [SVG](multitier-web/architecture.svg) · [PNG](multitier-web/architecture.png)
+#### Light
 
-## 02 · Microservices and events
+[![01 · Multitier web architecture](core/multitier-web/light/architecture.svg)](core/multitier-web/light/architecture.svg)
 
-[![02 · Microservices and events](microservices-events/architecture.svg)](microservices-events/architecture.svg)
+[Draw.io](core/multitier-web/light/architecture.drawio) · [XML](core/multitier-web/light/architecture.xml) · [SVG](core/multitier-web/light/architecture.svg) · [PNG](core/multitier-web/light/architecture.png)
 
-[Draw.io](microservices-events/architecture.drawio) · [XML](microservices-events/architecture.xml) · [SVG](microservices-events/architecture.svg) · [PNG](microservices-events/architecture.png)
+### microservices-events
 
-## 03 · Batch processing and integration
+#### Light
 
-[![03 · Batch processing and integration](batch-integration/architecture.svg)](batch-integration/architecture.svg)
+[![02 · Microservices and events](core/microservices-events/light/architecture.svg)](core/microservices-events/light/architecture.svg)
 
-[Draw.io](batch-integration/architecture.drawio) · [XML](batch-integration/architecture.xml) · [SVG](batch-integration/architecture.svg) · [PNG](batch-integration/architecture.png)
+[Draw.io](core/microservices-events/light/architecture.drawio) · [XML](core/microservices-events/light/architecture.xml) · [SVG](core/microservices-events/light/architecture.svg) · [PNG](core/microservices-events/light/architecture.png)
 
-## 04 · High availability
+### batch-integration
 
-[![04 · High availability](high-availability/architecture.svg)](high-availability/architecture.svg)
+#### Light
 
-[Draw.io](high-availability/architecture.drawio) · [XML](high-availability/architecture.xml) · [SVG](high-availability/architecture.svg) · [PNG](high-availability/architecture.png)
+[![03 · Batch processing and integration](core/batch-integration/light/architecture.svg)](core/batch-integration/light/architecture.svg)
 
-## 05 · Hexagonal architecture
+[Draw.io](core/batch-integration/light/architecture.drawio) · [XML](core/batch-integration/light/architecture.xml) · [SVG](core/batch-integration/light/architecture.svg) · [PNG](core/batch-integration/light/architecture.png)
 
-[![05 · Hexagonal architecture](hexagonal/architecture.svg)](hexagonal/architecture.svg)
+### high-availability
 
-[Draw.io](hexagonal/architecture.drawio) · [XML](hexagonal/architecture.xml) · [SVG](hexagonal/architecture.svg) · [PNG](hexagonal/architecture.png)
+#### Light
 
-## 06 · Clean Architecture
+[![04 · High availability](core/high-availability/light/architecture.svg)](core/high-availability/light/architecture.svg)
 
-[![06 · Clean Architecture](clean-architecture/architecture.svg)](clean-architecture/architecture.svg)
+[Draw.io](core/high-availability/light/architecture.drawio) · [XML](core/high-availability/light/architecture.xml) · [SVG](core/high-availability/light/architecture.svg) · [PNG](core/high-availability/light/architecture.png)
 
-[Draw.io](clean-architecture/architecture.drawio) · [XML](clean-architecture/architecture.xml) · [SVG](clean-architecture/architecture.svg) · [PNG](clean-architecture/architecture.png)
+### hexagonal
 
-## 07 · Perimeter security
+#### Light
 
-[![07 · Perimeter security](perimeter-security/architecture.svg)](perimeter-security/architecture.svg)
+[![05 · Hexagonal architecture](core/hexagonal/light/architecture.svg)](core/hexagonal/light/architecture.svg)
 
-[Draw.io](perimeter-security/architecture.drawio) · [XML](perimeter-security/architecture.xml) · [SVG](perimeter-security/architecture.svg) · [PNG](perimeter-security/architecture.png)
+[Draw.io](core/hexagonal/light/architecture.drawio) · [XML](core/hexagonal/light/architecture.xml) · [SVG](core/hexagonal/light/architecture.svg) · [PNG](core/hexagonal/light/architecture.png)
 
-## C1 System Context · Dark
+### clean-architecture
 
-[![C1 System Context · Dark](c1-system-context-dark/architecture.svg)](c1-system-context-dark/architecture.svg)
+#### Light
 
-[Draw.io](c1-system-context-dark/architecture.drawio) · [XML](c1-system-context-dark/architecture.xml) · [SVG](c1-system-context-dark/architecture.svg) · [PNG](c1-system-context-dark/architecture.png)
+[![06 · Clean Architecture](core/clean-architecture/light/architecture.svg)](core/clean-architecture/light/architecture.svg)
 
-## C1 System Context · Light
+[Draw.io](core/clean-architecture/light/architecture.drawio) · [XML](core/clean-architecture/light/architecture.xml) · [SVG](core/clean-architecture/light/architecture.svg) · [PNG](core/clean-architecture/light/architecture.png)
 
-[![C1 System Context · Light](c1-system-context/architecture.svg)](c1-system-context/architecture.svg)
+### perimeter-security
 
-[Draw.io](c1-system-context/architecture.drawio) · [XML](c1-system-context/architecture.xml) · [SVG](c1-system-context/architecture.svg) · [PNG](c1-system-context/architecture.png)
+#### Light
 
-## C2 Container · Dark
+[![07 · Perimeter security](core/perimeter-security/light/architecture.svg)](core/perimeter-security/light/architecture.svg)
 
-[![C2 Container · Dark](c2-container-dark/architecture.svg)](c2-container-dark/architecture.svg)
+[Draw.io](core/perimeter-security/light/architecture.drawio) · [XML](core/perimeter-security/light/architecture.xml) · [SVG](core/perimeter-security/light/architecture.svg) · [PNG](core/perimeter-security/light/architecture.png)
 
-[Draw.io](c2-container-dark/architecture.drawio) · [XML](c2-container-dark/architecture.xml) · [SVG](c2-container-dark/architecture.svg) · [PNG](c2-container-dark/architecture.png)
+## C4
 
-## C2 Container · Light
+### c1-system-context
 
-[![C2 Container · Light](c2-container/architecture.svg)](c2-container/architecture.svg)
+#### Light
 
-[Draw.io](c2-container/architecture.drawio) · [XML](c2-container/architecture.xml) · [SVG](c2-container/architecture.svg) · [PNG](c2-container/architecture.png)
+[![C1 System Context · Light](c4/c1-system-context/light/architecture.svg)](c4/c1-system-context/light/architecture.svg)
 
-## C3 Component · Dark
+[Draw.io](c4/c1-system-context/light/architecture.drawio) · [XML](c4/c1-system-context/light/architecture.xml) · [SVG](c4/c1-system-context/light/architecture.svg) · [PNG](c4/c1-system-context/light/architecture.png)
 
-[![C3 Component · Dark](c3-component-dark/architecture.svg)](c3-component-dark/architecture.svg)
+#### Dark
 
-[Draw.io](c3-component-dark/architecture.drawio) · [XML](c3-component-dark/architecture.xml) · [SVG](c3-component-dark/architecture.svg) · [PNG](c3-component-dark/architecture.png)
+[![C1 System Context · Dark](c4/c1-system-context/dark/architecture.svg)](c4/c1-system-context/dark/architecture.svg)
 
-## C3 Component · Light
+[Draw.io](c4/c1-system-context/dark/architecture.drawio) · [XML](c4/c1-system-context/dark/architecture.xml) · [SVG](c4/c1-system-context/dark/architecture.svg) · [PNG](c4/c1-system-context/dark/architecture.png)
 
-[![C3 Component · Light](c3-component/architecture.svg)](c3-component/architecture.svg)
+### c2-container
 
-[Draw.io](c3-component/architecture.drawio) · [XML](c3-component/architecture.xml) · [SVG](c3-component/architecture.svg) · [PNG](c3-component/architecture.png)
+#### Light
 
-## C4 Code UML · Dark
+[![C2 Container · Light](c4/c2-container/light/architecture.svg)](c4/c2-container/light/architecture.svg)
 
-[![C4 Code UML · Dark](c4-code-uml-dark/architecture.svg)](c4-code-uml-dark/architecture.svg)
+[Draw.io](c4/c2-container/light/architecture.drawio) · [XML](c4/c2-container/light/architecture.xml) · [SVG](c4/c2-container/light/architecture.svg) · [PNG](c4/c2-container/light/architecture.png)
 
-[Draw.io](c4-code-uml-dark/architecture.drawio) · [XML](c4-code-uml-dark/architecture.xml) · [SVG](c4-code-uml-dark/architecture.svg) · [PNG](c4-code-uml-dark/architecture.png)
+#### Dark
 
-## C4 Code UML · Light
+[![C2 Container · Dark](c4/c2-container/dark/architecture.svg)](c4/c2-container/dark/architecture.svg)
 
-[![C4 Code UML · Light](c4-code-uml/architecture.svg)](c4-code-uml/architecture.svg)
+[Draw.io](c4/c2-container/dark/architecture.drawio) · [XML](c4/c2-container/dark/architecture.xml) · [SVG](c4/c2-container/dark/architecture.svg) · [PNG](c4/c2-container/dark/architecture.png)
 
-[Draw.io](c4-code-uml/architecture.drawio) · [XML](c4-code-uml/architecture.xml) · [SVG](c4-code-uml/architecture.svg) · [PNG](c4-code-uml/architecture.png)
+### c3-component
 
-## Deployment Diagram · Dark
+#### Light
 
-[![Deployment Diagram · Dark](deployment-diagram-dark/architecture.svg)](deployment-diagram-dark/architecture.svg)
+[![C3 Component · Light](c4/c3-component/light/architecture.svg)](c4/c3-component/light/architecture.svg)
 
-[Draw.io](deployment-diagram-dark/architecture.drawio) · [XML](deployment-diagram-dark/architecture.xml) · [SVG](deployment-diagram-dark/architecture.svg) · [PNG](deployment-diagram-dark/architecture.png)
+[Draw.io](c4/c3-component/light/architecture.drawio) · [XML](c4/c3-component/light/architecture.xml) · [SVG](c4/c3-component/light/architecture.svg) · [PNG](c4/c3-component/light/architecture.png)
 
-## Deployment Diagram · Light
+#### Dark
 
-[![Deployment Diagram · Light](deployment-diagram/architecture.svg)](deployment-diagram/architecture.svg)
+[![C3 Component · Dark](c4/c3-component/dark/architecture.svg)](c4/c3-component/dark/architecture.svg)
 
-[Draw.io](deployment-diagram/architecture.drawio) · [XML](deployment-diagram/architecture.xml) · [SVG](deployment-diagram/architecture.svg) · [PNG](deployment-diagram/architecture.png)
+[Draw.io](c4/c3-component/dark/architecture.drawio) · [XML](c4/c3-component/dark/architecture.xml) · [SVG](c4/c3-component/dark/architecture.svg) · [PNG](c4/c3-component/dark/architecture.png)
 
-## Dynamic Diagram · Dark
+### c4-code-uml
 
-[![Dynamic Diagram · Dark](dynamic-diagram-dark/architecture.svg)](dynamic-diagram-dark/architecture.svg)
+#### Light
 
-[Draw.io](dynamic-diagram-dark/architecture.drawio) · [XML](dynamic-diagram-dark/architecture.xml) · [SVG](dynamic-diagram-dark/architecture.svg) · [PNG](dynamic-diagram-dark/architecture.png)
+[![C4 Code UML · Light](c4/c4-code-uml/light/architecture.svg)](c4/c4-code-uml/light/architecture.svg)
 
-## Dynamic Diagram · Light
+[Draw.io](c4/c4-code-uml/light/architecture.drawio) · [XML](c4/c4-code-uml/light/architecture.xml) · [SVG](c4/c4-code-uml/light/architecture.svg) · [PNG](c4/c4-code-uml/light/architecture.png)
 
-[![Dynamic Diagram · Light](dynamic-diagram/architecture.svg)](dynamic-diagram/architecture.svg)
+#### Dark
 
-[Draw.io](dynamic-diagram/architecture.drawio) · [XML](dynamic-diagram/architecture.xml) · [SVG](dynamic-diagram/architecture.svg) · [PNG](dynamic-diagram/architecture.png)
+[![C4 Code UML · Dark](c4/c4-code-uml/dark/architecture.svg)](c4/c4-code-uml/dark/architecture.svg)
 
-## System Landscape · Dark
+[Draw.io](c4/c4-code-uml/dark/architecture.drawio) · [XML](c4/c4-code-uml/dark/architecture.xml) · [SVG](c4/c4-code-uml/dark/architecture.svg) · [PNG](c4/c4-code-uml/dark/architecture.png)
 
-[![System Landscape · Dark](system-landscape-dark/architecture.svg)](system-landscape-dark/architecture.svg)
+### deployment-diagram
 
-[Draw.io](system-landscape-dark/architecture.drawio) · [XML](system-landscape-dark/architecture.xml) · [SVG](system-landscape-dark/architecture.svg) · [PNG](system-landscape-dark/architecture.png)
+#### Light
 
-## System Landscape · Light
+[![Deployment Diagram · Light](c4/deployment-diagram/light/architecture.svg)](c4/deployment-diagram/light/architecture.svg)
 
-[![System Landscape · Light](system-landscape/architecture.svg)](system-landscape/architecture.svg)
+[Draw.io](c4/deployment-diagram/light/architecture.drawio) · [XML](c4/deployment-diagram/light/architecture.xml) · [SVG](c4/deployment-diagram/light/architecture.svg) · [PNG](c4/deployment-diagram/light/architecture.png)
 
-[Draw.io](system-landscape/architecture.drawio) · [XML](system-landscape/architecture.xml) · [SVG](system-landscape/architecture.svg) · [PNG](system-landscape/architecture.png)
+#### Dark
 
-## Bendable connectors
+[![Deployment Diagram · Dark](c4/deployment-diagram/dark/architecture.svg)](c4/deployment-diagram/dark/architecture.svg)
 
-[![Bendable connectors](bendable-connectors/architecture.svg)](bendable-connectors/architecture.svg)
+[Draw.io](c4/deployment-diagram/dark/architecture.drawio) · [XML](c4/deployment-diagram/dark/architecture.xml) · [SVG](c4/deployment-diagram/dark/architecture.svg) · [PNG](c4/deployment-diagram/dark/architecture.png)
 
-[Draw.io](bendable-connectors/architecture.drawio) · [XML](bendable-connectors/architecture.xml) · [SVG](bendable-connectors/architecture.svg) · [PNG](bendable-connectors/architecture.png)
+### dynamic-diagram
+
+#### Light
+
+[![Dynamic Diagram · Light](c4/dynamic-diagram/light/architecture.svg)](c4/dynamic-diagram/light/architecture.svg)
+
+[Draw.io](c4/dynamic-diagram/light/architecture.drawio) · [XML](c4/dynamic-diagram/light/architecture.xml) · [SVG](c4/dynamic-diagram/light/architecture.svg) · [PNG](c4/dynamic-diagram/light/architecture.png)
+
+#### Dark
+
+[![Dynamic Diagram · Dark](c4/dynamic-diagram/dark/architecture.svg)](c4/dynamic-diagram/dark/architecture.svg)
+
+[Draw.io](c4/dynamic-diagram/dark/architecture.drawio) · [XML](c4/dynamic-diagram/dark/architecture.xml) · [SVG](c4/dynamic-diagram/dark/architecture.svg) · [PNG](c4/dynamic-diagram/dark/architecture.png)
+
+### system-landscape
+
+#### Light
+
+[![System Landscape · Light](c4/system-landscape/light/architecture.svg)](c4/system-landscape/light/architecture.svg)
+
+[Draw.io](c4/system-landscape/light/architecture.drawio) · [XML](c4/system-landscape/light/architecture.xml) · [SVG](c4/system-landscape/light/architecture.svg) · [PNG](c4/system-landscape/light/architecture.png)
+
+#### Dark
+
+[![System Landscape · Dark](c4/system-landscape/dark/architecture.svg)](c4/system-landscape/dark/architecture.svg)
+
+[Draw.io](c4/system-landscape/dark/architecture.drawio) · [XML](c4/system-landscape/dark/architecture.xml) · [SVG](c4/system-landscape/dark/architecture.svg) · [PNG](c4/system-landscape/dark/architecture.png)
+
+## Connectors
+
+### bendable-connectors
+
+#### Light
+
+[![Bendable connectors](connectors/bendable-connectors/light/architecture.svg)](connectors/bendable-connectors/light/architecture.svg)
+
+[Draw.io](connectors/bendable-connectors/light/architecture.drawio) · [XML](connectors/bendable-connectors/light/architecture.xml) · [SVG](connectors/bendable-connectors/light/architecture.svg) · [PNG](connectors/bendable-connectors/light/architecture.png)
+
+## Optional modules
+
+These modules keep their examples with their independent libraries and packages.
+
+- [UML2 examples](../../src/Matios.Architecture.Kit.UML2/samples/en/README.md)
+- [BPMN examples](../../src/Matios.Architecture.Kit.BPMN/samples/en/README.md)
+- [Security examples](../../src/Matios.Architecture.Kit.Security/samples/en/README.md)
