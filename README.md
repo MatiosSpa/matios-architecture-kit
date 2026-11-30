@@ -43,6 +43,9 @@ operations, editor versions and the remaining acceptance checks.
 **Want every module?** Use [the all-modules JSON](MATIOS_All_Modules_Configuration.json)
 in Extras → Configuration, apply and restart: eleven MATIOS panels and 1,583
 entries. See the [combined installation steps](docs/installation.md#load-all-eleven-matios-palettes).
+Existing profiles may retain their previous palette selection; select the
+additional modules in More Shapes or update the Preferences library list as
+described in that guide.
 The base installation below continues to load only Core and C4.
 
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.

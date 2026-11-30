@@ -13,8 +13,35 @@ palettes and preserves their existing native graphs and translations.
 2. Open **Extras → Configuration** in Draw.io; select the **JSON** tab if present.
 3. Replace the previous MATIOS-only configuration with the complete JSON. If
    unrelated custom settings exist, back them up and merge them first.
-4. Apply the configuration and restart Draw.io. The eleven MATIOS panels should
-   be available; expand a panel to see its entries.
+4. Apply the configuration and restart Draw.io. On a fresh profile, all eleven
+   MATIOS panels are selected by default. Existing profiles can retain their
+   previous selection; use the steps below if only Core and C4 appear.
+
+### Existing profiles: only Core and C4 appear
+
+The configuration registers libraries, while Preferences stores which ones are
+currently selected. `defaultLibraries` supplies the initial selection; it does
+not replace an existing Preferences `libraries` string. Reapplying the same
+configuration alone does not update that saved selection.
+
+After applying the combined configuration, open **More Shapes**, select the nine
+additional MATIOS modules in **MATIOS KIT**, and apply. Alternatively, in
+**Extras → Configuration → Preferences**, append the following IDs to the
+existing `libraries` string, separated by semicolons:
+
+```text
+matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability
+```
+
+Keep existing IDs, including `matios-core` and `matios-c4`, and avoid duplicates.
+Apply the Preferences change and restart the editor. Change only that field;
+do not replace the whole Preferences object with the combined configuration.
+The configuration's `libraries` array and the Preferences `libraries` string
+serve different purposes. No preference reset is required.
+
+This distinction is documented in the official
+[configuration reference](https://www.drawio.com/docs/reference/configure-diagram-editor/)
+and [preferences implementation](https://github.com/jgraph/drawio/blob/dev/src/main/webapp/js/diagramly/Settings.js).
 
 This is an opt-in combined configuration. The original
 `MATIOS_DrawIO_Configuration.json` still installs only Core and C4, and the
