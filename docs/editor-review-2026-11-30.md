@@ -80,17 +80,23 @@ New blank pages can still adapt imported library colors until Adaptive Colors
 is set to None. See the [installation guide](installation.md#sample-themes).
 The web appearance was returned to Automatic after the review.
 
-Root JSON installation after restart remains inconclusive. Two installed
-Desktop versions affected launch routing. Version 32.7.4 displayed two MATIOS
-palettes, but this is not evidence of a controlled clean installation. The
-original 28.0.4 configuration was empty on reopening. No kit defect or complete
-JSON installation pass is inferred from this session.
+Root JSON installation and removal after restart were confirmed by the owner
+on 2026-11-30. The owner removed the JSON from Extras, restarted the editor and
+observed both MATIOS Core and MATIOS C4 disappear. After restoring the JSON in
+Extras and restarting again, both palettes appeared. This passes the base
+two-palette installation/removal check in the owner's tested environment.
+The exact editor version was not specified in that confirmation.
 
-Remaining checks include controlled JSON installation and merging, the full
+This result supersedes the earlier inconclusive installation attempt, during
+which two installed Desktop versions affected launch routing. No JSON or kit
+defect was established. The root JSON intentionally installs only Core and C4;
+optional modules have separate configurations and XML libraries.
+
+Remaining checks include optional JSON installation and configuration merging, the full
 Desktop example matrix, all connector presets, specialized nested editing,
 offline reopening, and independent optional-module regression. The owner took
-over manual testing and reported that it had worked the previous day. That
-report does not identify every file, editor version or checklist operation.
+over manual testing. The base installation confirmation does not imply that
+these other checks or the separate web installation matrix have passed.
 
 No source diagrams, previews, palette definitions or original installers were
 changed by these editor checks. Temporary edited copies and operational
