@@ -3,7 +3,7 @@
 <p align="center">A professional, editable architecture design kit for diagrams.net.<br>Native vector components · C4 Model · Smart connectors · Multilingual</p>
 <p align="center">
 <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="1.0.0"/>
-<img src="https://img.shields.io/badge/components-185-7951C6" alt="185 components"/>
+<img src="https://img.shields.io/badge/base_components-185-7951C6" alt="185 base components"/>
 <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT-008C77" alt="EN ES PT"/>
 <img src="https://img.shields.io/badge/diagrams.net-native-F08705" alt="Native Draw.io"/><br>
 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a>
@@ -41,13 +41,14 @@ operations, editor versions and the remaining acceptance checks.
 ## Quick Start
 
 **Want every module?** Use [the all-modules JSON](MATIOS_All_Modules_Configuration.json)
-in Extras → Configuration, apply and restart: eleven MATIOS panels and 1,583
-entries. See the [combined installation steps](docs/installation.md#load-all-eleven-matios-palettes).
+in Extras → Configuration, apply and restart: twelve MATIOS panels and 3,715
+entries. See the [combined installation steps](docs/installation.md#load-all-twelve-matios-palettes).
 Existing profiles may retain their previous palette selection; select the
 additional modules in More Shapes or update the Preferences library list as
 described in that guide.
 The owner confirmed all eleven MATIOS panels loading together on 2026-11-30
 after updating that saved selection and restarting.
+Icons is the new twelfth panel; its interactive acceptance is still pending.
 The base installation below continues to load only Core and C4.
 
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
@@ -253,6 +254,20 @@ response share MATIOS Signature geometry, native scopes and bendable arrows.
 
 All currently planned modules have a local preview; interactive acceptance and
 release gates remain open. See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+
+## MATIOS Icons — independent icon collection
+
+**533 distinct icons · 14 categories · 2,132 presentation entries.**
+287 technology marks, 141 technical concepts and 105 file formats, with standalone
+and Signature frame variants in light/dark themes. Labels and examples support
+EN/ES/PT. SVG artwork is embedded; frames, labels and connectors are editable.
+
+[Search the gallery](src/Matios.Architecture.Kit.Icons/gallery.html) ·
+[Install Icons](src/Matios.Architecture.Kit.Icons/README.md) ·
+[Download the standalone package](dist/MATIOS_Icons_preview.zip) ·
+[Sources and licenses](src/Matios.Architecture.Kit.Icons/THIRD_PARTY_NOTICES.md)
+
+[![MATIOS Icons file formats](samples/en/icons/file-formats/dark/architecture.svg)](samples/en/icons/file-formats/dark/architecture.svg)
 
 ## Documentation
 

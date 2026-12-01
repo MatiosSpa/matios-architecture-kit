@@ -1,6 +1,6 @@
 # Samples
 
-All examples live here, organized first by language and then by ten groups.
+All examples live here, organized first by language and then by eleven groups.
 
 | Language | Base | UML2 | BPMN | Security | Cloud | AI | Data | DevOps | Integration | Observability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,13 +26,14 @@ samples/
     devops/<scenario>/<light|dark>/
     integration/<scenario>/<light|dark>/
     observability/<scenario>/<light|dark>/
+    icons/<scenario>/<light|dark>/
 ```
 
 Each theme folder contains `architecture.drawio`, an identical XML counterpart,
-a vector SVG preview and a high-density PNG preview. There are 310 editable
-examples per language, 930 in total. Base includes seven Core scenarios, seven
-C4 scenarios in both themes, and one connector scenario. Each additional group
-has 16 scenarios in both themes.
+a vector SVG preview and a high-density PNG preview. There are 324 editable
+examples per language, 972 in total. Base includes seven Core scenarios, seven
+C4 scenarios in both themes, and one connector scenario. The nine architecture extension groups each have 16 scenarios in both themes;
+Icons has seven scenarios in both themes.
 
 Libraries, configuration, manifests and offline galleries remain under their
 module directories in `src`. Their manifests link to the centralized examples.
@@ -91,3 +92,7 @@ Connectivity, routing, messaging and reliability: 16 scenarios in both themes pe
 
 Instrumentation, pipelines, objectives and response: 16 scenarios in both themes per language.
 [English](en/observability/README.md) · [Spanish](es/observability/README.md) · [Portuguese](pt/observability/README.md).
+
+## Icons
+
+[English](en/icons/README.md) · [Español](es/icons/README.md) · [Português](pt/icons/README.md): 14 examples per language.

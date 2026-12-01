@@ -23,9 +23,9 @@ class SampleCatalogTests(unittest.TestCase):
         expected = set(sample_paths())
         for language in LANGUAGES:
             base = ROOT / "samples" / language
-            self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability"},
+            self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons"},
                              {p.name for p in base.iterdir() if p.is_dir()})
-            self.assertEqual(310, len(list(base.rglob("architecture.drawio"))))
+            self.assertEqual(324, len(list(base.rglob("architecture.drawio"))))
             for group in ("base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability"):
                 self.assertFalse((base / group).is_symlink())
                 self.assertTrue((base / group / "README.md").is_file())
@@ -41,7 +41,11 @@ class SampleCatalogTests(unittest.TestCase):
                 expected.add(path)
                 for extension in ("drawio", "xml", "svg", "png"):
                     self.assertTrue(path.with_suffix("." + extension).is_file())
-        self.assertEqual(930, len(expected))
+        icon_manifest = json.loads((ROOT / "src/Matios.Architecture.Kit.Icons/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(42, len(icon_manifest["examples"]))
+        for item in icon_manifest["examples"]:
+            expected.add(ROOT / item["path"])
+        self.assertEqual(972, len(expected))
         self.assertEqual(expected, set((ROOT / "samples").rglob("architecture.drawio")))
 
     def test_standalone_archives_contain_all_gallery_and_documentation_links(self):

@@ -1,0 +1,325 @@
+{
+  "module": "Matios.Architecture.Kit.Icons",
+  "status": "preview",
+  "distinctIcons": 533,
+  "libraryEntries": 2132,
+  "categories": 14,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "presentations": [
+    "glyph",
+    "badge"
+  ],
+  "examples": [
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "backend-stack",
+      "path": "samples/en/icons/backend-stack/light/architecture.drawio",
+      "title": "Backend technology stack"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "backend-stack",
+      "path": "samples/en/icons/backend-stack/dark/architecture.drawio",
+      "title": "Backend technology stack"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "delivery-toolchain",
+      "path": "samples/en/icons/delivery-toolchain/light/architecture.drawio",
+      "title": "Delivery toolchain"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "delivery-toolchain",
+      "path": "samples/en/icons/delivery-toolchain/dark/architecture.drawio",
+      "title": "Delivery toolchain"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "data-toolbox",
+      "path": "samples/en/icons/data-toolbox/light/architecture.drawio",
+      "title": "Data platform toolbox"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "data-toolbox",
+      "path": "samples/en/icons/data-toolbox/dark/architecture.drawio",
+      "title": "Data platform toolbox"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "ai-workbench",
+      "path": "samples/en/icons/ai-workbench/light/architecture.drawio",
+      "title": "AI workbench"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "ai-workbench",
+      "path": "samples/en/icons/ai-workbench/dark/architecture.drawio",
+      "title": "AI workbench"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "security-operations",
+      "path": "samples/en/icons/security-operations/light/architecture.drawio",
+      "title": "Security and operations toolbox"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "security-operations",
+      "path": "samples/en/icons/security-operations/dark/architecture.drawio",
+      "title": "Security and operations toolbox"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "file-formats",
+      "path": "samples/en/icons/file-formats/light/architecture.drawio",
+      "title": "Files, formats and packages"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "file-formats",
+      "path": "samples/en/icons/file-formats/dark/architecture.drawio",
+      "title": "Files, formats and packages"
+    },
+    {
+      "language": "en",
+      "theme": "light",
+      "scenario": "icon-composition",
+      "path": "samples/en/icons/icon-composition/light/architecture.drawio",
+      "title": "Independent icons in a diagram"
+    },
+    {
+      "language": "en",
+      "theme": "dark",
+      "scenario": "icon-composition",
+      "path": "samples/en/icons/icon-composition/dark/architecture.drawio",
+      "title": "Independent icons in a diagram"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "backend-stack",
+      "path": "samples/es/icons/backend-stack/light/architecture.drawio",
+      "title": "Tecnologías del backend"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "backend-stack",
+      "path": "samples/es/icons/backend-stack/dark/architecture.drawio",
+      "title": "Tecnologías del backend"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "delivery-toolchain",
+      "path": "samples/es/icons/delivery-toolchain/light/architecture.drawio",
+      "title": "Herramientas de entrega"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "delivery-toolchain",
+      "path": "samples/es/icons/delivery-toolchain/dark/architecture.drawio",
+      "title": "Herramientas de entrega"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "data-toolbox",
+      "path": "samples/es/icons/data-toolbox/light/architecture.drawio",
+      "title": "Herramientas de plataforma de datos"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "data-toolbox",
+      "path": "samples/es/icons/data-toolbox/dark/architecture.drawio",
+      "title": "Herramientas de plataforma de datos"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "ai-workbench",
+      "path": "samples/es/icons/ai-workbench/light/architecture.drawio",
+      "title": "Herramientas de inteligencia artificial"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "ai-workbench",
+      "path": "samples/es/icons/ai-workbench/dark/architecture.drawio",
+      "title": "Herramientas de inteligencia artificial"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "security-operations",
+      "path": "samples/es/icons/security-operations/light/architecture.drawio",
+      "title": "Herramientas de seguridad y operaciones"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "security-operations",
+      "path": "samples/es/icons/security-operations/dark/architecture.drawio",
+      "title": "Herramientas de seguridad y operaciones"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "file-formats",
+      "path": "samples/es/icons/file-formats/light/architecture.drawio",
+      "title": "Archivos, formatos y paquetes"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "file-formats",
+      "path": "samples/es/icons/file-formats/dark/architecture.drawio",
+      "title": "Archivos, formatos y paquetes"
+    },
+    {
+      "language": "es",
+      "theme": "light",
+      "scenario": "icon-composition",
+      "path": "samples/es/icons/icon-composition/light/architecture.drawio",
+      "title": "Iconos independientes en un diagrama"
+    },
+    {
+      "language": "es",
+      "theme": "dark",
+      "scenario": "icon-composition",
+      "path": "samples/es/icons/icon-composition/dark/architecture.drawio",
+      "title": "Iconos independientes en un diagrama"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "backend-stack",
+      "path": "samples/pt/icons/backend-stack/light/architecture.drawio",
+      "title": "Tecnologias do backend"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "backend-stack",
+      "path": "samples/pt/icons/backend-stack/dark/architecture.drawio",
+      "title": "Tecnologias do backend"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "delivery-toolchain",
+      "path": "samples/pt/icons/delivery-toolchain/light/architecture.drawio",
+      "title": "Ferramentas de entrega"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "delivery-toolchain",
+      "path": "samples/pt/icons/delivery-toolchain/dark/architecture.drawio",
+      "title": "Ferramentas de entrega"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "data-toolbox",
+      "path": "samples/pt/icons/data-toolbox/light/architecture.drawio",
+      "title": "Ferramentas de plataforma de dados"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "data-toolbox",
+      "path": "samples/pt/icons/data-toolbox/dark/architecture.drawio",
+      "title": "Ferramentas de plataforma de dados"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "ai-workbench",
+      "path": "samples/pt/icons/ai-workbench/light/architecture.drawio",
+      "title": "Ferramentas de inteligência artificial"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "ai-workbench",
+      "path": "samples/pt/icons/ai-workbench/dark/architecture.drawio",
+      "title": "Ferramentas de inteligência artificial"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "security-operations",
+      "path": "samples/pt/icons/security-operations/light/architecture.drawio",
+      "title": "Ferramentas de segurança e operações"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "security-operations",
+      "path": "samples/pt/icons/security-operations/dark/architecture.drawio",
+      "title": "Ferramentas de segurança e operações"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "file-formats",
+      "path": "samples/pt/icons/file-formats/light/architecture.drawio",
+      "title": "Arquivos, formatos e pacotes"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "file-formats",
+      "path": "samples/pt/icons/file-formats/dark/architecture.drawio",
+      "title": "Arquivos, formatos e pacotes"
+    },
+    {
+      "language": "pt",
+      "theme": "light",
+      "scenario": "icon-composition",
+      "path": "samples/pt/icons/icon-composition/light/architecture.drawio",
+      "title": "Ícones independentes em um diagrama"
+    },
+    {
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "icon-composition",
+      "path": "samples/pt/icons/icon-composition/dark/architecture.drawio",
+      "title": "Ícones independentes em um diagrama"
+    }
+  ],
+  "sources": {
+    "devicon": "2.18.0",
+    "lucide-static": "1.84.0"
+  },
+  "counts": {
+    "brand": 287,
+    "concept": 141,
+    "file": 105
+  }
+}

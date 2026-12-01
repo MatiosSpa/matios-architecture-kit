@@ -47,3 +47,13 @@ src/Matios.Architecture.Kit.Observability/** text=auto eol=lf
 samples/*/observability/** text=auto eol=lf
 docs/modules/observability-coverage.md text eol=lf
 docs/modules/observability-validation.md text eol=lf
+
+# Independent SVG icon sources, libraries and their localized examples.
+src/Matios.Architecture.Kit.Icons/** text=auto eol=lf
+# Keep upstream source snapshots byte-exact for provenance hashes and notices.
+src/Matios.Architecture.Kit.Icons/sources/** -text !eol whitespace=cr-at-eol,-blank-at-eof
+src/Matios.Architecture.Kit.Icons/licenses/** -text !eol whitespace=cr-at-eol,-blank-at-eof
+samples/*/icons/** text=auto eol=lf
+scripts/icons_gallery.html text eol=lf
+docs/modules/icons-coverage.md text eol=lf
+docs/modules/icons-validation.md text eol=lf

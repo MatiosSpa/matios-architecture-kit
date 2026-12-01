@@ -3,7 +3,7 @@
 <p align="center">Kit profesional y editable de diseño arquitectónico para diagrams.net.<br>Vectores nativos · Modelo C4 · Conectores flexibles · Multilenguaje</p>
 <p align="center">
 <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="1.0.0"/>
-<img src="https://img.shields.io/badge/components-185-7951C6" alt="185 components"/>
+<img src="https://img.shields.io/badge/base_components-185-7951C6" alt="185 base components"/>
 <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT-008C77" alt="EN ES PT"/>
 <img src="https://img.shields.io/badge/diagrams.net-native-F08705" alt="Native Draw.io"/><br>
 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a>
@@ -241,6 +241,21 @@ response share MATIOS Signature geometry, native scopes and bendable arrows.
 All currently planned modules have a local preview; interactive acceptance and
 release gates remain open.
 See the delivery tasks in [ROADMAP.md](ROADMAP.md).
+
+## MATIOS Icons — colección de iconos independientes
+
+**533 iconos distintos · 14 categorías · 2.132 entradas de presentación.**
+287 marcas tecnológicas, 141 conceptos técnicos y 105 formatos de archivo.
+Iconos sueltos y con marco Signature, en claro y oscuro, con etiquetas y ejemplos
+EN/ES/PT. Los símbolos son SVG integrados; marcos, etiquetas y conectores son editables.
+
+[Galería con búsqueda](src/Matios.Architecture.Kit.Icons/gallery.html) ·
+[Instalación](src/Matios.Architecture.Kit.Icons/README.md) ·
+[Paquete independiente](dist/MATIOS_Icons_preview.zip) ·
+[Fuentes y licencias](src/Matios.Architecture.Kit.Icons/THIRD_PARTY_NOTICES.md)
+
+[![Formatos de archivo MATIOS Icons](samples/es/icons/file-formats/dark/architecture.svg)](samples/es/icons/file-formats/dark/architecture.svg)
+
 
 ## Documentación
 

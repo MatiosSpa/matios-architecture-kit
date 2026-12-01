@@ -1,5 +1,13 @@
 # Changelog
 
+## Icons preview — 2026-11-30
+
+- Add 533 distinct independent vector icons in 14 categories, with 2,132 light/dark and glyph/frame entries.
+- Include 287 technology marks, 141 concepts and 105 file formats with pinned provenance and source notices.
+- Add offline searchable EN/ES/PT gallery, 42 native examples with official SVG/PNG exports, category XMLs and standalone package.
+- Add Icons to the combined configuration as the twelfth panel; previous eleven remain intact. Interactive Icons acceptance is separate.
+
+
 ## Observability Signature preview — local delivery
 
 - Add 68 native shape kinds and 13 relationships in two themes (162 entries).

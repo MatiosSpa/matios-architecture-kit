@@ -1,6 +1,6 @@
 # MATIOS samples · EN
 
-All ten groups are available as real folders in this directory.
+All eleven groups are available as real folders in this directory.
 
 | Group | Examples | Contents |
 | --- | --- | --- |
@@ -14,7 +14,8 @@ All ten groups are available as real folders in this directory.
 | [DevOps](devops/README.md) | 32 | Source, builds, delivery and operations |
 | [Integration](integration/README.md) | 32 | Connectivity, routing, messaging and reliability |
 | [Observability](observability/README.md) | 32 | Instrumentation, pipelines, objectives and response |
+| [Icons](icons/README.md) | 14 | Independent technology marks, concepts and file formats |
 
-310 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
+324 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
 
 Open a group to browse its scenarios and light/dark themes.

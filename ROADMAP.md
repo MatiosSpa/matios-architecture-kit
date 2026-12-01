@@ -88,3 +88,9 @@ For each prefix:
 
 No module is release-ready solely because its structural tests pass. Publishing
 and integration into a future full-kit installer require a separate release gate.
+
+## Icons collection
+
+- [x] Curate and deliver 533 independent icons, 14 categories, themes, localized examples, gallery and source notices.
+- [ ] Complete Icons installation/editing acceptance on Desktop and web.
+- [ ] Review whether to expand the separate eleven-library JGraph proposal to include Icons; no submission authorized.
