@@ -1,6 +1,15 @@
 # Installation / Instalación / Instalação
 
-Follow the Quick Start in [English](../README.md), [Español](../README.es.md) or [Português](../README.pt.md). Use the root JSON for two palettes. Use the separate Core and C4 XML files for manual two-palette installation; Complete XML creates one flat library. Back up and merge unrelated configuration settings. Close duplicate MATIOS libraries. The distribution ZIP contains the original installer with root and module files; the repository adds localized examples and development tools.
+Start with the illustrated all-modules instructions in
+[English](../README.md#quick-start), [Español](../README.es.md#inicio-rápido) or
+[Português](../README.pt.md#início-rápido). All three guides use the same original
+screenshots, with localized instructions. Core/C4-only installation is an optional
+smaller setup. The historical base ZIP does not install all fourteen modules.
+
+The screenshots show the Spanish interface and the original eleven-panel setup.
+They illustrate navigation, not acceptance of the three newer panels. Use the
+current IDs below for Icons, Blocks and Network as well. Click an image to view
+it at its original resolution.
 
 ## Load all fourteen MATIOS palettes
 
@@ -9,13 +18,21 @@ to enable Core, C4, UML2, BPMN, Security, Cloud, AI, Data, DevOps, Integration,
 Observability, Icons, Blocks and Network together. It contains 3,819 entries across fourteen independent
 palettes and preserves their existing native graphs and translations.
 
-1. Open that JSON in a text editor and copy its entire contents.
-2. Open **Extras → Configuration** in Draw.io; select the **JSON** tab if present.
-3. Replace the previous MATIOS-only configuration with the complete JSON. If
-   unrelated custom settings exist, back them up and merge them first.
-4. Apply the configuration and restart Draw.io. On a fresh profile, all fourteen
-   MATIOS panels are selected by default. Existing profiles can retain their
-   previous selection; use the steps below if only Core and C4 appear.
+1. Back up your existing configuration and preferences. Open the all-modules JSON
+   linked above as raw text or download it, then copy its entire contents.
+2. Open **Extras → Configuration** in Draw.io (Spanish: **Extras → Configuración**).
+
+[![Open Extras and select Configuration](assets/installation/01-extras-configuration.png)](assets/installation/01-extras-configuration.png)
+
+3. Select the **JSON** tab and replace the previous MATIOS-only configuration
+   with the complete JSON. If unrelated custom settings exist, merge them first.
+   Click **Apply** and restart Draw.io.
+
+[![Paste the all-modules JSON in Configuration; Preferences is a separate button](assets/installation/02-configuration-json.png)](assets/installation/02-configuration-json.png)
+
+On a fresh profile, all fourteen MATIOS panels are selected by default. Existing
+profiles can retain their previous selection; use the steps below if any panels
+are missing.
 
 ### Existing profiles: only Core and C4 appear
 
@@ -24,18 +41,28 @@ currently selected. `defaultLibraries` supplies the initial selection; it does
 not replace an existing Preferences `libraries` string. Reapplying the same
 configuration alone does not update that saved selection.
 
-After applying the combined configuration, open **More Shapes**, select the twelve
-additional MATIOS modules in **MATIOS KIT**, and apply. Alternatively, in
-**Extras → Configuration → Preferences**, append the following IDs to the
-existing `libraries` string, separated by semicolons:
+After applying the combined configuration, open **More Shapes**, select the missing
+MATIOS modules in **MATIOS KIT**, and apply. Alternatively, reopen
+**Extras → Configuration → Preferences** (Spanish: **Preferencias**) and find the
+`"libraries"` string:
+
+[![Preferences libraries field in the original eleven-panel setup](assets/installation/03-preferences-libraries.png)](assets/installation/03-preferences-libraries.png)
+
+Add any missing IDs from this complete fourteen-module list, separated by semicolons.
+Preserve existing IDs, including non-MATIOS libraries, and avoid duplicates:
 
 ```text
-matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability;matios-icons;matios-blocks;matios-network
+matios-core;matios-c4;matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability;matios-icons;matios-blocks;matios-network
 ```
 
-Keep existing IDs, including `matios-core` and `matios-c4`, and avoid duplicates.
-Apply the Preferences change and restart the editor. Change only that field;
-do not replace the whole Preferences object with the combined configuration.
+The screenshot predates Icons, Blocks and Network; their IDs are included above.
+Change only the `"libraries"` value, keeping the surrounding JSON valid. Apply the
+Preferences change and restart the editor. Check for Core, C4, UML2, BPMN, Security,
+Cloud, AI, Data, DevOps, Integration, Observability, Icons, Blocks and Network in
+the sidebar. If any are missing, verify both the combined configuration and the
+saved selection.
+
+Do not replace the whole Preferences object with the combined configuration.
 The configuration's `libraries` array and the Preferences `libraries` string
 serve different purposes. No preference reset is required.
 

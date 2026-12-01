@@ -54,21 +54,68 @@ Uma identidade visual para arquitetura de software. Use formas e conectores nati
 
 ## Início rápido
 
-Para os **14 painéis e 3.819 entradas**, use a [configuração conjunta](MATIOS_All_Modules_Configuration.json).
-Se o perfil mantiver a seleção anterior, habilite os novos painéis em Mais formas
-ou atualize `libraries` nas Preferências: [instruções](docs/installation.md#load-all-fourteen-matios-palettes).
-A confirmação anterior cobre os onze painéis originais; Icons, Blocks e Network
-ainda aguardam aceitação interativa. A instalação base abaixo carrega Core e C4.
+### Instalar os 14 módulos
 
-1. Baixe o [ZIP base Core/C4](dist/MATIOS_Architecture_Kit_v1.0.zip) e extraia-o.
-2. Faça backup da configuração do Draw.io e feche as bibliotecas MATIOS anteriores.
-3. Abra o `MATIOS_DrawIO_Configuration.json` da raiz e copie o conteúdo.
-4. No Draw.io, acesse **Extras → Configuração → JSON**. Preserve outras configurações quando necessário, aplique e reinicie.
-5. Habilite MATIOS Core e MATIOS C4 em **Mais formas → MATIOS KIT**, se necessário. Não importe também os XML, a menos que deseje duplicatas.
+Use [MATIOS_All_Modules_Configuration.json](MATIOS_All_Modules_Configuration.json)
+para carregar os quatorze painéis MATIOS e suas 3.819 entradas.
 
-Para instalação manual portátil, use Arquivo → Abrir biblioteca de → Dispositivo com `MATIOS_Core.xml` e `MATIOS_C4.xml`. `MATIOS_Complete.xml` é uma única biblioteca plana. Não importe o ZIP diretamente.
+As capturas mostram a interface em espanhol e a configuração original de onze
+painéis. Elas indicam onde estão os controles; use a lista atual abaixo, que também
+inclui **Icons, Blocks e Network**. Clique em uma imagem para vê-la no tamanho original.
 
-[JSON](MATIOS_DrawIO_Configuration.json) · [XML Complete](MATIOS_Complete.xml) · [ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip)
+**1. Abrir a configuração.** Faça backup da configuração e das preferências atuais.
+No Draw.io, acesse **Extras → Configuração** (na captura: **Extras → Configuración**).
+
+[![Etapa 1: menu Extras com Configuración selecionado](docs/assets/installation/01-extras-configuration.png)](docs/assets/installation/01-extras-configuration.png)
+
+**2. Carregar o JSON completo.** Abra como texto sem formatação ou baixe o arquivo
+de todos os módulos indicado acima. Copie todo o conteúdo para a aba **JSON**.
+Substitua a configuração anterior se ela contiver apenas MATIOS; se houver ajustes
+personalizados de outros recursos, integre-os à nova configuração antes de aplicar.
+Clique em **Aplicar** e reinicie o Draw.io. A configuração já contém os quatorze módulos;
+um perfil existente ainda pode mostrar apenas os painéis selecionados anteriormente.
+
+[![Etapa 2: configuração JSON com os botões Preferencias e Aplicar](docs/assets/installation/02-configuration-json.png)](docs/assets/installation/02-configuration-json.png)
+
+**3. Ativar os painéis ausentes nas Preferências.** Se aparecerem apenas Core/C4 ou
+uma seleção anterior, volte a **Extras → Configuração → Preferências** (na captura:
+**Preferencias**). Localize a string `"libraries"`. Acrescente os identificadores
+ausentes desta lista atual, separados por ponto e vírgula, preservando os existentes
+sem criar duplicatas:
+
+```text
+matios-core;matios-c4;matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability;matios-icons;matios-blocks;matios-network
+```
+
+[![Etapa 3: campo libraries selecionado nas preferências, com os onze módulos MATIOS originais](docs/assets/installation/03-preferences-libraries.png)](docs/assets/installation/03-preferences-libraries.png)
+
+Altere apenas o valor de `"libraries"` e mantenha a estrutura válida do JSON.
+**Não cole a configuração completa nas Preferências nem redefina suas preferências.**
+A configuração define as bibliotecas; as Preferências selecionam os painéis visíveis.
+A captura é anterior a Icons, Blocks e Network; seus identificadores estão incluídos acima.
+Também é possível ativar os painéis ausentes em **Mais formas → MATIOS KIT**.
+
+**4. Aplicar, reiniciar e conferir.** Clique em **Aplicar** nas Preferências e reinicie o Draw.io.
+Confira se a barra lateral inclui **Core, C4, UML2, BPMN, Security, Cloud, AI, Data,
+DevOps, Integration, Observability, Icons, Blocks e Network**. Se algum estiver ausente,
+verifique a configuração conjunta e a seleção salva em `libraries`.
+Feche bibliotecas XML MATIOS duplicadas caso já tenham sido importadas manualmente.
+
+O proprietário confirmou o carregamento dos onze painéis originais após a alteração
+nas Preferências. Estas capturas não comprovam a aceitação de Icons, Blocks ou Network;
+suas verificações interativas continuam pendentes.
+[Detalhes de instalação e solução de problemas (inglês)](docs/installation.md#existing-profiles-only-core-and-c4-appear).
+
+### Opcional: apenas Core e C4
+
+Para o kit base, use [MATIOS_DrawIO_Configuration.json](MATIOS_DrawIO_Configuration.json)
+no mesmo diálogo de configuração, aplique, reinicie e selecione Core/C4 em Mais formas.
+O [ZIP base](dist/MATIOS_Architecture_Kit_v1.0.zip) contém esse instalador histórico;
+ele não é o instalador de todos os módulos.
+Para instalação manual portátil, use **Arquivo → Abrir biblioteca de → Dispositivo** com
+[MATIOS_Core.xml](MATIOS_Core.xml) e [MATIOS_C4.xml](MATIOS_C4.xml).
+[MATIOS_Complete.xml](MATIOS_Complete.xml) é um único painel plano de Core/C4, não os quatorze módulos.
+Não importe o ZIP nem carregue as mesmas bibliotecas por JSON e XML simultaneamente.
 
 ## Galeria visual
 
