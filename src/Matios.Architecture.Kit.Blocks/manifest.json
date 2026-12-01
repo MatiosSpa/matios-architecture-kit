@@ -1,0 +1,1072 @@
+{
+  "module": "Matios.Architecture.Kit.Blocks",
+  "status": "preview",
+  "distinctBlocks": 16,
+  "entries": 32,
+  "categories": {
+    "profiles": {
+      "en": "Profiles and contracts",
+      "es": "Fichas y contratos",
+      "pt": "Fichas e contratos"
+    },
+    "workspaces": {
+      "en": "Composition workspaces",
+      "es": "Espacios de composición",
+      "pt": "Espaços de composição"
+    },
+    "review": {
+      "en": "Decisions and review",
+      "es": "Decisiones y revisión",
+      "pt": "Decisões e revisão"
+    },
+    "presentation": {
+      "en": "Presentation and technology",
+      "es": "Presentación y tecnología",
+      "pt": "Apresentação e tecnologia"
+    }
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "path": "samples/en/blocks/service-and-event/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "service-and-event",
+      "title": "Service and event contracts"
+    },
+    {
+      "path": "samples/en/blocks/service-and-event/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "service-and-event",
+      "title": "Service and event contracts"
+    },
+    {
+      "path": "samples/en/blocks/data-and-technology/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "data-and-technology",
+      "title": "Data product and technology"
+    },
+    {
+      "path": "samples/en/blocks/data-and-technology/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "data-and-technology",
+      "title": "Data product and technology"
+    },
+    {
+      "path": "samples/en/blocks/agent-and-dependency/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "agent-and-dependency",
+      "title": "Agent scope and dependency"
+    },
+    {
+      "path": "samples/en/blocks/agent-and-dependency/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "agent-and-dependency",
+      "title": "Agent scope and dependency"
+    },
+    {
+      "path": "samples/en/blocks/platform-composition/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "platform-composition",
+      "title": "Composing a platform"
+    },
+    {
+      "path": "samples/en/blocks/platform-composition/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "platform-composition",
+      "title": "Composing a platform"
+    },
+    {
+      "path": "samples/en/blocks/environment-comparison/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "environment-comparison",
+      "title": "Comparing environments"
+    },
+    {
+      "path": "samples/en/blocks/environment-comparison/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "environment-comparison",
+      "title": "Comparing environments"
+    },
+    {
+      "path": "samples/en/blocks/delivery-review/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "delivery-review",
+      "title": "Delivery and review"
+    },
+    {
+      "path": "samples/en/blocks/delivery-review/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "delivery-review",
+      "title": "Delivery and review"
+    },
+    {
+      "path": "samples/en/blocks/decision-and-risk/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "decision-and-risk",
+      "title": "Decision, risk and assumption"
+    },
+    {
+      "path": "samples/en/blocks/decision-and-risk/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "decision-and-risk",
+      "title": "Decision, risk and assumption"
+    },
+    {
+      "path": "samples/en/blocks/presentation-and-measurement/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "presentation-and-measurement",
+      "title": "Context, stack and measurement"
+    },
+    {
+      "path": "samples/en/blocks/presentation-and-measurement/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "presentation-and-measurement",
+      "title": "Context, stack and measurement"
+    },
+    {
+      "path": "samples/es/blocks/service-and-event/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "service-and-event",
+      "title": "Contratos de servicio y evento"
+    },
+    {
+      "path": "samples/es/blocks/service-and-event/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "service-and-event",
+      "title": "Contratos de servicio y evento"
+    },
+    {
+      "path": "samples/es/blocks/data-and-technology/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "data-and-technology",
+      "title": "Producto de datos y tecnología"
+    },
+    {
+      "path": "samples/es/blocks/data-and-technology/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "data-and-technology",
+      "title": "Producto de datos y tecnología"
+    },
+    {
+      "path": "samples/es/blocks/agent-and-dependency/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "agent-and-dependency",
+      "title": "Alcance del agente y dependencia"
+    },
+    {
+      "path": "samples/es/blocks/agent-and-dependency/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "agent-and-dependency",
+      "title": "Alcance del agente y dependencia"
+    },
+    {
+      "path": "samples/es/blocks/platform-composition/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "platform-composition",
+      "title": "Composición de una plataforma"
+    },
+    {
+      "path": "samples/es/blocks/platform-composition/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "platform-composition",
+      "title": "Composición de una plataforma"
+    },
+    {
+      "path": "samples/es/blocks/environment-comparison/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "environment-comparison",
+      "title": "Comparación de entornos"
+    },
+    {
+      "path": "samples/es/blocks/environment-comparison/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "environment-comparison",
+      "title": "Comparación de entornos"
+    },
+    {
+      "path": "samples/es/blocks/delivery-review/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "delivery-review",
+      "title": "Entrega y revisión"
+    },
+    {
+      "path": "samples/es/blocks/delivery-review/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "delivery-review",
+      "title": "Entrega y revisión"
+    },
+    {
+      "path": "samples/es/blocks/decision-and-risk/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "decision-and-risk",
+      "title": "Decisión, riesgo y supuesto"
+    },
+    {
+      "path": "samples/es/blocks/decision-and-risk/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "decision-and-risk",
+      "title": "Decisión, riesgo y supuesto"
+    },
+    {
+      "path": "samples/es/blocks/presentation-and-measurement/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "presentation-and-measurement",
+      "title": "Contexto, tecnologías y medición"
+    },
+    {
+      "path": "samples/es/blocks/presentation-and-measurement/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "presentation-and-measurement",
+      "title": "Contexto, tecnologías y medición"
+    },
+    {
+      "path": "samples/pt/blocks/service-and-event/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "service-and-event",
+      "title": "Contratos de serviço e evento"
+    },
+    {
+      "path": "samples/pt/blocks/service-and-event/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "service-and-event",
+      "title": "Contratos de serviço e evento"
+    },
+    {
+      "path": "samples/pt/blocks/data-and-technology/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "data-and-technology",
+      "title": "Produto de dados e tecnologia"
+    },
+    {
+      "path": "samples/pt/blocks/data-and-technology/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "data-and-technology",
+      "title": "Produto de dados e tecnologia"
+    },
+    {
+      "path": "samples/pt/blocks/agent-and-dependency/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "agent-and-dependency",
+      "title": "Escopo do agente e dependência"
+    },
+    {
+      "path": "samples/pt/blocks/agent-and-dependency/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "agent-and-dependency",
+      "title": "Escopo do agente e dependência"
+    },
+    {
+      "path": "samples/pt/blocks/platform-composition/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "platform-composition",
+      "title": "Composição de uma plataforma"
+    },
+    {
+      "path": "samples/pt/blocks/platform-composition/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "platform-composition",
+      "title": "Composição de uma plataforma"
+    },
+    {
+      "path": "samples/pt/blocks/environment-comparison/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "environment-comparison",
+      "title": "Comparação de ambientes"
+    },
+    {
+      "path": "samples/pt/blocks/environment-comparison/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "environment-comparison",
+      "title": "Comparação de ambientes"
+    },
+    {
+      "path": "samples/pt/blocks/delivery-review/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "delivery-review",
+      "title": "Entrega e revisão"
+    },
+    {
+      "path": "samples/pt/blocks/delivery-review/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "delivery-review",
+      "title": "Entrega e revisão"
+    },
+    {
+      "path": "samples/pt/blocks/decision-and-risk/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "decision-and-risk",
+      "title": "Decisão, risco e premissa"
+    },
+    {
+      "path": "samples/pt/blocks/decision-and-risk/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "decision-and-risk",
+      "title": "Decisão, risco e premissa"
+    },
+    {
+      "path": "samples/pt/blocks/presentation-and-measurement/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "presentation-and-measurement",
+      "title": "Contexto, tecnologias e medição"
+    },
+    {
+      "path": "samples/pt/blocks/presentation-and-measurement/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "presentation-and-measurement",
+      "title": "Contexto, tecnologias e medição"
+    }
+  ],
+  "blocks": {
+    "technology-profile": {
+      "category": "profiles",
+      "title": {
+        "en": "Technology profile",
+        "es": "Ficha de tecnología",
+        "pt": "Ficha de tecnologia"
+      },
+      "icon": "brand-postgresql",
+      "accent": "teal",
+      "fields": [
+        [
+          {
+            "en": "Technology",
+            "es": "Tecnología",
+            "pt": "Tecnologia"
+          },
+          {
+            "en": "PostgreSQL",
+            "es": "PostgreSQL",
+            "pt": "PostgreSQL"
+          }
+        ],
+        [
+          {
+            "en": "Purpose",
+            "es": "Propósito",
+            "pt": "Finalidade"
+          },
+          {
+            "en": "Transactional storage",
+            "es": "Datos transaccionales",
+            "pt": "Dados transacionais"
+          }
+        ],
+        [
+          {
+            "en": "Version / owner",
+            "es": "Versión / equipo",
+            "pt": "Versão / equipe"
+          },
+          {
+            "en": "Specify / Data team",
+            "es": "Indicar / Equipo de datos",
+            "pt": "Informar / Equipe de dados"
+          }
+        ]
+      ]
+    },
+    "service-contract": {
+      "category": "profiles",
+      "title": {
+        "en": "Service contract",
+        "es": "Contrato de servicio",
+        "pt": "Contrato de serviço"
+      },
+      "icon": "concept-server-cog",
+      "accent": "purple",
+      "fields": [
+        [
+          {
+            "en": "Responsibility",
+            "es": "Responsabilidad",
+            "pt": "Atribuição"
+          },
+          {
+            "en": "Accept orders",
+            "es": "Aceptar pedidos",
+            "pt": "Aceitar pedidos"
+          }
+        ],
+        [
+          {
+            "en": "Interface",
+            "es": "Interfaz",
+            "pt": "Interface"
+          },
+          {
+            "en": "HTTP / JSON",
+            "es": "HTTP / JSON",
+            "pt": "HTTP / JSON"
+          }
+        ],
+        [
+          {
+            "en": "Owner",
+            "es": "Equipo",
+            "pt": "Equipe"
+          },
+          {
+            "en": "Commerce team",
+            "es": "Equipo de comercio",
+            "pt": "Equipe de comércio"
+          }
+        ]
+      ]
+    },
+    "data-product": {
+      "category": "profiles",
+      "title": {
+        "en": "Data product",
+        "es": "Producto de datos",
+        "pt": "Produto de dados"
+      },
+      "icon": "concept-table-properties",
+      "accent": "teal",
+      "fields": [
+        [
+          {
+            "en": "Grain",
+            "es": "Granularidad",
+            "pt": "Granularidade"
+          },
+          {
+            "en": "One row per order",
+            "es": "Una fila por pedido",
+            "pt": "Uma linha por pedido"
+          }
+        ],
+        [
+          {
+            "en": "Refresh",
+            "es": "Actualización",
+            "pt": "Atualização"
+          },
+          {
+            "en": "Daily / specify cutoff",
+            "es": "Diaria / indicar corte",
+            "pt": "Diária / informar corte"
+          }
+        ],
+        [
+          {
+            "en": "Access",
+            "es": "Acceso",
+            "pt": "Acesso"
+          },
+          {
+            "en": "Approved analysts",
+            "es": "Analistas autorizados",
+            "pt": "Analistas autorizados"
+          }
+        ]
+      ]
+    },
+    "event-contract": {
+      "category": "profiles",
+      "title": {
+        "en": "Event contract",
+        "es": "Contrato de evento",
+        "pt": "Contrato de evento"
+      },
+      "icon": "concept-webhook",
+      "accent": "cyan",
+      "fields": [
+        [
+          {
+            "en": "Event / schema",
+            "es": "Evento / esquema",
+            "pt": "Evento / esquema"
+          },
+          {
+            "en": "OrderAccepted / v1",
+            "es": "PedidoAceptado / v1",
+            "pt": "PedidoAceito / v1"
+          }
+        ],
+        [
+          {
+            "en": "Identity",
+            "es": "Identidad",
+            "pt": "Identidade"
+          },
+          {
+            "en": "eventId + orderId",
+            "es": "eventId + orderId",
+            "pt": "eventId + orderId"
+          }
+        ],
+        [
+          {
+            "en": "Delivery",
+            "es": "Entrega",
+            "pt": "Entrega"
+          },
+          {
+            "en": "Redelivery possible",
+            "es": "Puede haber reentrega",
+            "pt": "Pode haver reentrega"
+          }
+        ]
+      ]
+    },
+    "agent-profile": {
+      "category": "profiles",
+      "title": {
+        "en": "Agent boundaries",
+        "es": "Límites del agente",
+        "pt": "Limites do agente"
+      },
+      "icon": "concept-bot",
+      "accent": "purple",
+      "fields": [
+        [
+          {
+            "en": "Objective",
+            "es": "Objetivo",
+            "pt": "Objetivo"
+          },
+          {
+            "en": "Draft a support reply",
+            "es": "Proponer una respuesta",
+            "pt": "Propor uma resposta"
+          }
+        ],
+        [
+          {
+            "en": "Tools",
+            "es": "Herramientas",
+            "pt": "Ferramentas"
+          },
+          {
+            "en": "Read approved sources",
+            "es": "Leer fuentes autorizadas",
+            "pt": "Ler fontes autorizadas"
+          }
+        ],
+        [
+          {
+            "en": "Stop / approval",
+            "es": "Parada / permiso",
+            "pt": "Parada / permissão"
+          },
+          {
+            "en": "Human approves sending",
+            "es": "Persona aprueba el envío",
+            "pt": "Pessoa aprova o envio"
+          }
+        ]
+      ]
+    },
+    "dependency-profile": {
+      "category": "profiles",
+      "title": {
+        "en": "External dependency",
+        "es": "Dependencia externa",
+        "pt": "Dependência externa"
+      },
+      "icon": "concept-plug",
+      "accent": "slate",
+      "fields": [
+        [
+          {
+            "en": "Provider",
+            "es": "Proveedor",
+            "pt": "Fornecedor"
+          },
+          {
+            "en": "Delivery partner",
+            "es": "Socio de entregas",
+            "pt": "Parceiro de entregas"
+          }
+        ],
+        [
+          {
+            "en": "Contract",
+            "es": "Contrato",
+            "pt": "Contrato"
+          },
+          {
+            "en": "HTTPS / timeout defined",
+            "es": "HTTPS / espera definida",
+            "pt": "HTTPS / espera definida"
+          }
+        ],
+        [
+          {
+            "en": "Fallback",
+            "es": "Alternativa",
+            "pt": "Alternativa"
+          },
+          {
+            "en": "Queue for later review",
+            "es": "Encolar para revisión",
+            "pt": "Enfileirar para revisão"
+          }
+        ]
+      ]
+    },
+    "platform-workspace": {
+      "category": "workspaces",
+      "title": {
+        "en": "Platform workspace",
+        "es": "Espacio de plataforma",
+        "pt": "Espaço de plataforma"
+      },
+      "icon": "concept-layers",
+      "accent": "cyan",
+      "lanes": [
+        {
+          "en": "Application services",
+          "es": "Servicios de aplicación",
+          "pt": "Serviços de aplicação"
+        },
+        {
+          "en": "Data services",
+          "es": "Servicios de datos",
+          "pt": "Serviços de dados"
+        }
+      ]
+    },
+    "environment-pair": {
+      "category": "workspaces",
+      "title": {
+        "en": "Environment comparison",
+        "es": "Comparación de entornos",
+        "pt": "Comparação de ambientes"
+      },
+      "icon": "concept-git-branch",
+      "accent": "blue",
+      "lanes": [
+        {
+          "en": "Current environment",
+          "es": "Entorno actual",
+          "pt": "Ambiente atual"
+        },
+        {
+          "en": "Target environment",
+          "es": "Entorno objetivo",
+          "pt": "Ambiente de destino"
+        }
+      ]
+    },
+    "delivery-board": {
+      "category": "workspaces",
+      "title": {
+        "en": "Delivery board",
+        "es": "Tablero de entrega",
+        "pt": "Quadro de entrega"
+      },
+      "icon": "concept-workflow",
+      "accent": "cyan",
+      "lanes": [
+        {
+          "en": "Plan",
+          "es": "Planificar",
+          "pt": "Planejar"
+        },
+        {
+          "en": "Build",
+          "es": "Construir",
+          "pt": "Construir"
+        },
+        {
+          "en": "Verify",
+          "es": "Verificar",
+          "pt": "Verificar"
+        }
+      ]
+    },
+    "decision-record": {
+      "category": "review",
+      "title": {
+        "en": "Architecture decision",
+        "es": "Decisión de arquitectura",
+        "pt": "Decisão de arquitetura"
+      },
+      "icon": "concept-lightbulb",
+      "accent": "purple",
+      "fields": [
+        [
+          {
+            "en": "Context",
+            "es": "Contexto",
+            "pt": "Contexto"
+          },
+          {
+            "en": "Decouple order processing",
+            "es": "Separar el procesamiento",
+            "pt": "Separar o processamento"
+          }
+        ],
+        [
+          {
+            "en": "Decision",
+            "es": "Decisión",
+            "pt": "Decisão"
+          },
+          {
+            "en": "Use asynchronous events",
+            "es": "Usar eventos asíncronos",
+            "pt": "Usar eventos assíncronos"
+          }
+        ],
+        [
+          {
+            "en": "Trade-off",
+            "es": "Consecuencia",
+            "pt": "Consequência"
+          },
+          {
+            "en": "Handle duplicates",
+            "es": "Controlar duplicados",
+            "pt": "Controlar duplicatas"
+          }
+        ]
+      ]
+    },
+    "risk-card": {
+      "category": "review",
+      "title": {
+        "en": "Risk assessment",
+        "es": "Evaluación de riesgo",
+        "pt": "Avaliação de risco"
+      },
+      "icon": "concept-shield-alert",
+      "accent": "rose",
+      "fields": [
+        [
+          {
+            "en": "Risk",
+            "es": "Riesgo",
+            "pt": "Risco"
+          },
+          {
+            "en": "Provider unavailable",
+            "es": "Proveedor no disponible",
+            "pt": "Fornecedor indisponível"
+          }
+        ],
+        [
+          {
+            "en": "Impact",
+            "es": "Impacto",
+            "pt": "Impacto"
+          },
+          {
+            "en": "Delayed order delivery",
+            "es": "Entrega de pedidos tardía",
+            "pt": "Entrega de pedidos tardia"
+          }
+        ],
+        [
+          {
+            "en": "Mitigation",
+            "es": "Mitigación",
+            "pt": "Mitigação"
+          },
+          {
+            "en": "Bounded retry + review",
+            "es": "Reintentos acotados",
+            "pt": "Tentativas limitadas"
+          }
+        ]
+      ]
+    },
+    "assumption-card": {
+      "category": "review",
+      "title": {
+        "en": "Assumption to validate",
+        "es": "Supuesto por validar",
+        "pt": "Premissa a validar"
+      },
+      "icon": "concept-circle-help",
+      "accent": "amber",
+      "fields": [
+        [
+          {
+            "en": "Assumption",
+            "es": "Supuesto",
+            "pt": "Premissa"
+          },
+          {
+            "en": "Peak load fits capacity",
+            "es": "El pico cabe en capacidad",
+            "pt": "O pico cabe na capacidade"
+          }
+        ],
+        [
+          {
+            "en": "Evidence",
+            "es": "Evidencia",
+            "pt": "Evidência"
+          },
+          {
+            "en": "Load test pending",
+            "es": "Prueba de carga pendiente",
+            "pt": "Teste de carga pendente"
+          }
+        ],
+        [
+          {
+            "en": "Review date",
+            "es": "Fecha de revisión",
+            "pt": "Data de revisão"
+          },
+          {
+            "en": "Set owner and date",
+            "es": "Indicar equipo y fecha",
+            "pt": "Informar equipe e data"
+          }
+        ]
+      ]
+    },
+    "review-checklist": {
+      "category": "review",
+      "title": {
+        "en": "Review checklist",
+        "es": "Lista de revisión",
+        "pt": "Lista de revisão"
+      },
+      "icon": "concept-list-checks",
+      "accent": "teal",
+      "checks": [
+        {
+          "en": "Interfaces documented",
+          "es": "Interfaces documentadas",
+          "pt": "Interfaces documentadas"
+        },
+        {
+          "en": "Failure paths reviewed",
+          "es": "Fallos revisados",
+          "pt": "Falhas revisadas"
+        },
+        {
+          "en": "Ownership assigned",
+          "es": "Responsables asignados",
+          "pt": "Responsáveis definidos"
+        }
+      ]
+    },
+    "metric-card": {
+      "category": "review",
+      "title": {
+        "en": "Measurement card",
+        "es": "Ficha de medición",
+        "pt": "Ficha de medição"
+      },
+      "icon": "concept-gauge",
+      "accent": "amber",
+      "fields": [
+        [
+          {
+            "en": "Metric",
+            "es": "Métrica",
+            "pt": "Métrica"
+          },
+          {
+            "en": "Request latency p95",
+            "es": "Latencia de petición p95",
+            "pt": "Latência de requisição p95"
+          }
+        ],
+        [
+          {
+            "en": "Value / unit",
+            "es": "Valor / unidad",
+            "pt": "Valor / unidade"
+          },
+          {
+            "en": "Pending / milliseconds",
+            "es": "Pendiente / milisegundos",
+            "pt": "Pendente / milissegundos"
+          }
+        ],
+        [
+          {
+            "en": "Window / source",
+            "es": "Ventana / fuente",
+            "pt": "Janela / fonte"
+          },
+          {
+            "en": "Specify period and query",
+            "es": "Indicar período y consulta",
+            "pt": "Informar período e consulta"
+          }
+        ]
+      ]
+    },
+    "diagram-header": {
+      "category": "presentation",
+      "title": {
+        "en": "Diagram context",
+        "es": "Contexto del diagrama",
+        "pt": "Contexto do diagrama"
+      },
+      "icon": "concept-presentation",
+      "accent": "purple",
+      "layout": "header"
+    },
+    "technology-strip": {
+      "category": "presentation",
+      "title": {
+        "en": "Technology stack",
+        "es": "Tecnologías utilizadas",
+        "pt": "Tecnologias utilizadas"
+      },
+      "icon": "concept-component",
+      "accent": "blue",
+      "layout": "strip",
+      "technologies": [
+        "brand-dotnetcore",
+        "brand-postgresql",
+        "brand-docker"
+      ]
+    }
+  },
+  "scenarios": {
+    "service-and-event": {
+      "titles": {
+        "en": "Service and event contracts",
+        "es": "Contratos de servicio y evento",
+        "pt": "Contratos de serviço e evento"
+      },
+      "blocks": [
+        "service-contract",
+        "event-contract"
+      ]
+    },
+    "data-and-technology": {
+      "titles": {
+        "en": "Data product and technology",
+        "es": "Producto de datos y tecnología",
+        "pt": "Produto de dados e tecnologia"
+      },
+      "blocks": [
+        "data-product",
+        "technology-profile"
+      ]
+    },
+    "agent-and-dependency": {
+      "titles": {
+        "en": "Agent scope and dependency",
+        "es": "Alcance del agente y dependencia",
+        "pt": "Escopo do agente e dependência"
+      },
+      "blocks": [
+        "agent-profile",
+        "dependency-profile"
+      ]
+    },
+    "platform-composition": {
+      "titles": {
+        "en": "Composing a platform",
+        "es": "Composición de una plataforma",
+        "pt": "Composição de uma plataforma"
+      },
+      "blocks": [
+        "platform-workspace"
+      ]
+    },
+    "environment-comparison": {
+      "titles": {
+        "en": "Comparing environments",
+        "es": "Comparación de entornos",
+        "pt": "Comparação de ambientes"
+      },
+      "blocks": [
+        "environment-pair"
+      ]
+    },
+    "delivery-review": {
+      "titles": {
+        "en": "Delivery and review",
+        "es": "Entrega y revisión",
+        "pt": "Entrega e revisão"
+      },
+      "blocks": [
+        "delivery-board",
+        "review-checklist"
+      ]
+    },
+    "decision-and-risk": {
+      "titles": {
+        "en": "Decision, risk and assumption",
+        "es": "Decisión, riesgo y supuesto",
+        "pt": "Decisão, risco e premissa"
+      },
+      "blocks": [
+        "decision-record",
+        "risk-card",
+        "assumption-card"
+      ]
+    },
+    "presentation-and-measurement": {
+      "titles": {
+        "en": "Context, stack and measurement",
+        "es": "Contexto, tecnologías y medición",
+        "pt": "Contexto, tecnologias e medição"
+      },
+      "blocks": [
+        "diagram-header",
+        "technology-strip",
+        "metric-card"
+      ]
+    }
+  }
+}

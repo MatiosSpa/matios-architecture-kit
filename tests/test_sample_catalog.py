@@ -19,13 +19,13 @@ from sample_catalog import LANGUAGES, sample_paths
 
 
 class SampleCatalogTests(unittest.TestCase):
-    def test_all_ten_groups_are_real_folders_and_match_module_manifests(self):
+    def test_all_groups_are_real_folders_and_match_module_manifests(self):
         expected = set(sample_paths())
         for language in LANGUAGES:
             base = ROOT / "samples" / language
-            self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons"},
+            self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons", "blocks"},
                              {p.name for p in base.iterdir() if p.is_dir()})
-            self.assertEqual(324, len(list(base.rglob("architecture.drawio"))))
+            self.assertEqual(340, len(list(base.rglob("architecture.drawio"))))
             for group in ("base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability"):
                 self.assertFalse((base / group).is_symlink())
                 self.assertTrue((base / group / "README.md").is_file())
@@ -45,7 +45,10 @@ class SampleCatalogTests(unittest.TestCase):
         self.assertEqual(42, len(icon_manifest["examples"]))
         for item in icon_manifest["examples"]:
             expected.add(ROOT / item["path"])
-        self.assertEqual(972, len(expected))
+        block_manifest = json.loads((ROOT / "src/Matios.Architecture.Kit.Blocks/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(48, len(block_manifest["examples"]))
+        expected.update(ROOT / item["path"] for item in block_manifest["examples"])
+        self.assertEqual(1020, len(expected))
         self.assertEqual(expected, set((ROOT / "samples").rglob("architecture.drawio")))
 
     def test_standalone_archives_contain_all_gallery_and_documentation_links(self):

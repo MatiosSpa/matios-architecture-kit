@@ -96,3 +96,13 @@ scopes and inline signal glyphs distinguish instrumentation, pipelines, objectiv
 and response. Examples preserve population, missing-data and action-authority
 contracts. See [coverage](modules/observability-coverage.md) and
 [validation](modules/observability-validation.md).
+
+## Reusable Blocks
+
+Blocks combines native grouped fields and editorial review structures with
+embedded vector glyphs. Separate labels and values remain editable. Profiles use
+Signature accent rails, inset headers, divider rules and an offset shadow surface.
+Workspace lanes are native non-collapsible drop containers with real child
+parentage, not decorative rectangles. Containers preserve child sizes; resizing
+requires deliberate lane layout. No visual checklist or metric runs application
+logic. See [Blocks coverage](modules/blocks-coverage.md).

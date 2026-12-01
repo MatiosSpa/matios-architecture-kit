@@ -259,6 +259,21 @@ EN/ES/PT. Los símbolos son SVG integrados; marcos, etiquetas y conectores son e
 [![Formatos de archivo MATIOS Icons](samples/es/icons/file-formats/dark/architecture.svg)](samples/es/icons/file-formats/dark/architecture.svg)
 
 
+## MATIOS Blocks — composiciones reutilizables
+
+**16 bloques nativos · 32 entradas claras/oscuras · 48 ejemplos EN/ES/PT.**
+Fichas de tecnología, servicios, datos y eventos; límites de agentes, dependencias,
+espacios de composición, decisiones, riesgos, supuestos, listas de revisión,
+mediciones, encabezados y franjas de tecnologías. Edita cada campo y agrupa
+componentes existentes dentro de las zonas nativas.
+
+[Galería e inventario](src/Matios.Architecture.Kit.Blocks/gallery.html) ·
+[Instalación y edición](src/Matios.Architecture.Kit.Blocks/README.md) ·
+[Paquete independiente](dist/MATIOS_Blocks_preview.zip) ·
+[Fuentes y avisos de marcas](src/Matios.Architecture.Kit.Blocks/THIRD_PARTY_NOTICES.md)
+
+[![Composición de plataforma MATIOS Blocks](samples/es/blocks/platform-composition/dark/architecture.svg)](samples/es/blocks/platform-composition/dark/architecture.svg)
+
 ## Documentación
 
 - [Design standard](docs/design.md) · [Installation](docs/installation.md)

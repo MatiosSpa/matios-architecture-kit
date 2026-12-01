@@ -1,0 +1,20 @@
+# MATIOS Blocks · EN
+
+[Gallery](../../../src/Matios.Architecture.Kit.Blocks/gallery.html) · [Guide](../../../src/Matios.Architecture.Kit.Blocks/README.md)
+
+- [Service and event contracts · light](service-and-event/light/architecture.drawio) · [SVG](service-and-event/light/architecture.svg) · [PNG](service-and-event/light/architecture.png)
+- [Service and event contracts · dark](service-and-event/dark/architecture.drawio) · [SVG](service-and-event/dark/architecture.svg) · [PNG](service-and-event/dark/architecture.png)
+- [Data product and technology · light](data-and-technology/light/architecture.drawio) · [SVG](data-and-technology/light/architecture.svg) · [PNG](data-and-technology/light/architecture.png)
+- [Data product and technology · dark](data-and-technology/dark/architecture.drawio) · [SVG](data-and-technology/dark/architecture.svg) · [PNG](data-and-technology/dark/architecture.png)
+- [Agent scope and dependency · light](agent-and-dependency/light/architecture.drawio) · [SVG](agent-and-dependency/light/architecture.svg) · [PNG](agent-and-dependency/light/architecture.png)
+- [Agent scope and dependency · dark](agent-and-dependency/dark/architecture.drawio) · [SVG](agent-and-dependency/dark/architecture.svg) · [PNG](agent-and-dependency/dark/architecture.png)
+- [Composing a platform · light](platform-composition/light/architecture.drawio) · [SVG](platform-composition/light/architecture.svg) · [PNG](platform-composition/light/architecture.png)
+- [Composing a platform · dark](platform-composition/dark/architecture.drawio) · [SVG](platform-composition/dark/architecture.svg) · [PNG](platform-composition/dark/architecture.png)
+- [Comparing environments · light](environment-comparison/light/architecture.drawio) · [SVG](environment-comparison/light/architecture.svg) · [PNG](environment-comparison/light/architecture.png)
+- [Comparing environments · dark](environment-comparison/dark/architecture.drawio) · [SVG](environment-comparison/dark/architecture.svg) · [PNG](environment-comparison/dark/architecture.png)
+- [Delivery and review · light](delivery-review/light/architecture.drawio) · [SVG](delivery-review/light/architecture.svg) · [PNG](delivery-review/light/architecture.png)
+- [Delivery and review · dark](delivery-review/dark/architecture.drawio) · [SVG](delivery-review/dark/architecture.svg) · [PNG](delivery-review/dark/architecture.png)
+- [Decision, risk and assumption · light](decision-and-risk/light/architecture.drawio) · [SVG](decision-and-risk/light/architecture.svg) · [PNG](decision-and-risk/light/architecture.png)
+- [Decision, risk and assumption · dark](decision-and-risk/dark/architecture.drawio) · [SVG](decision-and-risk/dark/architecture.svg) · [PNG](decision-and-risk/dark/architecture.png)
+- [Context, stack and measurement · light](presentation-and-measurement/light/architecture.drawio) · [SVG](presentation-and-measurement/light/architecture.svg) · [PNG](presentation-and-measurement/light/architecture.png)
+- [Context, stack and measurement · dark](presentation-and-measurement/dark/architecture.drawio) · [SVG](presentation-and-measurement/dark/architecture.svg) · [PNG](presentation-and-measurement/dark/architecture.png)

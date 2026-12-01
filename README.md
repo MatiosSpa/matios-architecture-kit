@@ -41,14 +41,14 @@ operations, editor versions and the remaining acceptance checks.
 ## Quick Start
 
 **Want every module?** Use [the all-modules JSON](MATIOS_All_Modules_Configuration.json)
-in Extras → Configuration, apply and restart: twelve MATIOS panels and 3,715
-entries. See the [combined installation steps](docs/installation.md#load-all-twelve-matios-palettes).
+in Extras → Configuration, apply and restart: thirteen MATIOS panels and 3,747
+entries. See the [combined installation steps](docs/installation.md#load-all-thirteen-matios-palettes).
 Existing profiles may retain their previous palette selection; select the
 additional modules in More Shapes or update the Preferences library list as
 described in that guide.
 The owner confirmed all eleven MATIOS panels loading together on 2026-11-30
 after updating that saved selection and restarting.
-Icons is the new twelfth panel; its interactive acceptance is still pending.
+Icons and Blocks add panels twelve and thirteen; their interactive acceptance is still pending.
 The base installation below continues to load only Core and C4.
 
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
@@ -270,6 +270,21 @@ EN/ES/PT. SVG artwork is embedded; frames, labels and connectors are editable.
 **Third-party logos and trademarks:** All rights to the included logos, trade names and trademarks belong to their respective owners. MATIOS does not claim ownership of them. They are included solely to identify the represented technologies, without implying affiliation, sponsorship or endorsement by their owners. The MATIOS license does not grant rights to these trademarks.
 
 [![MATIOS Icons file formats](samples/en/icons/file-formats/dark/architecture.svg)](samples/en/icons/file-formats/dark/architecture.svg)
+
+## MATIOS Blocks — reusable compositions
+
+**16 native blocks · 32 light/dark entries · 48 examples in EN/ES/PT.**
+Structured technology/service/data/event profiles, agent boundaries, dependency
+cards, native workspaces, decisions, risks, assumptions, checklists, measurements,
+diagram headers and technology strips. Edit each field or compose existing
+components inside workspace lanes.
+
+[Gallery and inventory](src/Matios.Architecture.Kit.Blocks/gallery.html) ·
+[Installation and editing](src/Matios.Architecture.Kit.Blocks/README.md) ·
+[Standalone package](dist/MATIOS_Blocks_preview.zip) ·
+[Source and trademark notices](src/Matios.Architecture.Kit.Blocks/THIRD_PARTY_NOTICES.md)
+
+[![MATIOS Blocks platform composition](samples/en/blocks/platform-composition/dark/architecture.svg)](samples/en/blocks/platform-composition/dark/architecture.svg)
 
 ## Documentation
 

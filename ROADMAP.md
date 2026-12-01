@@ -94,3 +94,9 @@ and integration into a future full-kit installer require a separate release gate
 - [x] Curate and deliver 533 independent icons, 14 categories, themes, localized examples, gallery and source notices.
 - [ ] Complete Icons installation/editing acceptance on Desktop and web.
 - [ ] Review whether to expand the separate eleven-library JGraph proposal to include Icons; no submission authorized.
+
+## Reusable composition blocks
+
+- [x] Deliver 16 Blocks with editable fields, native workspaces, themes, 48 localized examples and documentation.
+- [ ] Complete Blocks installation, group editing, child containment and save/reopen acceptance on Desktop and web.
+- [ ] Review publication scope separately; the existing JGraph proposal still describes the original eleven libraries.

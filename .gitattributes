@@ -57,3 +57,12 @@ samples/*/icons/** text=auto eol=lf
 scripts/icons_gallery.html text eol=lf
 docs/modules/icons-coverage.md text eol=lf
 docs/modules/icons-validation.md text eol=lf
+
+# Reusable composition blocks and byte-exact upstream artwork.
+src/Matios.Architecture.Kit.Blocks/** text=auto eol=lf
+src/Matios.Architecture.Kit.Blocks/sources/** -text !eol whitespace=cr-at-eol,-blank-at-eof
+src/Matios.Architecture.Kit.Blocks/licenses/** -text !eol whitespace=cr-at-eol,-blank-at-eof
+samples/*/blocks/** text=auto eol=lf
+scripts/blocks_gallery.html text eol=lf
+docs/modules/blocks-coverage.md text eol=lf
+docs/modules/blocks-validation.md text eol=lf

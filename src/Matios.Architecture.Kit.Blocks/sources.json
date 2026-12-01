@@ -1,0 +1,418 @@
+{
+  "providers": {
+    "devicon": "2.18.0",
+    "lucide-static": "1.84.0"
+  },
+  "icons": [
+    {
+      "id": "brand-dotnetcore",
+      "kind": "brand",
+      "category": "frameworks",
+      "labels": {
+        "en": ".NET Core",
+        "es": ".NET Core",
+        "pt": ".NET Core"
+      },
+      "keywords": [
+        "dotnetcore",
+        ".netcore",
+        "framework"
+      ],
+      "provider": "devicon",
+      "version": "2.18.0",
+      "source": "sources/devicon/dotnetcore.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dotnetcore/dotnetcore-original.svg",
+      "sourceSha256": "b1b71d747aaf277a00efeab3f5f5844578fc4a42bb605f60c3b0510256009ca4",
+      "license": "MIT; third-party marks remain with their owners",
+      "variant": "original",
+      "contrastPlate": "#F8FAFC"
+    },
+    {
+      "id": "brand-postgresql",
+      "kind": "brand",
+      "category": "data",
+      "labels": {
+        "en": "PostgreSQL",
+        "es": "PostgreSQL",
+        "pt": "PostgreSQL"
+      },
+      "keywords": [
+        "postgresql",
+        "database"
+      ],
+      "provider": "devicon",
+      "version": "2.18.0",
+      "source": "sources/devicon/postgresql.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/postgresql/postgresql-original.svg",
+      "sourceSha256": "f220a436258ed014c512ba4f9c0de6b9e5c2c4b55331a0a29f8c7a1a12c36443",
+      "license": "MIT; third-party marks remain with their owners",
+      "variant": "original",
+      "contrastPlate": "#F8FAFC"
+    },
+    {
+      "id": "brand-docker",
+      "kind": "brand",
+      "category": "devops",
+      "labels": {
+        "en": "Docker",
+        "es": "Docker",
+        "pt": "Docker"
+      },
+      "keywords": [
+        "docker",
+        "platform",
+        "deploy"
+      ],
+      "provider": "devicon",
+      "version": "2.18.0",
+      "source": "sources/devicon/docker.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg",
+      "sourceSha256": "3fd830ea69431ed7a0b8d068cd5b34ad3f00a1a78195d50f13ff56713f2462e1",
+      "license": "MIT; third-party marks remain with their owners",
+      "variant": "original",
+      "contrastPlate": "#F8FAFC"
+    },
+    {
+      "id": "concept-server-cog",
+      "kind": "concept",
+      "category": "infrastructure",
+      "labels": {
+        "en": "Managed server",
+        "es": "Servidor administrado",
+        "pt": "Servidor gerenciado"
+      },
+      "keywords": [
+        "server-cog"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/server-cog.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/server-cog.svg",
+      "sourceSha256": "a39d60ac346a1bcf29df7411d2d01a64721fb4d8691760b141ddffdc95b2fa44",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-layers",
+      "kind": "concept",
+      "category": "cloud",
+      "labels": {
+        "en": "Platform layers",
+        "es": "Capas de plataforma",
+        "pt": "Camadas de plataforma"
+      },
+      "keywords": [
+        "layers"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/layers.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/layers.svg",
+      "sourceSha256": "5a73399239fa3116bc8858e0ef586e727a102c612318c9daabcda5418ad07d57",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-table-properties",
+      "kind": "concept",
+      "category": "data",
+      "labels": {
+        "en": "Schema",
+        "es": "Esquema",
+        "pt": "Esquema"
+      },
+      "keywords": [
+        "table-properties"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/table-properties.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/table-properties.svg",
+      "sourceSha256": "533abfded98f4d66151860e2906a0a4faee1dbac0d4be9f77407359df8c6ab31",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-shield-alert",
+      "kind": "concept",
+      "category": "security",
+      "labels": {
+        "en": "Security alert",
+        "es": "Alerta de seguridad",
+        "pt": "Alerta de segurança"
+      },
+      "keywords": [
+        "shield-alert"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/shield-alert.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/shield-alert.svg",
+      "sourceSha256": "09d9ab8a7e80066000f2eed089975b9068e3074b40436b47b262ee0b2ac381d6",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-file-check",
+      "kind": "concept",
+      "category": "security",
+      "labels": {
+        "en": "Verified document",
+        "es": "Documento verificado",
+        "pt": "Documento verificado"
+      },
+      "keywords": [
+        "file-check"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/file-check.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/file-check.svg",
+      "sourceSha256": "52a275405c1a1fa2c8427e8c9c031a24308ae256ea1502269abc5ff2333e0dec",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-plug",
+      "kind": "concept",
+      "category": "integration",
+      "labels": {
+        "en": "Integration port",
+        "es": "Puerto de integración",
+        "pt": "Porta de integração"
+      },
+      "keywords": [
+        "plug"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/plug.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/plug.svg",
+      "sourceSha256": "1e73233d011083262729acc04d2d86a48f74ef7fa4d8da03e34fdfecb8b7f826",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-webhook",
+      "kind": "concept",
+      "category": "integration",
+      "labels": {
+        "en": "Webhook",
+        "es": "Webhook",
+        "pt": "Webhook"
+      },
+      "keywords": [
+        "webhook"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/webhook.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/webhook.svg",
+      "sourceSha256": "195a9d17cc0f3fb1d2b67e5dcfaae267955c8a4817fff4b8198aa371bccf3a78",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-workflow",
+      "kind": "concept",
+      "category": "integration",
+      "labels": {
+        "en": "Workflow",
+        "es": "Flujo de trabajo",
+        "pt": "Fluxo de trabalho"
+      },
+      "keywords": [
+        "workflow"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/workflow.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/workflow.svg",
+      "sourceSha256": "52b0d18400fd6a9fa2a8c80c17d425b418324587788f56a44c53de4e96c82938",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-git-branch",
+      "kind": "concept",
+      "category": "devops",
+      "labels": {
+        "en": "Branch",
+        "es": "Rama",
+        "pt": "Ramificação"
+      },
+      "keywords": [
+        "git-branch"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/git-branch.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/git-branch.svg",
+      "sourceSha256": "585ad50d51c8590fac911b27db731f83e47645a332eb5dabd39bbfd881c1530e",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-hammer",
+      "kind": "concept",
+      "category": "devops",
+      "labels": {
+        "en": "Build",
+        "es": "Compilación",
+        "pt": "Compilação"
+      },
+      "keywords": [
+        "hammer"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/hammer.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/hammer.svg",
+      "sourceSha256": "00506626592107b150bc901a4b848209a8fcfbe0e82254a80ef625f0d247b5a0",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-list-checks",
+      "kind": "concept",
+      "category": "testing",
+      "labels": {
+        "en": "Test checklist",
+        "es": "Lista de pruebas",
+        "pt": "Lista de testes"
+      },
+      "keywords": [
+        "list-checks"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/list-checks.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/list-checks.svg",
+      "sourceSha256": "a558950964ddfd92488d45fd65cf135d9b10da3a60b990897190ff6383c752eb",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-gauge",
+      "kind": "concept",
+      "category": "testing",
+      "labels": {
+        "en": "Performance",
+        "es": "Rendimiento",
+        "pt": "Desempenho"
+      },
+      "keywords": [
+        "gauge"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/gauge.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/gauge.svg",
+      "sourceSha256": "82ba5292b1bd8808c92894a55505df18d080b0447894ee6f22177f4de235b7f0",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-bot",
+      "kind": "concept",
+      "category": "ai",
+      "labels": {
+        "en": "Agent",
+        "es": "Agente",
+        "pt": "Agente"
+      },
+      "keywords": [
+        "bot"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/bot.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/bot.svg",
+      "sourceSha256": "903b7531ee0b00c5d7d436dc99ca467eb4e500ae4a3477bdc57c4dc1fb1619aa",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-component",
+      "kind": "concept",
+      "category": "ai",
+      "labels": {
+        "en": "Embedding",
+        "es": "Representación vectorial",
+        "pt": "Representação vetorial"
+      },
+      "keywords": [
+        "component"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/component.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/component.svg",
+      "sourceSha256": "a9914efdf7ba8e20018b70ac772bd01c6ec449dc75a69c25694c7a68e33b235e",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-clipboard-list",
+      "kind": "concept",
+      "category": "work",
+      "labels": {
+        "en": "Task list",
+        "es": "Lista de tareas",
+        "pt": "Lista de tarefas"
+      },
+      "keywords": [
+        "clipboard-list"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/clipboard-list.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/clipboard-list.svg",
+      "sourceSha256": "6b3d0de9551bcedaee91dddb32347f73126a838ddeaa85d493b70d2e964b229f",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-circle-help",
+      "kind": "concept",
+      "category": "work",
+      "labels": {
+        "en": "Question",
+        "es": "Pregunta",
+        "pt": "Pergunta"
+      },
+      "keywords": [
+        "circle-help"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/circle-help.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/circle-help.svg",
+      "sourceSha256": "bf4fdbeebd306a6ff060df2735c7905f156999ffa6dce42df09fba4db356d37c",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-lightbulb",
+      "kind": "concept",
+      "category": "work",
+      "labels": {
+        "en": "Idea",
+        "es": "Idea",
+        "pt": "Ideia"
+      },
+      "keywords": [
+        "lightbulb"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/lightbulb.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/lightbulb.svg",
+      "sourceSha256": "dcbb97384924b7b8eebb9ec0b556c7b1ade2cf3e69183065ecf64d140c6da4a8",
+      "license": "ISC and retained Feather MIT notice"
+    },
+    {
+      "id": "concept-presentation",
+      "kind": "concept",
+      "category": "work",
+      "labels": {
+        "en": "Presentation",
+        "es": "Presentación",
+        "pt": "Apresentação"
+      },
+      "keywords": [
+        "presentation"
+      ],
+      "provider": "lucide-static",
+      "version": "1.84.0",
+      "source": "sources/lucide/presentation.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.84.0/icons/presentation.svg",
+      "sourceSha256": "6ff0021b39657589e0eccdb2d6777c910f3334021eeccec5ac02f737df837970",
+      "license": "ISC and retained Feather MIT notice"
+    }
+  ]
+}

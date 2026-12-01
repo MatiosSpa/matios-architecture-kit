@@ -1,11 +1,11 @@
-"""Combine the base and optional configurations into twelve independent palettes."""
+"""Combine the base and optional configurations into thirteen independent palettes."""
 import argparse
 import copy
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ("UML2", "BPMN", "Security", "Cloud", "AI", "Data", "DevOps", "Integration", "Observability", "Icons")
+MODULES = ("UML2", "BPMN", "Security", "Cloud", "AI", "Data", "DevOps", "Integration", "Observability", "Icons", "Blocks")
 OUTPUT = ROOT / "MATIOS_All_Modules_Configuration.json"
 
 
@@ -37,4 +37,4 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args()
     args.output.write_text(render(), encoding="utf-8", newline="\n")
-    print(f"Generated twelve MATIOS palettes: {args.output}")
+    print(f"Generated thirteen MATIOS palettes: {args.output}")

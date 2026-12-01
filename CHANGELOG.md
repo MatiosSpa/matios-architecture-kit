@@ -1,5 +1,12 @@
 # Changelog
 
+## Blocks preview — 2026-11-30
+
+- Add 16 reusable native compositions, 32 light/dark entries and an optional thirteenth palette.
+- Include editable profiles, native workspace lanes, decisions/review blocks and presentation elements.
+- Add 48 localized examples, official SVG/PNG exports, offline gallery, source notices and a reproducible package.
+- Preserve prior palettes and the original installer; interactive Blocks acceptance remains separate.
+
 ## Icons preview — 2026-11-30
 
 - Clarify third-party logo and trademark ownership in English, Spanish and Portuguese across READMEs, the gallery and packaged notices.
