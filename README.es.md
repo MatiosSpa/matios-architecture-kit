@@ -254,6 +254,8 @@ EN/ES/PT. Los símbolos son SVG integrados; marcos, etiquetas y conectores son e
 [Paquete independiente](dist/MATIOS_Icons_preview.zip) ·
 [Fuentes y licencias](src/Matios.Architecture.Kit.Icons/THIRD_PARTY_NOTICES.md)
 
+**Logotipos y marcas de terceros:** Todos los derechos sobre los logotipos, nombres comerciales y marcas incluidos pertenecen a sus respectivos titulares. MATIOS no reclama su propiedad. Se incluyen únicamente para identificar las tecnologías representadas, sin implicar afiliación, patrocinio ni aprobación de sus titulares. La licencia de MATIOS no concede derechos sobre estas marcas.
+
 [![Formatos de archivo MATIOS Icons](samples/es/icons/file-formats/dark/architecture.svg)](samples/es/icons/file-formats/dark/architecture.svg)
 
 

@@ -2,6 +2,7 @@
 
 ## Icons preview — 2026-11-30
 
+- Clarify third-party logo and trademark ownership in English, Spanish and Portuguese across READMEs, the gallery and packaged notices.
 - Add 533 distinct independent vector icons in 14 categories, with 2,132 light/dark and glyph/frame entries.
 - Include 287 technology marks, 141 concepts and 105 file formats with pinned provenance and source notices.
 - Add offline searchable EN/ES/PT gallery, 42 native examples with official SVG/PNG exports, category XMLs and standalone package.

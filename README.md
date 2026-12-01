@@ -267,6 +267,8 @@ EN/ES/PT. SVG artwork is embedded; frames, labels and connectors are editable.
 [Download the standalone package](dist/MATIOS_Icons_preview.zip) ·
 [Sources and licenses](src/Matios.Architecture.Kit.Icons/THIRD_PARTY_NOTICES.md)
 
+**Third-party logos and trademarks:** All rights to the included logos, trade names and trademarks belong to their respective owners. MATIOS does not claim ownership of them. They are included solely to identify the represented technologies, without implying affiliation, sponsorship or endorsement by their owners. The MATIOS license does not grant rights to these trademarks.
+
 [![MATIOS Icons file formats](samples/en/icons/file-formats/dark/architecture.svg)](samples/en/icons/file-formats/dark/architecture.svg)
 
 ## Documentation

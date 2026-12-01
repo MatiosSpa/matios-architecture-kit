@@ -9,6 +9,12 @@
 [Coverage](../../docs/modules/icons-coverage.md) ·
 [Validation](../../docs/modules/icons-validation.md)
 
+## Third-party logos and trademarks
+
+All rights to the included logos, trade names and trademarks belong to their respective owners. MATIOS does not claim ownership of them. They are included solely to identify the represented technologies, without implying affiliation, sponsorship or endorsement by their owners. The MATIOS license does not grant rights to these trademarks.
+
+[English · Español · Português](THIRD_PARTY_NOTICES.md#trademark-notices--enespt)
+
 ## Install
 
 1. Open `MATIOS_Icons.xml` with **File → Open Library from → Device** for the

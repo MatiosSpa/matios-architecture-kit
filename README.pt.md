@@ -254,6 +254,8 @@ exemplos EN/ES/PT. Os símbolos são SVG incorporados; molduras, rótulos e cone
 [Pacote independente](dist/MATIOS_Icons_preview.zip) ·
 [Fontes e licenças](src/Matios.Architecture.Kit.Icons/THIRD_PARTY_NOTICES.md)
 
+**Logotipos e marcas de terceiros:** Todos os direitos sobre os logotipos, nomes comerciais e marcas incluídos pertencem aos seus respectivos titulares. A MATIOS não reivindica sua propriedade. Eles são incluídos exclusivamente para identificar as tecnologias representadas, sem implicar afiliação, patrocínio ou aprovação de seus titulares. A licença da MATIOS não concede direitos sobre essas marcas.
+
 [![Formatos de arquivo MATIOS Icons](samples/pt/icons/file-formats/dark/architecture.svg)](samples/pt/icons/file-formats/dark/architecture.svg)
 
 
