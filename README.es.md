@@ -3,7 +3,8 @@
 <p align="center">Kit profesional y editable de diseño arquitectónico para diagrams.net.<br>Vectores nativos · Modelo C4 · Conectores flexibles · Multilenguaje</p>
 <p align="center">
 <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="1.0.0"/>
-<img src="https://img.shields.io/badge/base_components-185-7951C6" alt="185 base components"/>
+<img src="https://img.shields.io/badge/modules-14-7951C6" alt="14 modules"/>
+<img src="https://img.shields.io/badge/library_entries-3819-008C77" alt="3819 library entries including variants"/>
 <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT-008C77" alt="EN ES PT"/>
 <img src="https://img.shields.io/badge/diagrams.net-native-F08705" alt="Native Draw.io"/><br>
 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a>
@@ -21,17 +22,33 @@ Una identidad visual para la arquitectura de software. Utiliza formas y conector
 |---|---|
 | Edición nativa | Grupos, formas y conectores; geometría y etiquetas editables |
 | Portable | Bibliotecas XML offline y configuración JSON autocontenida |
-| Independiente | Formas neutrales y paneles Core y C4 |
+| Modular | 14 paneles independientes; los módulos opcionales se pueden instalar por separado |
 | Multilenguaje | Etiquetas en inglés, español y portugués |
 | Reutilizable | Ejemplos editables y recursos SVG/PNG independientes |
 
 ## Colecciones
 
-| Module | # | |
+14 módulos · 3.819 entradas de biblioteca. Las cantidades incluyen las variantes de tema y presentación disponibles; no equivalen a conceptos únicos. Core y C4 forman la base de 185 entradas.
+
+| Módulo | Entradas | Contenido |
 |---|---:|---|
-| [MATIOS Core](MATIOS_Core.xml) | 111 | Infraestructura, servicios, usuarios, datos, seguridad, control de flujo, límites y conectores. |
-| [MATIOS C4](MATIOS_C4.xml) | 74 | Vistas C1–C4, paisaje, diagramas dinámicos y de despliegue, límites, relaciones y leyendas. |
-| Total | 185 | |
+| [MATIOS Core](MATIOS_Core.xml) | 111 | Infraestructura, servicios, usuarios, datos, límites y conectores. |
+| [MATIOS C4](MATIOS_C4.xml) | 74 | Contexto, contenedores, componentes, código, vistas dinámicas y despliegue. |
+| [MATIOS UML2](src/Matios.Architecture.Kit.UML2/MATIOS_UML2.xml) | 136 | Diagramas UML estructurales y de comportamiento. |
+| [MATIOS BPMN](src/Matios.Architecture.Kit.BPMN/MATIOS_BPMN.xml) | 222 | Procesos, colaboración, coreografía y conversación. |
+| [MATIOS Security](src/Matios.Architecture.Kit.Security/MATIOS_Security.xml) | 130 | Amenazas, identidad, Zero Trust y operaciones de seguridad. |
+| [MATIOS Cloud](src/Matios.Architecture.Kit.Cloud/MATIOS_Cloud.xml) | 126 | Fundamentos de nube, cómputo, datos y resiliencia híbrida. |
+| [MATIOS AI](src/Matios.Architecture.Kit.AI/MATIOS_AI.xml) | 142 | Inferencia, recuperación, agentes, herramientas y aseguramiento. |
+| [MATIOS Data](src/Matios.Architecture.Kit.Data/MATIOS_Data.xml) | 154 | Modelado, movimiento, plataformas y gobierno de datos. |
+| [MATIOS DevOps](src/Matios.Architecture.Kit.DevOps/MATIOS_DevOps.xml) | 148 | Control de código, compilación, entrega y operaciones. |
+| [MATIOS Integration](src/Matios.Architecture.Kit.Integration/MATIOS_Integration.xml) | 178 | Conectividad, enrutamiento, mensajería y confiabilidad. |
+| [MATIOS Observability](src/Matios.Architecture.Kit.Observability/MATIOS_Observability.xml) | 162 | Instrumentación, pipelines, objetivos y respuesta a incidentes. |
+| [MATIOS Icons](src/Matios.Architecture.Kit.Icons/MATIOS_Icons.xml) | 2132 | 533 marcas tecnológicas, conceptos y formatos distintos, en cuatro variantes. |
+| [MATIOS Blocks](src/Matios.Architecture.Kit.Blocks/MATIOS_Blocks.xml) | 32 | Fichas reutilizables, espacios de composición y estructuras de revisión. |
+| [MATIOS Network](src/Matios.Architecture.Kit.Network/MATIOS_Network.xml) | 72 | Símbolos de topología, puertos numerados, equipos físicos, racks y enlaces editables. |
+| **Total · 14 módulos** | **3819** | |
+
+[Instalar todos los módulos](MATIOS_All_Modules_Configuration.json) · [Guía de instalación](docs/installation.md#load-all-fourteen-matios-palettes)
 
 ---
 
@@ -43,7 +60,7 @@ o actualiza `libraries` en Preferencias: [pasos de instalación](docs/installati
 La confirmación previa cubre los once paneles originales; Icons, Blocks y Network
 mantienen su aceptación interactiva pendiente. La instalación base siguiente carga Core y C4.
 
-1. Descarga el [ZIP completo](dist/MATIOS_Architecture_Kit_v1.0.zip) y descomprímelo.
+1. Descarga el [ZIP base Core/C4](dist/MATIOS_Architecture_Kit_v1.0.zip) y descomprímelo.
 2. Respalda tu configuración de Draw.io y cierra las bibliotecas MATIOS anteriores.
 3. Abre el `MATIOS_DrawIO_Configuration.json` de la raíz y copia su contenido.
 4. En Draw.io entra en **Extras → Configuración → JSON**. Conserva ajustes ajenos a MATIOS si es necesario, aplica y reinicia.
