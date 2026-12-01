@@ -1,12 +1,12 @@
 # MATIOS proposal for drawio-libs
 
-**Local review draft — not submitted.** No fork, issue, pull request, push or release is created by preparing this packet. Public links describe the intended published locations; they are not evidence that this local revision is online.
+**Community submission packet.** The owner authorized public sharing on 2026-11-30. The fourteen XML libraries are publicly accessible. Maintainer acceptance is separate from submission.
 
 Open [the visual review](index.html) for a readable overview, actual sample exports and the proposed PR text. All proposal copy is in English for the upstream maintainers.
 
 ## Proposed contribution
 
-Add one entry to the upstream **Vector Libraries** section. Host the eleven libraries in the MATIOS repository, following the upstream README's existing external-library link pattern. Keep images in the PR description and MATIOS documentation so the catalog change stays small. Maintainers decide whether to accept this format.
+Add one entry to the upstream **Vector Libraries** section. Host the fourteen libraries in the MATIOS repository, following the upstream README's existing external-library link pattern. Keep images in the PR description and MATIOS documentation so the catalog change stays small. Maintainers decide whether to accept this format.
 
 - [PR title](pr-title.txt)
 - [PR body](pull-request.md)
@@ -19,7 +19,7 @@ Add one entry to the upstream **Vector Libraries** section. Host the eleven libr
 
 These web links use public raw XML URLs and `clibs`, not the all-modules JSON. They request custom libraries in the sidebar; they do not install the MATIOS category through Extras or replace Preferences. Native labels carry translations; diagram-language configuration is separate.
 
-| Module | Entries | Review offline | After publication |
+| Module | Entries | Review offline | Public launch |
 | --- | ---: | --- | --- |
 | Core | 111 | [Local XML](../../../MATIOS_Core.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml) |
 | C4 | 74 | [Local XML](../../../MATIOS_C4.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml) |
@@ -32,10 +32,13 @@ These web links use public raw XML URLs and `clibs`, not the all-modules JSON. T
 | DevOps | 148 | [Local XML](../../../src/Matios.Architecture.Kit.DevOps/MATIOS_DevOps.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml) |
 | Integration | 178 | [Local XML](../../../src/Matios.Architecture.Kit.Integration/MATIOS_Integration.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml) |
 | Observability | 162 | [Local XML](../../../src/Matios.Architecture.Kit.Observability/MATIOS_Observability.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml) |
+| Icons | 2132 | [Local XML](../../../src/Matios.Architecture.Kit.Icons/MATIOS_Icons.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Icons%2FMATIOS_Icons.xml) |
+| Blocks | 32 | [Local XML](../../../src/Matios.Architecture.Kit.Blocks/MATIOS_Blocks.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Blocks%2FMATIOS_Blocks.xml) |
+| Network | 72 | [Local XML](../../../src/Matios.Architecture.Kit.Network/MATIOS_Network.xml) | [Proposed web link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Network%2FMATIOS_Network.xml) |
 
-[Proposed all-library link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml) · [Proposed Core/C4 link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml)
+[Proposed all-library link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Icons%2FMATIOS_Icons.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Blocks%2FMATIOS_Blocks.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Network%2FMATIOS_Network.xml) · [Proposed Core/C4 link](https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml)
 
-The 1,583 total counts library entries, including variants and reusable diagrams. The 930 sample files include language/theme variants. Nine optional modules remain previews; this proposal does not promote them to stable releases.
+The 3,819 total counts library entries, including variants and reusable diagrams. The 1,080 sample files include language/theme variants. Twelve optional modules remain previews; this proposal does not promote them to stable releases.
 
 ## Visual examples
 
@@ -77,9 +80,27 @@ Trust boundaries, identity and explicit access paths. [Native diagram](../../../
 
 Retrieval architecture with tenant and access boundaries. [Native diagram](../../../samples/en/ai/tenant-rag/dark/architecture.drawio) · [SVG](images/ai-tenant-rag.svg) · [PNG 3002 × 4568](images/ai-tenant-rag.png)
 
+### Icons · Backend stack
+
+[![Icons · Backend stack](images/icons-backend.svg)](images/icons-backend.png)
+
+Independent technology icons with their original source and trademark notices. [Native diagram](../../../samples/en/icons/backend-stack/dark/architecture.drawio) · [SVG](images/icons-backend.svg) · [PNG 3066 × 3606](images/icons-backend.png)
+
+### Blocks · Platform composition
+
+[![Blocks · Platform composition](images/blocks-platform.svg)](images/blocks-platform.png)
+
+Native grouped fields and child workspaces with embedded SVG artwork. [Native diagram](../../../samples/en/blocks/platform-composition/dark/architecture.drawio) · [SVG](images/blocks-platform.svg) · [PNG 3606 × 3186](images/blocks-platform.png)
+
+### Network · Port-to-port patching
+
+[![Network · Port-to-port patching](images/network-ports.svg)](images/network-ports.png)
+
+Editable connections attached to individual numbered ports. [Native diagram](../../../samples/en/network/port-to-port/dark/architecture.drawio) · [SVG](images/network-ports.svg) · [PNG 4026 × 3786](images/network-ports.png)
+
 ## References
 
-- [Upstream catalog and sharing instructions](https://github.com/jgraph/drawio-libs/blob/main/README.md)
+- [Upstream catalog and sharing instructions](https://github.com/jgraph/drawio-libs/blob/review/README.md)
 - [Official public custom-library documentation](https://www.drawio.com/docs/manual/shapes/public-custom-libraries/)
 - [MATIOS license](../../../LICENSE)
 - [Existing editor evidence](../../../docs/editor-review-2026-11-30.md)

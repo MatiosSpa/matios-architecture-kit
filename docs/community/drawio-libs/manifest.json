@@ -1,6 +1,6 @@
 {
-  "source_revision": "88de85f92ff9b1faeda0276e428c7f6f007d6ea2",
-  "upstream_readme_sha256": "9f5284ed1f4070a664c99c67785a5a03120490cd676cb1e101282997d425b86b",
+  "source_revision": "1c67b9402e3be89555140ffaf5ace2939cd5d6a6",
+  "upstream_readme_sha256": "d3598322361fbe42be227e7ff5ac98ae05f42c60cea2ddfbd07cff841cf932e3",
   "libraries": [
     {
       "name": "Core",
@@ -89,10 +89,34 @@
       "sha256": "11426c984ed0f4793356782dffcfebb59819560dc2ccd1697df5ebe33454b3bd",
       "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Observability/MATIOS_Observability.xml",
       "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml"
+    },
+    {
+      "name": "Icons",
+      "path": "src/Matios.Architecture.Kit.Icons/MATIOS_Icons.xml",
+      "entries": 2132,
+      "sha256": "ea4537da7323df691e9b05ca4d53b77c7473694d9eb7760fd55363579074ec00",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Icons/MATIOS_Icons.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Icons%2FMATIOS_Icons.xml"
+    },
+    {
+      "name": "Blocks",
+      "path": "src/Matios.Architecture.Kit.Blocks/MATIOS_Blocks.xml",
+      "entries": 32,
+      "sha256": "0d6a2c606aa2fdffd403c4f05c1a566b7c579df216da47f61197111ec8587cef",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Blocks/MATIOS_Blocks.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Blocks%2FMATIOS_Blocks.xml"
+    },
+    {
+      "name": "Network",
+      "path": "src/Matios.Architecture.Kit.Network/MATIOS_Network.xml",
+      "entries": 72,
+      "sha256": "9806b5a57a7adeec065f6c911ce9db7e1fe72af821a136f949f2ac54c53b938b",
+      "url": "https://raw.githubusercontent.com/MatiosSpa/matios-architecture-kit/main/src/Matios.Architecture.Kit.Network/MATIOS_Network.xml",
+      "launch": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Network%2FMATIOS_Network.xml"
     }
   ],
-  "total_entries": 1583,
-  "sample_files": 930,
+  "total_entries": 3819,
+  "sample_files": 1080,
   "images": [
     {
       "slug": "c4-context",
@@ -177,9 +201,53 @@
         "png": "ab49e5f7588eb9304fa17b68126ff58dfeee9662bb000364e45d1bd5c8faec71",
         "svg": "5f07640f398c901596716c2313aca45918c58f20bf2abe8e08dea1c81060401a"
       }
+    },
+    {
+      "slug": "icons-backend",
+      "title": "Icons \u00b7 Backend stack",
+      "caption": "Independent technology icons with their original source and trademark notices.",
+      "source": "samples/en/icons/backend-stack/dark/architecture",
+      "dimensions": [
+        3066,
+        3606
+      ],
+      "sha256": {
+        "png": "b585d07d71940059fef80d661b70678f059e39905123ba226865707099fabb6b",
+        "svg": "e2191854dffea01a16f21f1132045f1410ca44c7177d5b973b4c041a7091aafa"
+      }
+    },
+    {
+      "slug": "blocks-platform",
+      "title": "Blocks \u00b7 Platform composition",
+      "caption": "Native grouped fields and child workspaces with embedded SVG artwork.",
+      "source": "samples/en/blocks/platform-composition/dark/architecture",
+      "dimensions": [
+        3606,
+        3186
+      ],
+      "sha256": {
+        "png": "7d9aa675b0cb73d213a413d3d2762353d91f609df4159bb4de1d38d6fb42d0ce",
+        "svg": "836f21087c3f27cfbed10474acb82807d8b622adc13d398e3de93b2169182dad"
+      }
+    },
+    {
+      "slug": "network-ports",
+      "title": "Network \u00b7 Port-to-port patching",
+      "caption": "Editable connections attached to individual numbered ports.",
+      "source": "samples/en/network/port-to-port/dark/architecture",
+      "dimensions": [
+        4026,
+        3786
+      ],
+      "sha256": {
+        "png": "66ca94883cf26c63b6bdd76fd01f996c6e3603d184379a93bacb43c48a6fb04b",
+        "svg": "87bcc7a033242e365950f8370798a03e16f1c2162b7e776b5b7947a81208d796"
+      }
     }
   ],
-  "all_libraries_url": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml",
+  "all_libraries_url": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.UML2%2FMATIOS_UML2.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.BPMN%2FMATIOS_BPMN.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Security%2FMATIOS_Security.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Cloud%2FMATIOS_Cloud.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.AI%2FMATIOS_AI.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Data%2FMATIOS_Data.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.DevOps%2FMATIOS_DevOps.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Integration%2FMATIOS_Integration.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Observability%2FMATIOS_Observability.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Icons%2FMATIOS_Icons.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Blocks%2FMATIOS_Blocks.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2Fsrc%2FMatios.Architecture.Kit.Network%2FMATIOS_Network.xml",
   "core_c4_url": "https://app.diagrams.net/?splash=0&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_Core.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FMatiosSpa%2Fmatios-architecture-kit%2Fmain%2FMATIOS_C4.xml",
-  "public_url_validation": "Pending publication and owner review"
+  "public_url_validation": "Public XML URLs verified without authentication; interactive clibs acceptance remains separate",
+  "upstream_branch": "review",
+  "upstream_revision": "ddeb033ab84b5b5408ab9e90858906638b5d72cc"
 }

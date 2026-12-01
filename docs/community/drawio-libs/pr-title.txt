@@ -1,1 +1,1 @@
-Add MATIOS Architecture Kit native shape libraries
+Add MATIOS Architecture Kit libraries
