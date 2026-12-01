@@ -1,6 +1,6 @@
 # MATIOS samples · PT
 
-All twelve groups are available as real folders in this directory.
+All thirteen groups are available as real folders in this directory.
 
 | Group | Examples | Contents |
 | --- | --- | --- |
@@ -16,7 +16,8 @@ All twelve groups are available as real folders in this directory.
 | [Observability](observability/README.md) | 32 | Instrumentation, pipelines, objectives and response |
 | [Icons](icons/README.md) | 14 | Independent technology marks, concepts and file formats |
 | [Blocks](blocks/README.md) | 16 | Reusable profiles, workspaces and review structures |
+| [Network](network/README.md) | 20 | Topology, numbered ports, rack elevations and editable links |
 
-340 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
+360 editable examples per language. Each example includes DRAWIO, XML, SVG and PNG.
 
 Open a group to browse its scenarios and light/dark themes.

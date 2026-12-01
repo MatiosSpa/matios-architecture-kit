@@ -100,3 +100,11 @@ and integration into a future full-kit installer require a separate release gate
 - [x] Deliver 16 Blocks with editable fields, native workspaces, themes, 48 localized examples and documentation.
 - [ ] Complete Blocks installation, group editing, child containment and save/reopen acceptance on Desktop and web.
 - [ ] Review publication scope separately; the existing JGraph proposal still describes the original eleven libraries.
+
+## Network equipment extension
+
+- [x] Deliver 30 native equipment shapes, six links, 72 themed entries and 60 localized examples.
+- [x] Include numbered connection targets, 12U/24U/42U rack containment, docs and official images.
+- [ ] Complete Network installation, port reconnection, rack drag/drop and save/reopen acceptance in Desktop and web.
+
+See [Network coverage](docs/modules/network-coverage.md) and [acceptance checks](docs/modules/network-validation.md).

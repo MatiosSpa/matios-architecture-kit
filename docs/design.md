@@ -106,3 +106,14 @@ Workspace lanes are native non-collapsible drop containers with real child
 parentage, not decorative rectangles. Containers preserve child sizes; resizing
 requires deliberate lane layout. No visual checklist or metric runs application
 logic. See [Blocks coverage](modules/blocks-coverage.md).
+
+## Network equipment
+
+Network shares Signature surfaces, accent rails, offset topology shadows and
+fixed light/dark palettes. Topology symbols are compact; detailed fronts expose
+numbered native connection targets. Rack fronts use a separate dense 96-unit U
+scale with 12 px port numbers; detailed front numbers and other captions start
+at 18 px. Racks contain actual equipment groups, with U1 at the bottom. The
+generator checks occupancy; the editor does not enforce rack placement. Physical
+copper/fiber/power lines have no default arrows; logical VLAN, wireless and
+management lines retain distinct dashes. See [Network coverage](modules/network-coverage.md).

@@ -37,6 +37,12 @@ Una identidad visual para la arquitectura de software. Utiliza formas y conector
 
 ## Inicio rápido
 
+Para los **14 paneles y 3.819 entradas**, usa la [configuración conjunta](MATIOS_All_Modules_Configuration.json).
+Si tu perfil conserva la selección anterior, habilita los paneles nuevos en Más formas
+o actualiza `libraries` en Preferencias: [pasos de instalación](docs/installation.md#load-all-fourteen-matios-palettes).
+La confirmación previa cubre los once paneles originales; Icons, Blocks y Network
+mantienen su aceptación interactiva pendiente. La instalación base siguiente carga Core y C4.
+
 1. Descarga el [ZIP completo](dist/MATIOS_Architecture_Kit_v1.0.zip) y descomprímelo.
 2. Respalda tu configuración de Draw.io y cierra las bibliotecas MATIOS anteriores.
 3. Abre el `MATIOS_DrawIO_Configuration.json` de la raíz y copia su contenido.
@@ -273,6 +279,19 @@ componentes existentes dentro de las zonas nativas.
 [Fuentes y avisos de marcas](src/Matios.Architecture.Kit.Blocks/THIRD_PARTY_NOTICES.md)
 
 [![Composición de plataforma MATIOS Blocks](samples/es/blocks/platform-composition/dark/architecture.svg)](samples/es/blocks/platform-composition/dark/architecture.svg)
+
+## MATIOS Network — equipos de red
+
+30 formas de equipos y seis tipos de enlace, en claro/oscuro: **72 entradas**.
+Switches de 24/48 puertos numerados, paneles de parcheo, AP, enrutadores,
+cortafuegos y racks de 12U/24U/42U, con conexiones a puertos nativos y equipos
+hijos editables. **60 ejemplos** en español, inglés y portugués; SVG vectorial y PNG 3×.
+
+[Galería](src/Matios.Architecture.Kit.Network/gallery.html) ·
+[Uso e instalación](src/Matios.Architecture.Kit.Network/README.md) ·
+[Paquete independiente](dist/MATIOS_Network_preview.zip)
+
+[![MATIOS Network](samples/es/network/copper-fronts/dark/architecture.svg)](samples/es/network/copper-fronts/dark/architecture.svg)
 
 ## Documentación
 

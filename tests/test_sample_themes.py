@@ -13,8 +13,8 @@ import export_drawio
 class SampleThemeTests(unittest.TestCase):
     def test_every_native_page_preserves_its_authored_palette(self):
         paths = sorted((ROOT / "samples").rglob("*.drawio"))
-        self.assertEqual(1020, len(paths))
-        self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons", "blocks"},
+        self.assertEqual(1080, len(paths))
+        self.assertEqual({"base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons", "blocks", "network"},
                          {p.relative_to(ROOT / "samples").parts[1] for p in paths})
         for path in paths:
             with self.subTest(path=str(path.relative_to(ROOT))):
@@ -34,7 +34,7 @@ class SampleThemeTests(unittest.TestCase):
 
     def test_export_preparation_retains_native_theme_policy(self):
         with tempfile.TemporaryDirectory() as temporary:
-            for group in ("base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons", "blocks"):
+            for group in ("base", "uml2", "bpmn", "security", "cloud", "ai", "data", "devops", "integration", "observability", "icons", "blocks", "network"):
                 for theme in ("light", "dark"):
                     path = next((ROOT / "samples/es" / group).rglob(f"{theme}/architecture.drawio"))
                     target = Path(temporary) / f"{group}-{theme}.drawio"

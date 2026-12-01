@@ -41,14 +41,14 @@ operations, editor versions and the remaining acceptance checks.
 ## Quick Start
 
 **Want every module?** Use [the all-modules JSON](MATIOS_All_Modules_Configuration.json)
-in Extras → Configuration, apply and restart: thirteen MATIOS panels and 3,747
-entries. See the [combined installation steps](docs/installation.md#load-all-thirteen-matios-palettes).
+in Extras → Configuration, apply and restart: fourteen MATIOS panels and 3,819
+entries. See the [combined installation steps](docs/installation.md#load-all-fourteen-matios-palettes).
 Existing profiles may retain their previous palette selection; select the
 additional modules in More Shapes or update the Preferences library list as
 described in that guide.
 The owner confirmed all eleven MATIOS panels loading together on 2026-11-30
 after updating that saved selection and restarting.
-Icons and Blocks add panels twelve and thirteen; their interactive acceptance is still pending.
+Icons, Blocks and Network add panels twelve through fourteen; their interactive acceptance is still pending.
 The base installation below continues to load only Core and C4.
 
 1. Download the [complete ZIP](dist/MATIOS_Architecture_Kit_v1.0.zip) and extract it.
@@ -285,6 +285,19 @@ components inside workspace lanes.
 [Source and trademark notices](src/Matios.Architecture.Kit.Blocks/THIRD_PARTY_NOTICES.md)
 
 [![MATIOS Blocks platform composition](samples/en/blocks/platform-composition/dark/architecture.svg)](samples/en/blocks/platform-composition/dark/architecture.svg)
+
+## MATIOS Network — network equipment
+
+30 equipment shapes and six link types, in light/dark: **72 entries**.
+Switches with 24/48 numbered ports, patch panels, APs, routers, firewalls and
+12U/24U/42U racks, with native port connections and editable child equipment.
+**60 examples** across English, Spanish and Portuguese; vector SVG and 3× PNG.
+
+[Gallery](src/Matios.Architecture.Kit.Network/gallery.html) ·
+[Usage and installation](src/Matios.Architecture.Kit.Network/README.md) ·
+[Standalone package](dist/MATIOS_Network_preview.zip)
+
+[![MATIOS Network](samples/en/network/copper-fronts/dark/architecture.svg)](samples/en/network/copper-fronts/dark/architecture.svg)
 
 ## Documentation
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## Network preview — 2026-11-30
+
+- Add 30 native device shapes and six bendable link types in two themes (72 entries).
+- Include 24/48-port equipment, duplex fiber, APs, routers, firewalls, racks and power equipment.
+- Attach connectors to actual numbered ports and model rack equipment as child groups with explicit U placement.
+- Deliver 60 EN/ES/PT examples, SVG/3× PNG, an offline gallery, docs and a reproducible standalone package.
+- Extend the combined configuration to fourteen panels and 3,819 entries; preserve the previous thirteen definitions and original installer.
+- Keep interactive Desktop/web acceptance separate from native graph checks and official CLI renders.
+
 ## Blocks preview — 2026-11-30
 
 - Add 16 reusable native compositions, 32 light/dark entries and an optional thirteenth palette.

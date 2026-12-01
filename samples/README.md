@@ -1,6 +1,6 @@
 # Samples
 
-All examples live here, organized first by language and then by twelve groups.
+All examples live here, organized first by language and then by thirteen groups.
 
 | Language | Base | UML2 | BPMN | Security | Cloud | AI | Data | DevOps | Integration | Observability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -28,13 +28,14 @@ samples/
     observability/<scenario>/<light|dark>/
     icons/<scenario>/<light|dark>/
     blocks/<scenario>/<light|dark>/
+    network/<scenario>/<light|dark>/
 ```
 
 Each theme folder contains `architecture.drawio`, an identical XML counterpart,
-a vector SVG preview and a high-density PNG preview. There are 340 editable
-examples per language, 1,020 in total. Base includes seven Core scenarios, seven
+a vector SVG preview and a high-density PNG preview. There are 360 editable
+examples per language, 1,080 in total. Base includes seven Core scenarios, seven
 C4 scenarios in both themes, and one connector scenario. The nine architecture extension groups each have 16 scenarios in both themes;
-Icons has seven scenarios and Blocks has eight scenarios in both themes.
+Icons has seven scenarios, Blocks has eight and Network has ten, all in both themes.
 
 Libraries, configuration, manifests and offline galleries remain under their
 module directories in `src`. Their manifests link to the centralized examples.
@@ -101,3 +102,9 @@ Instrumentation, pipelines, objectives and response: 16 scenarios in both themes
 ## Blocks
 
 [English](en/blocks/README.md) · [Español](es/blocks/README.md) · [Português](pt/blocks/README.md): 16 examples per language with reusable native compositions.
+
+## Network
+
+[English: 20 examples](en/network/README.md) · [Spanish: 20 examples](es/network/README.md) · [Portuguese: 20 examples](pt/network/README.md).
+
+Topology symbols, detailed numbered ports, editable links and 12U/24U/42U rack elevations.

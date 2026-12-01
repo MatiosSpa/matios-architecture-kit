@@ -1,0 +1,1043 @@
+{
+  "module": "Matios.Architecture.Kit.Network",
+  "status": "preview",
+  "devices": {
+    "switch24": {
+      "category": "topology",
+      "title": {
+        "en": "24-port switch",
+        "es": "Switch de 24 puertos",
+        "pt": "Switch de 24 portas"
+      },
+      "icon": "switch",
+      "capacity": 24,
+      "width": 240,
+      "height": 190
+    },
+    "switch48": {
+      "category": "topology",
+      "title": {
+        "en": "48-port switch",
+        "es": "Switch de 48 puertos",
+        "pt": "Switch de 48 portas"
+      },
+      "icon": "switch",
+      "capacity": 48,
+      "width": 240,
+      "height": 190
+    },
+    "poe-switch": {
+      "category": "topology",
+      "title": {
+        "en": "PoE access switch",
+        "es": "Switch de acceso PoE",
+        "pt": "Switch de acesso PoE"
+      },
+      "icon": "switch",
+      "capacity": 24,
+      "width": 240,
+      "height": 190
+    },
+    "core-switch": {
+      "category": "topology",
+      "title": {
+        "en": "Core switch",
+        "es": "Switch central",
+        "pt": "Switch central"
+      },
+      "icon": "core",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "router": {
+      "category": "topology",
+      "title": {
+        "en": "Router",
+        "es": "Enrutador",
+        "pt": "Roteador"
+      },
+      "icon": "router",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "firewall": {
+      "category": "topology",
+      "title": {
+        "en": "Firewall",
+        "es": "Cortafuegos",
+        "pt": "Firewall"
+      },
+      "icon": "firewall",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "access-point": {
+      "category": "topology",
+      "title": {
+        "en": "Wireless access point",
+        "es": "Punto de acceso Wi-Fi",
+        "pt": "Ponto de acesso Wi-Fi"
+      },
+      "icon": "ap",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "wireless-controller": {
+      "category": "topology",
+      "title": {
+        "en": "Wireless controller",
+        "es": "Controlador Wi-Fi",
+        "pt": "Controlador Wi-Fi"
+      },
+      "icon": "controller",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "wan": {
+      "category": "topology",
+      "title": {
+        "en": "WAN / Internet",
+        "es": "WAN / Internet",
+        "pt": "WAN / Internet"
+      },
+      "icon": "wan",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "workstation": {
+      "category": "topology",
+      "title": {
+        "en": "Workstation",
+        "es": "Estación de trabajo",
+        "pt": "Estação de trabalho"
+      },
+      "icon": "workstation",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "ip-phone": {
+      "category": "topology",
+      "title": {
+        "en": "IP phone",
+        "es": "Teléfono IP",
+        "pt": "Telefone IP"
+      },
+      "icon": "phone",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "ip-camera": {
+      "category": "topology",
+      "title": {
+        "en": "IP camera",
+        "es": "Cámara IP",
+        "pt": "Câmera IP"
+      },
+      "icon": "camera",
+      "capacity": 0,
+      "width": 240,
+      "height": 190
+    },
+    "switch24-front": {
+      "category": "fronts",
+      "title": {
+        "en": "Switch · 24 copper + 4 uplinks",
+        "es": "Switch · 24 cobre + 4 enlaces",
+        "pt": "Switch · 24 cobre + 4 enlaces"
+      },
+      "face": "switch",
+      "ports": 24,
+      "uplinks": 4,
+      "width": 1160,
+      "height": 190
+    },
+    "switch48-front": {
+      "category": "fronts",
+      "title": {
+        "en": "Switch · 48 copper + 4 uplinks",
+        "es": "Switch · 48 cobre + 4 enlaces",
+        "pt": "Switch · 48 cobre + 4 enlaces"
+      },
+      "face": "switch",
+      "ports": 48,
+      "uplinks": 4,
+      "width": 1160,
+      "height": 230
+    },
+    "patch24-front": {
+      "category": "fronts",
+      "title": {
+        "en": "24-port patch panel",
+        "es": "Panel de parcheo de 24 puertos",
+        "pt": "Patch panel de 24 portas"
+      },
+      "face": "patch",
+      "ports": 24,
+      "uplinks": 0,
+      "width": 1160,
+      "height": 160
+    },
+    "patch48-front": {
+      "category": "fronts",
+      "title": {
+        "en": "48-port patch panel",
+        "es": "Panel de parcheo de 48 puertos",
+        "pt": "Patch panel de 48 portas"
+      },
+      "face": "patch",
+      "ports": 48,
+      "uplinks": 0,
+      "width": 1160,
+      "height": 230
+    },
+    "fiber12-front": {
+      "category": "fronts",
+      "title": {
+        "en": "12-position duplex fiber panel",
+        "es": "Panel de fibra dúplex de 12 posiciones",
+        "pt": "Painel de fibra duplex de 12 posições"
+      },
+      "face": "fiber",
+      "ports": 12,
+      "uplinks": 0,
+      "width": 1160,
+      "height": 160
+    },
+    "router-front": {
+      "category": "fronts",
+      "title": {
+        "en": "Router · 8 interfaces",
+        "es": "Enrutador · 8 interfaces",
+        "pt": "Roteador · 8 interfaces"
+      },
+      "face": "router",
+      "ports": 8,
+      "uplinks": 0,
+      "width": 1160,
+      "height": 160
+    },
+    "firewall-front": {
+      "category": "fronts",
+      "title": {
+        "en": "Firewall · 8 interfaces",
+        "es": "Cortafuegos · 8 interfaces",
+        "pt": "Firewall · 8 interfaces"
+      },
+      "face": "firewall",
+      "ports": 8,
+      "uplinks": 0,
+      "width": 1160,
+      "height": 160
+    },
+    "rack12": {
+      "category": "rack",
+      "title": {
+        "en": "12U rack",
+        "es": "Rack de 12U",
+        "pt": "Rack de 12U"
+      },
+      "units": 12,
+      "width": 1160,
+      "height": 1284
+    },
+    "rack24": {
+      "category": "rack",
+      "title": {
+        "en": "24U rack",
+        "es": "Rack de 24U",
+        "pt": "Rack de 24U"
+      },
+      "units": 24,
+      "width": 1160,
+      "height": 2436
+    },
+    "rack42": {
+      "category": "rack",
+      "title": {
+        "en": "42U rack",
+        "es": "Rack de 42U",
+        "pt": "Rack de 42U"
+      },
+      "units": 42,
+      "width": 1160,
+      "height": 4164
+    },
+    "rack-switch24": {
+      "category": "rack",
+      "title": {
+        "en": "Rack switch · 24 ports",
+        "es": "Switch de rack · 24 puertos",
+        "pt": "Switch de rack · 24 portas"
+      },
+      "face": "switch",
+      "ports": 24,
+      "uplinks": 4,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "rack-switch48": {
+      "category": "rack",
+      "title": {
+        "en": "Rack switch · 48 ports",
+        "es": "Switch de rack · 48 puertos",
+        "pt": "Switch de rack · 48 portas"
+      },
+      "face": "switch",
+      "ports": 48,
+      "uplinks": 4,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "rack-patch24": {
+      "category": "rack",
+      "title": {
+        "en": "Rack patch panel · 24 ports",
+        "es": "Panel de rack · 24 puertos",
+        "pt": "Patch panel · 24 portas"
+      },
+      "face": "patch",
+      "ports": 24,
+      "uplinks": 0,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "rack-patch48": {
+      "category": "rack",
+      "title": {
+        "en": "Rack patch panel · 48 ports",
+        "es": "Panel de rack · 48 puertos",
+        "pt": "Patch panel · 48 portas"
+      },
+      "face": "patch",
+      "ports": 48,
+      "uplinks": 0,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "cable-manager": {
+      "category": "rack",
+      "title": {
+        "en": "Horizontal cable manager",
+        "es": "Organizador horizontal",
+        "pt": "Organizador horizontal"
+      },
+      "face": "manager",
+      "ports": 0,
+      "uplinks": 0,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "pdu8": {
+      "category": "rack",
+      "title": {
+        "en": "PDU · 8 outlets",
+        "es": "PDU · 8 tomas",
+        "pt": "PDU · 8 tomadas"
+      },
+      "face": "pdu",
+      "ports": 8,
+      "uplinks": 0,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "blank1u": {
+      "category": "rack",
+      "title": {
+        "en": "1U blanking panel",
+        "es": "Panel ciego de 1U",
+        "pt": "Painel cego de 1U"
+      },
+      "face": "blank",
+      "ports": 0,
+      "uplinks": 0,
+      "rackUnits": 1,
+      "width": 1000,
+      "height": 96
+    },
+    "ups2u": {
+      "category": "rack",
+      "title": {
+        "en": "2U UPS",
+        "es": "UPS de 2U",
+        "pt": "UPS de 2U"
+      },
+      "face": "ups",
+      "ports": 2,
+      "uplinks": 0,
+      "rackUnits": 2,
+      "width": 1000,
+      "height": 192
+    }
+  },
+  "links": {
+    "copper": {
+      "title": {
+        "en": "Copper Ethernet",
+        "es": "Ethernet de cobre",
+        "pt": "Ethernet de cobre"
+      },
+      "accent": "blue",
+      "style": "strokeWidth=2;"
+    },
+    "fiber": {
+      "title": {
+        "en": "Fiber link",
+        "es": "Enlace de fibra",
+        "pt": "Enlace de fibra"
+      },
+      "accent": "purple",
+      "style": "strokeWidth=3;"
+    },
+    "wireless": {
+      "title": {
+        "en": "Wireless association",
+        "es": "Asociación inalámbrica",
+        "pt": "Associação sem fio"
+      },
+      "accent": "cyan",
+      "style": "strokeWidth=2;dashed=1;dashPattern=2 5;"
+    },
+    "trunk": {
+      "title": {
+        "en": "Logical VLAN trunk",
+        "es": "Troncal VLAN lógica",
+        "pt": "Tronco VLAN lógico"
+      },
+      "accent": "teal",
+      "style": "strokeWidth=2;dashed=1;dashPattern=10 4;"
+    },
+    "management": {
+      "title": {
+        "en": "Management relationship",
+        "es": "Relación de gestión",
+        "pt": "Relação de gestão"
+      },
+      "accent": "slate",
+      "style": "strokeWidth=2;dashed=1;dashPattern=4 4;"
+    },
+    "power": {
+      "title": {
+        "en": "Power connection",
+        "es": "Conexión de energía",
+        "pt": "Conexão de energia"
+      },
+      "accent": "amber",
+      "style": "strokeWidth=3;"
+    }
+  },
+  "categories": {
+    "topology": {
+      "en": "Topology symbols",
+      "es": "Símbolos de topología",
+      "pt": "Símbolos de topologia"
+    },
+    "fronts": {
+      "en": "Detailed equipment fronts",
+      "es": "Frentes detallados",
+      "pt": "Frentes detalhados"
+    },
+    "rack": {
+      "en": "Racks and rack equipment",
+      "es": "Racks y equipos de rack",
+      "pt": "Racks e equipamentos"
+    },
+    "links": {
+      "en": "Physical and logical links",
+      "es": "Enlaces físicos y lógicos",
+      "pt": "Enlaces físicos e lógicos"
+    }
+  },
+  "deviceCount": 30,
+  "linkCount": 6,
+  "entries": 72,
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "examples": [
+    {
+      "path": "samples/en/network/office-network/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "office-network",
+      "title": "Office network"
+    },
+    {
+      "path": "samples/en/network/office-network/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "office-network",
+      "title": "Office network"
+    },
+    {
+      "path": "samples/en/network/campus-network/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "campus-network",
+      "title": "Campus network"
+    },
+    {
+      "path": "samples/en/network/campus-network/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "campus-network",
+      "title": "Campus network"
+    },
+    {
+      "path": "samples/en/network/wireless-access/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "wireless-access",
+      "title": "Wireless access and management"
+    },
+    {
+      "path": "samples/en/network/wireless-access/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "wireless-access",
+      "title": "Wireless access and management"
+    },
+    {
+      "path": "samples/en/network/topology-symbols/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "topology-symbols",
+      "title": "Topology symbol collection"
+    },
+    {
+      "path": "samples/en/network/topology-symbols/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "topology-symbols",
+      "title": "Topology symbol collection"
+    },
+    {
+      "path": "samples/en/network/copper-fronts/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "copper-fronts",
+      "title": "Switches and patch panels"
+    },
+    {
+      "path": "samples/en/network/copper-fronts/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "copper-fronts",
+      "title": "Switches and patch panels"
+    },
+    {
+      "path": "samples/en/network/fiber-and-edge/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "fiber-and-edge",
+      "title": "Fiber and edge equipment"
+    },
+    {
+      "path": "samples/en/network/fiber-and-edge/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "fiber-and-edge",
+      "title": "Fiber and edge equipment"
+    },
+    {
+      "path": "samples/en/network/port-to-port/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "port-to-port",
+      "title": "Port-to-port patching"
+    },
+    {
+      "path": "samples/en/network/port-to-port/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "port-to-port",
+      "title": "Port-to-port patching"
+    },
+    {
+      "path": "samples/en/network/rack12-layout/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "rack12-layout",
+      "title": "12U office rack"
+    },
+    {
+      "path": "samples/en/network/rack12-layout/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "rack12-layout",
+      "title": "12U office rack"
+    },
+    {
+      "path": "samples/en/network/rack24-layout/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "rack24-layout",
+      "title": "24U distribution rack"
+    },
+    {
+      "path": "samples/en/network/rack24-layout/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "rack24-layout",
+      "title": "24U distribution rack"
+    },
+    {
+      "path": "samples/en/network/rack42-layout/light/architecture.drawio",
+      "language": "en",
+      "theme": "light",
+      "scenario": "rack42-layout",
+      "title": "42U equipment rack"
+    },
+    {
+      "path": "samples/en/network/rack42-layout/dark/architecture.drawio",
+      "language": "en",
+      "theme": "dark",
+      "scenario": "rack42-layout",
+      "title": "42U equipment rack"
+    },
+    {
+      "path": "samples/es/network/office-network/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "office-network",
+      "title": "Red de oficina"
+    },
+    {
+      "path": "samples/es/network/office-network/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "office-network",
+      "title": "Red de oficina"
+    },
+    {
+      "path": "samples/es/network/campus-network/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "campus-network",
+      "title": "Red de campus"
+    },
+    {
+      "path": "samples/es/network/campus-network/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "campus-network",
+      "title": "Red de campus"
+    },
+    {
+      "path": "samples/es/network/wireless-access/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "wireless-access",
+      "title": "Acceso inalámbrico y gestión"
+    },
+    {
+      "path": "samples/es/network/wireless-access/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "wireless-access",
+      "title": "Acceso inalámbrico y gestión"
+    },
+    {
+      "path": "samples/es/network/topology-symbols/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "topology-symbols",
+      "title": "Colección de símbolos de topología"
+    },
+    {
+      "path": "samples/es/network/topology-symbols/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "topology-symbols",
+      "title": "Colección de símbolos de topología"
+    },
+    {
+      "path": "samples/es/network/copper-fronts/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "copper-fronts",
+      "title": "Switches y paneles de parcheo"
+    },
+    {
+      "path": "samples/es/network/copper-fronts/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "copper-fronts",
+      "title": "Switches y paneles de parcheo"
+    },
+    {
+      "path": "samples/es/network/fiber-and-edge/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "fiber-and-edge",
+      "title": "Fibra y equipos de borde"
+    },
+    {
+      "path": "samples/es/network/fiber-and-edge/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "fiber-and-edge",
+      "title": "Fibra y equipos de borde"
+    },
+    {
+      "path": "samples/es/network/port-to-port/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "port-to-port",
+      "title": "Parcheo de puerto a puerto"
+    },
+    {
+      "path": "samples/es/network/port-to-port/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "port-to-port",
+      "title": "Parcheo de puerto a puerto"
+    },
+    {
+      "path": "samples/es/network/rack12-layout/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "rack12-layout",
+      "title": "Rack de oficina de 12U"
+    },
+    {
+      "path": "samples/es/network/rack12-layout/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "rack12-layout",
+      "title": "Rack de oficina de 12U"
+    },
+    {
+      "path": "samples/es/network/rack24-layout/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "rack24-layout",
+      "title": "Rack de distribución de 24U"
+    },
+    {
+      "path": "samples/es/network/rack24-layout/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "rack24-layout",
+      "title": "Rack de distribución de 24U"
+    },
+    {
+      "path": "samples/es/network/rack42-layout/light/architecture.drawio",
+      "language": "es",
+      "theme": "light",
+      "scenario": "rack42-layout",
+      "title": "Rack de equipos de 42U"
+    },
+    {
+      "path": "samples/es/network/rack42-layout/dark/architecture.drawio",
+      "language": "es",
+      "theme": "dark",
+      "scenario": "rack42-layout",
+      "title": "Rack de equipos de 42U"
+    },
+    {
+      "path": "samples/pt/network/office-network/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "office-network",
+      "title": "Rede de escritório"
+    },
+    {
+      "path": "samples/pt/network/office-network/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "office-network",
+      "title": "Rede de escritório"
+    },
+    {
+      "path": "samples/pt/network/campus-network/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "campus-network",
+      "title": "Rede de campus"
+    },
+    {
+      "path": "samples/pt/network/campus-network/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "campus-network",
+      "title": "Rede de campus"
+    },
+    {
+      "path": "samples/pt/network/wireless-access/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "wireless-access",
+      "title": "Acesso sem fio e gestão"
+    },
+    {
+      "path": "samples/pt/network/wireless-access/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "wireless-access",
+      "title": "Acesso sem fio e gestão"
+    },
+    {
+      "path": "samples/pt/network/topology-symbols/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "topology-symbols",
+      "title": "Coleção de símbolos de topologia"
+    },
+    {
+      "path": "samples/pt/network/topology-symbols/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "topology-symbols",
+      "title": "Coleção de símbolos de topologia"
+    },
+    {
+      "path": "samples/pt/network/copper-fronts/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "copper-fronts",
+      "title": "Switches e patch panels"
+    },
+    {
+      "path": "samples/pt/network/copper-fronts/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "copper-fronts",
+      "title": "Switches e patch panels"
+    },
+    {
+      "path": "samples/pt/network/fiber-and-edge/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "fiber-and-edge",
+      "title": "Fibra e equipamentos de borda"
+    },
+    {
+      "path": "samples/pt/network/fiber-and-edge/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "fiber-and-edge",
+      "title": "Fibra e equipamentos de borda"
+    },
+    {
+      "path": "samples/pt/network/port-to-port/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "port-to-port",
+      "title": "Conexão de porta a porta"
+    },
+    {
+      "path": "samples/pt/network/port-to-port/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "port-to-port",
+      "title": "Conexão de porta a porta"
+    },
+    {
+      "path": "samples/pt/network/rack12-layout/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "rack12-layout",
+      "title": "Rack de escritório de 12U"
+    },
+    {
+      "path": "samples/pt/network/rack12-layout/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "rack12-layout",
+      "title": "Rack de escritório de 12U"
+    },
+    {
+      "path": "samples/pt/network/rack24-layout/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "rack24-layout",
+      "title": "Rack de distribuição de 24U"
+    },
+    {
+      "path": "samples/pt/network/rack24-layout/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "rack24-layout",
+      "title": "Rack de distribuição de 24U"
+    },
+    {
+      "path": "samples/pt/network/rack42-layout/light/architecture.drawio",
+      "language": "pt",
+      "theme": "light",
+      "scenario": "rack42-layout",
+      "title": "Rack de equipamentos de 42U"
+    },
+    {
+      "path": "samples/pt/network/rack42-layout/dark/architecture.drawio",
+      "language": "pt",
+      "theme": "dark",
+      "scenario": "rack42-layout",
+      "title": "Rack de equipamentos de 42U"
+    }
+  ],
+  "scenarios": {
+    "office-network": {
+      "en": "Office network",
+      "es": "Red de oficina",
+      "pt": "Rede de escritório"
+    },
+    "campus-network": {
+      "en": "Campus network",
+      "es": "Red de campus",
+      "pt": "Rede de campus"
+    },
+    "wireless-access": {
+      "en": "Wireless access and management",
+      "es": "Acceso inalámbrico y gestión",
+      "pt": "Acesso sem fio e gestão"
+    },
+    "topology-symbols": {
+      "en": "Topology symbol collection",
+      "es": "Colección de símbolos de topología",
+      "pt": "Coleção de símbolos de topologia"
+    },
+    "copper-fronts": {
+      "en": "Switches and patch panels",
+      "es": "Switches y paneles de parcheo",
+      "pt": "Switches e patch panels"
+    },
+    "fiber-and-edge": {
+      "en": "Fiber and edge equipment",
+      "es": "Fibra y equipos de borde",
+      "pt": "Fibra e equipamentos de borda"
+    },
+    "port-to-port": {
+      "en": "Port-to-port patching",
+      "es": "Parcheo de puerto a puerto",
+      "pt": "Conexão de porta a porta"
+    },
+    "rack12-layout": {
+      "en": "12U office rack",
+      "es": "Rack de oficina de 12U",
+      "pt": "Rack de escritório de 12U"
+    },
+    "rack24-layout": {
+      "en": "24U distribution rack",
+      "es": "Rack de distribución de 24U",
+      "pt": "Rack de distribuição de 24U"
+    },
+    "rack42-layout": {
+      "en": "42U equipment rack",
+      "es": "Rack de equipos de 42U",
+      "pt": "Rack de equipamentos de 42U"
+    }
+  },
+  "rackUnitCanvasSize": 96,
+  "rackLayouts": {
+    "12": [
+      [
+        "rack-patch24",
+        11
+      ],
+      [
+        "cable-manager",
+        10
+      ],
+      [
+        "rack-switch24",
+        9
+      ],
+      [
+        "blank1u",
+        8
+      ],
+      [
+        "pdu8",
+        3
+      ],
+      [
+        "ups2u",
+        1
+      ]
+    ],
+    "24": [
+      [
+        "blank1u",
+        23
+      ],
+      [
+        "rack-patch48",
+        20
+      ],
+      [
+        "cable-manager",
+        19
+      ],
+      [
+        "rack-switch48",
+        18
+      ],
+      [
+        "pdu8",
+        5
+      ],
+      [
+        "ups2u",
+        1
+      ]
+    ],
+    "42": [
+      [
+        "blank1u",
+        40
+      ],
+      [
+        "rack-patch24",
+        36
+      ],
+      [
+        "cable-manager",
+        35
+      ],
+      [
+        "rack-switch24",
+        34
+      ],
+      [
+        "rack-patch48",
+        32
+      ],
+      [
+        "cable-manager",
+        31
+      ],
+      [
+        "rack-switch48",
+        30
+      ],
+      [
+        "pdu8",
+        4
+      ],
+      [
+        "ups2u",
+        1
+      ]
+    ]
+  }
+}

@@ -21,8 +21,8 @@ class AllModulesConfigurationTests(unittest.TestCase):
                 expected.extend(section["entries"])
         actual = combined.compose()["libraries"][0]["entries"]
         self.assertEqual(actual, expected)
-        self.assertEqual(len(actual), 13)
-        self.assertEqual(sum(len(lib["data"]) for entry in actual for lib in entry["libs"]), 3747)
+        self.assertEqual(len(actual), 14)
+        self.assertEqual(sum(len(lib["data"]) for entry in actual for lib in entry["libs"]), 3819)
         self.assertEqual(hashlib.sha256(base.read_bytes()).digest(), before)
 
     def test_all_palettes_are_enabled_once_with_translations(self):

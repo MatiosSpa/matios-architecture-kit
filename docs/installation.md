@@ -2,18 +2,18 @@
 
 Follow the Quick Start in [English](../README.md), [Español](../README.es.md) or [Português](../README.pt.md). Use the root JSON for two palettes. Use the separate Core and C4 XML files for manual two-palette installation; Complete XML creates one flat library. Back up and merge unrelated configuration settings. Close duplicate MATIOS libraries. The distribution ZIP contains the original installer with root and module files; the repository adds localized examples and development tools.
 
-## Load all thirteen MATIOS palettes
+## Load all fourteen MATIOS palettes
 
 Use [MATIOS_All_Modules_Configuration.json](../MATIOS_All_Modules_Configuration.json)
 to enable Core, C4, UML2, BPMN, Security, Cloud, AI, Data, DevOps, Integration,
-Observability, Icons and Blocks together. It contains 3,747 entries across thirteen independent
+Observability, Icons, Blocks and Network together. It contains 3,819 entries across fourteen independent
 palettes and preserves their existing native graphs and translations.
 
 1. Open that JSON in a text editor and copy its entire contents.
 2. Open **Extras → Configuration** in Draw.io; select the **JSON** tab if present.
 3. Replace the previous MATIOS-only configuration with the complete JSON. If
    unrelated custom settings exist, back them up and merge them first.
-4. Apply the configuration and restart Draw.io. On a fresh profile, all thirteen
+4. Apply the configuration and restart Draw.io. On a fresh profile, all fourteen
    MATIOS panels are selected by default. Existing profiles can retain their
    previous selection; use the steps below if only Core and C4 appear.
 
@@ -24,13 +24,13 @@ currently selected. `defaultLibraries` supplies the initial selection; it does
 not replace an existing Preferences `libraries` string. Reapplying the same
 configuration alone does not update that saved selection.
 
-After applying the combined configuration, open **More Shapes**, select the eleven
+After applying the combined configuration, open **More Shapes**, select the twelve
 additional MATIOS modules in **MATIOS KIT**, and apply. Alternatively, in
 **Extras → Configuration → Preferences**, append the following IDs to the
 existing `libraries` string, separated by semicolons:
 
 ```text
-matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability;matios-icons;matios-blocks
+matios-uml2;matios-bpmn;matios-security;matios-cloud;matios-ai;matios-data;matios-devops;matios-integration;matios-observability;matios-icons;matios-blocks;matios-network
 ```
 
 Keep existing IDs, including `matios-core` and `matios-c4`, and avoid duplicates.
@@ -51,7 +51,7 @@ existing diagram page colors; see Sample themes below.
 
 Regenerate the combined file after changing any source configuration with
 `python scripts/build_all_modules_config.py`. Automated tests verify source
-equality, all thirteen enabled IDs, entry counts and deterministic generation.
+equality, all fourteen enabled IDs, entry counts and deterministic generation.
 
 ### Icons upgrade
 
@@ -67,6 +67,14 @@ Enable `matios-blocks` after applying the updated configuration. Each block embe
 its artwork and works without loading Icons separately. Existing preferences can
 hide new panels; preserve unrelated settings. Interactive Blocks acceptance remains
 pending. [Blocks guide](../src/Matios.Architecture.Kit.Blocks/README.md).
+
+### Network upgrade
+
+Network is panel fourteen, with 30 device shapes and six link types in two themes
+(72 entries). Enable `matios-network` after applying the updated configuration.
+The panel contains topology symbols, numbered equipment fronts, rack components
+and native connections. Interactive acceptance remains pending.
+[Network guide](../src/Matios.Architecture.Kit.Network/README.md).
 
 ### Confirmed installation — 2026-11-30
 
